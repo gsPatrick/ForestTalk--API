@@ -11,14 +11,14 @@ test('exige autenticação', async () => {
   assert.equal((await request('GET', '/v1/profile/languages')).status, 401);
 });
 
-test('aparelho vazio: 9 idiomas zerados na ordem', async () => {
+test('aparelho vazio: 13 idiomas zerados na ordem', async () => {
   const c = await newClient();
   const { status, body } = await c.get('/v1/profile/languages');
   assert.equal(status, 200);
-  assert.deepEqual(body.data.map((l) => l.code), ['en', 'es', 'fr', 'it', 'ru', 'de', 'th', 'ja', 'zh']);
+  assert.deepEqual(body.data.map((l) => l.code), ['en', 'es', 'fr', 'it', 'ru', 'de', 'th', 'ja', 'zh', 'ar', 'ko', 'fa', 'pl']);
   for (const l of body.data) {
     assert.deepEqual({ ...l, code: undefined }, {
-      code: undefined, phasesCompleted: 0, totalPhases: 250, stars: 0, maxStars: 750,
+      code: undefined, phasesCompleted: 0, totalPhases: 500, stars: 0, maxStars: 1500,
       wordsLearned: 0, chaptersCompleted: 0, lastPlayedAt: null,
     });
   }

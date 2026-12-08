@@ -1,7 +1,7 @@
 const { CHARACTERS, LANGUAGE_NAMES } = require('./chat.constants');
 const { TRANSLIT_LANGUAGE_CODES } = require('../../config/constants');
 
-const TRANSLIT_HINT = { ru: 'simple Russian transliteration', th: 'simple RTGS romanization', ja: 'Hepburn romaji', zh: 'pinyin with tone marks' };
+const TRANSLIT_HINT = { ru: 'simple Russian transliteration', th: 'simple RTGS romanization', ja: 'Hepburn romaji', zh: 'pinyin with tone marks', ar: 'Latin letters, simple ASCII (al- for the article)', ko: 'simple Revised Romanization', fa: 'simple ASCII romanization' };
 
 // O system prompt é montado aqui, no servidor: o app nunca envia prompts.
 function systemPrompt(characterId, languageCode, context) {

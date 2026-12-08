@@ -1,0 +1,3007 @@
+{
+ "game": "image",
+ "language": "ar",
+ "version": 2,
+ "entries": {
+  "im01-01": {
+   "word": "الأسد",
+   "translit": "al-asad"
+  },
+  "im01-02": {
+   "word": "النمر",
+   "translit": "al-namir"
+  },
+  "im01-03": {
+   "word": "الفيل",
+   "translit": "al-feel"
+  },
+  "im01-04": {
+   "word": "الزرافة",
+   "translit": "al-zaraafa"
+  },
+  "im01-05": {
+   "word": "القرد",
+   "translit": "al-qird"
+  },
+  "im01-06": {
+   "word": "الحمار الوحشي",
+   "translit": "al-himaar al-wahshi"
+  },
+  "im01-07": {
+   "word": "الفرس النهري",
+   "translit": "al-faras al-nahri"
+  },
+  "im01-08": {
+   "word": "الكركدن",
+   "translit": "al-karkadann"
+  },
+  "im01-09": {
+   "word": "التمساح",
+   "translit": "al-timsaah"
+  },
+  "im01-10": {
+   "word": "الدب",
+   "translit": "al-dubb"
+  },
+  "im02-01": {
+   "word": "البقرة",
+   "translit": "al-baqara"
+  },
+  "im02-02": {
+   "word": "الخنزير",
+   "translit": "al-khinzeer"
+  },
+  "im02-03": {
+   "word": "النعجة",
+   "translit": "al-na'ja"
+  },
+  "im02-04": {
+   "word": "الماعز",
+   "translit": "al-maa'iz"
+  },
+  "im02-05": {
+   "word": "الدجاجة",
+   "translit": "al-dajaaja"
+  },
+  "im02-06": {
+   "word": "الديك",
+   "translit": "al-deek"
+  },
+  "im02-07": {
+   "word": "الحصان",
+   "translit": "al-hisaan"
+  },
+  "im02-08": {
+   "word": "الثور",
+   "translit": "al-thawr"
+  },
+  "im02-09": {
+   "word": "الديك الرومي",
+   "translit": "al-deek al-roomi"
+  },
+  "im02-10": {
+   "word": "البطة",
+   "translit": "al-batta"
+  },
+  "im03-01": {
+   "word": "الكلب",
+   "translit": "al-kalb"
+  },
+  "im03-02": {
+   "word": "القطة",
+   "translit": "al-qitta"
+  },
+  "im03-03": {
+   "word": "الهامستر",
+   "translit": "al-haamstar"
+  },
+  "im03-04": {
+   "word": "الأرنب",
+   "translit": "al-arnab"
+  },
+  "im03-05": {
+   "word": "السلحفاة",
+   "translit": "al-sulhufaa"
+  },
+  "im03-06": {
+   "word": "السمكة",
+   "translit": "al-samaka"
+  },
+  "im03-07": {
+   "word": "الفأر",
+   "translit": "al-fa'r"
+  },
+  "im03-08": {
+   "word": "السحلية",
+   "translit": "al-sihliyya"
+  },
+  "im03-09": {
+   "word": "الثعبان",
+   "translit": "al-thu'baan"
+  },
+  "im03-10": {
+   "word": "الضفدع",
+   "translit": "al-difda'"
+  },
+  "im04-01": {
+   "word": "التفاحة",
+   "translit": "al-tuffaaha"
+  },
+  "im04-02": {
+   "word": "الموزة",
+   "translit": "al-mawza"
+  },
+  "im04-03": {
+   "word": "اليوسفي",
+   "translit": "al-yusufi"
+  },
+  "im04-04": {
+   "word": "العنب",
+   "translit": "al-'inab"
+  },
+  "im04-05": {
+   "word": "الفراولة",
+   "translit": "al-fraawla"
+  },
+  "im04-06": {
+   "word": "البطيخ",
+   "translit": "al-bittiikh"
+  },
+  "im04-07": {
+   "word": "الأناناس",
+   "translit": "al-ananaas"
+  },
+  "im04-08": {
+   "word": "الكرز",
+   "translit": "al-karaz"
+  },
+  "im04-09": {
+   "word": "الخوخ",
+   "translit": "al-khawkh"
+  },
+  "im04-10": {
+   "word": "الإجاصة",
+   "translit": "al-ijjaasa"
+  },
+  "im05-01": {
+   "word": "الخبز",
+   "translit": "al-khubz"
+  },
+  "im05-02": {
+   "word": "الجبن",
+   "translit": "al-jubn"
+  },
+  "im05-03": {
+   "word": "البيضة",
+   "translit": "al-bayda"
+  },
+  "im05-04": {
+   "word": "الأرز",
+   "translit": "al-aruzz"
+  },
+  "im05-05": {
+   "word": "المعكرونة",
+   "translit": "al-ma'karoona"
+  },
+  "im05-06": {
+   "word": "البيتزا",
+   "translit": "al-bitzaa"
+  },
+  "im05-07": {
+   "word": "الهمبرغر",
+   "translit": "al-hamburgar"
+  },
+  "im05-08": {
+   "word": "البطاطس المقلية",
+   "translit": "al-bataatis al-maqliyya"
+  },
+  "im05-09": {
+   "word": "اللحم",
+   "translit": "al-lahm"
+  },
+  "im05-10": {
+   "word": "الدجاج المشوي",
+   "translit": "al-dajaaj al-mashwi"
+  },
+  "im06-01": {
+   "word": "أحمر",
+   "translit": "ahmar"
+  },
+  "im06-02": {
+   "word": "برتقالي",
+   "translit": "burtuqaali"
+  },
+  "im06-03": {
+   "word": "أصفر",
+   "translit": "asfar"
+  },
+  "im06-04": {
+   "word": "أخضر",
+   "translit": "akhdar"
+  },
+  "im06-05": {
+   "word": "أزرق",
+   "translit": "azraq"
+  },
+  "im06-06": {
+   "word": "بنفسجي",
+   "translit": "banafsaji"
+  },
+  "im06-07": {
+   "word": "بني",
+   "translit": "bunni"
+  },
+  "im06-08": {
+   "word": "أسود",
+   "translit": "aswad"
+  },
+  "im06-09": {
+   "word": "أبيض",
+   "translit": "abyad"
+  },
+  "im06-10": {
+   "word": "وردي",
+   "translit": "wardi"
+  },
+  "im07-01": {
+   "word": "العين",
+   "translit": "al-'ayn"
+  },
+  "im07-02": {
+   "word": "الأنف",
+   "translit": "al-anf"
+  },
+  "im07-03": {
+   "word": "الفم",
+   "translit": "al-fam"
+  },
+  "im07-04": {
+   "word": "الأذن",
+   "translit": "al-udhun"
+  },
+  "im07-05": {
+   "word": "اليد",
+   "translit": "al-yad"
+  },
+  "im07-06": {
+   "word": "القدم",
+   "translit": "al-qadam"
+  },
+  "im07-07": {
+   "word": "الساق",
+   "translit": "al-saaq"
+  },
+  "im07-08": {
+   "word": "السن",
+   "translit": "al-sinn"
+  },
+  "im07-09": {
+   "word": "اللسان",
+   "translit": "al-lisaan"
+  },
+  "im07-10": {
+   "word": "الدماغ",
+   "translit": "al-dimaagh"
+  },
+  "im08-01": {
+   "word": "التيشيرت",
+   "translit": "al-teeshirt"
+  },
+  "im08-02": {
+   "word": "البنطال",
+   "translit": "al-bantaal"
+  },
+  "im08-03": {
+   "word": "الفستان",
+   "translit": "al-fustaan"
+  },
+  "im08-04": {
+   "word": "المعطف",
+   "translit": "al-mi'taf"
+  },
+  "im08-05": {
+   "word": "الجورب",
+   "translit": "al-jawrab"
+  },
+  "im08-06": {
+   "word": "الحذاء الرياضي",
+   "translit": "al-hidhaa' al-riyaadi"
+  },
+  "im08-07": {
+   "word": "الحذاء",
+   "translit": "al-hidhaa'"
+  },
+  "im08-08": {
+   "word": "الكاب",
+   "translit": "al-kaab"
+  },
+  "im08-09": {
+   "word": "الوشاح",
+   "translit": "al-wishaah"
+  },
+  "im08-10": {
+   "word": "القفازات",
+   "translit": "al-quffaazaat"
+  },
+  "im09-01": {
+   "word": "السرير",
+   "translit": "al-sareer"
+  },
+  "im09-02": {
+   "word": "الباب",
+   "translit": "al-baab"
+  },
+  "im09-03": {
+   "word": "النافذة",
+   "translit": "al-naafidha"
+  },
+  "im09-04": {
+   "word": "الأريكة",
+   "translit": "al-areeka"
+  },
+  "im09-05": {
+   "word": "الدش",
+   "translit": "al-dush"
+  },
+  "im09-06": {
+   "word": "المرحاض",
+   "translit": "al-mirhaad"
+  },
+  "im09-07": {
+   "word": "المفتاح",
+   "translit": "al-miftaah"
+  },
+  "im09-08": {
+   "word": "المصباح",
+   "translit": "al-misbaah"
+  },
+  "im09-09": {
+   "word": "التلفاز",
+   "translit": "al-tilfaaz"
+  },
+  "im09-10": {
+   "word": "المنبه",
+   "translit": "al-munabbih"
+  },
+  "im10-01": {
+   "word": "السيارة",
+   "translit": "al-sayyaara"
+  },
+  "im10-02": {
+   "word": "الحافلة",
+   "translit": "al-haafila"
+  },
+  "im10-03": {
+   "word": "الدراجة",
+   "translit": "al-darraaja"
+  },
+  "im10-04": {
+   "word": "الطائرة",
+   "translit": "al-taa'ira"
+  },
+  "im10-05": {
+   "word": "القطار",
+   "translit": "al-qitaar"
+  },
+  "im10-06": {
+   "word": "السفينة",
+   "translit": "al-safeena"
+  },
+  "im10-07": {
+   "word": "المروحية",
+   "translit": "al-marwahiyya"
+  },
+  "im10-08": {
+   "word": "الدراجة النارية",
+   "translit": "al-darraaja al-naariyya"
+  },
+  "im10-09": {
+   "word": "السيارة الإسعافية",
+   "translit": "al-sayyaara al-is'aafiyya"
+  },
+  "im10-10": {
+   "word": "الشاحنة",
+   "translit": "al-shaahina"
+  },
+  "im11-01": {
+   "word": "النسر",
+   "translit": "al-nasr"
+  },
+  "im11-02": {
+   "word": "البطريق",
+   "translit": "al-bitriq"
+  },
+  "im11-03": {
+   "word": "البومة",
+   "translit": "al-booma"
+  },
+  "im11-04": {
+   "word": "التم",
+   "translit": "al-tamm"
+  },
+  "im11-05": {
+   "word": "الفلامنغو",
+   "translit": "al-flamingo"
+  },
+  "im11-06": {
+   "word": "الحمامة",
+   "translit": "al-hamaama"
+  },
+  "im11-07": {
+   "word": "الطاووس",
+   "translit": "al-taawoos"
+  },
+  "im11-08": {
+   "word": "الكتكوت",
+   "translit": "al-katkoot"
+  },
+  "im11-09": {
+   "word": "الببغاء",
+   "translit": "al-babbaghaa'"
+  },
+  "im11-10": {
+   "word": "العصفور",
+   "translit": "al-'usfoor"
+  },
+  "im12-01": {
+   "word": "الشجرة",
+   "translit": "al-shajara"
+  },
+  "im12-02": {
+   "word": "الزهرة الشمسية",
+   "translit": "al-zahra al-shamsiyya"
+  },
+  "im12-03": {
+   "word": "الصبار",
+   "translit": "al-sabbaar"
+  },
+  "im12-04": {
+   "word": "النخلة",
+   "translit": "al-nakhla"
+  },
+  "im12-05": {
+   "word": "التوليب",
+   "translit": "al-tulib"
+  },
+  "im12-06": {
+   "word": "الجبل",
+   "translit": "al-jabal"
+  },
+  "im12-07": {
+   "word": "الموجة",
+   "translit": "al-mawja"
+  },
+  "im12-08": {
+   "word": "البركان",
+   "translit": "al-burkaan"
+  },
+  "im12-09": {
+   "word": "الجزيرة",
+   "translit": "al-jazeera"
+  },
+  "im12-10": {
+   "word": "الصحراء",
+   "translit": "al-sahraa'"
+  },
+  "im13-01": {
+   "word": "الشمس",
+   "translit": "al-shams"
+  },
+  "im13-02": {
+   "word": "القمر",
+   "translit": "al-qamar"
+  },
+  "im13-03": {
+   "word": "النجمة",
+   "translit": "al-najma"
+  },
+  "im13-04": {
+   "word": "الغيمة",
+   "translit": "al-ghayma"
+  },
+  "im13-05": {
+   "word": "المطر",
+   "translit": "al-matar"
+  },
+  "im13-06": {
+   "word": "الندفة الثلجية",
+   "translit": "al-nudfa al-thaljiyya"
+  },
+  "im13-07": {
+   "word": "القوس القزحي",
+   "translit": "al-qaws al-quzahi"
+  },
+  "im13-08": {
+   "word": "البرق",
+   "translit": "al-barq"
+  },
+  "im13-09": {
+   "word": "الإعصار",
+   "translit": "al-i'saar"
+  },
+  "im13-10": {
+   "word": "المظلة",
+   "translit": "al-mizalla"
+  },
+  "im14-01": {
+   "word": "النحلة",
+   "translit": "al-nahla"
+  },
+  "im14-02": {
+   "word": "الفراشة",
+   "translit": "al-faraasha"
+  },
+  "im14-03": {
+   "word": "النملة",
+   "translit": "al-namla"
+  },
+  "im14-04": {
+   "word": "الدعسوقة",
+   "translit": "al-du'sooqa"
+  },
+  "im14-05": {
+   "word": "اليرقة",
+   "translit": "al-yaraqa"
+  },
+  "im14-06": {
+   "word": "الجدجد",
+   "translit": "al-judjud"
+  },
+  "im14-07": {
+   "word": "العنكبوت",
+   "translit": "al-'ankaboot"
+  },
+  "im14-08": {
+   "word": "العقرب",
+   "translit": "al-'aqrab"
+  },
+  "im14-09": {
+   "word": "البعوضة",
+   "translit": "al-ba'ooda"
+  },
+  "im14-10": {
+   "word": "الحلزون",
+   "translit": "al-halazoon"
+  },
+  "im15-01": {
+   "word": "الدلفين",
+   "translit": "al-dulfeen"
+  },
+  "im15-02": {
+   "word": "الحوت",
+   "translit": "al-hoot"
+  },
+  "im15-03": {
+   "word": "القرش",
+   "translit": "al-qirsh"
+  },
+  "im15-04": {
+   "word": "الأخطبوط",
+   "translit": "al-akhtaboot"
+  },
+  "im15-05": {
+   "word": "السرطان",
+   "translit": "al-sartaan"
+  },
+  "im15-06": {
+   "word": "الكركند",
+   "translit": "al-karkand"
+  },
+  "im15-07": {
+   "word": "الروبيان",
+   "translit": "al-rubyaan"
+  },
+  "im15-08": {
+   "word": "السمكة المنتفخة",
+   "translit": "al-samaka al-muntafikha"
+  },
+  "im15-09": {
+   "word": "الحبار",
+   "translit": "al-hibbaar"
+  },
+  "im15-10": {
+   "word": "الصدفة",
+   "translit": "al-sadafa"
+  },
+  "im16-01": {
+   "word": "المانجو",
+   "translit": "al-maanjo"
+  },
+  "im16-02": {
+   "word": "النارجيل",
+   "translit": "al-naarjeel"
+  },
+  "im16-03": {
+   "word": "الكيوي",
+   "translit": "al-keewi"
+  },
+  "im16-04": {
+   "word": "الليمون",
+   "translit": "al-laymoon"
+  },
+  "im16-05": {
+   "word": "الشمام",
+   "translit": "al-shammaam"
+  },
+  "im16-06": {
+   "word": "الأفوكادو",
+   "translit": "al-afookaado"
+  },
+  "im16-07": {
+   "word": "الفول السوداني",
+   "translit": "al-fool al-soodaani"
+  },
+  "im16-08": {
+   "word": "الكستناء",
+   "translit": "al-kastanaa'"
+  },
+  "im16-09": {
+   "word": "الطماطم",
+   "translit": "al-tamaatim"
+  },
+  "im16-10": {
+   "word": "الخيار",
+   "translit": "al-khiyaar"
+  },
+  "im17-01": {
+   "word": "الجزر",
+   "translit": "al-jazar"
+  },
+  "im17-02": {
+   "word": "الذرة",
+   "translit": "al-dhura"
+  },
+  "im17-03": {
+   "word": "البطاطا",
+   "translit": "al-bataata"
+  },
+  "im17-04": {
+   "word": "الباذنجان",
+   "translit": "al-baadhinjaan"
+  },
+  "im17-05": {
+   "word": "البروكلي",
+   "translit": "al-brookli"
+  },
+  "im17-06": {
+   "word": "الخس",
+   "translit": "al-khass"
+  },
+  "im17-07": {
+   "word": "البصل",
+   "translit": "al-basal"
+  },
+  "im17-08": {
+   "word": "الثوم",
+   "translit": "al-thawm"
+  },
+  "im17-09": {
+   "word": "الفلفل",
+   "translit": "al-filfil"
+  },
+  "im17-10": {
+   "word": "الفطر",
+   "translit": "al-fitr"
+  },
+  "im18-01": {
+   "word": "القهوة",
+   "translit": "al-qahwa"
+  },
+  "im18-02": {
+   "word": "الحليب",
+   "translit": "al-haleeb"
+  },
+  "im18-03": {
+   "word": "العصير",
+   "translit": "al-'aseer"
+  },
+  "im18-04": {
+   "word": "البيرة",
+   "translit": "al-beera"
+  },
+  "im18-05": {
+   "word": "النبيذ",
+   "translit": "al-nabeedh"
+  },
+  "im18-06": {
+   "word": "الشوكولاتة",
+   "translit": "al-shukulaata"
+  },
+  "im18-07": {
+   "word": "الآيس كريم",
+   "translit": "al-aays kreem"
+  },
+  "im18-08": {
+   "word": "الكعكة",
+   "translit": "al-ka'ka"
+  },
+  "im18-09": {
+   "word": "البسكويت",
+   "translit": "al-biskwit"
+  },
+  "im18-10": {
+   "word": "الدونات",
+   "translit": "al-doonat"
+  },
+  "im19-01": {
+   "word": "الهاتف",
+   "translit": "al-haatif"
+  },
+  "im19-02": {
+   "word": "الساعة",
+   "translit": "al-saa'a"
+  },
+  "im19-03": {
+   "word": "النظارة",
+   "translit": "al-nazzaara"
+  },
+  "im19-04": {
+   "word": "الحقيبة المدرسية",
+   "translit": "al-haqeeba al-madrasiyya"
+  },
+  "im19-05": {
+   "word": "المقص",
+   "translit": "al-miqass"
+  },
+  "im19-06": {
+   "word": "المصباح اليدوي",
+   "translit": "al-misbaah al-yadawi"
+  },
+  "im19-07": {
+   "word": "الكاميرا",
+   "translit": "al-kaameeraa"
+  },
+  "im19-08": {
+   "word": "البطارية",
+   "translit": "al-bataariyya"
+  },
+  "im19-09": {
+   "word": "الدب المحشو",
+   "translit": "al-dubb al-mahshuw"
+  },
+  "im19-10": {
+   "word": "المغناطيس",
+   "translit": "al-mighnaatees"
+  },
+  "im20-01": {
+   "word": "الكتاب",
+   "translit": "al-kitaab"
+  },
+  "im20-02": {
+   "word": "القلم الرصاص",
+   "translit": "al-qalam al-rasaas"
+  },
+  "im20-03": {
+   "word": "القلم",
+   "translit": "al-qalam"
+  },
+  "im20-04": {
+   "word": "الدفتر",
+   "translit": "al-daftar"
+  },
+  "im20-05": {
+   "word": "المسطرة",
+   "translit": "al-mistara"
+  },
+  "im20-06": {
+   "word": "المشبك",
+   "translit": "al-mishbak"
+  },
+  "im20-07": {
+   "word": "المثلث",
+   "translit": "al-muthallath"
+  },
+  "im20-08": {
+   "word": "المعداد",
+   "translit": "al-mi'daad"
+  },
+  "im20-09": {
+   "word": "المدرسة",
+   "translit": "al-madrasa"
+  },
+  "im20-10": {
+   "word": "الباليت",
+   "translit": "al-baaleet"
+  },
+  "im21-01": {
+   "word": "الفوتبول",
+   "translit": "al-footbool"
+  },
+  "im21-02": {
+   "word": "البسكتبول",
+   "translit": "al-basketbool"
+  },
+  "im21-03": {
+   "word": "التنس",
+   "translit": "al-tinis"
+  },
+  "im21-04": {
+   "word": "الكرة الطائرة",
+   "translit": "al-kura al-taa'ira"
+  },
+  "im21-05": {
+   "word": "البينغ بونغ",
+   "translit": "al-bing bong"
+  },
+  "im21-06": {
+   "word": "الملاكمة",
+   "translit": "al-mulaakama"
+  },
+  "im21-07": {
+   "word": "البولينغ",
+   "translit": "al-boolinj"
+  },
+  "im21-08": {
+   "word": "القوس والسهم",
+   "translit": "al-qaws wa al-sahm"
+  },
+  "im21-09": {
+   "word": "السكيت",
+   "translit": "al-sikeet"
+  },
+  "im21-10": {
+   "word": "الزلاجة الجليدية",
+   "translit": "al-zallaaja al-jaleediyya"
+  },
+  "im22-01": {
+   "word": "الصحن",
+   "translit": "al-sahn"
+  },
+  "im22-02": {
+   "word": "الملعقة",
+   "translit": "al-mil'aqa"
+  },
+  "im22-03": {
+   "word": "السكين",
+   "translit": "al-sikkeen"
+  },
+  "im22-04": {
+   "word": "المقلاة",
+   "translit": "al-miqlaah"
+  },
+  "im22-05": {
+   "word": "الوعاء",
+   "translit": "al-wi'aa'"
+  },
+  "im22-06": {
+   "word": "العيدان",
+   "translit": "al-'eedaan"
+  },
+  "im22-07": {
+   "word": "الملح",
+   "translit": "al-milh"
+  },
+  "im22-08": {
+   "word": "العلبة",
+   "translit": "al-'ulba"
+  },
+  "im22-09": {
+   "word": "الكوب",
+   "translit": "al-koob"
+  },
+  "im22-10": {
+   "word": "الثلج",
+   "translit": "al-thalj"
+  },
+  "im23-01": {
+   "word": "المسواك",
+   "translit": "al-miswaak"
+  },
+  "im23-02": {
+   "word": "الصابون",
+   "translit": "al-saaboon"
+  },
+  "im23-03": {
+   "word": "الورق الصحي",
+   "translit": "al-waraq al-sihhi"
+  },
+  "im23-04": {
+   "word": "الموس",
+   "translit": "al-moos"
+  },
+  "im23-05": {
+   "word": "البانيو",
+   "translit": "al-baanyoo"
+  },
+  "im23-06": {
+   "word": "الإسفنجة",
+   "translit": "al-isfanja"
+  },
+  "im23-07": {
+   "word": "المكنسة",
+   "translit": "al-miknasa"
+  },
+  "im23-08": {
+   "word": "الدلو",
+   "translit": "al-dalw"
+  },
+  "im23-09": {
+   "word": "المرآة",
+   "translit": "al-mir'aah"
+  },
+  "im23-10": {
+   "word": "السلة",
+   "translit": "al-salla"
+  },
+  "im24-01": {
+   "word": "الكرسي",
+   "translit": "al-kursi"
+  },
+  "im24-02": {
+   "word": "اللوحة",
+   "translit": "al-lawha"
+  },
+  "im24-03": {
+   "word": "الشمعة",
+   "translit": "al-sham'a"
+  },
+  "im24-04": {
+   "word": "الحقيبة",
+   "translit": "al-haqeeba"
+  },
+  "im24-05": {
+   "word": "القفل",
+   "translit": "al-qufl"
+  },
+  "im24-06": {
+   "word": "القمامة",
+   "translit": "al-qumaama"
+  },
+  "im24-07": {
+   "word": "السلم",
+   "translit": "al-sullam"
+  },
+  "im24-08": {
+   "word": "المذياع",
+   "translit": "al-midhyaa'"
+  },
+  "im24-09": {
+   "word": "الجرس",
+   "translit": "al-jaras"
+  },
+  "im24-10": {
+   "word": "الطفاية",
+   "translit": "al-tafaaya"
+  },
+  "im25-01": {
+   "word": "المطرقة",
+   "translit": "al-mitraqa"
+  },
+  "im25-02": {
+   "word": "الفأس",
+   "translit": "al-fa's"
+  },
+  "im25-03": {
+   "word": "المفتاح الإنجليزي",
+   "translit": "al-miftaah al-injileezi"
+  },
+  "im25-04": {
+   "word": "المفك",
+   "translit": "al-mifakk"
+  },
+  "im25-05": {
+   "word": "المنشار",
+   "translit": "al-minshaar"
+  },
+  "im25-06": {
+   "word": "المعول",
+   "translit": "al-mi'wal"
+  },
+  "im25-07": {
+   "word": "العدة",
+   "translit": "al-'udda"
+  },
+  "im25-08": {
+   "word": "المسمار اللولبي",
+   "translit": "al-mismaar al-lawlabi"
+  },
+  "im25-09": {
+   "word": "الترس",
+   "translit": "al-turs"
+  },
+  "im25-10": {
+   "word": "السلسلة",
+   "translit": "al-silsila"
+  },
+  "im26-01": {
+   "word": "المستشفى",
+   "translit": "al-mustashfa"
+  },
+  "im26-02": {
+   "word": "البنك",
+   "translit": "al-bank"
+  },
+  "im26-03": {
+   "word": "الكنيسة",
+   "translit": "al-kaneesa"
+  },
+  "im26-04": {
+   "word": "الفندق",
+   "translit": "al-funduq"
+  },
+  "im26-05": {
+   "word": "المصنع",
+   "translit": "al-masna'"
+  },
+  "im26-06": {
+   "word": "الوقود",
+   "translit": "al-waqood"
+  },
+  "im26-07": {
+   "word": "الإشارة الضوئية",
+   "translit": "al-ishaara al-daw'iyya"
+  },
+  "im26-08": {
+   "word": "الجسر",
+   "translit": "al-jisr"
+  },
+  "im26-09": {
+   "word": "الملعب",
+   "translit": "al-mal'ab"
+  },
+  "im26-10": {
+   "word": "المتجر",
+   "translit": "al-matjar"
+  },
+  "im27-01": {
+   "word": "الحاسوب المحمول",
+   "translit": "al-haasoob al-mahmool"
+  },
+  "im27-02": {
+   "word": "الكيبورد",
+   "translit": "al-keebord"
+  },
+  "im27-03": {
+   "word": "الفأرة",
+   "translit": "al-fa'ra"
+  },
+  "im27-04": {
+   "word": "الطابعة",
+   "translit": "al-taabi'a"
+  },
+  "im27-05": {
+   "word": "القرص المرن",
+   "translit": "al-qurs al-marin"
+  },
+  "im27-06": {
+   "word": "السماعة",
+   "translit": "al-sammaa'a"
+  },
+  "im27-07": {
+   "word": "الميكروفون",
+   "translit": "al-mikrofoon"
+  },
+  "im27-08": {
+   "word": "الهوائي",
+   "translit": "al-hawaa'i"
+  },
+  "im27-09": {
+   "word": "القابس",
+   "translit": "al-qaabis"
+  },
+  "im27-10": {
+   "word": "الجويستيك",
+   "translit": "al-joystik"
+  },
+  "im28-01": {
+   "word": "الغيتار",
+   "translit": "al-gheetaar"
+  },
+  "im28-02": {
+   "word": "البيانو",
+   "translit": "al-biyaano"
+  },
+  "im28-03": {
+   "word": "البوق",
+   "translit": "al-booq"
+  },
+  "im28-04": {
+   "word": "الكمان",
+   "translit": "al-kamaan"
+  },
+  "im28-05": {
+   "word": "الطبل",
+   "translit": "al-tabl"
+  },
+  "im28-06": {
+   "word": "الساكسفون",
+   "translit": "al-saaksofoon"
+  },
+  "im28-07": {
+   "word": "البانجو",
+   "translit": "al-baanjo"
+  },
+  "im28-08": {
+   "word": "الأكورديون",
+   "translit": "al-akordyoon"
+  },
+  "im28-09": {
+   "word": "النوتة الموسيقية",
+   "translit": "al-nuuta al-museeqiyya"
+  },
+  "im28-10": {
+   "word": "النغمة",
+   "translit": "al-naghma"
+  },
+  "im29-01": {
+   "word": "النرد",
+   "translit": "al-nard"
+  },
+  "im29-02": {
+   "word": "الأحجية",
+   "translit": "al-uhjiyya"
+  },
+  "im29-03": {
+   "word": "الهدف",
+   "translit": "al-hadaf"
+  },
+  "im29-04": {
+   "word": "الشطرنج",
+   "translit": "al-shatranj"
+  },
+  "im29-05": {
+   "word": "اللعبة الإلكترونية",
+   "translit": "al-lu'ba al-iliktroniyya"
+  },
+  "im29-06": {
+   "word": "العجلة الدوارة",
+   "translit": "al-'ajala al-dawwaara"
+  },
+  "im29-07": {
+   "word": "الأفعوانية",
+   "translit": "al-af'awaaniyya"
+  },
+  "im29-08": {
+   "word": "البالون",
+   "translit": "al-baaloon"
+  },
+  "im29-09": {
+   "word": "الطائرة الورقية",
+   "translit": "al-taa'ira al-waraqiyya"
+  },
+  "im29-10": {
+   "word": "الدوامة",
+   "translit": "al-dawwaama"
+  },
+  "im30-01": {
+   "word": "الهدية",
+   "translit": "al-hadiyya"
+  },
+  "im30-02": {
+   "word": "التورتة",
+   "translit": "al-toorta"
+  },
+  "im30-03": {
+   "word": "الشجرة الميلادية",
+   "translit": "al-shajara al-meelaadiyya"
+  },
+  "im30-04": {
+   "word": "القرع",
+   "translit": "al-qar'"
+  },
+  "im30-05": {
+   "word": "الألعاب النارية",
+   "translit": "al-al'aab al-naariyya"
+  },
+  "im30-06": {
+   "word": "الفانوس",
+   "translit": "al-faanoos"
+  },
+  "im30-07": {
+   "word": "السانتا",
+   "translit": "al-saanta"
+  },
+  "im30-08": {
+   "word": "البيناتا",
+   "translit": "al-beenaataa"
+  },
+  "im30-09": {
+   "word": "الشريطة",
+   "translit": "al-shareeta"
+  },
+  "im30-10": {
+   "word": "الشمبانيا",
+   "translit": "al-shambaanya"
+  },
+  "im31-01": {
+   "word": "السماعة الطبية",
+   "translit": "al-sammaa'a al-tibbiyya"
+  },
+  "im31-02": {
+   "word": "الحقنة",
+   "translit": "al-huqna"
+  },
+  "im31-03": {
+   "word": "الحبة",
+   "translit": "al-habba"
+  },
+  "im31-04": {
+   "word": "الضمادة",
+   "translit": "al-dimaada"
+  },
+  "im31-05": {
+   "word": "الترمومتر",
+   "translit": "al-tirmomitr"
+  },
+  "im31-06": {
+   "word": "الكرسي المتحرك",
+   "translit": "al-kursi al-mutaharrik"
+  },
+  "im31-07": {
+   "word": "العكاز",
+   "translit": "al-'ukkaaz"
+  },
+  "im31-08": {
+   "word": "الجرثومة",
+   "translit": "al-jurthooma"
+  },
+  "im31-09": {
+   "word": "العظم",
+   "translit": "al-'azm"
+  },
+  "im31-10": {
+   "word": "الحمض النووي",
+   "translit": "al-hamd al-nawawi"
+  },
+  "im32-01": {
+   "word": "المجهر",
+   "translit": "al-mijhar"
+  },
+  "im32-02": {
+   "word": "التلسكوب",
+   "translit": "al-teleskoob"
+  },
+  "im32-03": {
+   "word": "الأنبوب",
+   "translit": "al-unboob"
+  },
+  "im32-04": {
+   "word": "الإنبيق",
+   "translit": "al-inbeeq"
+  },
+  "im32-05": {
+   "word": "الصحن الزجاجي",
+   "translit": "al-sahn al-zujaaji"
+  },
+  "im32-06": {
+   "word": "الميزان",
+   "translit": "al-meezaan"
+  },
+  "im32-07": {
+   "word": "البوصلة",
+   "translit": "al-boosla"
+  },
+  "im32-08": {
+   "word": "العدسة المكبرة",
+   "translit": "al-'adasa al-mukabbira"
+  },
+  "im32-09": {
+   "word": "الساعة الرملية",
+   "translit": "al-saa'a al-ramliyya"
+  },
+  "im32-10": {
+   "word": "الذرة الصغيرة",
+   "translit": "al-dharra al-sagheera"
+  },
+  "im33-01": {
+   "word": "المجلد",
+   "translit": "al-mujallad"
+  },
+  "im33-02": {
+   "word": "التقويم",
+   "translit": "al-taqweem"
+  },
+  "im33-03": {
+   "word": "الرسم البياني",
+   "translit": "al-rasm al-bayaani"
+  },
+  "im33-04": {
+   "word": "المظروف",
+   "translit": "al-mazroof"
+  },
+  "im33-05": {
+   "word": "البريد",
+   "translit": "al-bareed"
+  },
+  "im33-06": {
+   "word": "الطرد",
+   "translit": "al-tard"
+  },
+  "im33-07": {
+   "word": "الجريدة",
+   "translit": "al-jareeda"
+  },
+  "im33-08": {
+   "word": "البطاقة",
+   "translit": "al-bitaaqa"
+  },
+  "im33-09": {
+   "word": "العملة",
+   "translit": "al-'umla"
+  },
+  "im33-10": {
+   "word": "المخطوطة",
+   "translit": "al-makhtoota"
+  },
+  "im34-01": {
+   "word": "البيت",
+   "translit": "al-bayt"
+  },
+  "im34-02": {
+   "word": "العمارة",
+   "translit": "al-'imaara"
+  },
+  "im34-03": {
+   "word": "الطوب",
+   "translit": "al-toob"
+  },
+  "im34-04": {
+   "word": "الرافعة",
+   "translit": "al-raafi'a"
+  },
+  "im34-05": {
+   "word": "الكوخ",
+   "translit": "al-kookh"
+  },
+  "im34-06": {
+   "word": "الخيمة",
+   "translit": "al-khayma"
+  },
+  "im34-07": {
+   "word": "الورشة",
+   "translit": "al-warsha"
+  },
+  "im34-08": {
+   "word": "القلعة",
+   "translit": "al-qal'a"
+  },
+  "im34-09": {
+   "word": "النافورة",
+   "translit": "al-naafoora"
+  },
+  "im34-10": {
+   "word": "التمثال الحجري",
+   "translit": "al-timthaal al-hajari"
+  },
+  "im35-01": {
+   "word": "الكوكب",
+   "translit": "al-kawkab"
+  },
+  "im35-02": {
+   "word": "الأرض",
+   "translit": "al-ard"
+  },
+  "im35-03": {
+   "word": "البدر",
+   "translit": "al-badr"
+  },
+  "im35-04": {
+   "word": "المذنب",
+   "translit": "al-muthannab"
+  },
+  "im35-05": {
+   "word": "الصاروخ",
+   "translit": "al-saarookh"
+  },
+  "im35-06": {
+   "word": "القمر الصناعي",
+   "translit": "al-qamar al-sinaa'i"
+  },
+  "im35-07": {
+   "word": "الطبق الطائر",
+   "translit": "al-tabaq al-taa'ir"
+  },
+  "im35-08": {
+   "word": "الكائن الفضائي",
+   "translit": "al-kaa'in al-fadaa'i"
+  },
+  "im35-09": {
+   "word": "الشهاب",
+   "translit": "al-shihaab"
+  },
+  "im35-10": {
+   "word": "المجرة",
+   "translit": "al-majarra"
+  },
+  "im36-01": {
+   "word": "القارب الشراعي",
+   "translit": "al-qaarib al-shiraa'i"
+  },
+  "im36-02": {
+   "word": "الزورق",
+   "translit": "al-zawraq"
+  },
+  "im36-03": {
+   "word": "القارب السريع",
+   "translit": "al-qaarib al-saree'"
+  },
+  "im36-04": {
+   "word": "التاكسي",
+   "translit": "al-taksi"
+  },
+  "im36-05": {
+   "word": "السكوتر",
+   "translit": "al-sikootar"
+  },
+  "im36-06": {
+   "word": "الجرار",
+   "translit": "al-jarraar"
+  },
+  "im36-07": {
+   "word": "المترو",
+   "translit": "al-mitro"
+  },
+  "im36-08": {
+   "word": "السكوتر الصغير",
+   "translit": "al-sikootar al-sagheer"
+  },
+  "im36-09": {
+   "word": "المظلة الهوائية",
+   "translit": "al-mizalla al-hawaa'iyya"
+  },
+  "im36-10": {
+   "word": "الدورية",
+   "translit": "al-dawriyya"
+  },
+  "im37-01": {
+   "word": "السوشي",
+   "translit": "al-sooshi"
+  },
+  "im37-02": {
+   "word": "الرامن",
+   "translit": "al-raamin"
+  },
+  "im37-03": {
+   "word": "الباييا",
+   "translit": "al-baayaa"
+  },
+  "im37-04": {
+   "word": "الكاري",
+   "translit": "al-kaari"
+  },
+  "im37-05": {
+   "word": "الزلابية",
+   "translit": "al-zalaabiyya"
+  },
+  "im37-06": {
+   "word": "البنتو",
+   "translit": "al-bento"
+  },
+  "im37-07": {
+   "word": "الأونيغيري",
+   "translit": "al-onigiri"
+  },
+  "im37-08": {
+   "word": "الفلافل",
+   "translit": "al-falaafil"
+  },
+  "im37-09": {
+   "word": "السلطة",
+   "translit": "al-salata"
+  },
+  "im37-10": {
+   "word": "اليخنة",
+   "translit": "al-yakhna"
+  },
+  "im38-01": {
+   "word": "الكرواسان",
+   "translit": "al-kruwasaan"
+  },
+  "im38-02": {
+   "word": "البريتزل",
+   "translit": "al-britzil"
+  },
+  "im38-03": {
+   "word": "البيغل",
+   "translit": "al-beeghil"
+  },
+  "im38-04": {
+   "word": "الفطيرة الرقيقة",
+   "translit": "al-fateera al-raqeeqa"
+  },
+  "im38-05": {
+   "word": "الوافل",
+   "translit": "al-waafil"
+  },
+  "im38-06": {
+   "word": "التاكو",
+   "translit": "al-taako"
+  },
+  "im38-07": {
+   "word": "البوريتو",
+   "translit": "al-booreeto"
+  },
+  "im38-08": {
+   "word": "الساندويتش",
+   "translit": "al-saandwitsh"
+  },
+  "im38-09": {
+   "word": "الفشار",
+   "translit": "al-fushaar"
+  },
+  "im38-10": {
+   "word": "النقانق",
+   "translit": "al-naqaaniq"
+  },
+  "im39-01": {
+   "word": "البودينغ",
+   "translit": "al-boodinj"
+  },
+  "im39-02": {
+   "word": "الفطيرة",
+   "translit": "al-fateera"
+  },
+  "im39-03": {
+   "word": "الكب كيك",
+   "translit": "al-kab keek"
+  },
+  "im39-04": {
+   "word": "الحلوى",
+   "translit": "al-halwa"
+  },
+  "im39-05": {
+   "word": "المصاصة",
+   "translit": "al-massaasa"
+  },
+  "im39-06": {
+   "word": "العسل",
+   "translit": "al-'asal"
+  },
+  "im39-07": {
+   "word": "الثلج المبشور",
+   "translit": "al-thalj al-mabshoor"
+  },
+  "im39-08": {
+   "word": "الفورتشن كوكي",
+   "translit": "al-foortshun kooki"
+  },
+  "im39-09": {
+   "word": "الزبدة",
+   "translit": "al-zubda"
+  },
+  "im39-10": {
+   "word": "الدانغو",
+   "translit": "al-daanghu"
+  },
+  "im40-01": {
+   "word": "الشاي",
+   "translit": "al-shaay"
+  },
+  "im40-02": {
+   "word": "الكوكتيل",
+   "translit": "al-kooktayl"
+  },
+  "im40-03": {
+   "word": "الساكي",
+   "translit": "al-saaki"
+  },
+  "im40-04": {
+   "word": "الويسكي",
+   "translit": "al-wiski"
+  },
+  "im40-05": {
+   "word": "المتة",
+   "translit": "al-mata"
+  },
+  "im40-06": {
+   "word": "البوبا",
+   "translit": "al-boobaa"
+  },
+  "im40-07": {
+   "word": "المشروب الاستوائي",
+   "translit": "al-mashroob al-istiwaa'i"
+  },
+  "im40-08": {
+   "word": "الرضاعة",
+   "translit": "al-rida'a"
+  },
+  "im40-09": {
+   "word": "القطرة",
+   "translit": "al-qatra"
+  },
+  "im40-10": {
+   "word": "النخب",
+   "translit": "al-nakhb"
+  },
+  "im41-01": {
+   "word": "الذئب",
+   "translit": "al-dhi'b"
+  },
+  "im41-02": {
+   "word": "الثعلب",
+   "translit": "al-tha'lab"
+  },
+  "im41-03": {
+   "word": "الغزال",
+   "translit": "al-ghazaal"
+  },
+  "im41-04": {
+   "word": "السنجاب",
+   "translit": "al-sinjaab"
+  },
+  "im41-05": {
+   "word": "الخنزير البري",
+   "translit": "al-khinzeer al-barri"
+  },
+  "im41-06": {
+   "word": "الغرير",
+   "translit": "al-ghareer"
+  },
+  "im41-07": {
+   "word": "الراكون",
+   "translit": "al-raakoon"
+  },
+  "im41-08": {
+   "word": "الخفاش",
+   "translit": "al-khuffaash"
+  },
+  "im41-09": {
+   "word": "القنفذ",
+   "translit": "al-qunfudh"
+  },
+  "im41-10": {
+   "word": "الظربان",
+   "translit": "al-zarbaan"
+  },
+  "im42-01": {
+   "word": "الكنغر",
+   "translit": "al-kangar"
+  },
+  "im42-02": {
+   "word": "الكوالا",
+   "translit": "al-kuwaalaa"
+  },
+  "im42-03": {
+   "word": "الباندا",
+   "translit": "al-baandaa"
+  },
+  "im42-04": {
+   "word": "الجمل",
+   "translit": "al-jamal"
+  },
+  "im42-05": {
+   "word": "اللاما",
+   "translit": "al-laamaa"
+  },
+  "im42-06": {
+   "word": "الكسلان",
+   "translit": "al-kaslaan"
+  },
+  "im42-07": {
+   "word": "الغوريلا",
+   "translit": "al-ghooreelaa"
+  },
+  "im42-08": {
+   "word": "الأورانغوتان",
+   "translit": "al-orangootaan"
+  },
+  "im42-09": {
+   "word": "الفهد",
+   "translit": "al-fahd"
+  },
+  "im42-10": {
+   "word": "البيسون",
+   "translit": "al-beesoon"
+  },
+  "im43-01": {
+   "word": "التيرانوصور",
+   "translit": "al-tiiraanoosoor"
+  },
+  "im43-02": {
+   "word": "البراكيوصور",
+   "translit": "al-braakyoosoor"
+  },
+  "im43-03": {
+   "word": "الماموث",
+   "translit": "al-maamooth"
+  },
+  "im43-04": {
+   "word": "الفقمة",
+   "translit": "al-fuqma"
+  },
+  "im43-05": {
+   "word": "القضاعة",
+   "translit": "al-qudaa'a"
+  },
+  "im43-06": {
+   "word": "الجاموس",
+   "translit": "al-jaamoos"
+  },
+  "im43-07": {
+   "word": "القندس",
+   "translit": "al-qundus"
+  },
+  "im43-08": {
+   "word": "الكبش",
+   "translit": "al-kabsh"
+  },
+  "im43-09": {
+   "word": "البودل",
+   "translit": "al-boodil"
+  },
+  "im43-10": {
+   "word": "الكلب المرشد",
+   "translit": "al-kalb al-murshid"
+  },
+  "im44-01": {
+   "word": "الصنوبر",
+   "translit": "al-sanawbar"
+  },
+  "im44-02": {
+   "word": "القمح",
+   "translit": "al-qamh"
+  },
+  "im44-03": {
+   "word": "البرسيم",
+   "translit": "al-barseem"
+  },
+  "im44-04": {
+   "word": "البرعم",
+   "translit": "al-bur'um"
+  },
+  "im44-05": {
+   "word": "الباقة",
+   "translit": "al-baaqa"
+  },
+  "im44-06": {
+   "word": "الساكورا",
+   "translit": "al-saakooraa"
+  },
+  "im44-07": {
+   "word": "الأقحوان",
+   "translit": "al-uqhuwaan"
+  },
+  "im44-08": {
+   "word": "الخبازى",
+   "translit": "al-khubbaaza"
+  },
+  "im44-09": {
+   "word": "الورقة اليابسة",
+   "translit": "al-waraqa al-yaabisa"
+  },
+  "im44-10": {
+   "word": "الزهرة الذابلة",
+   "translit": "al-zahra al-dhaabila"
+  },
+  "im45-01": {
+   "word": "الكرافتة",
+   "translit": "al-karaafatta"
+  },
+  "im45-02": {
+   "word": "البلوزة",
+   "translit": "al-bluuza"
+  },
+  "im45-03": {
+   "word": "الكيمونو",
+   "translit": "al-keemoono"
+  },
+  "im45-04": {
+   "word": "البكيني",
+   "translit": "al-bikeeni"
+  },
+  "im45-05": {
+   "word": "الشورت",
+   "translit": "al-shoort"
+  },
+  "im45-06": {
+   "word": "الكعب العالي",
+   "translit": "al-ka'b al-'aali"
+  },
+  "im45-07": {
+   "word": "الحذاء الطويل",
+   "translit": "al-hidhaa' al-taweel"
+  },
+  "im45-08": {
+   "word": "الشبشب",
+   "translit": "al-shibshib"
+  },
+  "im45-09": {
+   "word": "القبعة",
+   "translit": "al-qubba'a"
+  },
+  "im45-10": {
+   "word": "الروب الأبيض",
+   "translit": "al-roob al-abyad"
+  },
+  "im46-01": {
+   "word": "الخاتم",
+   "translit": "al-khaatim"
+  },
+  "im46-02": {
+   "word": "الألماس",
+   "translit": "al-almaas"
+  },
+  "im46-03": {
+   "word": "الحقيبة النسائية",
+   "translit": "al-haqeeba al-nisaa'iyya"
+  },
+  "im46-04": {
+   "word": "المحفظة الصغيرة",
+   "translit": "al-mihfaza al-sagheera"
+  },
+  "im46-05": {
+   "word": "القبعة الطويلة",
+   "translit": "al-qubba'a al-taweela"
+  },
+  "im46-06": {
+   "word": "النظارة الشمسية",
+   "translit": "al-nazzaara al-shamsiyya"
+  },
+  "im46-07": {
+   "word": "القبعة الجامعية",
+   "translit": "al-qubba'a al-jaami'iyya"
+  },
+  "im46-08": {
+   "word": "الروج",
+   "translit": "al-rooj"
+  },
+  "im46-09": {
+   "word": "المسبحة",
+   "translit": "al-misbaha"
+  },
+  "im46-10": {
+   "word": "السترة الواقية",
+   "translit": "al-sutra al-waaqiya"
+  },
+  "im47-01": {
+   "word": "الكأس",
+   "translit": "al-ka's"
+  },
+  "im47-02": {
+   "word": "الميدالية",
+   "translit": "al-meedaaliyya"
+  },
+  "im47-03": {
+   "word": "الصنارة",
+   "translit": "al-sinnaara"
+  },
+  "im47-04": {
+   "word": "الزلاجات",
+   "translit": "al-zallaajaat"
+  },
+  "im47-05": {
+   "word": "المزلجة",
+   "translit": "al-mizlaja"
+  },
+  "im47-06": {
+   "word": "الريشة",
+   "translit": "al-reesha"
+  },
+  "im47-07": {
+   "word": "المرمى",
+   "translit": "al-marma"
+  },
+  "im47-08": {
+   "word": "الراية",
+   "translit": "al-raaya"
+  },
+  "im47-09": {
+   "word": "اليويو",
+   "translit": "al-yooyoo"
+  },
+  "im47-10": {
+   "word": "القناع",
+   "translit": "al-qinaa'"
+  },
+  "im48-01": {
+   "word": "الكلاكيت",
+   "translit": "al-klaakeet"
+  },
+  "im48-02": {
+   "word": "الكاميرا السينمائية",
+   "translit": "al-kaameeraa al-seenimaa'iyya"
+  },
+  "im48-03": {
+   "word": "المسرح",
+   "translit": "al-masrah"
+  },
+  "im48-04": {
+   "word": "السيرك",
+   "translit": "al-sirk"
+  },
+  "im48-05": {
+   "word": "الفيلم",
+   "translit": "al-film"
+  },
+  "im48-06": {
+   "word": "البروجكتر",
+   "translit": "al-brojektar"
+  },
+  "im48-07": {
+   "word": "الكاريوكي",
+   "translit": "al-kaaryooki"
+  },
+  "im48-08": {
+   "word": "التذكرة",
+   "translit": "al-tadhkira"
+  },
+  "im48-09": {
+   "word": "الفرشاة الفنية",
+   "translit": "al-furshaa al-fanniyya"
+  },
+  "im48-10": {
+   "word": "البوق النحاسي",
+   "translit": "al-booq al-nuhaasi"
+  },
+  "im49-01": {
+   "word": "الدرع",
+   "translit": "al-dir'"
+  },
+  "im49-02": {
+   "word": "السيوف",
+   "translit": "al-suyoof"
+  },
+  "im49-03": {
+   "word": "الخنجر",
+   "translit": "al-khanjar"
+  },
+  "im49-04": {
+   "word": "التنين",
+   "translit": "al-tinneen"
+  },
+  "im49-05": {
+   "word": "اليونيكورن",
+   "translit": "al-yuunikoorn"
+  },
+  "im49-06": {
+   "word": "العصا السحرية",
+   "translit": "al-'asa al-sihriyya"
+  },
+  "im49-07": {
+   "word": "الكرة البلورية",
+   "translit": "al-kura al-ballooriyya"
+  },
+  "im49-08": {
+   "word": "التاج",
+   "translit": "al-taaj"
+  },
+  "im49-09": {
+   "word": "الساحر",
+   "translit": "al-saahir"
+  },
+  "im49-10": {
+   "word": "الجنية",
+   "translit": "al-jinniyya"
+  },
+  "im50-01": {
+   "word": "الجرة",
+   "translit": "al-jarra"
+  },
+  "im50-02": {
+   "word": "المرساة",
+   "translit": "al-mirsaah"
+  },
+  "im50-03": {
+   "word": "الحجر",
+   "translit": "al-hajar"
+  },
+  "im50-04": {
+   "word": "الجذع",
+   "translit": "al-jidh'"
+  },
+  "im50-05": {
+   "word": "الهاتف القديم",
+   "translit": "al-haatif al-qadeem"
+  },
+  "im50-06": {
+   "word": "الفاكس",
+   "translit": "al-faaks"
+  },
+  "im50-07": {
+   "word": "الكاسيت",
+   "translit": "al-kaaseet"
+  },
+  "im50-08": {
+   "word": "الميغافون",
+   "translit": "al-meghaafoon"
+  },
+  "im50-09": {
+   "word": "المفتاح القديم",
+   "translit": "al-miftaah al-qadeem"
+  },
+  "im50-10": {
+   "word": "البرميل",
+   "translit": "al-barmeel"
+  },
+  "im51-01": {
+   "word": "الدوامة الجوية",
+   "translit": "al-dawwaama al-jawwiyya"
+  },
+  "im51-02": {
+   "word": "الضباب",
+   "translit": "al-dabaab"
+  },
+  "im51-03": {
+   "word": "الرجل الثلجي",
+   "translit": "al-rajul al-thalji"
+  },
+  "im51-04": {
+   "word": "العاصفة الرعدية",
+   "translit": "al-aasifa al-ra'diyya"
+  },
+  "im51-05": {
+   "word": "العاصفة الثلجية",
+   "translit": "al-aasifa al-thaljiyya"
+  },
+  "im51-06": {
+   "word": "النجمة اللامعة",
+   "translit": "al-najma al-laami'a"
+  },
+  "im51-07": {
+   "word": "الليلة النجمية",
+   "translit": "al-layla al-najmiyya"
+  },
+  "im51-08": {
+   "word": "الغروب",
+   "translit": "al-ghuroob"
+  },
+  "im51-09": {
+   "word": "الفجر",
+   "translit": "al-fajr"
+  },
+  "im51-10": {
+   "word": "المظلة المطوية",
+   "translit": "al-mizalla al-matwiyya"
+  },
+  "im52-01": {
+   "word": "الكعكة الأرزية",
+   "translit": "al-ka'ka al-aruzziyya"
+  },
+  "im52-02": {
+   "word": "البطاطا الحلوة",
+   "translit": "al-bataata al-hulwa"
+  },
+  "im52-03": {
+   "word": "الأودن",
+   "translit": "al-uden"
+  },
+  "im52-04": {
+   "word": "الجمبري المقلي",
+   "translit": "al-jambari al-maqli"
+  },
+  "im52-05": {
+   "word": "الكفتة السمكية",
+   "translit": "al-kofta al-samakiyya"
+  },
+  "im52-06": {
+   "word": "الكعكة القمرية",
+   "translit": "al-ka'ka al-qamariyya"
+  },
+  "im52-07": {
+   "word": "الدمى اليابانية",
+   "translit": "al-duma al-yabaniyya"
+  },
+  "im52-08": {
+   "word": "الراية السمكية",
+   "translit": "al-raaya al-samakiyya"
+  },
+  "im52-09": {
+   "word": "الجرس الهوائي",
+   "translit": "al-jaras al-hawaa'i"
+  },
+  "im52-10": {
+   "word": "الشجرة الأمنيات",
+   "translit": "al-shajarat al-amniyyaat"
+  },
+  "im53-01": {
+   "word": "الوجبة الجاهزة",
+   "translit": "al-wajba al-jaahiza"
+  },
+  "im53-02": {
+   "word": "الشاورما",
+   "translit": "al-shaawirma"
+  },
+  "im53-03": {
+   "word": "الباغيت",
+   "translit": "al-baaghit"
+  },
+  "im53-04": {
+   "word": "اللحم بالعظم",
+   "translit": "al-lahm bil-azm"
+  },
+  "im53-05": {
+   "word": "اللحم المقدد",
+   "translit": "al-lahm al-muqaddad"
+  },
+  "im53-06": {
+   "word": "التفاحة الخضراء",
+   "translit": "al-tuffaaha al-khadraa'"
+  },
+  "im53-07": {
+   "word": "الكأس المثلجات",
+   "translit": "al-ka's al-muthallajaat"
+  },
+  "im53-08": {
+   "word": "الشوكة والسكين",
+   "translit": "al-shawka wal-sikkiin"
+  },
+  "im53-09": {
+   "word": "الأكواب المتصادمة",
+   "translit": "al-akwaab al-mutasaadima"
+  },
+  "im53-10": {
+   "word": "الإيصال",
+   "translit": "al-iisaal"
+  },
+  "im54-01": {
+   "word": "الكريكت",
+   "translit": "al-krikit"
+  },
+  "im54-02": {
+   "word": "الهوكي الميداني",
+   "translit": "al-hooki al-maydaani"
+  },
+  "im54-03": {
+   "word": "الهوكي على الجليد",
+   "translit": "al-hooki 'ala al-jaleed"
+  },
+  "im54-04": {
+   "word": "الرجبي",
+   "translit": "al-rajbi"
+  },
+  "im54-05": {
+   "word": "الكرة الأمريكية",
+   "translit": "al-kura al-amrikiyya"
+  },
+  "im54-06": {
+   "word": "البيسبول",
+   "translit": "al-baysbool"
+  },
+  "im54-07": {
+   "word": "الكيرلنغ",
+   "translit": "al-kirling"
+  },
+  "im54-08": {
+   "word": "اللاكروس",
+   "translit": "al-laakroos"
+  },
+  "im54-09": {
+   "word": "البلياردو",
+   "translit": "al-bilyardo"
+  },
+  "im54-10": {
+   "word": "القرص الطائر",
+   "translit": "al-qurs al-taa'ir"
+  },
+  "im55-01": {
+   "word": "الزي الجودو",
+   "translit": "al-zayy al-joodo"
+  },
+  "im55-02": {
+   "word": "الراكب الأمواج",
+   "translit": "al-raakib al-amwaaj"
+  },
+  "im55-03": {
+   "word": "السباح",
+   "translit": "al-sabbaah"
+  },
+  "im55-04": {
+   "word": "اللاعب الغولف",
+   "translit": "al-laa'ib al-ghoolf"
+  },
+  "im55-05": {
+   "word": "المبارز",
+   "translit": "al-mubaariz"
+  },
+  "im55-06": {
+   "word": "المصارعون",
+   "translit": "al-musaari'oon"
+  },
+  "im55-07": {
+   "word": "المتزلج",
+   "translit": "al-mutazallij"
+  },
+  "im55-08": {
+   "word": "الجوكي",
+   "translit": "al-joki"
+  },
+  "im55-09": {
+   "word": "الزلاجات الدولابية",
+   "translit": "al-zallaajaat al-doolaabiyya"
+  },
+  "im55-10": {
+   "word": "العلم المربع",
+   "translit": "al-alam al-murabba'"
+  },
+  "im56-01": {
+   "word": "الوسام العسكري",
+   "translit": "al-wisaam al-askari"
+  },
+  "im56-02": {
+   "word": "الميدالية الرياضية",
+   "translit": "al-midaliyya al-riyaadiyya"
+  },
+  "im56-03": {
+   "word": "الميدالية الفضية",
+   "translit": "al-midaliyya al-fiddiyya"
+  },
+  "im56-04": {
+   "word": "الميدالية البرونزية",
+   "translit": "al-midaliyya al-burunziyya"
+  },
+  "im56-05": {
+   "word": "الوردة التذكارية",
+   "translit": "al-warda al-tidhkaariyya"
+  },
+  "im56-06": {
+   "word": "البطاقة الدخول",
+   "translit": "al-bitaaqat al-dukhuul"
+  },
+  "im56-07": {
+   "word": "الآلة الحظ",
+   "translit": "al-aalat al-hazz"
+  },
+  "im56-08": {
+   "word": "الكونفيتي",
+   "translit": "al-konfeti"
+  },
+  "im56-09": {
+   "word": "الشرارات المتلألئة",
+   "translit": "al-sharaaraat al-mutala'li'a"
+  },
+  "im56-10": {
+   "word": "الأعلام المتقاطعة",
+   "translit": "al-a'laam al-mutaqaati'a"
+  },
+  "im57-01": {
+   "word": "المسجد",
+   "translit": "al-masjid"
+  },
+  "im57-02": {
+   "word": "الكعبة",
+   "translit": "al-ka'ba"
+  },
+  "im57-03": {
+   "word": "المعبد الهندوسي",
+   "translit": "al-ma'bad al-hindoosi"
+  },
+  "im57-04": {
+   "word": "الكنيس",
+   "translit": "al-kaniis"
+  },
+  "im57-05": {
+   "word": "المزار الشنتوي",
+   "translit": "al-mazaar al-shintoo"
+  },
+  "im57-06": {
+   "word": "البرج الأحمر",
+   "translit": "al-burj al-ahmar"
+  },
+  "im57-07": {
+   "word": "التمثال الحرية",
+   "translit": "al-tamthaal al-hurriyya"
+  },
+  "im57-08": {
+   "word": "القلعة اليابانية",
+   "translit": "al-qal'a al-yabaniyya"
+  },
+  "im57-09": {
+   "word": "المبنى الكلاسيكي",
+   "translit": "al-mabna al-klaasiiki"
+  },
+  "im57-10": {
+   "word": "الجبل فوجي",
+   "translit": "al-jabal fuji"
+  },
+  "im58-01": {
+   "word": "البيت المهجور",
+   "translit": "al-bayt al-mahjoor"
+  },
+  "im58-02": {
+   "word": "البيت ذو الحديقة",
+   "translit": "al-bayt dhu al-hadiqa"
+  },
+  "im58-03": {
+   "word": "المكتب البريد",
+   "translit": "al-maktab al-bareed"
+  },
+  "im58-04": {
+   "word": "الصراف الآلي",
+   "translit": "al-sarraaf al-aali"
+  },
+  "im58-05": {
+   "word": "المتجر الكبير",
+   "translit": "al-matjar al-kabeer"
+  },
+  "im58-06": {
+   "word": "المشهد الحضري",
+   "translit": "al-mashhad al-hadari"
+  },
+  "im58-07": {
+   "word": "المتنزه الوطني",
+   "translit": "al-muntazah al-watani"
+  },
+  "im58-08": {
+   "word": "المخيم",
+   "translit": "al-mukhayyam"
+  },
+  "im58-09": {
+   "word": "الشاطئ",
+   "translit": "al-shaati'"
+  },
+  "im58-10": {
+   "word": "الكنيسة الصغيرة",
+   "translit": "al-kaniisa al-saghira"
+  },
+  "im59-01": {
+   "word": "التلفريك",
+   "translit": "al-telefiriik"
+  },
+  "im59-02": {
+   "word": "المونوريل",
+   "translit": "al-mooniriil"
+  },
+  "im59-03": {
+   "word": "القطار السريع",
+   "translit": "al-qitaar al-sarii'"
+  },
+  "im59-04": {
+   "word": "الترام",
+   "translit": "al-traam"
+  },
+  "im59-05": {
+   "word": "الحافلة الكهربائية",
+   "translit": "al-haafila al-kahrabaa'iyya"
+  },
+  "im59-06": {
+   "word": "المحطة",
+   "translit": "al-mahatta"
+  },
+  "im59-07": {
+   "word": "الموقف",
+   "translit": "al-mawqif"
+  },
+  "im59-08": {
+   "word": "السكة الحديدية",
+   "translit": "al-sikka al-hadiidiyya"
+  },
+  "im59-09": {
+   "word": "الطريق السريع",
+   "translit": "al-tariiq al-sarii'"
+  },
+  "im59-10": {
+   "word": "المصعد",
+   "translit": "al-mis'ad"
+  },
+  "im60-01": {
+   "word": "التوك توك",
+   "translit": "al-tuk tuk"
+  },
+  "im60-02": {
+   "word": "الشاحنة الصغيرة",
+   "translit": "al-shaahina al-saghira"
+  },
+  "im60-03": {
+   "word": "السيارة الإطفائية",
+   "translit": "al-sayyara al-itfaa'iyya"
+  },
+  "im60-04": {
+   "word": "الشاحنة الكبيرة",
+   "translit": "al-shaahina al-kabira"
+  },
+  "im60-05": {
+   "word": "الدفع الرباعي",
+   "translit": "al-dafa' al-rubaa'i"
+  },
+  "im60-06": {
+   "word": "السيارة السباقية",
+   "translit": "al-sayyara al-sibaaqiyya"
+  },
+  "im60-07": {
+   "word": "الحافلة الصغيرة",
+   "translit": "al-haafila al-saghira"
+  },
+  "im60-08": {
+   "word": "الطائرة الصغيرة",
+   "translit": "al-taa'ira al-saghira"
+  },
+  "im60-09": {
+   "word": "السفينة السياحية",
+   "translit": "al-safiina al-siyaahiyya"
+  },
+  "im60-10": {
+   "word": "العبارة",
+   "translit": "al-abbaara"
+  },
+  "im61-01": {
+   "word": "البكرة الخيط",
+   "translit": "al-bakarat al-khayt"
+  },
+  "im61-02": {
+   "word": "الكرة الصوف",
+   "translit": "al-kurat al-suuf"
+  },
+  "im61-03": {
+   "word": "الدبوس الأمان",
+   "translit": "al-dabbuus al-amaan"
+  },
+  "im61-04": {
+   "word": "الإبرة",
+   "translit": "al-ibra"
+  },
+  "im61-05": {
+   "word": "العقدة",
+   "translit": "al-uqda"
+  },
+  "im61-06": {
+   "word": "الخطاف",
+   "translit": "al-khuttaaf"
+  },
+  "im61-07": {
+   "word": "الدمية الروسية",
+   "translit": "al-dumya al-roosiyya"
+  },
+  "im61-08": {
+   "word": "المصباح الزيتي",
+   "translit": "al-misbaah al-zayti"
+  },
+  "im61-09": {
+   "word": "البومرانغ",
+   "translit": "al-boomirang"
+  },
+  "im61-10": {
+   "word": "العين الزرقاء",
+   "translit": "al-ayn al-zarqaa'"
+  },
+  "im62-01": {
+   "word": "الساري",
+   "translit": "al-saari"
+  },
+  "im62-02": {
+   "word": "الحذاء الباليه",
+   "translit": "al-hidhaa' al-baaleeh"
+  },
+  "im62-03": {
+   "word": "المايوه",
+   "translit": "al-maayooh"
+  },
+  "im62-04": {
+   "word": "السروال السباحة",
+   "translit": "al-sirwaal al-sibaaha"
+  },
+  "im62-05": {
+   "word": "النظارة السباحة",
+   "translit": "al-nazzaarat al-sibaaha"
+  },
+  "im62-06": {
+   "word": "الحذاء المشي الجبلي",
+   "translit": "al-hidhaa' al-mashy al-jabali"
+  },
+  "im62-07": {
+   "word": "الخوذة العسكرية",
+   "translit": "al-khuudha al-askariyya"
+  },
+  "im62-08": {
+   "word": "الخوذة الإنقاذ",
+   "translit": "al-khuudhat al-inqaadh"
+  },
+  "im62-09": {
+   "word": "الحقيبة الصغيرة",
+   "translit": "al-haqiiba al-saghira"
+  },
+  "im62-10": {
+   "word": "الصندل",
+   "translit": "al-sandal"
+  },
+  "im63-01": {
+   "word": "الحاسوب المكتبي",
+   "translit": "al-haasuub al-maktabi"
+  },
+  "im63-02": {
+   "word": "الجهاز النداء",
+   "translit": "al-jihaaz al-nidaa'"
+  },
+  "im63-03": {
+   "word": "الفهرس البطاقات",
+   "translit": "al-fihris al-bitaaqaat"
+  },
+  "im63-04": {
+   "word": "الحافظة",
+   "translit": "al-haafiza"
+  },
+  "im63-05": {
+   "word": "الدبوس",
+   "translit": "al-dabbuus"
+  },
+  "im63-06": {
+   "word": "الخزانة الملفات",
+   "translit": "al-khizaanat al-milaffaat"
+  },
+  "im63-07": {
+   "word": "الصندوق الاقتراع",
+   "translit": "al-sunduuq al-iqtiraa'"
+  },
+  "im63-08": {
+   "word": "القلم الحبري",
+   "translit": "al-qalam al-hibri"
+  },
+  "im63-09": {
+   "word": "القلم الشمعي",
+   "translit": "al-qalam al-sham'i"
+  },
+  "im63-10": {
+   "word": "الحقيبة الجلدية",
+   "translit": "al-haqiiba al-jildiyya"
+  },
+  "im64-01": {
+   "word": "الرسم البياني الصاعد",
+   "translit": "al-rasm al-bayaani al-saa'id"
+  },
+  "im64-02": {
+   "word": "الرسم البياني الهابط",
+   "translit": "al-rasm al-bayaani al-haabit"
+  },
+  "im64-03": {
+   "word": "المجلد المفتوح",
+   "translit": "al-mujallad al-maftuuh"
+  },
+  "im64-04": {
+   "word": "الكتب المكدسة",
+   "translit": "al-kutub al-mukaddasa"
+  },
+  "im64-05": {
+   "word": "الدفتر الملاحظات",
+   "translit": "al-daftar al-mulaahazaat"
+  },
+  "im64-06": {
+   "word": "الفاصل",
+   "translit": "al-faasil"
+  },
+  "im64-07": {
+   "word": "القرص المدمج",
+   "translit": "al-qurs al-mudmaj"
+  },
+  "im64-08": {
+   "word": "الكاميرا الفلاش",
+   "translit": "al-kaamiraa al-flaash"
+  },
+  "im64-09": {
+   "word": "الكاميرا الفيديو",
+   "translit": "al-kaamiraa al-fidyu"
+  },
+  "im64-10": {
+   "word": "القفل والمفتاح",
+   "translit": "al-qufl wal-miftaah"
+  },
+  "im65-01": {
+   "word": "الذبابة",
+   "translit": "al-dhubaaba"
+  },
+  "im65-02": {
+   "word": "الدودة الأرض",
+   "translit": "al-dudat al-ard"
+  },
+  "im65-03": {
+   "word": "الخنفساء",
+   "translit": "al-khunfusaa'"
+  },
+  "im65-04": {
+   "word": "الصرصور",
+   "translit": "al-sursuur"
+  },
+  "im65-05": {
+   "word": "الشبكة العنكبوت",
+   "translit": "al-shabakat al-ankabuut"
+  },
+  "im65-06": {
+   "word": "الجمل ذو السنامين",
+   "translit": "al-jamal dhu al-sanaamayn"
+  },
+  "im65-07": {
+   "word": "السمكة الاستوائية",
+   "translit": "al-samaka al-istiwaa'iyya"
+  },
+  "im65-08": {
+   "word": "الدودو",
+   "translit": "al-doodo"
+  },
+  "im65-09": {
+   "word": "المحارة",
+   "translit": "al-mahaara"
+  },
+  "im65-10": {
+   "word": "الآثار الحيوان",
+   "translit": "al-aathaar al-hayawaan"
+  },
+  "im66-01": {
+   "word": "الوردة الحمراء",
+   "translit": "al-warda al-hamraa'"
+  },
+  "im66-02": {
+   "word": "العشب",
+   "translit": "al-ushb"
+  },
+  "im66-03": {
+   "word": "الورقة القيقب",
+   "translit": "al-waraqat al-qayqab"
+  },
+  "im66-04": {
+   "word": "الأوراق المتطايرة",
+   "translit": "al-awraaq al-mutatayira"
+  },
+  "im66-05": {
+   "word": "البرسيم الثلاثي",
+   "translit": "al-barsiim al-thulaathi"
+  },
+  "im66-06": {
+   "word": "الأصيص النبات",
+   "translit": "al-usiis al-nabaat"
+  },
+  "im66-07": {
+   "word": "الريشة الناعمة",
+   "translit": "al-riisha al-naa'ima"
+  },
+  "im66-08": {
+   "word": "المظلة الشمسية",
+   "translit": "al-mizalla al-shamsiyya"
+  },
+  "im66-09": {
+   "word": "الينبوع الساخن",
+   "translit": "al-yanbuu' al-saakhin"
+  },
+  "im66-10": {
+   "word": "الشمس بين الجبال",
+   "translit": "al-shams bayna al-jibaal"
+  },
+  "im67-01": {
+   "word": "الكيس المال",
+   "translit": "al-kiis al-maal"
+  },
+  "im67-02": {
+   "word": "الين",
+   "translit": "al-yin"
+  },
+  "im67-03": {
+   "word": "الدولار",
+   "translit": "al-duulaar"
+  },
+  "im67-04": {
+   "word": "اليورو",
+   "translit": "al-yuuru"
+  },
+  "im67-05": {
+   "word": "الجنيه الإسترليني",
+   "translit": "al-junayh al-istirliini"
+  },
+  "im67-06": {
+   "word": "المال الطائر",
+   "translit": "al-maal al-taa'ir"
+  },
+  "im67-07": {
+   "word": "الأكياس التسوق",
+   "translit": "al-akyaas al-tasawwuq"
+  },
+  "im67-08": {
+   "word": "العربة التسوق",
+   "translit": "al-arabat al-tasawwuq"
+  },
+  "im67-09": {
+   "word": "البطاقة السعر",
+   "translit": "al-bitaaqat al-si'r"
+  },
+  "im67-10": {
+   "word": "المغلف الأحمر",
+   "translit": "al-mughallaf al-ahmar"
+  },
+  "im68-01": {
+   "word": "الضوء الدوار",
+   "translit": "al-daw' al-dawwaar"
+  },
+  "im68-02": {
+   "word": "العلامة التوقف",
+   "translit": "al-alaamat al-tawaqquf"
+  },
+  "im68-03": {
+   "word": "الدخول الممنوع",
+   "translit": "al-dukhuul al-mamnuu'"
+  },
+  "im68-04": {
+   "word": "اللافتة",
+   "translit": "al-laafita"
+  },
+  "im68-05": {
+   "word": "الجرس المكتبي",
+   "translit": "al-jaras al-maktabi"
+  },
+  "im68-06": {
+   "word": "النار",
+   "translit": "al-naar"
+  },
+  "im68-07": {
+   "word": "القنبلة",
+   "translit": "al-qunbula"
+  },
+  "im68-08": {
+   "word": "المفرقعة",
+   "translit": "al-mufarqi'a"
+  },
+  "im68-09": {
+   "word": "المصيدة الفئران",
+   "translit": "al-misyadat al-firaan"
+  },
+  "im68-10": {
+   "word": "المكبس السباكة",
+   "translit": "al-mikbas al-sibaaka"
+  },
+  "im69-01": {
+   "word": "القطرة الدم",
+   "translit": "al-qatrat al-dam"
+  },
+  "im69-02": {
+   "word": "العكازة الطبية",
+   "translit": "al-ukkaaza al-tibbiyya"
+  },
+  "im69-03": {
+   "word": "الكرسي المتحرك الآلي",
+   "translit": "al-kursi al-mutaharrik al-aali"
+  },
+  "im69-04": {
+   "word": "الذراع الصناعية",
+   "translit": "al-dhiraa' al-sinaa'iyya"
+  },
+  "im69-05": {
+   "word": "الساق الصناعية",
+   "translit": "al-saaq al-sinaa'iyya"
+  },
+  "im69-06": {
+   "word": "المعين السمعي",
+   "translit": "al-mu'iin al-sam'i"
+  },
+  "im69-07": {
+   "word": "القلب التشريحي",
+   "translit": "al-qalb al-tashriihi"
+  },
+  "im69-08": {
+   "word": "الرئتان",
+   "translit": "al-ri'atayn"
+  },
+  "im69-09": {
+   "word": "العضلات",
+   "translit": "al-adalaat"
+  },
+  "im69-10": {
+   "word": "العينان",
+   "translit": "al-aynayn"
+  },
+  "im70-01": {
+   "word": "المصاص الدماء",
+   "translit": "al-massaas al-dimaa'"
+  },
+  "im70-02": {
+   "word": "المارد",
+   "translit": "al-maarid"
+  },
+  "im70-03": {
+   "word": "الحورية البحر",
+   "translit": "al-huriyyat al-bahr"
+  },
+  "im70-04": {
+   "word": "الإلف",
+   "translit": "al-ilf"
+  },
+  "im70-05": {
+   "word": "الزومبي",
+   "translit": "al-zombi"
+  },
+  "im70-06": {
+   "word": "الشبح",
+   "translit": "al-shabah"
+  },
+  "im70-07": {
+   "word": "الغول",
+   "translit": "al-ghuul"
+  },
+  "im70-08": {
+   "word": "العفريت",
+   "translit": "al-ifriit"
+  },
+  "im70-09": {
+   "word": "الملاك",
+   "translit": "al-malaak"
+  },
+  "im70-10": {
+   "word": "الجمجمة",
+   "translit": "al-jumjuma"
+  },
+  "im71-01": {
+   "word": "البطل الخارق",
+   "translit": "al-batal al-khaariq"
+  },
+  "im71-02": {
+   "word": "الشرير الخارق",
+   "translit": "al-shiriir al-khaariq"
+  },
+  "im71-03": {
+   "word": "النينجا",
+   "translit": "al-ninja"
+  },
+  "im71-04": {
+   "word": "المهرج",
+   "translit": "al-muharrij"
+  },
+  "im71-05": {
+   "word": "الروبوت",
+   "translit": "al-ruubuut"
+  },
+  "im71-06": {
+   "word": "الحارس الملكي",
+   "translit": "al-haaris al-malaki"
+  },
+  "im71-07": {
+   "word": "العامل",
+   "translit": "al-aamil"
+  },
+  "im71-08": {
+   "word": "الشرطي",
+   "translit": "al-shurti"
+  },
+  "im71-09": {
+   "word": "الغازي الفضائي",
+   "translit": "al-ghaazi al-fadaa'i"
+  },
+  "im71-10": {
+   "word": "الزجاجة اللوشن",
+   "translit": "al-zujaajat al-looshin"
+  },
+  "im72-01": {
+   "word": "الرضيع",
+   "translit": "al-radii'"
+  },
+  "im72-02": {
+   "word": "الرجل العجوز",
+   "translit": "al-rajul al-ajuuz"
+  },
+  "im72-03": {
+   "word": "المرأة العجوز",
+   "translit": "al-mar'a al-ajuuz"
+  },
+  "im72-04": {
+   "word": "العروس",
+   "translit": "al-aruus"
+  },
+  "im72-05": {
+   "word": "العريس",
+   "translit": "al-areess"
+  },
+  "im72-06": {
+   "word": "الحامل",
+   "translit": "al-haamil"
+  },
+  "im72-07": {
+   "word": "السيدة نويل",
+   "translit": "al-sayyida nuwiil"
+  },
+  "im72-08": {
+   "word": "الأميرة",
+   "translit": "al-amiira"
+  },
+  "im72-09": {
+   "word": "الأمير",
+   "translit": "al-amiir"
+  },
+  "im72-10": {
+   "word": "المرأة المحجبة",
+   "translit": "al-mar'a al-muhajjaba"
+  },
+  "im73-01": {
+   "word": "المكبر الصوت",
+   "translit": "al-mukabbir al-sawt"
+  },
+  "im73-02": {
+   "word": "السماعة الهاتف",
+   "translit": "al-sammaa'at al-haatif"
+  },
+  "im73-03": {
+   "word": "الأزرار التحكم",
+   "translit": "al-azraar al-tahakkum"
+  },
+  "im73-04": {
+   "word": "المزلاق التحكم",
+   "translit": "al-mizlaaq al-tahakkum"
+  },
+  "im73-05": {
+   "word": "الفقاعة الكلام",
+   "translit": "al-fuqqaa'at al-kalaam"
+  },
+  "im73-06": {
+   "word": "الفقاعة التفكير",
+   "translit": "al-fuqqaa'at al-tafkiir"
+  },
+  "im73-07": {
+   "word": "الرسالة الحب",
+   "translit": "al-risaalat al-hubb"
+  },
+  "im73-08": {
+   "word": "الرأس المتكلم",
+   "translit": "al-ra's al-mutakallim"
+  },
+  "im73-09": {
+   "word": "النوتات الموسيقية",
+   "translit": "al-nuutaat al-muusiqiyya"
+  },
+  "im73-10": {
+   "word": "الأثر القبلة",
+   "translit": "al-athar al-qubla"
+  },
+  "im74-01": {
+   "word": "الساعة المدفأة",
+   "translit": "al-saa'at al-midfa'a"
+  },
+  "im74-02": {
+   "word": "الساعة الإيقاف",
+   "translit": "al-saa'at al-iiqaaf"
+  },
+  "im74-03": {
+   "word": "المؤقت",
+   "translit": "al-mu'aqqit"
+  },
+  "im74-04": {
+   "word": "المطرقة والفأس",
+   "translit": "al-mitraqa wal-fa's"
+  },
+  "im74-05": {
+   "word": "الحربة الثلاثية",
+   "translit": "al-harba al-thulaathiyya"
+  },
+  "im74-06": {
+   "word": "الزهرة الزنبق",
+   "translit": "al-zahrat al-zanbaq"
+  },
+  "im74-07": {
+   "word": "الحفرة",
+   "translit": "al-hufra"
+  },
+  "im74-08": {
+   "word": "العلم الأبيض",
+   "translit": "al-alam al-abyad"
+  },
+  "im74-09": {
+   "word": "العلم الأسود",
+   "translit": "al-alam al-aswad"
+  },
+  "im74-10": {
+   "word": "الشاهد القبر",
+   "translit": "al-shaahid al-qabr"
+  },
+  "im75-01": {
+   "word": "اللاعب البهلواني",
+   "translit": "al-laa'ib al-bahlawaani"
+  },
+  "im75-02": {
+   "word": "الكرة الماء",
+   "translit": "al-kurat al-maa'"
+  },
+  "im75-03": {
+   "word": "الكرة اليد",
+   "translit": "al-kurat al-yad"
+  },
+  "im75-04": {
+   "word": "الرافع الأثقال",
+   "translit": "al-raafi' al-athqaal"
+  },
+  "im75-05": {
+   "word": "المتسلق",
+   "translit": "al-mutasalliq"
+  },
+  "im75-06": {
+   "word": "الساونا",
+   "translit": "al-saawna"
+  },
+  "im75-07": {
+   "word": "التأمل",
+   "translit": "al-ta'ammul"
+  },
+  "im75-08": {
+   "word": "المتزلج على اللوح",
+   "translit": "al-mutazallij 'ala al-lawh"
+  },
+  "im75-09": {
+   "word": "اللاعب الجمباز",
+   "translit": "al-laa'ib al-jimbaaz"
+  },
+  "im75-10": {
+   "word": "الاستحمام",
+   "translit": "al-istihmaam"
+  }
+ }
+}

@@ -9,6 +9,7 @@ function wordsOfPhases(languageCode, phaseNumbers) {
   for (const phase of [...phaseNumbers].sort((a, b) => a - b)) {
     const game = gameKeyOf(phase);
     const content = getPhases(GAMES[game].id, languageCode)[gamePhaseOf(phase) - 1];
+    if (!content || !content.available) continue;
     for (const c of content.concepts) {
       if (seen.has(c.word)) continue;
       seen.add(c.word);

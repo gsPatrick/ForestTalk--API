@@ -643,6 +643,70 @@
    "pron": "ZUP — o 'б' final soa 'p'",
    "curiosity": "'Зуб на зуб не попадает' é tremer de frio a ponto de os dentes baterem."
   },
+  "pr100-01": {
+   "word": "речь",
+   "translit": "rech'",
+   "example": "Директор произнёс короткую речь на празднике.",
+   "examplePt": "O diretor fez um discurso curto na festa.",
+   "pron": "RECH' — 'ч' como 'tch'",
+   "curiosity": "Слово «речь» значит и «выступление», и «способность говорить»."
+  },
+  "pr100-02": {
+   "word": "спор",
+   "translit": "spor",
+   "example": "Спор друзей закончился шуткой.",
+   "examplePt": "A discussão dos amigos acabou numa piada.",
+   "pron": "SPOR — 'сп' juntos",
+   "curiosity": "Слово «спор» связано с глаголом «спорить»."
+  },
+  "pr100-03": {
+   "word": "комплимент",
+   "translit": "kompliment",
+   "example": "Какой приятный комплимент вы мне сказали!",
+   "examplePt": "Que elogio agradável você me disse!",
+   "pron": "kam-pli-MENT — 'e' como 'iê'",
+   "curiosity": "Слово «комплимент» пришло из французского языка."
+  },
+  "pr100-04": {
+   "word": "упрёк",
+   "translit": "upryok",
+   "example": "Её упрёк прозвучал тихо, но строго.",
+   "examplePt": "A censura dela soou baixa, mas severa.",
+   "pron": "u-PROK — 'ё' sempre tônico",
+   "curiosity": "Слово «упрёк» связано с глаголом «упрекать»."
+  },
+  "pr100-05": {
+   "word": "шутка",
+   "translit": "shutka",
+   "example": "Эта шутка рассмешила даже учителя.",
+   "examplePt": "Esta piada fez rir até o professor.",
+   "pron": "SHUT-ka — 'ш' como 'ch' de 'chá'",
+   "curiosity": "Слово «шутка» связано с глаголом «шутить»."
+  },
+  "pr100-06": {
+   "word": "прозвище",
+   "translit": "prozvishche",
+   "example": "Какое прозвище дали новому щенку?",
+   "examplePt": "Que apelido deram ao filhote novo?",
+   "pron": "PRO-zvi-shche — 'щ' é um 'sh' longo",
+   "curiosity": "Слово «прозвище» состоит из «про-» и «звать»."
+  },
+  "pr100-07": {
+   "word": "записка",
+   "translit": "zapiska",
+   "example": "Я оставил записку на кухонном столе.",
+   "examplePt": "Deixei um bilhete na mesa da cozinha.",
+   "pron": "za-PIS-ka — 'з' sonoro",
+   "curiosity": "Слово «записка» связано с глаголом «записать»."
+  },
+  "pr100-08": {
+   "word": "сплетня",
+   "translit": "spletnya",
+   "example": "Эта сплетня быстро разошлась по двору.",
+   "examplePt": "Esta fofoca se espalhou rápido pelo pátio.",
+   "pron": "SPLET-nia — 'тн' juntos, 'ня' suave",
+   "curiosity": "Слово «сплетня» связано с глаголом «плести»."
+  },
   "pr11-01": {
    "word": "футболка",
    "translit": "futbolka",
@@ -3202,6 +3266,3142 @@
    "examplePt": "Onde encontrar informação sobre os trens?",
    "pron": "in-far-MÁ-tsi-ia — 'ц' soa 'ts'; 'ия' final soa 'ia'",
    "curiosity": "É um substantivo feminino: «новая информация»."
+  },
+  "pr51-01": {
+   "word": "кувалда",
+   "translit": "kuvalda",
+   "example": "Кувалда тяжелее, чем обычный молоток.",
+   "examplePt": "A marreta é mais pesada que um martelo comum.",
+   "pron": "ku-VAL-da — o 'v' é como em 'vaca'; força na 2ª sílaba",
+   "curiosity": "«Кувалда» é feminina: «большая кувалда», plural «кувалды»."
+  },
+  "pr51-02": {
+   "word": "циркулярная пила",
+   "translit": "tsirkulyarnaya pila",
+   "example": "Где лежит циркулярная пила?",
+   "examplePt": "Onde está a serra circular?",
+   "pron": "tsir-ku-LYA-ra-ia PI-la — 'ц' soa 'ts'",
+   "curiosity": "Em russo, «пила» é a serra, e «пилить» é o verbo serrar."
+  },
+  "pr51-03": {
+   "word": "малярный валик",
+   "translit": "malyarny valik",
+   "example": "Он красит стену малярным валиком.",
+   "examplePt": "Ele pinta a parede com um rolo de pintura.",
+   "pron": "ma-LYAR-nyi VA-lik — 'ы' é um 'i' escuro, de garganta",
+   "curiosity": "«Валик» também é o almofadão cilíndrico que fica no braço do sofá."
+  },
+  "pr51-04": {
+   "word": "стамеска",
+   "translit": "stameska",
+   "example": "Плотник работает острой стамеской.",
+   "examplePt": "O carpinteiro trabalha com um formão afiado.",
+   "pron": "sta-MES-ka — 'е' tônico soa 'iê' curto",
+   "curiosity": "Palavra feminina em -а: no instrumental fica «стамеской»."
+  },
+  "pr51-05": {
+   "word": "рубанок",
+   "translit": "rubanok",
+   "example": "Рубанок снимает тонкую стружку.",
+   "examplePt": "A plaina tira uma lasca fina.",
+   "pron": "ru-BA-nak — o 'o' final átono soa quase 'a'",
+   "curiosity": "Ao declinar o «о» cai: «рубанок» vira «рубанка» (vogal fugitiva)."
+  },
+  "pr51-06": {
+   "word": "стальной трос",
+   "translit": "stalnoy tros",
+   "example": "Выдержит ли трос такой груз?",
+   "examplePt": "O cabo aguenta uma carga assim?",
+   "pron": "stal-NOI tros — 'ль' é suave, língua no céu da boca",
+   "curiosity": "«Сталь» é aço; «стальные нервы» é a expressão para nervos de aço."
+  },
+  "pr51-07": {
+   "word": "канцелярский нож",
+   "translit": "kantselyarsky nozh",
+   "example": "Этим ножом режут бумагу и картон.",
+   "examplePt": "Com esta faca se corta papel e papelão.",
+   "pron": "kan-tse-LIAR-skii nozh — 'zh' como o 'j' de 'jamais' em francês",
+   "curiosity": "Em russo «ж» é sempre duro: «нож», plural «ножи» (nunca «ножы»)."
+  },
+  "pr51-08": {
+   "word": "наковальня",
+   "translit": "nakovalnya",
+   "example": "Кузнец бьёт молотом по наковальне.",
+   "examplePt": "O ferreiro bate com o martelo na bigorna.",
+   "pron": "na-ka-VAL-nia — 'ль' suave antes do 'ня'",
+   "curiosity": "«Между молотом и наковальней» é estar entre a cruz e a espada."
+  },
+  "pr52-01": {
+   "word": "двигатель",
+   "translit": "dvigatel",
+   "example": "Двигатель шумит, как большой шмель.",
+   "examplePt": "O motor zumbe como um grande besouro.",
+   "pron": "DVI-ga-tiel — termina com 'ль' suave",
+   "curiosity": "«Двигатель» vem de «двигать» (mover): é o que faz tudo se mexer."
+  },
+  "pr52-02": {
+   "word": "капот",
+   "translit": "kapot",
+   "example": "Дым идёт из-под капота!",
+   "examplePt": "Sai fumaça debaixo do capô!",
+   "pron": "ka-POT — tônica no 'pot' final",
+   "curiosity": "O «капот» é masculino e o plural é «капоты»."
+  },
+  "pr52-03": {
+   "word": "бензобак",
+   "translit": "benzobak",
+   "example": "Бензобак почти пустой.",
+   "examplePt": "O tanque de combustível está quase vazio.",
+   "pron": "ben-zo-BAK — 'z' vibra como em 'zebra'",
+   "curiosity": "Palavra composta: «бензин» (gasolina) + «бак» (tanque)."
+  },
+  "pr52-04": {
+   "word": "смазка",
+   "translit": "smazka",
+   "example": "Какая смазка нужна для цепи?",
+   "examplePt": "Que graxa é preciso para a corrente?",
+   "pron": "SMAS-ka — o 'з' vira 's' diante de 'к'",
+   "curiosity": "«Смазка» vem de «смазывать», ou seja, passar óleo ou gordura."
+  },
+  "pr52-05": {
+   "word": "спидометр",
+   "translit": "spidometr",
+   "example": "Стрелка спидометра дрожит у ста.",
+   "examplePt": "O ponteiro do velocímetro treme perto de cem.",
+   "pron": "spi-DO-metr — o 'e' final é quase mudo",
+   "curiosity": "Vem do inglês speed («velocidade») + metr («medidor»)."
+  },
+  "pr52-06": {
+   "word": "свеча зажигания",
+   "translit": "svecha zazhiganiya",
+   "example": "Механик заменил свечу зажигания.",
+   "examplePt": "O mecânico trocou a vela de ignição.",
+   "pron": "sve-CHA za-zhi-GA-ni-ia — 'ch' como 'tch' de 'tchau'",
+   "curiosity": "«Свеча» é a vela comum e também a vela de ignição do carro."
+  },
+  "pr52-07": {
+   "word": "амортизатор",
+   "translit": "amortizator",
+   "example": "Амортизатор смягчает каждый удар.",
+   "examplePt": "O amortecedor suaviza cada pancada.",
+   "pron": "a-mor-ti-ZA-tor — 'з' soa como 'z' de 'zero'",
+   "curiosity": "Em contabilidade, «амортизация» é a depreciação de bens com o uso."
+  },
+  "pr52-08": {
+   "word": "баллонный ключ",
+   "translit": "ballonny klyuch",
+   "example": "Где баллонный ключ, пап?",
+   "examplePt": "Onde está a chave de roda, pai?",
+   "pron": "bal-LON-nyi kliutch — 'ю' soa 'iu'",
+   "curiosity": "«Ключ» é chave, mas também nascente de água e clave musical."
+  },
+  "pr53-01": {
+   "word": "дорожный конус",
+   "translit": "dorozhny konus",
+   "example": "Красный конус стоит посреди дороги.",
+   "examplePt": "Um cone vermelho está no meio da estrada.",
+   "pron": "do-ROZH-nyi KO-nus — 'zh' como 'j' francês",
+   "curiosity": "Adjetivo em -ый: «дорожный» (de estrada) vem de «дорога»."
+  },
+  "pr53-02": {
+   "word": "противошумные наушники",
+   "translit": "protivoshumnye naushniki",
+   "example": "Рабочий надел противошумные наушники.",
+   "examplePt": "O operário colocou protetores auriculares.",
+   "pron": "pro-ti-vo-SHUM-nye na-USH-ni-ki — 'sh' como 'ch' de 'chá'",
+   "curiosity": "«Шум» é barulho; «противошумные» é literalmente «contra o barulho»."
+  },
+  "pr53-03": {
+   "word": "щиток",
+   "translit": "shchitok",
+   "example": "Сварщик закрыл лицо щитком.",
+   "examplePt": "O soldador cobriu o rosto com a máscara.",
+   "pron": "shchi-TOK — 'shch' é um 'ch' suave e longo, tipo 'xi'",
+   "curiosity": "«Щит» é escudo e «щиток» é o escudinho que protege o rosto."
+  },
+  "pr53-04": {
+   "word": "бинт",
+   "translit": "bint",
+   "example": "Врач быстро наложил бинт.",
+   "examplePt": "O médico colocou depressa a atadura.",
+   "pron": "bint — como 'bin' e um 't' bem curto",
+   "curiosity": "«Бинт» é masculino: «стерильный бинт»."
+  },
+  "pr53-05": {
+   "word": "перевязь",
+   "translit": "perevyaz",
+   "example": "Рука на перевязи, а настроение хорошее.",
+   "examplePt": "Braço na tipoia, mas o humor é bom.",
+   "pron": "pe-re-VIAZ — o 'ь' final é suave",
+   "curiosity": "«Перевязь» também é a faixa que se usa atravessada no peito."
+  },
+  "pr53-06": {
+   "word": "дымовой датчик",
+   "translit": "dymovoy datchik",
+   "example": "Дымовой датчик пищит на кухне.",
+   "examplePt": "O detector de fumaça apita na cozinha.",
+   "pron": "dy-mo-VOI DAT-chik — 'ы' é um 'i' escuro",
+   "curiosity": "«Дым» é fumaça; a expressão «нет дыма без огня» diz o mesmo que o nosso «onde há fumaça, há fogo»."
+  },
+  "pr53-07": {
+   "word": "молниеотвод",
+   "translit": "molnieotvod",
+   "example": "Молниеотвод защитит дом от грозы.",
+   "examplePt": "O para-raios protege a casa da tempestade.",
+   "pron": "mol-ni-e-ot-VOT — o 'd' final vira 't'",
+   "curiosity": "Junta «молния» (raio) e «отводить» (desviar)."
+  },
+  "pr53-08": {
+   "word": "гидрант",
+   "translit": "gidrant",
+   "example": "Рядом с гидрантом нельзя парковаться.",
+   "examplePt": "Perto do hidrante não se pode estacionar.",
+   "pron": "gi-DRANT — 'g' duro como em 'gato'",
+   "curiosity": "«Гидро-» vem do grego «água», como em «гидроэлектростанция»."
+  },
+  "pr54-01": {
+   "word": "пуговица",
+   "translit": "pugovitsa",
+   "example": "Пуговица оторвалась и убежала!",
+   "examplePt": "O botão se soltou e fugiu!",
+   "pron": "PU-go-vi-tsa — 'ц' soa 'ts'",
+   "curiosity": "Genitivo plural irregular: «много пуговиц»."
+  },
+  "pr54-02": {
+   "word": "застёжка-молния",
+   "translit": "zastyozhka-molniya",
+   "example": "Заедает молния на куртке.",
+   "examplePt": "O zíper da jaqueta emperrou.",
+   "pron": "za-STIOSH-ka MOL-ni-ia — «zh» vira «sh» antes de «k»",
+   "curiosity": "«Молния» é raio e também zíper: o mesmo nome para os dois!"
+  },
+  "pr54-03": {
+   "word": "булавка",
+   "translit": "bulavka",
+   "example": "Булавка острая, держи осторожно.",
+   "examplePt": "O alfinete é pontudo, segure com cuidado.",
+   "pron": "bu-LAV-ka — o 'v' antes de 'k' soa 'f'",
+   "curiosity": "«Булавка» é o alfinete de segurança; a agulha é «иголка»."
+  },
+  "pr54-04": {
+   "word": "лента",
+   "translit": "lenta",
+   "example": "Какая лента подойдёт к подарку?",
+   "examplePt": "Que fita combina com o presente?",
+   "pron": "LEN-ta — 'e' tônico soa 'iê'",
+   "curiosity": "«Лента» também é o feed de notícias: «лента новостей»."
+  },
+  "pr54-05": {
+   "word": "вязание",
+   "translit": "vyazanie",
+   "example": "Бабушка любит вязание у окна.",
+   "examplePt": "A vovó adora tricotar perto da janela.",
+   "pron": "VIA-za-ni-e — 'я' soa 'ia'",
+   "curiosity": "«Вязать» significa tricotar e também amarrar."
+  },
+  "pr54-06": {
+   "word": "вышивка",
+   "translit": "vyshivka",
+   "example": "Вышивка на скатерти — работа мамы.",
+   "examplePt": "O bordado da toalha é obra da mamãe.",
+   "pron": "VY-shif-ka — 'ы' escuro e o 'v' final vira 'f'",
+   "curiosity": "«Вышивка» vem de «вышивать»; o de ponto cruz é «крестиком»."
+  },
+  "pr54-07": {
+   "word": "шнурок",
+   "translit": "shnurok",
+   "example": "Шнурок развязался — завяжи, пожалуйста.",
+   "examplePt": "O cadarço desamarrou — amarre, por favor.",
+   "pron": "shnu-ROK — 'sh' como 'ch' de 'chá'",
+   "curiosity": "Quase sempre se fala no plural: «шнурки», com vogal fugitiva no singular."
+  },
+  "pr54-08": {
+   "word": "шпулька",
+   "translit": "shpul'ka",
+   "example": "Мама намотала нитки на шпульку.",
+   "examplePt": "A mãe enrolou a linha no carretel.",
+   "pron": "SHPUL'-ka — 'ш' como 'ch' de 'chá'; 'ль' suave",
+   "curiosity": "«Шпулька» é a peça pequena da máquina de costura que guarda a linha."
+  },
+  "pr55-01": {
+   "word": "кондиционер",
+   "translit": "konditsioner",
+   "example": "Включи кондиционер, на улице жара!",
+   "examplePt": "Ligue o ar-condicionado, lá fora está um calor!",
+   "pron": "kon-di-tsi-o-NER — 'ц' soa 'ts'",
+   "curiosity": "«Кондиционер для волос» é o condicionador de cabelo!"
+  },
+  "pr55-02": {
+   "word": "обогреватель",
+   "translit": "obogrevatel",
+   "example": "Зимой обогреватель спасает ноги.",
+   "examplePt": "No inverno o aquecedor salva os pés.",
+   "pron": "o-bo-gre-VA-tiel — 'ль' final suave",
+   "curiosity": "Vem de «греть» (aquecer); o sufixo -тель indica quem faz."
+  },
+  "pr55-03": {
+   "word": "люстра",
+   "translit": "lyustra",
+   "example": "Хрустальная люстра сверкает под потолком.",
+   "examplePt": "O lustre de cristal brilha no teto.",
+   "pron": "LIUS-tra — 'ю' soa 'iu'",
+   "curiosity": "«Люстра» é feminina: «красивая люстра»."
+  },
+  "pr55-04": {
+   "word": "турбина",
+   "translit": "turbina",
+   "example": "Турбина крутится сутками без остановки.",
+   "examplePt": "A turbina gira dias sem parar.",
+   "pron": "tur-BI-na — 'u' puro como em 'tudo'",
+   "curiosity": "Palavra feminina; em ciência o prefixo «турбо-» é muito usado."
+  },
+  "pr55-05": {
+   "word": "радар",
+   "translit": "radar",
+   "example": "Радар видит самолёт издалека.",
+   "examplePt": "O radar vê o avião de longe.",
+   "pron": "ra-DAR — 'r' vibrante",
+   "curiosity": "«Радар» vem da sigla inglesa RADAR e é masculino."
+  },
+  "pr55-06": {
+   "word": "роутер",
+   "translit": "router",
+   "example": "Почему роутер мигает красным?",
+   "examplePt": "Por que o roteador pisca em vermelho?",
+   "pron": "ROU-ter — 'ou' como em 'tou'",
+   "curiosity": "Em russo também se diz «маршрутизатор», mas «роутер» é bem mais curto."
+  },
+  "pr55-07": {
+   "word": "удлинитель",
+   "translit": "udlinitel",
+   "example": "Нужен удлинитель — розетка далеко.",
+   "examplePt": "Preciso de uma extensão: a tomada é longe.",
+   "pron": "ud-li-NI-tiel — 'ль' final suave",
+   "curiosity": "Vem de «длинный» (longo): «удлинить» é alongar."
+  },
+  "pr55-08": {
+   "word": "прожектор",
+   "translit": "prozhektor",
+   "example": "Прожектор осветил весь двор.",
+   "examplePt": "O holofote iluminou todo o pátio.",
+   "pron": "pro-ZHEK-tor — 'zh' como 'j' francês",
+   "curiosity": "«Прожектор» é masculino: «яркий прожектор»."
+  },
+  "pr56-01": {
+   "word": "заварочный чайник",
+   "translit": "zavarochny chaynik",
+   "example": "Чайник свистит, чай готов!",
+   "examplePt": "O bule apita, o chá está pronto!",
+   "pron": "za-VA-rach-nyi CHAI-nik — \"ch\" como \"tch\" de \"tchau\"",
+   "curiosity": "«Заварка» é o chá concentrado; «заварочный» é o que serve para isso."
+  },
+  "pr56-02": {
+   "word": "винный погреб",
+   "translit": "vinny pogreb",
+   "example": "В винном погребе всегда прохладно.",
+   "examplePt": "Na adega sempre faz frescor.",
+   "pron": "VI-nyi po-GREP — o 'b' final vira 'p'",
+   "curiosity": "«Погреб» é um porão para guardar comida e bebida."
+  },
+  "pr56-03": {
+   "word": "бокал",
+   "translit": "bokal",
+   "example": "Он осторожно поднял хрустальный бокал.",
+   "examplePt": "Ele ergueu com cuidado a taça de cristal.",
+   "pron": "bo-KAL — 'o' átono soa 'a'",
+   "curiosity": "«Бокал» é masculino: «бокал сока», «бокалы»."
+  },
+  "pr56-04": {
+   "word": "поднос",
+   "translit": "podnos",
+   "example": "Официант несёт поднос с десертами.",
+   "examplePt": "O garçom leva uma bandeja de sobremesas.",
+   "pron": "pad-NOS — o 'o' átono inicial soa 'a'",
+   "curiosity": "«Поднос» vem de «подносить» (levar até alguém)."
+  },
+  "pr56-05": {
+   "word": "штопор",
+   "translit": "shtopor",
+   "example": "Кто потерял штопор?",
+   "examplePt": "Quem perdeu o saca-rolhas?",
+   "pron": "SHTO-por — 'sh' como 'ch' de 'chá'",
+   "curiosity": "«Штопор» também é o parafuso, a manobra espiral de um avião."
+  },
+  "pr56-06": {
+   "word": "плита",
+   "translit": "plita",
+   "example": "На плите кипит суп.",
+   "examplePt": "Na boca do fogão ferve a sopa.",
+   "pron": "pli-TA — 'i' como em 'vida'",
+   "curiosity": "«Плитка шоколада» é uma barra de chocolate; «плита» é o fogão."
+  },
+  "pr56-07": {
+   "word": "ступа",
+   "translit": "stupa",
+   "example": "В ступе толкут зерно и специи.",
+   "examplePt": "No pilão se socam grãos e temperos.",
+   "pron": "STU-pa — «u» puro como em «tudo»",
+   "curiosity": "A «ступа» é o pilão grande; o de cozinha é o diminutivo «ступка»."
+  },
+  "pr56-08": {
+   "word": "бочка",
+   "translit": "bochka",
+   "example": "Бочка мёда и ложка дёгтя.",
+   "examplePt": "Um barril de mel e uma colher de piche.",
+   "pron": "BOCH-ka — 'ch' como 'tch' de 'tchau'",
+   "curiosity": "Expressão russa: «ложка дёгтя в бочке мёда» é a gota amarga."
+  },
+  "pr57-01": {
+   "word": "багет",
+   "translit": "baget",
+   "example": "Свежий багет хрустит на весь дом.",
+   "examplePt": "O pão francês fresquinho estala pela casa toda.",
+   "pron": "ba-GET — 'g' duro como em 'gato'",
+   "curiosity": "«Багет» vem do francês baguette e é masculino em russo."
+  },
+  "pr57-02": {
+   "word": "бриошь",
+   "translit": "briosh",
+   "example": "Бриошь к чаю — отличная идея.",
+   "examplePt": "Brioche com chá é uma ótima ideia.",
+   "pron": "bri-OSH — 'sh' como 'ch' de 'chá'",
+   "curiosity": "«Бриошь» é feminina, como «мышь» e «рожь»: o «ь» marca isso."
+  },
+  "pr57-03": {
+   "word": "панеттоне",
+   "translit": "panettone",
+   "example": "Перед праздником мы купили панеттоне.",
+   "examplePt": "Antes da festa compramos um panetone.",
+   "pron": "pa-net-TO-ne — 'tt' duplo, 'e' final pronunciado",
+   "curiosity": "Em russo a Páscoa tem seu bolo doce tradicional: o «кулич»."
+  },
+  "pr57-04": {
+   "word": "пышка",
+   "translit": "pyshka",
+   "example": "Какую пышку ты выберешь?",
+   "examplePt": "Qual donut você vai escolher?",
+   "pron": "PISH-ka — o «ы» é um «i» escuro, de garganta",
+   "curiosity": "Vem de «пышный» (fofo, macio): é o bolinho que cresce na fritura."
+  },
+  "pr57-05": {
+   "word": "брауни",
+   "translit": "brauni",
+   "example": "Тёплый брауни тает во рту.",
+   "examplePt": "O brownie quente derrete na boca.",
+   "pron": "BRAU-ni — 'au' como em 'mau'",
+   "curiosity": "«Брауни» é invariável: não muda nos casos nem no plural."
+  },
+  "pr57-06": {
+   "word": "мусс",
+   "translit": "muss",
+   "example": "Шоколадный мусс нежнее облака.",
+   "examplePt": "A mousse de chocolate é mais macia que uma nuvem.",
+   "pron": "mus — 'ss' é um 's' longo, 'u' puro",
+   "curiosity": "Do francês mousse («espuma»); o russo mantém o «сс» duplo."
+  },
+  "pr57-07": {
+   "word": "кусок торта",
+   "translit": "kusok torta",
+   "example": "Мне, пожалуйста, самый большой кусок торта!",
+   "examplePt": "Para mim, por favor, a maior fatia de bolo!",
+   "pron": "ku-SOK TOR-ta — 'o' átono final soa 'a'",
+   "curiosity": "«Кусок» perde o «о» ao declinar: «куска», «куски»."
+  },
+  "pr57-08": {
+   "word": "бублик",
+   "translit": "bublik",
+   "example": "Бублик с дыркой — вкусная классика.",
+   "examplePt": "Rosca com furo: um clássico gostoso.",
+   "pron": "BU-blik — 'u' puro",
+   "curiosity": "«Дырка от бублика» é a expressão para dizer «nada», literalmente o buraco da rosca."
+  },
+  "pr58-01": {
+   "word": "лосось",
+   "translit": "losos",
+   "example": "Лосось плывёт против течения.",
+   "examplePt": "O salmão nada contra a corrente.",
+   "pron": "la-SOS — 'ь' final suaviza o 's'",
+   "curiosity": "«Лосось» (peixe) é diferente de «лось» (alce)!"
+  },
+  "pr58-02": {
+   "word": "мидия",
+   "translit": "midiya",
+   "example": "Видели ли вы живую мидию?",
+   "examplePt": "Você já viu um mexilhão vivo?",
+   "pron": "MI-di-ia — 'ия' final soa 'ia'",
+   "curiosity": "Plural «мидии»; muitos frutos do mar terminam em -ия."
+  },
+  "pr58-03": {
+   "word": "стейк",
+   "translit": "steyk",
+   "example": "Папа жарит сочный стейк на гриле.",
+   "examplePt": "Papai grelha um bife suculento.",
+   "pron": "steik — 'ei' como em 'lei'",
+   "curiosity": "«Стейк» é masculino; o grau de cozimento se diz «прожарка»."
+  },
+  "pr58-04": {
+   "word": "колбаса",
+   "translit": "kolbasa",
+   "example": "Колбаса лежит в холодильнике.",
+   "examplePt": "A linguiça está na geladeira.",
+   "pron": "kal-ba-SA — 'o' átono soa 'a'",
+   "curiosity": "«Колбаса» é a salsicha em fatias; a menor e cozida é «сосиска»."
+  },
+  "pr58-05": {
+   "word": "окорочок",
+   "translit": "okorochok",
+   "example": "Хочешь куриный окорочок?",
+   "examplePt": "Quer uma coxa de frango?",
+   "pron": "a-ka-ra-CHOK — 'ch' como 'tch' de 'tchau'",
+   "curiosity": "Diminutivo de «окорок» (presunto), a perna do animal."
+  },
+  "pr58-06": {
+   "word": "сало",
+   "translit": "salo",
+   "example": "Сало с хлебом — любимая закуска.",
+   "examplePt": "Toucinho com pão é um petisco querido.",
+   "pron": "SA-lo — 'a' aberto",
+   "curiosity": "«Сало» é a gordura de porco salgada, muito amada na Rússia e na Ucrânia."
+  },
+  "pr58-07": {
+   "word": "тунец",
+   "translit": "tunets",
+   "example": "Тунец плавает быстрее лодки.",
+   "examplePt": "O atum nada mais rápido que um barco.",
+   "pron": "tu-NETS — 'ts' final",
+   "curiosity": "Vogal fugitiva: «тунец» → «тунца»."
+  },
+  "pr58-08": {
+   "word": "салями",
+   "translit": "salyami",
+   "example": "Сколько стоит салями?",
+   "examplePt": "Quanto custa o salame?",
+   "pron": "sa-LIA-mi — 'ля' soa 'lia'",
+   "curiosity": "«Салями» é invariável: «кусочек салями»."
+  },
+  "pr59-01": {
+   "word": "трюфель",
+   "translit": "tryufel",
+   "example": "Мама сделала шоколадный трюфель.",
+   "examplePt": "Mamãe fez uma trufa de chocolate.",
+   "pron": "TRIU-fiel — 'ю' soa 'iu'",
+   "curiosity": "«Трюфель» é tanto o doce quanto o cogumelo raro."
+  },
+  "pr59-02": {
+   "word": "сахарная вата",
+   "translit": "sakharnaya vata",
+   "example": "Дети просят сахарную вату в парке.",
+   "examplePt": "As crianças pedem algodão-doce no parque.",
+   "pron": "SA-khar-na-ia VA-ta — 'kh' como 'rr' suave de 'carro'",
+   "curiosity": "Literalmente «algodão de açúcar»: «сахар» é açúcar e «вата» é algodão."
+  },
+  "pr59-03": {
+   "word": "омлет",
+   "translit": "omlet",
+   "example": "Хочешь омлет на завтрак?",
+   "examplePt": "Quer omelete no café da manhã?",
+   "pron": "am-LET — 'o' átono soa 'a'",
+   "curiosity": "«Омлет» vem do francês omelette e é masculino."
+  },
+  "pr59-04": {
+   "word": "желток",
+   "translit": "zheltok",
+   "example": "Жёлтый желток прячется внутри белка.",
+   "examplePt": "A gema amarela se esconde dentro da clara.",
+   "pron": "zhil-TOK — 'zh' como 'j' francês",
+   "curiosity": "A clara é «белок», que também significa «proteína»."
+  },
+  "pr59-05": {
+   "word": "сливки",
+   "translit": "slivki",
+   "example": "Добавь сливки в кофе.",
+   "examplePt": "Adicione nata ao café.",
+   "pron": "SLIV-ki — 'i' curto",
+   "curiosity": "«Сливки» só existe no plural; «сливки общества» é a elite."
+  },
+  "pr59-06": {
+   "word": "варенье",
+   "translit": "varenye",
+   "example": "Варенье из клубники пахнет летом.",
+   "examplePt": "A geleia de morango tem cheiro de verão.",
+   "pron": "va-RE-nie — 'нье' soa 'nie'",
+   "curiosity": "«Компот» em russo é uma bebida de frutas, não uma geleia!"
+  },
+  "pr59-07": {
+   "word": "плавленый сыр",
+   "translit": "plavleny syr",
+   "example": "Намажь плавленый сыр на хлеб.",
+   "examplePt": "Passe queijo cremoso no pão.",
+   "pron": "PLAV-le-nyi syr — 'ы' é um 'i' escuro",
+   "curiosity": "«Творог» é o queijo fresco; «сыр» é o queijo curado."
+  },
+  "pr59-08": {
+   "word": "карамель",
+   "translit": "karamel",
+   "example": "Карамель тянется, как резинка.",
+   "examplePt": "O caramelo estica como borracha.",
+   "pron": "ka-ra-MEL — 'l' suave no final",
+   "curiosity": "«Карамель» também designa as balas duras em geral."
+  },
+  "pr60-01": {
+   "word": "кабачок",
+   "translit": "kabachok",
+   "example": "Кабачок вырос больше моей руки.",
+   "examplePt": "A abobrinha cresceu mais que meu braço.",
+   "pron": "ka-ba-CHOK — 'ch' como 'tch' de 'tchau'",
+   "curiosity": "«Кабачковая икра» é um patê de abobrinha, apelidado de «икра» (caviar)."
+  },
+  "pr60-02": {
+   "word": "капуста",
+   "translit": "kapusta",
+   "example": "Из чего готовят щи — из капусты?",
+   "examplePt": "Os щи são feitos de quê — de repolho?",
+   "pron": "ka-PUS-ta — 'u' puro",
+   "curiosity": "«Щи», a sopa de repolho, é um prato tradicional russo."
+  },
+  "pr60-03": {
+   "word": "маниок",
+   "translit": "maniok",
+   "example": "Маниок растёт в тёплых странах.",
+   "examplePt": "A mandioca cresce em países quentes.",
+   "pron": "ma-ni-OK — 'o' tônico fechado",
+   "curiosity": "Também se diz «кассава»; «маниок» é masculino em russo."
+  },
+  "pr60-04": {
+   "word": "болгарский перец",
+   "translit": "bolgarsky perets",
+   "example": "Болгарский перец бывает красным и жёлтым.",
+   "examplePt": "O pimentão pode ser vermelho e amarelo.",
+   "pron": "bal-GAR-skii PE-rets — 'ts' final",
+   "curiosity": "Em russo o pimentão se chama «pimenta búlgara»."
+  },
+  "pr60-05": {
+   "word": "горох",
+   "translit": "gorokh",
+   "example": "Горох в стручке — как бусы.",
+   "examplePt": "A ervilha na vagem é como contas.",
+   "pron": "ga-ROKH — 'kh' é um 'rr' suave de 'carro'",
+   "curiosity": "«Как об стенку горох» é inútil: ervilhas contra a parede."
+  },
+  "pr60-06": {
+   "word": "шпинат",
+   "translit": "shpinat",
+   "example": "Правда ли, что шпинат очень полезен?",
+   "examplePt": "É verdade que o espinafre faz muito bem?",
+   "pron": "shpi-NAT — 'sh' como 'ch' de 'chá'",
+   "curiosity": "Substantivo masculino; o verde «зелень» inclui salsa e endro."
+  },
+  "pr60-07": {
+   "word": "ямс",
+   "translit": "yams",
+   "example": "Ямс растёт под землёй.",
+   "examplePt": "O inhame cresce debaixo da terra.",
+   "pron": "iams — 'я' soa 'ia'",
+   "curiosity": "«Ямс» é um tubérculo tropical, bem menos comum na Rússia que a batata."
+  },
+  "pr60-08": {
+   "word": "лук-порей",
+   "translit": "luk-porey",
+   "example": "Лук-порей похож на огромный зелёный лук.",
+   "examplePt": "O alho-poró parece uma cebola verde enorme.",
+   "pron": "luk-pa-REI — 'ei' como em 'lei'",
+   "curiosity": "«Лук» significa cebola e também arco de flechas."
+  },
+  "pr61-01": {
+   "word": "взлётная полоса",
+   "translit": "vzletnaya polosa",
+   "example": "Самолёт разгоняется по взлётной полосе.",
+   "examplePt": "O avião ganha velocidade na pista de decolagem.",
+   "pron": "vzliot-NA-ia pa-la-SA — 'vz' junto, sem vogal",
+   "curiosity": "«Полоса» é faixa ou listra; «взлёт» é decolagem."
+  },
+  "pr61-02": {
+   "word": "диспетчерская вышка",
+   "translit": "dispetcherskaya vyshka",
+   "example": "Диспетчерская вышка видит весь аэродром.",
+   "examplePt": "A torre de controle vê todo o aeródromo.",
+   "pron": "dis-PET-cher-ska-ia VISH-ka — 'ы' soa 'i' escuro",
+   "curiosity": "«Вышка» é qualquer torre alta, de petróleo ou de vigia."
+  },
+  "pr61-03": {
+   "word": "реактивный самолёт",
+   "translit": "reaktivny samolyot",
+   "example": "Реактивный самолёт летит быстрее звука?",
+   "examplePt": "O avião a jato voa mais rápido que o som?",
+   "pron": "re-ak-TIV-nyi sa-ma-LIOT — 'ё' sempre tônico",
+   "curiosity": "«Самолёт» é «sozinho» + «voar»: o que voa por si mesmo."
+  },
+  "pr61-04": {
+   "word": "планёр",
+   "translit": "planyor",
+   "example": "Планёр парит без мотора.",
+   "examplePt": "O planador paira sem motor.",
+   "pron": "pla-NIOR — 'ё' soa 'io' tônico",
+   "curiosity": "«Планировать» significa planejar e também voar planando."
+  },
+  "pr61-05": {
+   "word": "дирижабль",
+   "translit": "dirizhabl",
+   "example": "Над городом плывёт огромный дирижабль.",
+   "examplePt": "Um enorme dirigível flutua sobre a cidade.",
+   "pron": "di-ri-ZHABL — 'zh' como 'j' francês",
+   "curiosity": "Do francês dirigeable; no final fica o «ль» suave."
+  },
+  "pr61-06": {
+   "word": "посадочный талон",
+   "translit": "posadochny talon",
+   "example": "Покажите посадочный талон у выхода.",
+   "examplePt": "Mostre o cartão de embarque na saída.",
+   "pron": "pa-SA-dach-nyi ta-LON — 'ch' como 'tch'",
+   "curiosity": "«Посадка» é embarque, aterrissagem e também plantio!"
+  },
+  "pr61-07": {
+   "word": "багажная лента",
+   "translit": "bagazhnaya lenta",
+   "example": "Где багажная лента для рейса?",
+   "examplePt": "Onde fica a esteira de bagagem deste voo?",
+   "pron": "ba-GAZH-na-ia LEN-ta — 'zh' como 'j' francês",
+   "curiosity": "«Багаж» vem do francês bagage, e «багаж знаний» é a bagagem de conhecimentos."
+  },
+  "pr61-08": {
+   "word": "выход на посадку",
+   "translit": "vykhod na posadku",
+   "example": "Выход на посадку закроется через десять минут.",
+   "examplePt": "O portão de embarque fecha em dez minutos.",
+   "pron": "VY-khat na pa-SAT-ku — 'kh' como 'rr' suave",
+   "curiosity": "«Выход» quer dizer saída; nas placas do aeroporto aparece em toda parte."
+  },
+  "pr62-01": {
+   "word": "платная дорога",
+   "translit": "platnaya doroga",
+   "example": "Мы поехали по платной дороге.",
+   "examplePt": "Seguimos pela estrada com pedágio.",
+   "pron": "PLAT-na-ia da-RO-ga — 'o' átono soa 'a'",
+   "curiosity": "«Платить» é pagar e «платная» é a estrada que se paga."
+  },
+  "pr62-02": {
+   "word": "пешеходный переход",
+   "translit": "peshekhodny perekhod",
+   "example": "У пешеходного перехода машины остановились.",
+   "examplePt": "Junto à faixa de pedestres os carros pararam.",
+   "pron": "pi-shi-KHOD-nyi pi-re-KHOD — 'kh' como 'rr' suave",
+   "curiosity": "«Пеший» é a pé e «ходить» é andar: «пешеход» é quem anda a pé."
+  },
+  "pr62-03": {
+   "word": "гудок",
+   "translit": "gudok",
+   "example": "Громкий гудок разбудил всю улицу.",
+   "examplePt": "Uma buzina alta acordou a rua toda.",
+   "pron": "gu-DOK — 'u' puro, 'o' final tônico",
+   "curiosity": "«Гудок» é também o apito do trem; «длинные гудки» é o sinal de chamada do telefone."
+  },
+  "pr62-04": {
+   "word": "зеркало заднего вида",
+   "translit": "zerkalo zadnego vida",
+   "example": "Посмотри в зеркало заднего вида!",
+   "examplePt": "Olhe no retrovisor!",
+   "pron": "ZER-ka-la ZAD-ne-va VI-da — 'g' em 'ego' vira 'v'",
+   "curiosity": "Literalmente «espelho de visão traseira»."
+  },
+  "pr62-05": {
+   "word": "микроавтобус",
+   "translit": "mikroavtobus",
+   "example": "Школьников везёт жёлтый микроавтобус.",
+   "examplePt": "Uma van amarela leva os alunos.",
+   "pron": "mi-kra-av-TO-bus — 'v' soa como 'v' de 'vaca'",
+   "curiosity": "Os velhos furgões soviéticos eram apelidados de «буханка» (pão de forma)."
+  },
+  "pr62-06": {
+   "word": "пикап",
+   "translit": "pikap",
+   "example": "Грузовой пикап стоит у ворот.",
+   "examplePt": "Uma caminhonete de carga está junto ao portão.",
+   "pron": "pi-KAP — 'i' como em 'vida'",
+   "curiosity": "Palavra do inglês pickup; plural «пикапы»."
+  },
+  "pr62-07": {
+   "word": "внедорожник",
+   "translit": "vnedorozhnik",
+   "example": "Внедорожник проедет по любой грязи?",
+   "examplePt": "O jipe passa por qualquer lama?",
+   "pron": "vne-da-ROZH-nik — 'zh' como 'j' francês",
+   "curiosity": "«Вне дороги» significa fora da estrada, daí o nome."
+  },
+  "pr62-08": {
+   "word": "тормоз",
+   "translit": "tormoz",
+   "example": "Тормоз сработал вовремя.",
+   "examplePt": "O freio funcionou na hora.",
+   "pron": "TOR-mas — 'z' final soa 's'",
+   "curiosity": "Em gíria, «тормоз» é a pessoa lenta, a que demora a entender."
+  },
+  "pr63-01": {
+   "word": "яхта",
+   "translit": "yakhta",
+   "example": "Белая яхта покачивается у причала.",
+   "examplePt": "O iate branco balança junto ao cais.",
+   "pron": "IAKH-ta — 'kh' como 'rr' suave",
+   "curiosity": "«Яхта» é feminina; lembra a palavra holandesa jacht."
+  },
+  "pr63-02": {
+   "word": "плот",
+   "translit": "plot",
+   "example": "Ребята построили плот из брёвен.",
+   "examplePt": "A turma construiu uma jangada de troncos.",
+   "pron": "plot — 'o' aberto",
+   "curiosity": "Genitivo «плота»; «плот» não confunda com «плод» (fruto)."
+  },
+  "pr63-03": {
+   "word": "океанский лайнер",
+   "translit": "okeansky layner",
+   "example": "Океанский лайнер заходит в порт.",
+   "examplePt": "O transatlântico entra no porto.",
+   "pron": "a-ke-AN-skii LAI-ner — 'ai' como em 'pai'",
+   "curiosity": "«Лайнер» também vale para aviões: «авиалайнер»."
+  },
+  "pr63-04": {
+   "word": "рикша",
+   "translit": "riksha",
+   "example": "Рикша везёт туристов по узким улочкам.",
+   "examplePt": "O riquixá leva turistas pelas ruelas.",
+   "pron": "RIK-sha — 'sh' como 'ch' de 'chá'",
+   "curiosity": "Termina em -а mas pode ser masculina: designa quem puxa o riquixá."
+  },
+  "pr63-05": {
+   "word": "повозка",
+   "translit": "povozka",
+   "example": "Старая повозка скрипит на каждом камне.",
+   "examplePt": "A velha charrete range em cada pedra.",
+   "pron": "pa-VOZ-ka — 'z' vira 's' antes de 'k'",
+   "curiosity": "«А воз и ныне там» diz que nada mudou: o carroção continua no mesmo lugar."
+  },
+  "pr63-06": {
+   "word": "перрон",
+   "translit": "perron",
+   "example": "Поезд стоит у перрона.",
+   "examplePt": "O trem está parado junto à plataforma.",
+   "pron": "pe-RRON — 'rr' vibrante forte",
+   "curiosity": "«Перрон» vem do francês; «платформа» também se ouve."
+  },
+  "pr63-07": {
+   "word": "вагон",
+   "translit": "vagon",
+   "example": "Наш вагон — седьмой от начала.",
+   "examplePt": "Nosso vagão é o sétimo desde o início.",
+   "pron": "va-GON — 'g' duro",
+   "curiosity": "«Вагон-ресторан» é o vagão-restaurante."
+  },
+  "pr63-08": {
+   "word": "гондола",
+   "translit": "gondola",
+   "example": "Гондола скользит по каналу.",
+   "examplePt": "A gôndola desliza pelo canal.",
+   "pron": "GON-da-la — 'g' duro como em 'gato'",
+   "curiosity": "«Гондола» também é a cabine do teleférico e a cesta do balão."
+  },
+  "pr64-01": {
+   "word": "гостевой дом",
+   "translit": "gostevoy dom",
+   "example": "Мы остановились в уютном гостевом доме.",
+   "examplePt": "Ficamos numa pousada aconchegante.",
+   "pron": "gas-te-VOI dom — 'ev' soa 'iev'",
+   "curiosity": "«Гость» é hóspede e convidado ao mesmo tempo."
+  },
+  "pr64-02": {
+   "word": "хостел",
+   "translit": "khostel",
+   "example": "Хостел дешёвый, но чистый.",
+   "examplePt": "O albergue é barato, mas limpo.",
+   "pron": "KHOS-tel — 'kh' como 'rr' suave",
+   "curiosity": "Do inglês hostel; é masculino em russo."
+  },
+  "pr64-03": {
+   "word": "курорт",
+   "translit": "kurort",
+   "example": "Каждое лето мы едем на курорт.",
+   "examplePt": "Todo verão vamos a um resort.",
+   "pron": "ku-ROT — 'u' puro, 'r' vibrante",
+   "curiosity": "Do alemão Kurort; em russo «курорт» é sobretudo lugar de descanso e saúde."
+  },
+  "pr64-04": {
+   "word": "мини-бар",
+   "translit": "mini-bar",
+   "example": "В мини-баре остались сок и вода.",
+   "examplePt": "No frigobar sobraram suco e água.",
+   "pron": "MI-ni-BAR — 'bar' com 'r' vibrante",
+   "curiosity": "Termina em -бар, como «бар», e não muda no plural: «мини-бары»."
+  },
+  "pr64-05": {
+   "word": "памятный подарок",
+   "translit": "pamyatny podarok",
+   "example": "Какой памятный подарок привезти бабушке?",
+   "examplePt": "Que lembrança trazer para a vovó?",
+   "pron": "PA-mit-nyi pa-DA-rak — «ы» é um «i» escuro",
+   "curiosity": "«Памятный» deriva de «память» (memória): é o presente para lembrar."
+  },
+  "pr64-06": {
+   "word": "открытка",
+   "translit": "otkrytka",
+   "example": "Открытка с морем пришла из Сочи.",
+   "examplePt": "O cartão-postal com mar veio de Sochi.",
+   "pron": "at-KRYT-ka — 'ы' escuro, 'o' átono soa 'a'",
+   "curiosity": "Vem de «открытое письмо» («carta aberta»), sem envelope."
+  },
+  "pr64-07": {
+   "word": "экскурсия",
+   "translit": "ekskursiya",
+   "example": "Экскурсия по старому городу длится час.",
+   "examplePt": "A excursão pela cidade velha dura uma hora.",
+   "pron": "ek-SKUR-si-ia — 'e' aberto no começo",
+   "curiosity": "A palavra vem do latim excursio, «saída para passear»."
+  },
+  "pr64-08": {
+   "word": "смотровая площадка",
+   "translit": "smotrovaya ploshchadka",
+   "example": "С этой смотровой площадки видно море.",
+   "examplePt": "Deste mirante se vê o mar.",
+   "pron": "smat-ra-VA-ia plash-CHAT-ka — 'shch' é um 'ch' suave",
+   "curiosity": "«Смотреть» é olhar; «площадка» também é o parquinho infantil."
+  },
+  "pr65-01": {
+   "word": "ноутбук",
+   "translit": "noutbuk",
+   "example": "Мой ноутбук работает от батареи.",
+   "examplePt": "Meu notebook funciona a bateria.",
+   "pron": "NOUT-buk — 'ou' como em 'tou'",
+   "curiosity": "Em russo «ноутбук» é o laptop, do inglês notebook."
+  },
+  "pr65-02": {
+   "word": "планшет",
+   "translit": "planshet",
+   "example": "Планшет лежит на диване.",
+   "examplePt": "O tablet está no sofá.",
+   "pron": "plan-SHET — 'sh' como 'ch' de 'chá'",
+   "curiosity": "«Планшет» também é a prancheta de desenho técnico."
+  },
+  "pr65-03": {
+   "word": "монитор",
+   "translit": "monitor",
+   "example": "Монитор слишком яркий для ночи.",
+   "examplePt": "O monitor está claro demais para a noite.",
+   "pron": "ma-ni-TOR — 'o' átono soa 'a'",
+   "curiosity": "Plural «мониторы»; também existe «монитор» em hospitais."
+  },
+  "pr65-04": {
+   "word": "веб-камера",
+   "translit": "veb-kamera",
+   "example": "Включи веб-камеру, пожалуйста.",
+   "examplePt": "Ligue a webcam, por favor.",
+   "pron": "VEB-KA-me-ra — 'e' aberto",
+   "curiosity": "No acusativo o -а vira -у: «включи веб-камеру»."
+  },
+  "pr65-05": {
+   "word": "карта памяти",
+   "translit": "karta pamyati",
+   "example": "Карта памяти заполнена фотографиями.",
+   "examplePt": "O cartão de memória está cheio de fotos.",
+   "pron": "KAR-ta PA-mi-ti — 'я' átono soa 'i'",
+   "curiosity": "«На память» também quer dizer «de lembrança»."
+  },
+  "pr65-06": {
+   "word": "игровая консоль",
+   "translit": "igrovaya konsol",
+   "example": "Новая игровая консоль стоит у телевизора.",
+   "examplePt": "O novo console de jogos está junto da TV.",
+   "pron": "ig-ra-VA-ia kan-SOL — 'ь' suave",
+   "curiosity": "«Играть» é jogar e também tocar instrumentos."
+  },
+  "pr65-07": {
+   "word": "умные часы",
+   "translit": "umnye chasy",
+   "example": "Умные часы считают мои шаги.",
+   "examplePt": "O smartwatch conta meus passos.",
+   "pron": "UM-nye cha-SY — 'ch' como 'tch' de 'tchau'",
+   "curiosity": "«Часы» é sempre plural, e «умный» significa inteligente."
+  },
+  "pr65-08": {
+   "word": "колонка",
+   "translit": "kolonka",
+   "example": "Колонка играет слишком громко!",
+   "examplePt": "A caixa de som toca alto demais!",
+   "pron": "ka-LON-ka — 'o' átono soa 'a'",
+   "curiosity": "«Колонка» é também a coluna de jornal e o aquecedor de água."
+  },
+  "pr66-01": {
+   "word": "сервер",
+   "translit": "server",
+   "example": "Почему сервер так долго отвечает?",
+   "examplePt": "Por que o servidor demora tanto a responder?",
+   "pron": "SER-ver — 'e' aberto",
+   "curiosity": "Do inglês server; em russo é masculino: «новый сервер»."
+  },
+  "pr66-02": {
+   "word": "браузер",
+   "translit": "brauzer",
+   "example": "Закрой браузер и перезагрузи компьютер.",
+   "examplePt": "Feche o navegador e reinicie o computador.",
+   "pron": "BRAU-zer — 'au' como em 'mau'",
+   "curiosity": "Palavra do inglês browser, escrita com «з» e não «с»."
+  },
+  "pr66-03": {
+   "word": "загрузка",
+   "translit": "zagruzka",
+   "example": "Загрузка файла заняла две минуты.",
+   "examplePt": "O download do arquivo levou dois minutos.",
+   "pron": "za-GRUZ-ka — 'z' vira 's' antes de 'k'",
+   "curiosity": "Mais coloquial é «скачивание», de «скачивать»."
+  },
+  "pr66-04": {
+   "word": "антивирус",
+   "translit": "antivirus",
+   "example": "Антивирус нашёл подозрительный файл.",
+   "examplePt": "O antivírus achou um arquivo suspeito.",
+   "pron": "an-ti-VI-rus — 'v' como 'v' de 'vaca'",
+   "curiosity": "«Анти-» significa «contra», como em «антибиотик»."
+  },
+  "pr66-05": {
+   "word": "хакер",
+   "translit": "khaker",
+   "example": "Хакер из фильма печатает очень быстро.",
+   "examplePt": "O hacker do filme digita muito rápido.",
+   "pron": "KHA-ker — 'kh' como 'rr' suave",
+   "curiosity": "Do inglês hacker; em russo é masculino, com o plural «хакеры»."
+  },
+  "pr66-06": {
+   "word": "профиль",
+   "translit": "profil",
+   "example": "Как создать профиль в приложении?",
+   "examplePt": "Como criar um perfil no aplicativo?",
+   "pron": "PRO-fil — 'ль' final suave",
+   "curiosity": "«Профиль» também é o perfil do rosto visto de lado."
+  },
+  "pr66-07": {
+   "word": "хэштег",
+   "translit": "kheshteg",
+   "example": "Придумай смешной хэштег для фото.",
+   "examplePt": "Invente uma hashtag engraçada para a foto.",
+   "pron": "khesh-TEG — 'e' aberto",
+   "curiosity": "O símbolo # em russo se chama «решётка», que também é grade."
+  },
+  "pr66-08": {
+   "word": "уведомление",
+   "translit": "uvedomlenie",
+   "example": "Пришло новое уведомление на телефон.",
+   "examplePt": "Chegou uma nova notificação no telefone.",
+   "pron": "u-ve-dam-LE-nie — 'ie' final soa 'ie'",
+   "curiosity": "Vem de «уведомить», avisar; é neutro como «сообщение»."
+  },
+  "pr67-01": {
+   "word": "репортаж",
+   "translit": "reportazh",
+   "example": "Репортаж о празднике показали вечером.",
+   "examplePt": "A reportagem sobre a festa passou à noite.",
+   "pron": "re-par-TASH — o 'zh' final vira 'sh'",
+   "curiosity": "Masculino, como «гараж» e «этаж»: palavras em -аж."
+  },
+  "pr67-02": {
+   "word": "заголовок",
+   "translit": "zagolovok",
+   "example": "Заголовок газеты привлёк внимание.",
+   "examplePt": "A manchete do jornal chamou atenção.",
+   "pron": "za-ga-LO-vak — 'o' átono soa 'a'",
+   "curiosity": "Vem de «голова» (cabeça): o que fica na «cabeça» do texto."
+  },
+  "pr67-03": {
+   "word": "трейлер",
+   "translit": "treyler",
+   "example": "Ты уже видел трейлер нового фильма?",
+   "examplePt": "Você já viu o trailer do novo filme?",
+   "pron": "TREI-ler — 'ei' como em 'lei'",
+   "curiosity": "«Трейлер» é também a carreta, o reboque de caminhão."
+  },
+  "pr67-04": {
+   "word": "серия",
+   "translit": "seriya",
+   "example": "Следующая серия выйдет в пятницу.",
+   "examplePt": "O próximo episódio sai na sexta.",
+   "pron": "SE-ri-ia — 'ия' final soa 'ia'",
+   "curiosity": "«Сериал» é a série inteira; «серия» é um capítulo dela."
+  },
+  "pr67-05": {
+   "word": "субтитры",
+   "translit": "subtitry",
+   "example": "Включи субтитры, там очень тихо.",
+   "examplePt": "Ligue a legenda, está tudo muito baixo.",
+   "pron": "sub-TI-try — 'ы' final como 'i' escuro",
+   "curiosity": "«Субтитры» só existe no plural em russo."
+  },
+  "pr67-06": {
+   "word": "оркестр",
+   "translit": "orkestr",
+   "example": "Оркестр играет под открытым небом.",
+   "examplePt": "A orquestra toca ao ar livre.",
+   "pron": "ar-KESTR — o 'e' tônico, sem vogal depois do 'str'",
+   "curiosity": "Masculino: «симфонический оркестр» é a orquestra sinfônica."
+  },
+  "pr67-07": {
+   "word": "фестиваль",
+   "translit": "festival",
+   "example": "На фестивале выступят сто групп.",
+   "examplePt": "No festival vão se apresentar cem bandas.",
+   "pron": "fes-ti-VAL — 'ль' final suave",
+   "curiosity": "Masculino apesar do «ь»: «фестиваль», como «календарь»."
+  },
+  "pr67-08": {
+   "word": "мультфильм",
+   "translit": "multfilm",
+   "example": "Какой мультфильм ты любишь больше всего?",
+   "examplePt": "Qual desenho animado você mais gosta?",
+   "pron": "mult-FILM — 'ль' suave antes de 'm'",
+   "curiosity": "As crianças dizem «мультик», a forma carinhosa."
+  },
+  "pr68-01": {
+   "word": "андроид",
+   "translit": "android",
+   "example": "Андроид в музее умеет танцевать.",
+   "examplePt": "O androide do museu sabe dançar.",
+   "pron": "an-DRO-id — 'o' tônico fechado",
+   "curiosity": "Do grego: «человекоподобный», parecido com o ser humano."
+  },
+  "pr68-02": {
+   "word": "голограмма",
+   "translit": "gologramma",
+   "example": "Голограмма висит в воздухе, как призрак.",
+   "examplePt": "O holograma paira no ar como um fantasma.",
+   "pron": "ga-la-GRAM-ma — 'mm' longo",
+   "curiosity": "Do grego: «голо-» é «todo» e «-грамма» é «escrita»."
+  },
+  "pr68-03": {
+   "word": "виртуальная реальность",
+   "translit": "virtualnaya realnost",
+   "example": "Виртуальная реальность переносит нас на Луну.",
+   "examplePt": "A realidade virtual nos leva à Lua.",
+   "pron": "vir-tu-AL-na-ia re-AL-nast — 'ль' suave",
+   "curiosity": "«Реальность» vem do latim res, «coisa»."
+  },
+  "pr68-04": {
+   "word": "клон",
+   "translit": "klon",
+   "example": "Клон овцы родился в лаборатории.",
+   "examplePt": "O clone da ovelha nasceu no laboratório.",
+   "pron": "klon — 'o' fechado",
+   "curiosity": "Do grego «klon», que significa «ramo» de planta."
+  },
+  "pr68-05": {
+   "word": "электрическая цепь",
+   "translit": "elektricheskaya tsep",
+   "example": "Электрическая цепь разомкнута, лампа не горит.",
+   "examplePt": "O circuito elétrico está aberto, a lâmpada não acende.",
+   "pron": "e-lek-TRI-che-ska-ia tsep — 'ts' no início",
+   "curiosity": "«Цепь» também é a corrente de bicicleta."
+  },
+  "pr68-06": {
+   "word": "зонд",
+   "translit": "zond",
+   "example": "Зонд летит к далёкой планете.",
+   "examplePt": "A sonda voa rumo a um planeta distante.",
+   "pron": "zond — 'z' vibra, 'nd' final soa 'nt'",
+   "curiosity": "Do alemão Sonde; masculino, plural «зонды»."
+  },
+  "pr68-07": {
+   "word": "скафандр",
+   "translit": "skafandr",
+   "example": "Космонавт надевает скафандр перед выходом.",
+   "examplePt": "O astronauta veste o traje antes de sair.",
+   "pron": "ska-FANDR — 'a' aberto",
+   "curiosity": "Do grego: «skaphe» (barco) + «aner» (homem): o homem-barco."
+  },
+  "pr68-08": {
+   "word": "лазер",
+   "translit": "lazer",
+   "example": "Красный лазер рисует точку на стене.",
+   "examplePt": "Um laser vermelho desenha um ponto na parede.",
+   "pron": "LA-zer — 'a' aberto",
+   "curiosity": "Sigla inglesa que virou palavra comum e é masculina: «лазер»."
+  },
+  "pr69-01": {
+   "word": "отправитель",
+   "translit": "otpravitel",
+   "example": "Кто отправитель этого письма?",
+   "examplePt": "Quem é o remetente desta carta?",
+   "pron": "at-pra-VI-tiel — 'ль' final suave",
+   "curiosity": "O sufixo -тель indica quem faz a ação: «отправлять» → «отправитель»."
+  },
+  "pr69-02": {
+   "word": "получатель",
+   "translit": "poluchatel",
+   "example": "Получатель живёт на другом конце страны.",
+   "examplePt": "O destinatário mora do outro lado do país.",
+   "pron": "pa-lu-CHA-tiel — 'ch' como 'tch' de 'tchau'",
+   "curiosity": "Vem de «получать» (receber): é o espelho de «отправитель»."
+  },
+  "pr69-03": {
+   "word": "сургуч",
+   "translit": "surguch",
+   "example": "Письмо запечатали красным сургучом.",
+   "examplePt": "A carta foi lacrada com lacre vermelho.",
+   "pron": "sur-GUCH — 'ch' como 'tch'",
+   "curiosity": "Palavra masculina que designa só a cera de lacrar."
+  },
+  "pr69-04": {
+   "word": "чернильница",
+   "translit": "chernilnitsa",
+   "example": "Чернильница упала и залила стол.",
+   "examplePt": "O tinteiro caiu e molhou a mesa.",
+   "pron": "cher-NIL-ni-tsa — 'ts' final",
+   "curiosity": "Vem de «чернила» (tinta), que só existe no plural."
+  },
+  "pr69-05": {
+   "word": "типография",
+   "translit": "tipografiya",
+   "example": "В типографии печатают сотни газет.",
+   "examplePt": "Na gráfica imprimem centenas de jornais.",
+   "pron": "ti-pa-GRA-fi-ia — 'ия' final soa 'ia'",
+   "curiosity": "Do grego: «typos» (marca) + «graphia» (escrita)."
+  },
+  "pr69-06": {
+   "word": "листовка",
+   "translit": "listovka",
+   "example": "Раздайте листовки у входа в магазин.",
+   "examplePt": "Distribuam os panfletos na entrada da loja.",
+   "pron": "lis-TOF-ka — 'v' antes de 'k' soa 'f'",
+   "curiosity": "Vem de «лист» (folha), a folha de papel solta."
+  },
+  "pr69-07": {
+   "word": "телеграмма",
+   "translit": "telegramma",
+   "example": "Дедушка получил телеграмму от друга.",
+   "examplePt": "O vovô recebeu um telegrama de um amigo.",
+   "pron": "te-le-GRAM-ma — 'mm' longo",
+   "curiosity": "Feminina, embora «грамм» (a unidade) seja masculina."
+  },
+  "pr69-08": {
+   "word": "фирменный бланк",
+   "translit": "firmenny blank",
+   "example": "Письмо напечатали на фирменном бланке.",
+   "examplePt": "A carta foi impressa em papel timbrado.",
+   "pron": "FIR-me-nyi blank — 'ы' é 'i' escuro",
+   "curiosity": "«Фирма» é empresa, e «бланк» vem do francês blanc («branco»)."
+  },
+  "pr70-01": {
+   "word": "игральные карты",
+   "translit": "igralnye karty",
+   "example": "Дети разложили игральные карты на ковре.",
+   "examplePt": "As crianças espalharam as cartas no tapete.",
+   "pron": "ig-RAL-nye KAR-ty — 'ль' suave",
+   "curiosity": "«Карта» também significa mapa."
+  },
+  "pr70-02": {
+   "word": "игровая рулетка",
+   "translit": "igrovaya ruletka",
+   "example": "Колесо рулетки вертится всё медленнее.",
+   "examplePt": "A roda da roleta gira cada vez mais devagar.",
+   "pron": "ig-ra-VA-ia ru-LET-ka — «u» puro",
+   "curiosity": "«Рулетка» também é a fita métrica de pedreiro."
+  },
+  "pr70-03": {
+   "word": "покер",
+   "translit": "poker",
+   "example": "Дедушка любит играть в покер.",
+   "examplePt": "O vovô gosta de jogar pôquer.",
+   "pron": "PO-ker — 'o' tônico",
+   "curiosity": "Do inglês poker; o acento cai na primeira sílaba."
+  },
+  "pr70-04": {
+   "word": "лото",
+   "translit": "loto",
+   "example": "Лото начинается с мешочка с бочонками.",
+   "examplePt": "O bingo começa com um saquinho de pecinhas.",
+   "pron": "la-TO — 'o' átono soa 'a'",
+   "curiosity": "«Лото» é neutro e invariável, como «метро» e «кино»."
+  },
+  "pr70-05": {
+   "word": "лотерея",
+   "translit": "loteriya",
+   "example": "Кто выиграл в лотерею?",
+   "examplePt": "Quem ganhou na loteria?",
+   "pron": "la-te-RE-ia — 'ея' soa 'eia'",
+   "curiosity": "«Лотерейный билет» é o bilhete da sorte."
+  },
+  "pr70-06": {
+   "word": "домино",
+   "translit": "domino",
+   "example": "Мы часто играем в домино после обеда.",
+   "examplePt": "Muitas vezes jogamos dominó depois do almoço.",
+   "pron": "da-mi-NO — 'o' átono soa 'a'",
+   "curiosity": "«Забивать козла» é a gíria russa para jogar dominó."
+  },
+  "pr70-07": {
+   "word": "розыгрыш",
+   "translit": "rozygrysh",
+   "example": "Розыгрыш призов начнётся в пять часов.",
+   "examplePt": "O sorteio de prêmios começa às cinco.",
+   "pron": "RO-zy-grysh — o «ы» é um «i» escuro, de garganta",
+   "curiosity": "«Розыгрыш» também é uma brincadeira, um trote inocente."
+  },
+  "pr70-08": {
+   "word": "ставка",
+   "translit": "stavka",
+   "example": "Какая ставка на кону?",
+   "examplePt": "Qual é a aposta em jogo?",
+   "pron": "STAF-ka — 'v' antes de 'k' soa 'f'",
+   "curiosity": "«Ставка» também é a taxa: «процентная ставка» é a taxa de juros."
+  },
+  "pr71-01": {
+   "word": "костюм",
+   "translit": "kostyum",
+   "example": "Папа надел тёмный костюм на свадьбу.",
+   "examplePt": "Papai vestiu um terno escuro para o casamento.",
+   "pron": "kas-TIUM — 'ю' soa 'iu'",
+   "curiosity": "«Костюм» também é a fantasia: «карнавальный костюм»."
+  },
+  "pr71-02": {
+   "word": "джинсы",
+   "translit": "dzhinsy",
+   "example": "Какие джинсы тебе подходят?",
+   "examplePt": "Que jeans servem em você?",
+   "pron": "DJIN-sy — 'dzh' como o 'dj' de 'dia' em inglês",
+   "curiosity": "«Джинсы» só existe no plural, como «брюки»."
+  },
+  "pr71-03": {
+   "word": "юбка",
+   "translit": "yubka",
+   "example": "Красная юбка кружится при ходьбе.",
+   "examplePt": "A saia vermelha rodopia ao andar.",
+   "pron": "IUP-ka — 'ю' soa 'iu' e 'b' vira 'p'",
+   "curiosity": "Genitivo plural: «много юбок», com vogal fugitiva."
+  },
+  "pr71-04": {
+   "word": "бермуды",
+   "translit": "bermudy",
+   "example": "Папа надел бермуды и панаму.",
+   "examplePt": "Papai vestiu bermuda e panamá.",
+   "pron": "ber-MU-dy — «y» final é um «i» escuro",
+   "curiosity": "«Бермуды» também é o nome das ilhas, e só se usa no plural."
+  },
+  "pr71-05": {
+   "word": "пончо",
+   "translit": "poncho",
+   "example": "Пончо спасает от ветра в горах.",
+   "examplePt": "O poncho protege do vento nas montanhas.",
+   "pron": "PON-cho — 'ch' como 'tch'",
+   "curiosity": "Não muda nunca, como «метро» e «кино»: «красное пончо»."
+  },
+  "pr71-06": {
+   "word": "пачка",
+   "translit": "pachka",
+   "example": "Балерина танцует в белой пачке.",
+   "examplePt": "A bailarina dança de tutu branco.",
+   "pron": "PACH-ka — 'ch' como 'tch'",
+   "curiosity": "«Пачка» também é o maço: «пачка печенья» é um pacote de biscoitos."
+  },
+  "pr71-07": {
+   "word": "анорак",
+   "translit": "anorak",
+   "example": "Возьми анорак, на улице ветер.",
+   "examplePt": "Leve o anoraque, lá fora venta.",
+   "pron": "a-na-RAK — «o» átono soa «a»",
+   "curiosity": "Do groenlandês annoraaq, a roupa dos povos do Ártico."
+  },
+  "pr71-08": {
+   "word": "кардиган",
+   "translit": "kardigan",
+   "example": "Тёплый кардиган лежит на спинке стула.",
+   "examplePt": "O cardigã quente está no encosto da cadeira.",
+   "pron": "kar-di-GAN — 'g' duro",
+   "curiosity": "Do inglês cardigan, e o plural é «кардиганы»."
+  },
+  "pr72-01": {
+   "word": "мокасины",
+   "translit": "mokasiny",
+   "example": "Мокасины мягкие, как носки.",
+   "examplePt": "Os mocassins são macios como meias.",
+   "pron": "ma-ka-SI-ny — 'ы' final é 'i' escuro",
+   "curiosity": "Em russo se usa mais no plural: «мокасины»."
+  },
+  "pr72-02": {
+   "word": "балетки",
+   "translit": "baletki",
+   "example": "Балетки удобны для долгой прогулки.",
+   "examplePt": "As sapatilhas são confortáveis para um longo passeio.",
+   "pron": "ba-LET-ki — 'e' tônico aberto",
+   "curiosity": "Vem de «балет», pela semelhança com as sapatilhas de dança."
+  },
+  "pr72-03": {
+   "word": "ботинки",
+   "translit": "botinki",
+   "example": "Ботинки промокли после дождя.",
+   "examplePt": "Os coturnos molharam depois da chuva.",
+   "pron": "ba-TIN-ki — 'o' átono soa 'a'",
+   "curiosity": "«Ботинки» são abaixo do tornozelo; botas altas são «сапоги»."
+  },
+  "pr72-04": {
+   "word": "бутсы",
+   "translit": "butsy",
+   "example": "Мальчик почистил бутсы после матча.",
+   "examplePt": "O menino limpou as chuteiras depois da partida.",
+   "pron": "BUT-sy — 'ts' como o 'ts' de 'tsunami'",
+   "curiosity": "Do inglês boots; em russo «бутсы» é sempre só chuteira de futebol."
+  },
+  "pr72-05": {
+   "word": "тиара",
+   "translit": "tiara",
+   "example": "Принцесса примерила сверкающую тиару.",
+   "examplePt": "A princesa experimentou uma tiara cintilante.",
+   "pron": "ti-A-ra — 'i' como em 'vida'",
+   "curiosity": "«Тиара» é uma coroa pequena; «корона» é a coroa inteira."
+  },
+  "pr72-06": {
+   "word": "браслет",
+   "translit": "braslet",
+   "example": "Из каких бусин сделан этот браслет?",
+   "examplePt": "De que contas é feita esta pulseira?",
+   "pron": "bras-LET — 'e' tônico aberto",
+   "curiosity": "Do francês bracelet; é masculino em russo."
+  },
+  "pr72-07": {
+   "word": "галоши",
+   "translit": "galoshi",
+   "example": "Надень галоши, на улице лужи.",
+   "examplePt": "Calce as galochas, lá fora tem poças.",
+   "pron": "ga-LO-shi — 'sh' como 'ch' de 'chá'",
+   "curiosity": "«Сесть в галошу» é passar vergonha; em russo é uma expressão comum."
+  },
+  "pr72-08": {
+   "word": "палантин",
+   "translit": "palantin",
+   "example": "Палантин согреет плечи в прохладный вечер.",
+   "examplePt": "A echarpe aquece os ombros numa noite fresca.",
+   "pron": "pa-lan-TIN — «i» como em «vida»",
+   "curiosity": "É um xale largo e leve; masculino, plural «палантины»."
+  },
+  "pr73-01": {
+   "word": "тушь для ресниц",
+   "translit": "tush' dlya resnits",
+   "example": "Эта тушь для ресниц не боится воды.",
+   "examplePt": "Este rímel é à prova d'água.",
+   "pron": "tush dlia res-NITS — 'sh' como 'ch' de 'chá'",
+   "curiosity": "«Ресницы» são os cílios: literalmente, 'tinta para cílios'."
+  },
+  "pr73-02": {
+   "word": "духи",
+   "translit": "dukhi",
+   "example": "Эти духи пахнут лавандой.",
+   "examplePt": "Este perfume cheira a lavanda.",
+   "pron": "du-KHI — 'kh' como 'rr' suave",
+   "curiosity": "«Духи» é plural, e «дух» é espírito: as duas palavras parecem ligadas."
+  },
+  "pr73-03": {
+   "word": "шампунь",
+   "translit": "shampun",
+   "example": "Какой шампунь ты используешь?",
+   "examplePt": "Que xampu você usa?",
+   "pron": "sham-PUN — 'ь' final suave",
+   "curiosity": "Masculino apesar do «ь»: «детский шампунь»."
+  },
+  "pr73-04": {
+   "word": "расчёска",
+   "translit": "raschyoska",
+   "example": "Расчёска запуталась в волосах.",
+   "examplePt": "O pente ficou preso no cabelo.",
+   "pron": "ra-SHIOS-ka — 'щ' soa 'sh' longo",
+   "curiosity": "Vem de «расчёсывать» (pentear); «щётка» é a escova."
+  },
+  "pr73-05": {
+   "word": "фен",
+   "translit": "fen",
+   "example": "Мой фен сушит волосы за минуту.",
+   "examplePt": "Meu secador seca o cabelo em um minuto.",
+   "pron": "fen — 'e' aberto",
+   "curiosity": "Plural «фены»; é um dos substantivos curtos de uma só sílaba."
+  },
+  "pr73-06": {
+   "word": "лак для ногтей",
+   "translit": "lak dlya nogtey",
+   "example": "Яркий лак для ногтей высох быстро.",
+   "examplePt": "O esmalte vivo secou rápido.",
+   "pron": "lak dlia nag-TEI — 'g' duro",
+   "curiosity": "«Лак» também é verniz: «лак для волос» é o fixador de cabelo."
+  },
+  "pr73-07": {
+   "word": "пинцет",
+   "translit": "pintset",
+   "example": "Пинцет вытащил занозу.",
+   "examplePt": "A pinça tirou a farpa.",
+   "pron": "pin-TSET — 'ts' como em 'tsunami'",
+   "curiosity": "Usa-se também em laboratório e em coleções de selos."
+  },
+  "pr73-08": {
+   "word": "краска для волос",
+   "translit": "kraska dlya volos",
+   "example": "Мама выбрала краску для волос.",
+   "examplePt": "Mamãe escolheu a tinta de cabelo.",
+   "pron": "KRAS-ka dlia va-LOS — 'o' átono soa 'a'",
+   "curiosity": "«Краситься» pode ser pintar o cabelo ou se maquiar."
+  },
+  "pr74-01": {
+   "word": "цветной карандаш",
+   "translit": "tsvetnoy karandash",
+   "example": "Цветной карандаш рисует мягкой линией.",
+   "examplePt": "O lápis de cor desenha com traço suave.",
+   "pron": "tsvet-NOI ka-ran-DASH — 'ts' no início",
+   "curiosity": "«Карандаш» vem do turco «kara tash», «pedra preta»."
+  },
+  "pr74-02": {
+   "word": "текстовыделитель",
+   "translit": "tekstovydelitel",
+   "example": "Текстовыделитель оставил жёлтую полосу.",
+   "examplePt": "O marca-texto deixou uma faixa amarela.",
+   "pron": "tek-sta-vy-de-LI-tiel — 'ль' suave",
+   "curiosity": "Composta: «текст» + «выделить» (destacar)."
+  },
+  "pr74-03": {
+   "word": "точилка",
+   "translit": "tochilka",
+   "example": "Точилка сломала грифель.",
+   "examplePt": "O apontador quebrou o grafite.",
+   "pron": "ta-CHIL-ka — 'ch' como 'tch'",
+   "curiosity": "Vem de «точить» (afiar) e é feminina."
+  },
+  "pr74-04": {
+   "word": "циркуль",
+   "translit": "tsirkul",
+   "example": "Нарисуй круг циркулем.",
+   "examplePt": "Desenhe um círculo com o compasso.",
+   "pron": "TSIR-kul — 'ts' no início",
+   "curiosity": "Vem do latim circulus, «círculo»."
+  },
+  "pr74-05": {
+   "word": "пластилин",
+   "translit": "plastilin",
+   "example": "Из пластилина дети лепят зверей.",
+   "examplePt": "Com massinha as crianças modelam bichos.",
+   "pron": "pla-sti-LIN — 'i' como em 'vida'",
+   "curiosity": "«Лепить» é modelar, o verbo oficial de brincar com massinha."
+  },
+  "pr74-06": {
+   "word": "пенал",
+   "translit": "penal",
+   "example": "Пенал упал, и карандаши рассыпались.",
+   "examplePt": "O estojo caiu e os lápis se espalharam.",
+   "pron": "pe-NAL — 'e' aberto",
+   "curiosity": "Em russo é o estojo escolar de lápis; «футляр» é qualquer estojo."
+  },
+  "pr74-07": {
+   "word": "ланчбокс",
+   "translit": "lanchboks",
+   "example": "Ланчбокс стоит рядом с рюкзаком.",
+   "examplePt": "A merendeira está junto da mochila.",
+   "pron": "LANCH-boks — 'ch' como 'tch'",
+   "curiosity": "Palavra do inglês lunchbox, usada no cotidiano das escolas."
+  },
+  "pr74-08": {
+   "word": "атлас",
+   "translit": "atlas",
+   "example": "Найди на карте в атласе озеро Байкал.",
+   "examplePt": "Ache no mapa do atlas o lago Baikal.",
+   "pron": "AT-las — 'a' aberto",
+   "curiosity": "«Атлас» também é um tecido de seda brilhante: o cetim."
+  },
+  "pr75-01": {
+   "word": "табель",
+   "translit": "tabel",
+   "example": "Табель с оценками принесли домой.",
+   "examplePt": "O boletim com as notas foi levado para casa.",
+   "pron": "TA-biel — 'ль' final suave",
+   "curiosity": "«Табель о рангах» foi a tabela de postos criada por Pedro I em 1722."
+  },
+  "pr75-02": {
+   "word": "перемена",
+   "translit": "peremena",
+   "example": "Перемена длится пятнадцать минут.",
+   "examplePt": "O recreio dura quinze minutos.",
+   "pron": "pi-re-ME-na — 'e' átono soa 'i'",
+   "curiosity": "«Перемена» também quer dizer mudança, como «перемена погоды»."
+  },
+  "pr75-03": {
+   "word": "полдник",
+   "translit": "poldnik",
+   "example": "Что дают на полдник в школе?",
+   "examplePt": "O que servem no lanche da tarde na escola?",
+   "pron": "POL-nik — o 'd' quase não se ouve",
+   "curiosity": "De «полдень» (meio-dia): é o lanche depois do almoço."
+  },
+  "pr75-04": {
+   "word": "вступительный экзамен",
+   "translit": "vstupitelny ekzamen",
+   "example": "Вступительный экзамен пугает всех абитуриентов.",
+   "examplePt": "O vestibular assusta todos os candidatos.",
+   "pron": "vstu-PI-tiel-nyi ek-ZA-men — 'vst' sem vogal",
+   "curiosity": "«Вступить» é entrar; o exame é a porta de entrada."
+  },
+  "pr75-05": {
+   "word": "оплата обучения",
+   "translit": "oplata obucheniya",
+   "example": "Оплата обучения вносится каждый месяц.",
+   "examplePt": "A mensalidade é paga todo mês.",
+   "pron": "ap-LA-ta a-bu-CHE-ni-ia — 'ch' como 'tch'",
+   "curiosity": "«Обучение» é ensino e «учиться» é estudar."
+  },
+  "pr75-06": {
+   "word": "стипендия",
+   "translit": "stipendiya",
+   "example": "Студент получает стипендию за хорошие оценки.",
+   "examplePt": "O estudante recebe bolsa por boas notas.",
+   "pron": "sti-PEN-di-ia — 'ия' final soa 'ia'",
+   "curiosity": "Do latim stipendium, «pagamento»; paga-se a estudantes."
+  },
+  "pr75-07": {
+   "word": "аудитория",
+   "translit": "auditoriya",
+   "example": "В этой аудитории сорок мест.",
+   "examplePt": "Neste anfiteatro há quarenta lugares.",
+   "pron": "au-di-TO-ri-ia — 'ия' final soa 'ia'",
+   "curiosity": "«Аудитория» também quer dizer público, quem escuta."
+  },
+  "pr75-08": {
+   "word": "кампус",
+   "translit": "kampus",
+   "example": "Кампус университета окружён парком.",
+   "examplePt": "O campus da universidade é cercado por um parque.",
+   "pron": "KAM-pus — 'u' puro",
+   "curiosity": "Do latim campus, «campo»; o russo mantém o «кампус»."
+  },
+  "pr76-01": {
+   "word": "мензурка",
+   "translit": "menzurka",
+   "example": "Лаборант налил в мензурку синюю жидкость.",
+   "examplePt": "O laboratorista despejou um líquido azul no béquer.",
+   "pron": "men-ZUR-ka — 'з' é um 'z' sonoro, 'у' puro",
+   "curiosity": "Мензурка нужна, чтобы мерить объём жидкости, а не варить в ней."
+  },
+  "pr76-02": {
+   "word": "колба",
+   "translit": "kolba",
+   "example": "Почему колба на столе вдруг запотела?",
+   "examplePt": "Por que o balão de ensaio na mesa de repente embaçou?",
+   "pron": "KOL-ba — 'o' tônico aberto, 'лб' juntos",
+   "curiosity": "У колбы круглое дно и узкое горлышко."
+  },
+  "pr76-03": {
+   "word": "морская свинка",
+   "translit": "morskaya svinka",
+   "example": "Наша морская свинка обожает свежую морковь.",
+   "examplePt": "Nossa cobaia adora cenoura fresca.",
+   "pron": "mar-SKA-ia SVIN-ka — 'я' final soa 'ia'",
+   "curiosity": "Эта зверушка не свинья и не из моря, а название просто привычное."
+  },
+  "pr76-04": {
+   "word": "уравнение",
+   "translit": "uravnenie",
+   "example": "Как решить это уравнение за минуту?",
+   "examplePt": "Como resolver esta equação em um minuto?",
+   "pron": "u-rav-NÉ-ni-ie — final 'ние' soa 'nie'",
+   "curiosity": "В слове «уравнение» слышен корень «равн-», то есть «равный»."
+  },
+  "pr76-05": {
+   "word": "молекула",
+   "translit": "molekula",
+   "example": "Одна молекула воды состоит из трёх атомов.",
+   "examplePt": "Uma molécula de água é formada por três átomos.",
+   "pron": "ma-LÉ-ku-la — 'o' átono soa quase 'a'",
+   "curiosity": "Слово «молекула» женского рода: одна молекула, две молекулы."
+  },
+  "pr76-06": {
+   "word": "грибок",
+   "translit": "gribok",
+   "example": "После дождя на старом пне вырос грибок.",
+   "examplePt": "Depois da chuva cresceu um fungo no velho toco.",
+   "pron": "gri-BOK — 'г' como em 'gato', 'о' tônico",
+   "curiosity": "Слово «грибок» значит и маленький гриб, и грибковую болезнь."
+  },
+  "pr76-07": {
+   "word": "линза",
+   "translit": "linza",
+   "example": "Через линзу солнечный свет собирается в точку.",
+   "examplePt": "Pela lente a luz do sol se reúne em um ponto.",
+   "pron": "LIN-za — 'з' sonoro",
+   "curiosity": "Слово «линза» женского рода и пришло из латинского слова «чечевица»."
+  },
+  "pr76-08": {
+   "word": "гипотеза",
+   "translit": "gipoteza",
+   "example": "Эта гипотеза пока не подтвердилась опытом.",
+   "examplePt": "Esta hipótese ainda não foi confirmada na prática.",
+   "pron": "gi-PO-te-za — 'г' como em 'gato'",
+   "curiosity": "Слово «гипотеза» греческого происхождения и означает «предположение»."
+  },
+  "pr77-01": {
+   "word": "сдача",
+   "translit": "sdacha",
+   "example": "Продавец вернул мне сдачу мелкими монетами.",
+   "examplePt": "O vendedor devolveu meu troco em moedas miúdas.",
+   "pron": "SDA-cha — 'сд' juntos, 'ч' como 'tch' suave",
+   "curiosity": "Слово «сдача» женского рода и связано с глаголом «сдать»."
+  },
+  "pr77-02": {
+   "word": "сейф",
+   "translit": "seyf",
+   "example": "Где хозяин прячет ключ от сейфа?",
+   "examplePt": "Onde o dono esconde a chave do cofre?",
+   "pron": "SEIF — 'ей' como 'ei' em 'lei'",
+   "curiosity": "«Сейф» мужского рода и не изменяется по смыслу: один сейф, два сейфа."
+  },
+  "pr77-03": {
+   "word": "кассовый аппарат",
+   "translit": "kassovyy apparat",
+   "example": "Старый кассовый аппарат громко звенит.",
+   "examplePt": "A velha caixa registradora faz um barulho alto.",
+   "pron": "KAS-sa-vyi a-pa-RAT — 'ы' é um 'i' gutural",
+   "curiosity": "В выражении «кассовый аппарат» слово «касса» стоит в виде прилагательного."
+  },
+  "pr77-04": {
+   "word": "аренда",
+   "translit": "arenda",
+   "example": "Мы платим за аренду квартиры каждый месяц.",
+   "examplePt": "Pagamos o aluguel do apartamento todo mês.",
+   "pron": "a-REN-da — 'е' como 'iê' fraco",
+   "curiosity": "Слово «аренда» женского рода и пришло в русский язык давно."
+  },
+  "pr77-05": {
+   "word": "карманные деньги",
+   "translit": "karmannye dengi",
+   "example": "Сын копит карманные деньги на велосипед.",
+   "examplePt": "O filho junta a mesada para uma bicicleta.",
+   "pron": "kar-MAN-ny-e DEN-gi — 'нн' é um 'n' longo",
+   "curiosity": "Слово «деньги» употребляется только во множественном числе."
+  },
+  "pr77-06": {
+   "word": "слиток",
+   "translit": "slitok",
+   "example": "В музее показали настоящий золотой слиток.",
+   "examplePt": "No museu mostraram uma verdadeira barra de ouro.",
+   "pron": "sli-TOK — 'и' depois de 'л' é suave",
+   "curiosity": "Слиток получается, когда расплавленный металл остывает в форме."
+  },
+  "pr77-07": {
+   "word": "наследство",
+   "translit": "nasledstvo",
+   "example": "Бабушка оставила внукам наследство и письмо.",
+   "examplePt": "A avó deixou aos netos uma herança e uma carta.",
+   "pron": "na-SLET-stvo — 'д' soa quase como 't'",
+   "curiosity": "Слово «наследство» среднего рода: большое наследство."
+  },
+  "pr77-08": {
+   "word": "выписка",
+   "translit": "vypiska",
+   "example": "Банк прислал выписку по моему счёту.",
+   "examplePt": "O banco enviou o extrato da minha conta.",
+   "pron": "VY-pis-ka — 'ы' é um 'i' gutural",
+   "curiosity": "«Выписка» связана с глаголом «выписать», то есть записать из чего-то."
+  },
+  "pr78-01": {
+   "word": "аукцион",
+   "translit": "auktsion",
+   "example": "Картину продали на аукционе за большие деньги.",
+   "examplePt": "O quadro foi vendido em um leilão por muito dinheiro.",
+   "pron": "au-ktsi-ON — 'ц' é um 'ts' firme",
+   "curiosity": "Слово «аукцион» мужского рода, и пришло из латинского языка."
+  },
+  "pr78-02": {
+   "word": "залог",
+   "translit": "zalog",
+   "example": "Часы остались в залоге у ювелира.",
+   "examplePt": "O relógio ficou em penhor com o joalheiro.",
+   "pron": "za-LOK — 'г' final soa 'k'",
+   "curiosity": "Слово «залог» есть и в грамматике: действительный и страдательный залог."
+  },
+  "pr78-03": {
+   "word": "страховка",
+   "translit": "strakhovka",
+   "example": "Какая страховка покрывает поездку за границу?",
+   "examplePt": "Que seguro cobre uma viagem ao exterior?",
+   "pron": "stra-KHOF-ka — 'х' como 'r' forte de 'rato'",
+   "curiosity": "«Страховка» похожа на «страх»: так защищаются от неприятностей."
+  },
+  "pr78-04": {
+   "word": "инфляция",
+   "translit": "inflyatsiya",
+   "example": "Из-за инфляции цены растут каждый год.",
+   "examplePt": "Por causa da inflação os preços sobem todo ano.",
+   "pron": "in-FLIA-tsi-ia — 'ц' soa 'ts'",
+   "curiosity": "Слово «инфляция» происходит от латинского «надувание»."
+  },
+  "pr78-05": {
+   "word": "курс",
+   "translit": "kurs",
+   "example": "Курс доллара сегодня снова изменился.",
+   "examplePt": "A cotação do dólar mudou de novo hoje.",
+   "pron": "KURS — 'у' puro, 'р' vibrante",
+   "curiosity": "У слова «курс» много значений: курс валюты, курс лекций, курс корабля."
+  },
+  "pr78-06": {
+   "word": "бюджет",
+   "translit": "byudzhet",
+   "example": "Семья обсудила бюджет на следующий месяц.",
+   "examplePt": "A família discutiu o orçamento do próximo mês.",
+   "pron": "biu-DZHET — 'дж' é como 'dj' de 'djalma'",
+   "curiosity": "«Бюджет» мужского рода: семейный бюджет, государственный бюджет."
+  },
+  "pr78-07": {
+   "word": "банкротство",
+   "translit": "bankrotstvo",
+   "example": "Фирма объявила о банкротстве после зимы.",
+   "examplePt": "A firma anunciou falência depois do inverno.",
+   "pron": "ban-KROT-stvo — 'т' e 'ств' juntos",
+   "curiosity": "Слово «банкротство» среднего рода."
+  },
+  "pr78-08": {
+   "word": "опт",
+   "translit": "opt",
+   "example": "Эти яблоки дешевле, если покупать оптом.",
+   "examplePt": "Estas maçãs são mais baratas se comprar no atacado.",
+   "pron": "OPT — grupo 'пт' final, sem vogal",
+   "curiosity": "Выражение «оптом» значит «большими партиями»."
+  },
+  "pr79-01": {
+   "word": "сыщик",
+   "translit": "syshchik",
+   "example": "Сыщик нашёл пропавший ключ под ковром.",
+   "examplePt": "O detetive achou a chave perdida sob o tapete.",
+   "pron": "SYSH-chik — 'щ' é um 'sh' longo e suave",
+   "curiosity": "Сыщик — слово мужского рода, а для женщины говорят «сыщица»."
+  },
+  "pr79-02": {
+   "word": "акробат",
+   "translit": "akrobat",
+   "example": "Акробат прошёл по канату с закрытыми глазами.",
+   "examplePt": "O acrobata atravessou a corda com os olhos fechados.",
+   "pron": "a-kra-BAT — 'о' átono soa 'a'",
+   "curiosity": "Слово «акробат» пришло из греческого языка и значит «ходящий на цыпочках»."
+  },
+  "pr79-03": {
+   "word": "сторож",
+   "translit": "storozh",
+   "example": "Сторож ночью обходит двор с фонарём.",
+   "examplePt": "O vigia faz a ronda do pátio à noite com uma lanterna.",
+   "pron": "STO-rash — 'ж' final soa 'sh'",
+   "curiosity": "Слово «сторож» родственно глаголу «стеречь»."
+  },
+  "pr79-04": {
+   "word": "фокусник",
+   "translit": "fokusnik",
+   "example": "Фокусник достал из шляпы кролика.",
+   "examplePt": "O mágico tirou um coelho da cartola.",
+   "pron": "FO-kus-nik — 'о' tônico aberto",
+   "curiosity": "Слово «фокусник» произошло от слова «фокус»."
+  },
+  "pr79-05": {
+   "word": "укротитель",
+   "translit": "ukrotitel'",
+   "example": "Укротитель зашёл в клетку ко льву.",
+   "examplePt": "O domador entrou na jaula do leão.",
+   "pron": "u-kra-TI-tel — 'ль' final suave",
+   "curiosity": "Слово «укротитель» связано с прилагательным «кроткий», то есть «смирный»."
+  },
+  "pr79-06": {
+   "word": "дворецкий",
+   "translit": "dvoretskiy",
+   "example": "Дворецкий молча открыл тяжёлую дверь.",
+   "examplePt": "O mordomo abriu em silêncio a porta pesada.",
+   "pron": "dva-RETS-kiy — 'ц' e 'к' juntos",
+   "curiosity": "Слово «дворецкий» связано со словом «двор»."
+  },
+  "pr79-07": {
+   "word": "официант",
+   "translit": "ofitsiant",
+   "example": "Официант быстро принёс чай и пирожное.",
+   "examplePt": "O garçom trouxe depressa o chá e o bolinho.",
+   "pron": "a-fi-tsi-ANT — 'ц' soa 'ts'",
+   "curiosity": "Слово «официант» мужского рода; для женщины говорят «официантка»."
+  },
+  "pr79-08": {
+   "word": "герой",
+   "translit": "geroy",
+   "example": "Кто герой этой сказки?",
+   "examplePt": "Quem é o herói deste conto?",
+   "pron": "ge-ROI — 'г' como em 'gato'",
+   "curiosity": "«Герой» пишется с «й» на конце, а во множественном числе «герои»."
+  },
+  "pr80-01": {
+   "word": "оборотень",
+   "translit": "oboroten'",
+   "example": "Оборотень из сказки превращается при луне.",
+   "examplePt": "O lobisomem do conto se transforma com a lua.",
+   "pron": "a-ba-RO-ten — 'нь' final suave",
+   "curiosity": "Слово «оборотень» связано с глаголом «оборачиваться»."
+  },
+  "pr80-02": {
+   "word": "ведьма",
+   "translit": "ved'ma",
+   "example": "Добрая ведьма варила суп из трав.",
+   "examplePt": "A bruxa boa cozinhava sopa de ervas.",
+   "pron": "VED-ma — 'дь' suave diante de 'м'",
+   "curiosity": "Слово «ведьма» родственно глаголу «ведать», то есть «знать»."
+  },
+  "pr80-03": {
+   "word": "чудовище",
+   "translit": "chudovishche",
+   "example": "Чудовище из озера оказалось доброй рыбой.",
+   "examplePt": "O monstro do lago acabou sendo um peixe bondoso.",
+   "pron": "chu-DO-vi-shche — 'щ' soa 'sh' longo",
+   "curiosity": "Слово «чудовище» происходит от слова «чудо»."
+  },
+  "pr80-04": {
+   "word": "эльф",
+   "translit": "el'f",
+   "example": "Маленький эльф спрятался в цветке.",
+   "examplePt": "O pequeno elfo se escondeu na flor.",
+   "pron": "ELF — 'э' aberto como 'é'",
+   "curiosity": "Слово «эльф» мужского рода: один эльф, два эльфа."
+  },
+  "pr80-05": {
+   "word": "кентавр",
+   "translit": "kentavr",
+   "example": "Кентавр на картине наполовину конь, наполовину человек.",
+   "examplePt": "O centauro do quadro é metade cavalo, metade homem.",
+   "pron": "ken-TAVR — 'ен' como 'quen' suave",
+   "curiosity": "Слово «кентавр» пришло из греческих мифов."
+  },
+  "pr80-06": {
+   "word": "единорог",
+   "translit": "edinorog",
+   "example": "Хочешь увидеть единорога на радуге?",
+   "examplePt": "Quer ver um unicórnio no arco-íris?",
+   "pron": "ye-di-na-ROK — 'г' final soa 'k'",
+   "curiosity": "«Единорог» — это «один рог»: слово состоит из двух частей."
+  },
+  "pr80-07": {
+   "word": "тролль",
+   "translit": "troll'",
+   "example": "Тролль из сказки живёт под мостом.",
+   "examplePt": "O troll do conto vive debaixo da ponte.",
+   "pron": "TROL — 'ль' final suave",
+   "curiosity": "В слове «тролль» пишется двойная «л» и мягкий знак."
+  },
+  "pr80-08": {
+   "word": "гном",
+   "translit": "gnom",
+   "example": "Гном копает золото в тёмной пещере.",
+   "examplePt": "O gnomo cava ouro em uma caverna escura.",
+   "pron": "GNOM — 'гн' juntos, sem vogal",
+   "curiosity": "«Гном» не изменяется на конце: один гном, много гномов."
+  },
+  "pr81-01": {
+   "word": "камин",
+   "translit": "kamin",
+   "example": "Зимой мы сидим у камина с чаем.",
+   "examplePt": "No inverno ficamos junto à lareira com chá.",
+   "pron": "ka-MIN — 'и' final tônico",
+   "curiosity": "Слово «камин» мужского рода, хотя похоже на слова женского рода."
+  },
+  "pr81-02": {
+   "word": "лачуга",
+   "translit": "lachuga",
+   "example": "Рыбак жил в старой лачуге у моря.",
+   "examplePt": "O pescador vivia numa velha choupana à beira-mar.",
+   "pron": "la-CHU-ga — 'ч' como 'tch' suave",
+   "curiosity": "Слово «лачуга» женского рода и означает бедное жильё."
+  },
+  "pr81-03": {
+   "word": "шатёр",
+   "translit": "shatyor",
+   "example": "Цирковой шатёр был виден за километр.",
+   "examplePt": "A tenda do circo era vista a um quilômetro.",
+   "pron": "sha-TIOR — 'ё' sempre tônico",
+   "curiosity": "В слове «шатёр» буква «ё» всегда под ударением."
+  },
+  "pr81-04": {
+   "word": "дверная ручка",
+   "translit": "dvernaya ruchka",
+   "example": "Дверная ручка блестит, как новая монета.",
+   "examplePt": "A maçaneta brilha como uma moeda nova.",
+   "pron": "dvir-NA-ia RUCH-ka — 'я' final soa 'ia'",
+   "curiosity": "Слово «ручка» происходит от слова «рука», но значит и «ручка для письма»."
+  },
+  "pr81-05": {
+   "word": "забор",
+   "translit": "zabor",
+   "example": "Кот спокойно идёт по забору.",
+   "examplePt": "O gato anda tranquilo pela cerca.",
+   "pron": "za-BOR — 'о' tônico aberto",
+   "curiosity": "Слово «забор» связано с предлогом «за»: он стоит за двором."
+  },
+  "pr81-06": {
+   "word": "колодец",
+   "translit": "kolodets",
+   "example": "Из колодца достали ведро холодной воды.",
+   "examplePt": "Do poço tiraram um balde de água fria.",
+   "pron": "ka-LO-dets — 'ц' final soa 'ts'",
+   "curiosity": "В слове «колодец» гласная «е» выпадает при изменении: колодца."
+  },
+  "pr81-07": {
+   "word": "теплица",
+   "translit": "teplitsa",
+   "example": "В теплице уже созрели первые помидоры.",
+   "examplePt": "Na estufa já amadureceram os primeiros tomates.",
+   "pron": "tep-LI-tsa — 'ц' soa 'ts'",
+   "curiosity": "Слово «теплица» происходит от слова «тепло»."
+  },
+  "pr81-08": {
+   "word": "дверной замок",
+   "translit": "dvernoy zamok",
+   "example": "Ключ не подходит к этому дверному замку.",
+   "examplePt": "A chave não serve nesta fechadura de porta.",
+   "pron": "dvir-NOI za-MOK — 'о' tônico aberto",
+   "curiosity": "«Замок» с ударением на «а» — крепость, а с ударением на «о» — устройство для двери."
+  },
+  "pr82-01": {
+   "word": "кресло",
+   "translit": "kreslo",
+   "example": "Бабушка читает в мягком кресле.",
+   "examplePt": "A avó lê numa poltrona macia.",
+   "pron": "KRES-lo — 'e' como 'iê' fraco",
+   "curiosity": "Слово «кресло» среднего рода, как «окно»."
+  },
+  "pr82-02": {
+   "word": "колыбель",
+   "translit": "kolybel'",
+   "example": "Мама тихо качает колыбель с малышом.",
+   "examplePt": "A mãe balança baixinho o berço com o bebê.",
+   "pron": "ka-ly-BEL' — 'ль' final suave",
+   "curiosity": "Слово «колыбель» женского рода, хотя на конце мягкий знак."
+  },
+  "pr82-03": {
+   "word": "книжная полка",
+   "translit": "knizhnaya polka",
+   "example": "Какая книга стоит на самой верхней полке?",
+   "examplePt": "Que livro está na prateleira mais alta?",
+   "pron": "KNIZH-na-ia POL-ka — 'ж' como 'j' de 'jarro'",
+   "curiosity": "В поезде тоже есть полка: верхняя полка, нижняя полка."
+  },
+  "pr82-04": {
+   "word": "настенные часы",
+   "translit": "nastennye chasy",
+   "example": "Настенные часы бьют ровно в полдень.",
+   "examplePt": "O relógio de parede bate exatamente ao meio-dia.",
+   "pron": "na-STEN-ny-e cha-SY — 'ч' como 'tch'",
+   "curiosity": "Слово «часы» в значении прибора употребляется только во множественном числе."
+  },
+  "pr82-05": {
+   "word": "рамка",
+   "translit": "ramka",
+   "example": "Мы поставили фото в деревянную рамку.",
+   "examplePt": "Colocamos a foto numa moldura de madeira.",
+   "pron": "RAM-ka — 'a' aberto",
+   "curiosity": "Слово «рамка» — уменьшительное от слова «рама»."
+  },
+  "pr82-06": {
+   "word": "торшер",
+   "translit": "torsher",
+   "example": "Торшер у дивана даёт тёплый свет.",
+   "examplePt": "O abajur ao lado do sofá dá uma luz quente.",
+   "pron": "tar-SHER — 'ш' como 'ch' de 'chá'",
+   "curiosity": "Слово «торшер» пришло из французского языка."
+  },
+  "pr82-07": {
+   "word": "двухъярусная кровать",
+   "translit": "dvukhyarusnaya krovat",
+   "example": "Кто спит наверху на двухъярусной кровати?",
+   "examplePt": "Quem dorme em cima no beliche?",
+   "pron": "dvukh-IA-rus-na-ia kra-VAT' — 'ъ' separa",
+   "curiosity": "Слово «ярус» значит «этаж», «уровень»."
+  },
+  "pr82-08": {
+   "word": "шезлонг",
+   "translit": "shezlong",
+   "example": "Папа отдыхает в шезлонге под зонтом.",
+   "examplePt": "O pai descansa na espreguiçadeira sob o guarda-sol.",
+   "pron": "shez-LONK — 'ш' como 'ch' de 'chá'",
+   "curiosity": "Слово «шезлонг» пришло из французского языка и значит «длинный стул»."
+  },
+  "pr83-01": {
+   "word": "мотыга",
+   "translit": "motyga",
+   "example": "Дед рыхлит грядку старой мотыгой.",
+   "examplePt": "O avô afofa o canteiro com uma enxada velha.",
+   "pron": "ma-TY-ga — 'ы' é um 'i' gutural",
+   "curiosity": "Слово «мотыга» женского рода."
+  },
+  "pr83-02": {
+   "word": "лейка",
+   "translit": "leyka",
+   "example": "Дети по очереди поливают клумбу из лейки.",
+   "examplePt": "As crianças regam o canteiro com o regador, uma de cada vez.",
+   "pron": "LEI-ka — 'ей' como 'ei' em 'lei'",
+   "curiosity": "Слово «лейка» происходит от глагола «лить»."
+  },
+  "pr83-03": {
+   "word": "секатор",
+   "translit": "sekator",
+   "example": "Садовник обрезал ветки острым секатором.",
+   "examplePt": "O jardineiro cortou os galhos com uma tesoura de poda afiada.",
+   "pron": "se-KA-tar — 'о' átono soa 'a'",
+   "curiosity": "Слово «секатор» связано с латинским глаголом «резать»."
+  },
+  "pr83-04": {
+   "word": "розовый куст",
+   "translit": "rozovyy kust",
+   "example": "Розовый куст расцвёл в начале лета.",
+   "examplePt": "A roseira floresceu no início do verão.",
+   "pron": "RO-za-vyi KUST — 'з' sonoro entre vogais",
+   "curiosity": "Прилагательное «розовый» происходит от слова «роза»."
+  },
+  "pr83-05": {
+   "word": "улей",
+   "translit": "uley",
+   "example": "В улье живёт целая семья пчёл.",
+   "examplePt": "Na colmeia vive uma família inteira de abelhas.",
+   "pron": "U-lei — 'у' tônico",
+   "curiosity": "Слово «улей» меняется в родительном падеже: улья."
+  },
+  "pr83-06": {
+   "word": "муравейник",
+   "translit": "muraveynik",
+   "example": "Кто разрушил этот огромный муравейник?",
+   "examplePt": "Quem destruiu este enorme formigueiro?",
+   "pron": "mu-ra-VEI-nik — 'ей' como 'ei'",
+   "curiosity": "Слово «муравейник» происходит от слова «муравей»."
+  },
+  "pr83-07": {
+   "word": "кокон",
+   "translit": "kokon",
+   "example": "Бабочка спит в коконе всю зиму.",
+   "examplePt": "A borboleta dorme no casulo o inverno inteiro.",
+   "pron": "KO-kon — 'о' tônico aberto",
+   "curiosity": "Слово «кокон» пришло из французского языка."
+  },
+  "pr83-08": {
+   "word": "светлячок",
+   "translit": "svetlyachok",
+   "example": "Светлячок мигает в траве, как маленький фонарик.",
+   "examplePt": "O vaga-lume pisca na grama como uma lanterninha.",
+   "pron": "svet-lia-CHOK — 'ч' como 'tch' suave",
+   "curiosity": "Слово «светлячок» происходит от слова «свет»."
+  },
+  "pr84-01": {
+   "word": "отделение полиции",
+   "translit": "otdeleniye politsii",
+   "example": "Он пошёл в отделение полиции за помощью.",
+   "examplePt": "Ele foi à delegacia pedir ajuda.",
+   "pron": "at-de-LE-ni-ie pa-LI-tsi-i — 'ц' soa 'ts'",
+   "curiosity": "Слово «отделение» связано с глаголом «отделять»."
+  },
+  "pr84-02": {
+   "word": "океанариум",
+   "translit": "okeanarium",
+   "example": "Мы смотрели акул в океанариуме.",
+   "examplePt": "Vimos tubarões no aquário.",
+   "pron": "a-ke-a-NA-ri-um — vogais separadas",
+   "curiosity": "Слово «океанариум» образовано от слова «океан»."
+  },
+  "pr84-03": {
+   "word": "планетарий",
+   "translit": "planetariy",
+   "example": "В планетарии потолок похож на ночное небо.",
+   "examplePt": "No planetário o teto parece o céu da noite.",
+   "pron": "pla-ne-TA-riy — 'й' final",
+   "curiosity": "Слово «планетарий» мужского рода и происходит от слова «планета»."
+  },
+  "pr84-04": {
+   "word": "казарма",
+   "translit": "kazarma",
+   "example": "Солдаты вернулись в казарму до вечера.",
+   "examplePt": "Os soldados voltaram ao quartel antes da noite.",
+   "pron": "ka-ZAR-ma — 'з' sonoro",
+   "curiosity": "Слово «казарма» женского рода."
+  },
+  "pr84-05": {
+   "word": "кладбище",
+   "translit": "kladbishche",
+   "example": "Старое кладбище тихо и окружено деревьями.",
+   "examplePt": "O velho cemitério é quieto e cercado de árvores.",
+   "pron": "KLAD-bi-shche — 'щ' soa 'sh' longo",
+   "curiosity": "Слово «кладбище» происходит от глагола «класть»."
+  },
+  "pr84-06": {
+   "word": "тюрьма",
+   "translit": "tyur'ma",
+   "example": "Из тюрьмы заключённый вышел через год.",
+   "examplePt": "O preso saiu da penitenciária depois de um ano.",
+   "pron": "tiur-MA — 'тю' como 'tiu'",
+   "curiosity": "Слово «тюрьма» женского рода, на конце мягкий знак."
+  },
+  "pr84-07": {
+   "word": "пешеходный мост",
+   "translit": "peshekhodnyy most",
+   "example": "Пешеходный мост качается над рекой.",
+   "examplePt": "A passarela balança sobre o rio.",
+   "pron": "pe-she-KHOD-nyi MOST — 'х' como 'r' forte de 'rato'",
+   "curiosity": "Слово «пешеходный» происходит от слов «пеший» и «ходить»."
+  },
+  "pr84-08": {
+   "word": "храм",
+   "translit": "khram",
+   "example": "Люди тихо вошли в храм.",
+   "examplePt": "As pessoas entraram em silêncio no templo.",
+   "pron": "KHRAM — 'х' como 'r' forte de 'rato'",
+   "curiosity": "Слово «храм» мужского рода: старый храм, новый храм."
+  },
+  "pr85-01": {
+   "word": "невесомый",
+   "translit": "nevesomyy",
+   "example": "Невесомый пух летел по воздуху над лугом.",
+   "examplePt": "A penugem leve voava no ar sobre o prado.",
+   "pron": "ne-ve-SO-myi — 'ы' é um 'i' gutural",
+   "curiosity": "Слово «невесомый» состоит из приставки «не-» и слова «вес»."
+  },
+  "pr85-02": {
+   "word": "стремительный",
+   "translit": "stremitel'nyy",
+   "example": "Какой стремительный ветер сегодня!",
+   "examplePt": "Que vento veloz hoje!",
+   "pron": "stre-MI-tel'-nyi — 'ль' suave antes de 'н'",
+   "curiosity": "Слово «стремительный» связано с глаголом «стремиться»."
+  },
+  "pr85-03": {
+   "word": "ледяной",
+   "translit": "ledyanoy",
+   "example": "Из крана течёт ледяная вода.",
+   "examplePt": "Da torneira sai água gelada.",
+   "pron": "le-dia-NOI — 'я' soa 'ia'",
+   "curiosity": "Слово «ледяной» происходит от слова «лёд»."
+  },
+  "pr85-04": {
+   "word": "острый",
+   "translit": "ostryy",
+   "example": "Этот нож острый, как бритва.",
+   "examplePt": "Esta faca é afiada como uma navalha.",
+   "pron": "O-stryi — 'ы' é um 'i' gutural",
+   "curiosity": "Слово «острый» значит и «острый нож», и «острый вкус»."
+  },
+  "pr85-05": {
+   "word": "шершавый",
+   "translit": "shershavyy",
+   "example": "Кора старого дуба шершавая на ощупь.",
+   "examplePt": "A casca do velho carvalho é áspera ao toque.",
+   "pron": "sher-SHA-vyi — 'ш' como 'ch' de 'chá'",
+   "curiosity": "В слове «шершавый» повторяется звук «ш», будто шероховатость слышна."
+  },
+  "pr85-06": {
+   "word": "липкий",
+   "translit": "lipkiy",
+   "example": "Липкий мёд остался на пальцах.",
+   "examplePt": "O mel pegajoso ficou nos dedos.",
+   "pron": "LIP-kiy — 'л' suave, 'к' firme",
+   "curiosity": "Слово «липкий» связано с глаголом «липнуть»."
+  },
+  "pr85-07": {
+   "word": "скользкий",
+   "translit": "skol'zkiy",
+   "example": "Пол мокрый и скользкий, идите медленно.",
+   "examplePt": "O chão está molhado e escorregadio, andem devagar.",
+   "pron": "SKOL'Z-kiy — 'льзк' juntos",
+   "curiosity": "Слово «скользкий» связано с глаголом «скользить»."
+  },
+  "pr85-08": {
+   "word": "прозрачный",
+   "translit": "prozrachnyy",
+   "example": "Какой прозрачный лёд на этой луже!",
+   "examplePt": "Que gelo transparente nesta poça!",
+   "pron": "pra-ZRACH-nyi — 'ч' como 'tch'",
+   "curiosity": "Слово «прозрачный» состоит из приставки «про-» и корня «зрак», то есть «взгляд»."
+  },
+  "pr86-01": {
+   "word": "измученный",
+   "translit": "izmuchennyy",
+   "example": "Измученный путник уснул прямо на скамейке.",
+   "examplePt": "O viajante exausto adormeceu ali no banco.",
+   "pron": "iz-MU-chen-nyi — 'ч' como 'tch'",
+   "curiosity": "Слово «измученный» происходит от слова «мука» в значении «страдание»."
+  },
+  "pr86-02": {
+   "word": "ошеломлённый",
+   "translit": "oshelomlyonnyy",
+   "example": "Ошеломлённый зритель долго молчал после фокуса.",
+   "examplePt": "O espectador atordoado ficou muito tempo calado depois do truque.",
+   "pron": "a-sha-lam-LON-nyi — 'ё' sempre tônico",
+   "curiosity": "Буква «ё» в слове «ошеломлённый» всегда ударная."
+  },
+  "pr86-03": {
+   "word": "разъярённый",
+   "translit": "razyaryonnyy",
+   "example": "Почему разъярённый бык бежит к забору?",
+   "examplePt": "Por que o touro furioso corre para a cerca?",
+   "pron": "raz-ia-RIO-nyi — 'ъ' separa 'з' de 'я'",
+   "curiosity": "Слово «разъярённый» содержит твёрдый знак после приставки «раз-»."
+  },
+  "pr86-04": {
+   "word": "напуганный",
+   "translit": "napugannyy",
+   "example": "Напуганный щенок спрятался под диваном.",
+   "examplePt": "O filhote assustado se escondeu debaixo do sofá.",
+   "pron": "na-PU-gan-nyi — 'нн' é um 'n' longo",
+   "curiosity": "Слово «напуганный» происходит от глагола «пугать»."
+  },
+  "pr86-05": {
+   "word": "смущённый",
+   "translit": "smushchyonnyy",
+   "example": "Смущённый мальчик покраснел и опустил глаза.",
+   "examplePt": "O menino envergonhado corou e baixou os olhos.",
+   "pron": "smu-SHCHON-nyi — 'щ' é um 'sh' longo",
+   "curiosity": "Слово «смущённый» происходит от глагола «смутить»."
+  },
+  "pr86-06": {
+   "word": "ликующий",
+   "translit": "likuyushchiy",
+   "example": "Ликующий стадион встал и закричал от радости.",
+   "examplePt": "O estádio radiante levantou-se e gritou de alegria.",
+   "pron": "li-KU-iu-shchiy — 'щ' é um 'sh' longo",
+   "curiosity": "Слово «ликующий» происходит от глагола «ликовать», то есть «радоваться»."
+  },
+  "pr86-07": {
+   "word": "тошнота",
+   "translit": "toshnota",
+   "example": "Тошнота прошла после глотка воды.",
+   "examplePt": "O enjoo passou depois de um gole de água.",
+   "pron": "tash-na-TA — 'ш' como 'ch' de 'chá'",
+   "curiosity": "Слово «тошнота» женского рода."
+  },
+  "pr86-08": {
+   "word": "простуженный",
+   "translit": "prostuzhennyy",
+   "example": "Простуженный брат весь день пил тёплый чай.",
+   "examplePt": "O irmão gripado bebeu chá quente o dia todo.",
+   "pron": "pra-STU-zhen-nyi — 'ж' como 'j' de 'jarro'",
+   "curiosity": "Слово «простуженный» содержит корень «студ-», то есть «холод»."
+  },
+  "pr87-01": {
+   "word": "блондин",
+   "translit": "blondin",
+   "example": "Этот блондин всегда носит синюю куртку.",
+   "examplePt": "Este loiro sempre usa uma jaqueta azul.",
+   "pron": "blan-DIN — 'о' átono soa 'a'",
+   "curiosity": "Слово «блондин» пришло из французского языка."
+  },
+  "pr87-02": {
+   "word": "бородатый",
+   "translit": "borodatyy",
+   "example": "Бородатый дровосек колол дрова у дома.",
+   "examplePt": "O lenhador barbudo rachava lenha perto de casa.",
+   "pron": "ba-ra-DA-tyi — 'o' átono soa 'a'",
+   "curiosity": "Слово «бородатый» происходит от слова «борода»."
+  },
+  "pr87-03": {
+   "word": "седой",
+   "translit": "sedoy",
+   "example": "Седой дедушка рассказывает внукам сказку.",
+   "examplePt": "O avô grisalho conta um conto aos netos.",
+   "pron": "se-DOI — 'e' como 'ie'",
+   "curiosity": "Слово «седой» относится к волосам, а не к коже."
+  },
+  "pr87-04": {
+   "word": "рыжий",
+   "translit": "ryzhiy",
+   "example": "Какой рыжий кот сидит на крыше?",
+   "examplePt": "Que gato ruivo está sentado no telhado?",
+   "pron": "RY-zhiy — 'ы' é um 'i' gutural",
+   "curiosity": "Слово «рыжий» описывает и волосы, и шерсть животных."
+  },
+  "pr87-05": {
+   "word": "мускулистый",
+   "translit": "muskulistyy",
+   "example": "Мускулистый пловец легко проплыл километр.",
+   "examplePt": "O nadador musculoso cruzou um quilômetro com facilidade.",
+   "pron": "mus-ku-LIS-tyi — 'л' suave antes de 'и'",
+   "curiosity": "Слово «мускулистый» происходит от слова «мускул»."
+  },
+  "pr87-06": {
+   "word": "босой",
+   "translit": "bosoy",
+   "example": "Босой мальчик бежит по тёплому песку.",
+   "examplePt": "O menino descalço corre pela areia quente.",
+   "pron": "ba-SOI — 'о' átono soa 'a'",
+   "curiosity": "Слово «босой» значит «без обуви», а «босиком» — как действует человек."
+  },
+  "pr87-07": {
+   "word": "улыбчивый",
+   "translit": "ulybchivyy",
+   "example": "Улыбчивый продавец всегда желает хорошего дня.",
+   "examplePt": "O vendedor sorridente sempre deseja um bom dia.",
+   "pron": "u-LYB-chi-vyi — 'ы' é um 'i' gutural",
+   "curiosity": "Слово «улыбчивый» происходит от слова «улыбка»."
+  },
+  "pr87-08": {
+   "word": "накрашенный",
+   "translit": "nakrashennyy",
+   "example": "Накрашенный клоун помахал детям рукой.",
+   "examplePt": "O palhaço maquiado acenou para as crianças.",
+   "pron": "na-KRA-shen-nyi — 'ш' como 'ch' de 'chá'",
+   "curiosity": "Слово «накрашенный» происходит от слова «краска»."
+  },
+  "pr88-01": {
+   "word": "полдень",
+   "translit": "polden'",
+   "example": "В полдень солнце стоит высоко над крышей.",
+   "examplePt": "Ao meio-dia o sol está alto sobre o telhado.",
+   "pron": "POL-den' — 'нь' final suave",
+   "curiosity": "Слово «полдень» состоит из частей «пол-» и «день»."
+  },
+  "pr88-02": {
+   "word": "полночь",
+   "translit": "polnoch'",
+   "example": "Часы пробили полночь, и все замерли.",
+   "examplePt": "O relógio bateu meia-noite e todos congelaram.",
+   "pron": "POL-noch — 'ч' como 'tch'",
+   "curiosity": "Слово «полночь» состоит из частей «пол-» и «ночь»."
+  },
+  "pr88-03": {
+   "word": "рассвет",
+   "translit": "rassvet",
+   "example": "Мы встретили рассвет на вершине холма.",
+   "examplePt": "Vimos o amanhecer no topo da colina.",
+   "pron": "ras-SVET — 'сс' é um 's' longo",
+   "curiosity": "Слово «рассвет» происходит от слова «свет»."
+  },
+  "pr88-04": {
+   "word": "сумерки",
+   "translit": "sumerki",
+   "example": "Когда в июне наступают сумерки?",
+   "examplePt": "Quando chega o crepúsculo em junho?",
+   "pron": "SU-mer-ki — 'у' puro",
+   "curiosity": "Слово «сумерки» используется только во множественном числе."
+  },
+  "pr88-05": {
+   "word": "часовой пояс",
+   "translit": "chasovoy poyas",
+   "example": "Какой часовой пояс в Токио?",
+   "examplePt": "Qual é o fuso horário de Tóquio?",
+   "pron": "cha-sa-VOI PO-ias — 'я' soa 'ia'",
+   "curiosity": "Слово «пояс» значит и «ремень», и «зона на карте»."
+  },
+  "pr88-06": {
+   "word": "две недели",
+   "translit": "dve nedeli",
+   "example": "Отпуск длится две недели, не больше.",
+   "examplePt": "As férias duram duas semanas, não mais.",
+   "pron": "dve ne-DE-li — 'дв' juntos",
+   "curiosity": "Слово «неделя» женского рода, а «две недели» — форма с числом «две»."
+  },
+  "pr88-07": {
+   "word": "десятилетие",
+   "translit": "desyatiletie",
+   "example": "За десятилетие город очень изменился.",
+   "examplePt": "Em uma década a cidade mudou muito.",
+   "pron": "de-sia-TI-le-ti-ie — final 'ие' soa 'ie'",
+   "curiosity": "Слово «десятилетие» состоит из слов «десять» и «лет»."
+  },
+  "pr88-08": {
+   "word": "полугодие",
+   "translit": "polugodie",
+   "example": "Первое полугодие в школе кончается зимой.",
+   "examplePt": "O primeiro semestre na escola termina no inverno.",
+   "pron": "po-lu-GO-di-ie — 'у' puro",
+   "curiosity": "Слово «полугодие» состоит из слов «пол-» и «год»."
+  },
+  "pr89-01": {
+   "word": "медленно",
+   "translit": "medlenno",
+   "example": "Улитка ползёт медленно, но уверенно.",
+   "examplePt": "O caracol rasteja devagar, mas com firmeza.",
+   "pron": "MED-len-na — 'нн' é um 'n' longo",
+   "curiosity": "Слово «медленно» противоположно слову «быстро»."
+  },
+  "pr89-02": {
+   "word": "быстро",
+   "translit": "bystro",
+   "example": "Как быстро бегает этот пёс?",
+   "examplePt": "Quão depressa corre este cachorro?",
+   "pron": "BY-stra — 'ы' é um 'i' gutural",
+   "curiosity": "Слово «быстро» образует пару со словом «медленно»."
+  },
+  "pr89-03": {
+   "word": "в одиночку",
+   "translit": "v odinochku",
+   "example": "Он собрал шалаш в одиночку за день.",
+   "examplePt": "Ele montou o abrigo sozinho em um dia.",
+   "pron": "v a-di-NOCH-ku — 'ч' como 'tch'",
+   "curiosity": "Выражение «в одиночку» значит «без помощи других»."
+  },
+  "pr89-04": {
+   "word": "в прямом эфире",
+   "translit": "v pryamom efire",
+   "example": "Концерт идёт в прямом эфире на телевидении.",
+   "examplePt": "O show passa ao vivo na televisão.",
+   "pron": "f pria-MOM e-FI-re — 'в' soa 'f' antes de 'п'",
+   "curiosity": "Слово «эфир» пришло из греческого и значит «верхний воздух»."
+  },
+  "pr89-05": {
+   "word": "бесплатно",
+   "translit": "besplatno",
+   "example": "Дети входят в музей бесплатно по воскресеньям.",
+   "examplePt": "As crianças entram no museu de graça aos domingos.",
+   "pron": "bes-PLAT-na — 'сп' juntos",
+   "curiosity": "Слово «бесплатно» состоит из приставки «бес-» и корня «плат»."
+  },
+  "pr89-06": {
+   "word": "пешком",
+   "translit": "peshkom",
+   "example": "Мы идём в школу пешком каждый день.",
+   "examplePt": "Vamos a pé para a escola todos os dias.",
+   "pron": "pesh-KOM — 'ш' como 'ch' de 'chá'",
+   "curiosity": "Слово «пешком» происходит от слова «пеший», то есть идущий ногами."
+  },
+  "pr89-07": {
+   "word": "верхом",
+   "translit": "verkhom",
+   "example": "Рыцарь приехал в замок верхом на коне.",
+   "examplePt": "O cavaleiro chegou ao castelo a cavalo.",
+   "pron": "ver-KHOM — 'х' como 'r' forte de 'rato'",
+   "curiosity": "Слово «верхом» связано со словом «верх», то есть сидеть сверху."
+  },
+  "pr89-08": {
+   "word": "снова",
+   "translit": "snova",
+   "example": "Позвони мне снова вечером, ладно?",
+   "examplePt": "Ligue de novo para mim à noite, certo?",
+   "pron": "SNO-va — 'сн' juntos",
+   "curiosity": "Слово «снова» можно заменить на «опять» без потери смысла."
+  },
+  "pr90-01": {
+   "word": "древний",
+   "translit": "drevniy",
+   "example": "Древний храм стоит на скале уже тысячу лет.",
+   "examplePt": "O templo antigo está sobre o rochedo há mil anos.",
+   "pron": "DREV-niy — 'вн' juntos",
+   "curiosity": "Слово «древний» связано со словом «древо», как и «дерево»."
+  },
+  "pr90-02": {
+   "word": "сверкающий",
+   "translit": "sverkayushchiy",
+   "example": "Сверкающий снег слепил глаза на рассвете.",
+   "examplePt": "A neve reluzente ofuscava os olhos ao amanhecer.",
+   "pron": "sver-KA-iu-shchiy — 'щ' é um 'sh' longo",
+   "curiosity": "Слово «сверкающий» происходит от глагола «сверкать»."
+  },
+  "pr90-03": {
+   "word": "захламлённый",
+   "translit": "zakhlamlyonnyy",
+   "example": "Почему чердак такой захламлённый?",
+   "examplePt": "Por que o sótão está tão bagunçado?",
+   "pron": "zakh-lam-LON-nyi — 'ё' sempre tônico",
+   "curiosity": "Слово «захламлённый» происходит от слова «хлам»."
+  },
+  "pr90-04": {
+   "word": "солнечный",
+   "translit": "solnechnyy",
+   "example": "Какой солнечный день для прогулки!",
+   "examplePt": "Que dia ensolarado para um passeio!",
+   "pron": "SON-nech-nyi — 'л' em 'лн' soa fraco; 'ч' como 'tch'",
+   "curiosity": "Слово «солнечный» происходит от слова «солнце»."
+  },
+  "pr90-05": {
+   "word": "пасмурный",
+   "translit": "pasmurnyy",
+   "example": "Пасмурный день часто приходит после дождя.",
+   "examplePt": "Um dia nublado costuma vir depois da chuva.",
+   "pron": "PAS-mur-nyi — 'у' puro",
+   "curiosity": "Слово «пасмурный» часто употребляют о погоде."
+  },
+  "pr90-06": {
+   "word": "дождливый",
+   "translit": "dozhdlivyy",
+   "example": "Осень в этом городе дождливая и тёплая.",
+   "examplePt": "O outono nesta cidade é chuvoso e quente.",
+   "pron": "dazh-DLI-vyi — 'ждл' juntos",
+   "curiosity": "Слово «дождливый» происходит от слова «дождь»."
+  },
+  "pr90-07": {
+   "word": "пыльный",
+   "translit": "pyl'nyy",
+   "example": "Старый чердак был тёмным и пыльным.",
+   "examplePt": "O velho sótão era escuro e empoeirado.",
+   "pron": "PYL'-nyi — 'ы' é um 'i' gutural",
+   "curiosity": "Слово «пыльный» происходит от слова «пыль»."
+  },
+  "pr90-08": {
+   "word": "заснеженный",
+   "translit": "zasnezhennyy",
+   "example": "Заснеженный лес выглядит как из сказки.",
+   "examplePt": "A floresta nevada parece saída de um conto.",
+   "pron": "zas-NE-zhen-nyi — 'ж' como 'j' de 'jarro'",
+   "curiosity": "Слово «заснеженный» происходит от слова «снег»."
+  },
+  "pr91-01": {
+   "word": "мир",
+   "translit": "mir",
+   "example": "Все дети мечтают о мире во всём мире.",
+   "examplePt": "Todas as crianças sonham com paz no mundo todo.",
+   "pron": "MIR — 'и' longo e agudo",
+   "curiosity": "Слово «мир» значит и «покой», и «вселенная»; раньше писали по-разному."
+  },
+  "pr91-02": {
+   "word": "война",
+   "translit": "voyna",
+   "example": "Война закончилась, и солдаты вернулись домой.",
+   "examplePt": "A guerra acabou e os soldados voltaram para casa.",
+   "pron": "vai-NA — 'й' forma ditongo",
+   "curiosity": "Слово «война» женского рода, а «воин» — тот, кто воюет."
+  },
+  "pr91-03": {
+   "word": "правда",
+   "translit": "pravda",
+   "example": "Скажи мне правду, кто съел пирог?",
+   "examplePt": "Diga-me a verdade, quem comeu a torta?",
+   "pron": "PRAV-da — 'вд' juntos, 'в' soa 'f' fraco",
+   "curiosity": "Слово «правда» значит и «истина», и «справедливость»."
+  },
+  "pr91-04": {
+   "word": "ложь",
+   "translit": "lozh'",
+   "example": "Ложь быстро выходит наружу, как шило из мешка.",
+   "examplePt": "A mentira logo vem à tona, como a sovela do saco.",
+   "pron": "LOSH — 'ж' final soa 'sh'",
+   "curiosity": "Слово «ложь» женского рода и не имеет формы множественного числа в этом смысле."
+  },
+  "pr91-05": {
+   "word": "победа",
+   "translit": "pobeda",
+   "example": "Победа команды в финале удивила всех.",
+   "examplePt": "A vitória do time na final surpreendeu todos.",
+   "pron": "pa-BE-da — 'o' átono soa 'a'",
+   "curiosity": "Слово «победа» связано со словом «беда» только по звучанию, а по смыслу — наоборот."
+  },
+  "pr91-06": {
+   "word": "поражение",
+   "translit": "porazhenie",
+   "example": "После поражения команда долго не разговаривала.",
+   "examplePt": "Depois da derrota o time ficou muito tempo calado.",
+   "pron": "pa-ra-ZHE-ni-ie — 'ж' como 'j' de 'jarro'",
+   "curiosity": "Слово «поражение» связано с глаголом «поразить»."
+  },
+  "pr91-07": {
+   "word": "невезение",
+   "translit": "nevezenie",
+   "example": "Какое невезение: дождь начался перед самым пикником!",
+   "examplePt": "Que azar: a chuva começou bem antes do piquenique!",
+   "pron": "ne-ve-ZÉ-ni-ie — 'з' sonoro",
+   "curiosity": "Слово «невезение» состоит из приставки «не-» и слова «везти»."
+  },
+  "pr91-08": {
+   "word": "справедливость",
+   "translit": "spravedlivost'",
+   "example": "Судья всегда выбирает справедливость.",
+   "examplePt": "O juiz sempre escolhe a justiça.",
+   "pron": "spra-ved-LI-vost' — 'ть' final suave",
+   "curiosity": "Слово «справедливость» произошло от слова «справедливый» и «правда»."
+  },
+  "pr92-01": {
+   "word": "смех",
+   "translit": "smekh",
+   "example": "Из комнаты донёсся громкий смех детей.",
+   "examplePt": "Do quarto veio uma gargalhada alta das crianças.",
+   "pron": "SMEKH — 'х' como 'r' forte de 'rato'",
+   "curiosity": "Слово «смех» мужского рода, а глагол — «смеяться»."
+  },
+  "pr92-02": {
+   "word": "плач",
+   "translit": "plach",
+   "example": "Плач малыша разбудил всю квартиру.",
+   "examplePt": "O choro do bebê acordou o apartamento todo.",
+   "pron": "PLACH — 'ч' como 'tch' final",
+   "curiosity": "Слово «плач» связано с глаголом «плакать»."
+  },
+  "pr92-03": {
+   "word": "свобода",
+   "translit": "svoboda",
+   "example": "Птица взлетела в небо на свободу.",
+   "examplePt": "O pássaro voou para o céu rumo à liberdade.",
+   "pron": "sva-BO-da — 'o' átono soa 'a'",
+   "curiosity": "Слово «свобода» женского рода."
+  },
+  "pr92-04": {
+   "word": "плен",
+   "translit": "plen",
+   "example": "Рыцарь попал в плен, но не сдался.",
+   "examplePt": "O cavaleiro foi capturado, mas não se rendeu.",
+   "pron": "PLEN — 'л' suave",
+   "curiosity": "Слово «плен» мужского рода и значит состояние несвободы."
+  },
+  "pr92-05": {
+   "word": "болезнь",
+   "translit": "bolezn'",
+   "example": "Каждая болезнь проходит, если лечиться вовремя.",
+   "examplePt": "Toda doença passa se for tratada a tempo.",
+   "pron": "ba-LEZN' — 'зн' juntos, 'нь' suave",
+   "curiosity": "Слово «болезнь» женского рода и связано с глаголом «болеть»."
+  },
+  "pr92-06": {
+   "word": "здоровье",
+   "translit": "zdorov'e",
+   "example": "Здоровье лучше всего беречь с детства.",
+   "examplePt": "A saúde é melhor cuidar desde a infância.",
+   "pron": "zda-ROV'-ie — 'зд' juntos",
+   "curiosity": "Слово «здоровье» стоит в пожелании «будь здоров!»."
+  },
+  "pr92-07": {
+   "word": "тайна",
+   "translit": "tayna",
+   "example": "Какая тайна спрятана в старом сундуке?",
+   "examplePt": "Que segredo está escondido no velho baú?",
+   "pron": "TAI-na — 'ай' como 'ai'",
+   "curiosity": "Слово «тайна» женского рода, как «тайна дружбы»."
+  },
+  "pr92-08": {
+   "word": "молодость",
+   "translit": "molodost'",
+   "example": "Молодость проходит быстро, как лето.",
+   "examplePt": "A juventude passa depressa, como o verão.",
+   "pron": "MO-la-dast' — 'o' átono soa 'a'",
+   "curiosity": "Слово «молодость» женского рода и связано со словом «молодой»."
+  },
+  "pr93-01": {
+   "word": "подъём",
+   "translit": "podyom",
+   "example": "Подъём на гору занял всего два часа.",
+   "examplePt": "A subida da montanha levou apenas duas horas.",
+   "pron": "pad-IOM — 'ъ' separa 'д' e 'ё'",
+   "curiosity": "Слово «подъём» пишется с твёрдым знаком и значит ещё «утреннее пробуждение»."
+  },
+  "pr93-02": {
+   "word": "спуск",
+   "translit": "spusk",
+   "example": "Спуск по тропе был крутым и скользким.",
+   "examplePt": "A descida pela trilha era íngreme e escorregadia.",
+   "pron": "SPUSK — 'сп' e 'ск' juntos",
+   "curiosity": "Слово «спуск» связано с глаголом «спускаться»."
+  },
+  "pr93-03": {
+   "word": "возвращение",
+   "translit": "vozvrashchenie",
+   "example": "Возвращение домой всегда радует нас.",
+   "examplePt": "A volta para casa sempre nos alegra.",
+   "pron": "vaz-vra-SHCHE-ni-ie — 'щ' é um 'sh' longo",
+   "curiosity": "Слово «возвращение» связано с глаголом «возвращаться»."
+  },
+  "pr93-04": {
+   "word": "вращение",
+   "translit": "vrashchenie",
+   "example": "Вращение колеса замедлилось и остановилось.",
+   "examplePt": "A rotação da roda desacelerou e parou.",
+   "pron": "vra-SHCHE-ni-ie — 'щ' é um 'sh' longo",
+   "curiosity": "Слово «вращение» образует глагол «вращать»."
+  },
+  "pr93-05": {
+   "word": "продвижение",
+   "translit": "prodvizhenie",
+   "example": "Продвижение отряда по лесу шло медленно.",
+   "examplePt": "O avanço da tropa pela floresta era lento.",
+   "pron": "prad-vi-ZHE-ni-ie — 'ж' como 'j' de 'jarro'",
+   "curiosity": "Слово «продвижение» значит ещё и «рост по службе»."
+  },
+  "pr93-06": {
+   "word": "остановка",
+   "translit": "ostanovka",
+   "example": "Остановка автобуса находится за углом.",
+   "examplePt": "A parada do ônibus fica na esquina.",
+   "pron": "a-sta-NOF-ka — 'в' soa 'f' antes de 'к'",
+   "curiosity": "Слово «остановка» значит и «место, где останавливаются», и «сам акт остановки»."
+  },
+  "pr93-07": {
+   "word": "смесь",
+   "translit": "smes'",
+   "example": "Эта смесь орехов и изюма очень вкусная.",
+   "examplePt": "Esta mistura de nozes e uvas-passas é muito gostosa.",
+   "pron": "SMES' — 'сь' final suave",
+   "curiosity": "Слово «смесь» женского рода."
+  },
+  "pr93-08": {
+   "word": "повторение",
+   "translit": "povtorenie",
+   "example": "Повторение помогает быстро запомнить слова.",
+   "examplePt": "A repetição ajuda a memorizar palavras depressa.",
+   "pron": "paf-ta-RE-ni-ie — 'в' soa 'f' antes de 'т'",
+   "curiosity": "Есть поговорка: «повторение — мать учения»."
+  },
+  "pr94-01": {
+   "word": "договор",
+   "translit": "dogovor",
+   "example": "Обе стороны подписали договор в пятницу.",
+   "examplePt": "As duas partes assinaram o acordo na sexta-feira.",
+   "pron": "da-ga-VOR — 'г' como 'g' de 'gato'",
+   "curiosity": "Слово «договор» связано с глаголом «договориться»."
+  },
+  "pr94-02": {
+   "word": "цель",
+   "translit": "tsel'",
+   "example": "Какая у тебя цель на этот год?",
+   "examplePt": "Qual é a sua meta para este ano?",
+   "pron": "TSEL' — 'ц' como 'ts'",
+   "curiosity": "Слово «цель» значит и «мишень», и «намерение»."
+  },
+  "pr94-03": {
+   "word": "предложение",
+   "translit": "predlozhenie",
+   "example": "Это предложение выгодно для обеих сторон.",
+   "examplePt": "Esta proposta é vantajosa para ambos os lados.",
+   "pron": "pred-la-ZHE-ni-ie — 'ж' como 'j' de 'jarro'",
+   "curiosity": "Слово «предложение» значит и «идея», и «часть текста» в грамматике."
+  },
+  "pr94-04": {
+   "word": "подпись",
+   "translit": "podpis'",
+   "example": "Подпись внизу страницы обязательна.",
+   "examplePt": "A assinatura no pé da página é obrigatória.",
+   "pron": "POD-pis' — 'дп' juntos",
+   "curiosity": "Слово «подпись» состоит из «под» и «писать»."
+  },
+  "pr94-05": {
+   "word": "партнёр",
+   "translit": "partnyor",
+   "example": "Деловой партнёр пришёл на встречу вовремя.",
+   "examplePt": "O parceiro de negócios chegou à reunião no horário.",
+   "pron": "part-NIOR — 'ё' sempre tônico",
+   "curiosity": "Слово «партнёр» пришло из французского языка."
+  },
+  "pr94-06": {
+   "word": "реклама",
+   "translit": "reklama",
+   "example": "Эта реклама по радио слишком громкая.",
+   "examplePt": "Este anúncio no rádio é alto demais.",
+   "pron": "re-KLA-ma — 'e' como 'ie'",
+   "curiosity": "Слово «реклама» женского рода и не изменяется как «рекламы» во множественном числе."
+  },
+  "pr94-07": {
+   "word": "заказчик",
+   "translit": "zakazchik",
+   "example": "Заказчик остался доволен готовой работой.",
+   "examplePt": "O cliente ficou satisfeito com o trabalho pronto.",
+   "pron": "za-KAZ-chik — 'зч' soa 'shch' em fala rápida",
+   "curiosity": "Слово «заказчик» означает того, кто делает заказ."
+  },
+  "pr94-08": {
+   "word": "отчёт",
+   "translit": "otchyot",
+   "example": "Когда ты сдашь отчёт руководителю?",
+   "examplePt": "Quando você entrega o relatório ao chefe?",
+   "pron": "at-CHOT — 'ч' como 'tch'",
+   "curiosity": "Слово «отчёт» связано со словом «счёт»."
+  },
+  "pr95-01": {
+   "word": "акция",
+   "translit": "aktsiya",
+   "example": "Какая акция сейчас идёт в этом магазине?",
+   "examplePt": "Que promoção está acontecendo agora nesta loja?",
+   "pron": "AK-tsi-ia — 'ц' soa 'ts'",
+   "curiosity": "Слово «акция» значит и «распродажа», и «ценная бумага»."
+  },
+  "pr95-02": {
+   "word": "доставка",
+   "translit": "dostavka",
+   "example": "Доставка заказа занимает всего два дня.",
+   "examplePt": "A entrega do pedido leva só dois dias.",
+   "pron": "da-STAF-ka — 'в' soa 'f' antes de 'к'",
+   "curiosity": "Слово «доставка» связано с глаголом «доставить»."
+  },
+  "pr95-03": {
+   "word": "конкуренция",
+   "translit": "konkurentsiya",
+   "example": "Сильная конкуренция заставляет магазины снижать цены.",
+   "examplePt": "A forte concorrência obriga as lojas a baixar os preços.",
+   "pron": "kan-ku-REN-tsi-ia — 'ц' soa 'ts'",
+   "curiosity": "Слово «конкуренция» пришло из латинского через европейские языки."
+  },
+  "pr95-04": {
+   "word": "налог",
+   "translit": "nalog",
+   "example": "Каждый работающий человек платит налог.",
+   "examplePt": "Toda pessoa que trabalha paga imposto.",
+   "pron": "na-LOK — 'г' final soa 'k'",
+   "curiosity": "Слово «налог» связано с глаголом «налагать», то есть «возлагать»."
+  },
+  "pr95-05": {
+   "word": "склад",
+   "translit": "sklad",
+   "example": "Товары хранятся на большом складе за городом.",
+   "examplePt": "As mercadorias ficam num grande estoque fora da cidade.",
+   "pron": "SKLAT — 'д' final soa 't'",
+   "curiosity": "Слово «склад» значит и «хранилище», и «порядок в речи» в выражении «в склад»."
+  },
+  "pr95-06": {
+   "word": "убыток",
+   "translit": "ubytok",
+   "example": "Магазин закрылся из-за постоянных убытков.",
+   "examplePt": "A loja fechou por causa de prejuízos constantes.",
+   "pron": "u-BY-tak — 'ы' é um 'i' gutural",
+   "curiosity": "Слово «убыток» связано со словом «убыль»."
+  },
+  "pr95-07": {
+   "word": "поставщик",
+   "translit": "postavshchik",
+   "example": "Поставщик привёз свежие овощи утром.",
+   "examplePt": "O fornecedor trouxe legumes frescos de manhã.",
+   "pron": "pa-STAF-shchik — 'вщ' soa 'fsh'",
+   "curiosity": "Слово «поставщик» связано с глаголом «поставлять»."
+  },
+  "pr95-08": {
+   "word": "филиал",
+   "translit": "filial",
+   "example": "Где находится ближайший филиал банка?",
+   "examplePt": "Onde fica a filial mais próxima do banco?",
+   "pron": "fi-li-AL — 'и' e 'а' separados",
+   "curiosity": "Слово «филиал» пришло из латинского слова «дочерний»."
+  },
+  "pr96-01": {
+   "word": "ложа",
+   "translit": "lozha",
+   "example": "Гости сидели в ложе театра рядом со сценой.",
+   "examplePt": "Os convidados sentavam no camarote do teatro perto do palco.",
+   "pron": "LO-zha — 'ж' como 'j' de 'jarro'",
+   "curiosity": "Слово «ложа» женского рода."
+  },
+  "pr96-02": {
+   "word": "хоровой ансамбль",
+   "translit": "khorovoy ansambl",
+   "example": "Хоровой ансамбль школы пел перед праздником.",
+   "examplePt": "O coral da escola cantou antes da festa.",
+   "pron": "kha-ra-VOI an-SAMBL' — 'х' como 'r' forte de 'rato'",
+   "curiosity": "Слово «хор» пришло из греческого языка и значило «танец»."
+  },
+  "pr96-03": {
+   "word": "декорация",
+   "translit": "dekoratsiya",
+   "example": "Декорация к спектаклю выглядит как настоящий лес.",
+   "examplePt": "O cenário da peça parece uma floresta de verdade.",
+   "pron": "de-ka-RA-tsi-ia — 'ц' soa 'ts'",
+   "curiosity": "Слово «декорация» связано со словом «декор»."
+  },
+  "pr96-04": {
+   "word": "кулисы",
+   "translit": "kulisy",
+   "example": "Актёр ждал выхода за кулисами.",
+   "examplePt": "O ator esperava a entrada nos bastidores.",
+   "pron": "ku-LI-sy — 'ы' é um 'i' gutural",
+   "curiosity": "Слово «кулисы» употребляется только во множественном числе."
+  },
+  "pr96-05": {
+   "word": "ведущий",
+   "translit": "vedushchiy",
+   "example": "Ведущий шутил и пел на сцене.",
+   "examplePt": "O apresentador brincava e cantava no palco.",
+   "pron": "ve-DU-shchiy — 'щ' é um 'sh' longo",
+   "curiosity": "Слово «ведущий» происходит от глагола «вести»."
+  },
+  "pr96-06": {
+   "word": "озвучивание",
+   "translit": "ozvuchivanie",
+   "example": "Озвучивание мультфильма заняло целый месяц.",
+   "examplePt": "A dublagem do desenho animado levou um mês inteiro.",
+   "pron": "az-VU-chi-va-ni-ie — 'зв' juntos",
+   "curiosity": "Слово «озвучивание» происходит от слова «звук»."
+  },
+  "pr96-07": {
+   "word": "сериал",
+   "translit": "serial",
+   "example": "Какой сериал вы смотрите по вечерам?",
+   "examplePt": "Que série vocês assistem à noite?",
+   "pron": "se-ri-AL — 'и' e 'а' separados",
+   "curiosity": "Слово «сериал» мужского рода: интересный сериал."
+  },
+  "pr96-08": {
+   "word": "концерт",
+   "translit": "kontsert",
+   "example": "Мы идём на концерт в субботу вечером.",
+   "examplePt": "Vamos ao show no sábado à noite.",
+   "pron": "kan-TSERT — 'ц' soa 'ts'",
+   "curiosity": "Слово «концерт» пишется с буквой «ц» из-за звука «ts»."
+  },
+  "pr97-01": {
+   "word": "фрак",
+   "translit": "frak",
+   "example": "Дирижёр вышел на сцену во фраке.",
+   "examplePt": "O maestro entrou no palco de fraque.",
+   "pron": "FRAK — 'р' vibrante",
+   "curiosity": "Слово «фрак» мужского рода."
+  },
+  "pr97-02": {
+   "word": "пиджак",
+   "translit": "pidzhak",
+   "example": "Папа повесил пиджак на спинку стула.",
+   "examplePt": "O pai pendurou o paletó no encosto da cadeira.",
+   "pron": "pid-ZHAK — 'дж' soa 'dj' de 'Djalma'",
+   "curiosity": "Слово «пиджак» мужского рода."
+  },
+  "pr97-03": {
+   "word": "ночная рубашка",
+   "translit": "nochnaya rubashka",
+   "example": "Девочка легла спать в длинной ночной рубашке.",
+   "examplePt": "A menina foi dormir de camisola comprida.",
+   "pron": "nach-NA-ia ru-BASH-ka — 'ш' como 'ch' de 'chá'",
+   "curiosity": "Слово «рубашка» происходит от слова «рубец»."
+  },
+  "pr97-04": {
+   "word": "маскарадный костюм",
+   "translit": "maskaradnyy kostyum",
+   "example": "Мой маскарадный костюм сшила бабушка.",
+   "examplePt": "Minha fantasia de baile foi costurada pela avó.",
+   "pron": "mas-ka-RAD-nyi kas-TIUM — 'ю' soa 'iu'",
+   "curiosity": "Слово «маскарад» пришло из итальянского языка."
+  },
+  "pr97-05": {
+   "word": "дождевик",
+   "translit": "dozhdevik",
+   "example": "Возьми дождевик, на улице сыро.",
+   "examplePt": "Leve a capa de chuva, está úmido lá fora.",
+   "pron": "dazh-de-VIK — 'ждв' juntos",
+   "curiosity": "Слово «дождевик» состоит из слов «дождь» и «-ик»."
+  },
+  "pr97-06": {
+   "word": "комбинезон",
+   "translit": "kombinezon",
+   "example": "Мастер работает в синем комбинезоне.",
+   "examplePt": "O mestre trabalha de macacão azul.",
+   "pron": "kam-bi-ne-ZON — 'o' tônico aberto",
+   "curiosity": "Слово «комбинезон» пришло из французского языка."
+  },
+  "pr97-07": {
+   "word": "халат",
+   "translit": "khalat",
+   "example": "Дедушка пьёт чай в тёплом халате.",
+   "examplePt": "O avô toma chá de roupão quente.",
+   "pron": "kha-LAT — 'х' como 'r' forte de 'rato'",
+   "curiosity": "Слово «халат» мужского рода, хотя похоже на слова женского рода."
+  },
+  "pr97-08": {
+   "word": "сарафан",
+   "translit": "sarafan",
+   "example": "Летом она носит лёгкий цветной сарафан.",
+   "examplePt": "No verão ela usa um sarafã leve e colorido.",
+   "pron": "sa-ra-FAN — 'a' átono curto",
+   "curiosity": "Сарафан — традиционная русская женская одежда без рукавов."
+  },
+  "pr98-01": {
+   "word": "рукопожатие",
+   "translit": "rukopozhatie",
+   "example": "Крепкое рукопожатие показывает уважение.",
+   "examplePt": "Um aperto de mão firme mostra respeito.",
+   "pron": "ru-ka-pa-ZHA-ti-ie — 'ж' como 'j' de 'jarro'",
+   "curiosity": "Слово «рукопожатие» состоит из слов «рука» и «пожать»."
+  },
+  "pr98-02": {
+   "word": "взмах",
+   "translit": "vzmakh",
+   "example": "Один взмах руки — и все замолчали.",
+   "examplePt": "Um aceno de mão, e todos se calaram.",
+   "pron": "VZMAKH — 'вз' juntos",
+   "curiosity": "Слово «взмах» связано с глаголом «махать»."
+  },
+  "pr98-03": {
+   "word": "поклон",
+   "translit": "poklon",
+   "example": "Артист сделал низкий поклон зрителям.",
+   "examplePt": "O artista fez uma reverência baixa ao público.",
+   "pron": "pa-KLON — 'o' átono soa 'a'",
+   "curiosity": "Слово «поклон» связано с глаголом «кланяться»."
+  },
+  "pr98-04": {
+   "word": "аплодисменты",
+   "translit": "aplodismenty",
+   "example": "Зал ответил долгими аплодисментами.",
+   "examplePt": "A sala respondeu com longos aplausos.",
+   "pron": "a-pla-dis-MEN-ty — 'ы' em 'ты'",
+   "curiosity": "Слово «аплодисменты» употребляется только во множественном числе."
+  },
+  "pr98-05": {
+   "word": "поцелуй",
+   "translit": "potseluy",
+   "example": "Мама дала малышу поцелуй на ночь.",
+   "examplePt": "A mãe deu um beijo no bebê para a noite.",
+   "pron": "pa-tse-LUI — 'ц' soa 'ts'",
+   "curiosity": "Слово «поцелуй» связано с глаголом «целовать»."
+  },
+  "pr98-06": {
+   "word": "объятие",
+   "translit": "obyatie",
+   "example": "Тёплое объятие лучше слов поддержки.",
+   "examplePt": "Um abraço caloroso é melhor que palavras de apoio.",
+   "pron": "ab-IA-ti-ie — 'ъ' separa",
+   "curiosity": "Слово «объятие» пишется с твёрдым знаком."
+  },
+  "pr98-07": {
+   "word": "молитва",
+   "translit": "molitva",
+   "example": "Бабушка прочла короткую молитву перед сном.",
+   "examplePt": "A avó fez uma breve prece antes de dormir.",
+   "pron": "ma-LIT-va — 'o' átono soa 'a'",
+   "curiosity": "Слово «молитва» связано с глаголом «молиться»."
+  },
+  "pr98-08": {
+   "word": "подмигивание",
+   "translit": "podmigivanie",
+   "example": "Его подмигивание значило «всё получится».",
+   "examplePt": "A piscadela dele queria dizer «vai dar certo».",
+   "pron": "pad-MI-gi-va-ni-ie — 'дм' juntos",
+   "curiosity": "Слово «подмигивание» связано с глаголом «мигать»."
+  },
+  "pr99-01": {
+   "word": "свидетельство",
+   "translit": "svidetel'stvo",
+   "example": "Свидетельство о рождении хранится в папке.",
+   "examplePt": "A certidão de nascimento fica guardada na pasta.",
+   "pron": "svi-DE-tel'-stvo — 'ть' suave",
+   "curiosity": "Слово «свидетельство» связано со словом «видеть»."
+  },
+  "pr99-02": {
+   "word": "печать",
+   "translit": "pechat'",
+   "example": "На документе стоит синяя печать.",
+   "examplePt": "No documento há um carimbo azul.",
+   "pron": "pe-CHAT' — 'ч' como 'tch'",
+   "curiosity": "Слово «печать» значит и «штамп», и «печатный текст»."
+  },
+  "pr99-03": {
+   "word": "анкета",
+   "translit": "anketa",
+   "example": "Заполни анкету печатными буквами.",
+   "examplePt": "Preencha o formulário em letra de forma.",
+   "pron": "an-KE-ta — 'e' como 'ê'",
+   "curiosity": "Слово «анкета» пришло из французского языка."
+  },
+  "pr99-04": {
+   "word": "удостоверение личности",
+   "translit": "udostovereniye lichnosti",
+   "example": "Где твоё удостоверение личности? Оно нужно на входе.",
+   "examplePt": "Onde está seu documento de identidade? Ele é necessário na entrada.",
+   "pron": "u-da-sta-ve-RE-ni-ie LICH-nas-ti — 'ч' como 'tch'",
+   "curiosity": "Слово «личность» значит и «человек», и «его характер»."
+  },
+  "pr99-05": {
+   "word": "закон",
+   "translit": "zakon",
+   "example": "Новый закон о школах приняли в январе.",
+   "examplePt": "A nova lei sobre escolas foi aprovada em janeiro.",
+   "pron": "za-KON — 'o' tônico aberto",
+   "curiosity": "Слово «закон» происходит от слов «за» и «кон»; «кон» значит «предел»."
+  },
+  "pr99-06": {
+   "word": "регистрация",
+   "translit": "registratsiya",
+   "example": "Регистрация на рейс закрывается за час.",
+   "examplePt": "O registro no voo fecha uma hora antes.",
+   "pron": "re-gi-STRA-tsi-ia — 'ц' soa 'ts'",
+   "curiosity": "Слово «регистрация» пришло из латинского языка."
+  },
+  "pr99-07": {
+   "word": "свидетель",
+   "translit": "svidetel'",
+   "example": "Свидетель рассказал суду всё, что видел.",
+   "examplePt": "A testemunha contou ao tribunal tudo o que viu.",
+   "pron": "svi-DE-tel' — 'ль' suave",
+   "curiosity": "«Свидетель» и «свидетельство» имеют один корень «вид-»."
+  },
+  "pr99-08": {
+   "word": "доверенность",
+   "translit": "doverennost'",
+   "example": "Для получения посылки нужна доверенность.",
+   "examplePt": "Para retirar a encomenda é necessária uma procuração.",
+   "pron": "da-VE-ren-nost' — 'нн' é um 'n' longo",
+   "curiosity": "Слово «доверенность» происходит от слова «доверие»."
   }
  }
 }

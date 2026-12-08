@@ -9,8 +9,8 @@ async function activeSubscription(deviceId, planIds) {
 }
 
 /**
- * Premium ativo (e não vencido)? Só o plano `premium_monthly` conta: libera IA, Simulações e vidas
- * infinitas. Usado pelo middleware `requirePremium` e pelo progresso.
+ * Premium ativo (e não vencido)? Só o plano `premium_monthly` conta: libera IA e Simulações (todos têm vidas limitadas).
+ * Usado pelo middleware `requirePremium` e pelo progresso.
  */
 async function isPremium(deviceId) {
   return (await activeSubscription(deviceId, [PREMIUM_PLAN_ID])) !== null;

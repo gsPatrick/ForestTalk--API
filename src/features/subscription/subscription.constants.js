@@ -9,12 +9,12 @@ const PLANS = [
     price: 'R$ 39,90',
     period: '/mês',
     highlighted: true,
-    note: 'Sem anúncios + Professor de IA + Simulações + vidas infinitas',
+    note: 'Sem anúncios + Professor de IA + Simulações',
   },
   { id: ADS_FREE_PLAN_ID, title: 'Sem anúncios', price: 'R$ 9,90', period: '/mês', note: 'Remove os anúncios' },
 ];
 
-/** Planos que removem os anúncios (os dois). Só o Premium libera IA, Simulações e vidas infinitas. */
+/** Planos que removem os anúncios (os dois). Só o Premium libera IA e Simulações. */
 const ADS_FREE_PLAN_IDS = [PREMIUM_PLAN_ID, ADS_FREE_PLAN_ID];
 
 /** Tipos de evento do RevenueCat que deixam/mantêm o plano ativo. */

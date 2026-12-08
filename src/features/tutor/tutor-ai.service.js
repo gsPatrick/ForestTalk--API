@@ -12,11 +12,15 @@ const FOLLOW_UP = {
   th: 'ช่วยเล่าให้ฟังเพิ่มได้ไหม',
   ja: 'もう少し教えてくれますか？',
   zh: '你能多讲一点吗？',
+  ar: 'هل يمكنك أن تخبرني المزيد؟',
+  ko: '더 말해 줄 수 있어요?',
+  fa: 'می‌توانی بیشتر بگویی؟',
+  pl: 'Możesz powiedzieć coś więcej?',
 };
 
 /** Saudação local (sem chamar o modelo): barata, sempre disponível e só no idioma estudado. */
 function greeting(session) {
-  const g = GREETINGS[session.languageCode];
+  const g = GREETINGS[session.languageCode] ?? GREETINGS.en;
   const about = g[session.kind](session.topic);
   return `${g.hi}, ${session.displayName}! ${about} ${g.ask}`;
 }

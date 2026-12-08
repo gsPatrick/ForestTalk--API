@@ -643,6 +643,70 @@
    "pron": "HA — uma sílaba só; o 'h' é um sopro leve",
    "curiosity": "歯 (dente) e 葉 (folha) se leem igual, 'ha', mas o kanji muda."
   },
+  "pr100-01": {
+   "word": "演説",
+   "translit": "Enzetsu",
+   "example": "大統領の演説はとても長かったです。",
+   "examplePt": "O discurso do presidente foi muito longo.",
+   "pron": "en-ZE-tsu — 'ze' tônico",
+   "curiosity": "演 'apresentar' + 説 'explicar': falar em público."
+  },
+  "pr100-02": {
+   "word": "討論",
+   "translit": "Tōron",
+   "example": "学校で環境の討論をしました。",
+   "examplePt": "Fizemos um debate sobre meio ambiente na escola.",
+   "pron": "TOO-ron — 'tō' longo",
+   "curiosity": "討 'discutir' + 論 'argumento': trocar argumentos."
+  },
+  "pr100-03": {
+   "word": "称賛",
+   "translit": "Shōsan",
+   "example": "彼の勇気に称賛が集まりました。",
+   "examplePt": "Muitos elogios foram dirigidos à coragem dele.",
+   "pron": "shoo-SAN — 'shō' longo",
+   "curiosity": "称 'chamar' + 賛 'louvar': dizer palavras de louvor."
+  },
+  "pr100-04": {
+   "word": "批判",
+   "translit": "Hihan",
+   "example": "その意見への批判が出ました。",
+   "examplePt": "Surgiram críticas a essa opinião.",
+   "pron": "hi-HAN — 'han' com 'n' nasal",
+   "curiosity": "批 'julgar' + 判 'decidir': avaliar de modo severo."
+  },
+  "pr100-05": {
+   "word": "冗談",
+   "translit": "Jōdan",
+   "example": "それは冗談ですか？",
+   "examplePt": "Isso é brincadeira?",
+   "pron": "joo-DAN — 'jō' longo",
+   "curiosity": "冗 'supérfluo' + 談 'conversa': conversa sem peso."
+  },
+  "pr100-06": {
+   "word": "あだ名",
+   "translit": "Adana",
+   "example": "友だちは彼にあだ名をつけました。",
+   "examplePt": "Os amigos deram um apelido a ele.",
+   "pron": "a-DA-na — 'da' tônico",
+   "curiosity": "あだ名をつける: 'pôr um apelido'."
+  },
+  "pr100-07": {
+   "word": "伝言",
+   "translit": "Dengon",
+   "example": "伝言を先生に伝えてください。",
+   "examplePt": "Passe o recado ao professor, por favor.",
+   "pron": "den-GON — 'n' final nasal",
+   "curiosity": "伝 'transmitir' + 言 'palavra': palavras transmitidas."
+  },
+  "pr100-08": {
+   "word": "うわさ話",
+   "translit": "Uwasabanashi",
+   "example": "うわさ話は好きですか？",
+   "examplePt": "Você gosta de fofoca?",
+   "pron": "u-wa-sa-ba-NA-shi — 'ha' vira 'ba'",
+   "curiosity": "うわさ 'boato' + 話 'conversa': conversa de boato; vira 'ばなし' em composto."
+  },
   "pr11-01": {
    "word": "ティーシャツ",
    "translit": "Tīshatsu",
@@ -3202,6 +3266,3142 @@
    "examplePt": "Fui orientado na entrada.",
    "pron": "AN-nai — 'nn' dobra o 'n' nasal, 'ai' final",
    "curiosity": "案内 é 'guia/informação' e aparece em 案内所, o balcão de informações."
+  },
+  "pr51-01": {
+   "word": "大づち",
+   "translit": "Ōzuchi",
+   "example": "大づちで古い壁をこわします。",
+   "examplePt": "Quebro a parede velha com a marreta.",
+   "pron": "oo-ZU-tchi — o 'ō' é um 'o' longo, segure o som; 'ch' como 'tch'",
+   "curiosity": "大づちは 大(grande) + 槌(martelo); o 'づち' vem de 'つち' por mudança de som."
+  },
+  "pr51-02": {
+   "word": "丸のこ",
+   "translit": "Maruno ko",
+   "example": "丸のこは危ないので気をつけます。",
+   "examplePt": "A serra circular é perigosa, então tenho cuidado.",
+   "pron": "ma-ru-no-KO — todas as sílabas curtas e com a mesma força",
+   "curiosity": "丸のこ = 丸(redondo) + のこ, forma curta de のこぎり (serra)."
+  },
+  "pr51-03": {
+   "word": "ペンキローラー",
+   "translit": "Penki rōrā",
+   "example": "ペンキローラーで白い壁をぬりました。",
+   "examplePt": "Pintei a parede branca com o rolo de pintura.",
+   "pron": "PEN-ki ro-o-RAA — o 'rō' e o 'rā' são longos; o 'r' é um 'r' leve",
+   "curiosity": "ペンキ é palavra de origem estrangeira; tinta de desenho é 絵の具."
+  },
+  "pr51-04": {
+   "word": "のみ",
+   "translit": "Nomi",
+   "example": "のみはどこにありますか？",
+   "examplePt": "Onde está o formão?",
+   "pron": "NO-mi — duas sílabas curtas e iguais em força",
+   "curiosity": "のみ também é usado, em textos formais, com o sentido de 'apenas'."
+  },
+  "pr51-05": {
+   "word": "かんな",
+   "translit": "Kanna",
+   "example": "かんなで板をうすくけずります。",
+   "examplePt": "Raspo a tábua até ficar fina com a plaina.",
+   "pron": "KAN-na — o 'nn' dobra o 'n' nasal, é uma pausa curtinha",
+   "curiosity": "Plainas e serras japonesas tradicionais cortam puxando em sua direção."
+  },
+  "pr51-06": {
+   "word": "ワイヤーロープ",
+   "translit": "Waiyā rōpu",
+   "example": "ワイヤーロープで重い箱をつります。",
+   "examplePt": "Levanto a caixa pesada com o cabo de aço.",
+   "pron": "wai-YAA ROO-pu — 'yā' e 'rō' longos; o 'u' final é fraquinho",
+   "curiosity": "ワイヤー vem do inglês 'wire' e ロープ de 'rope'; são palavras katakana."
+  },
+  "pr51-07": {
+   "word": "カッターナイフ",
+   "translit": "Kattā naifu",
+   "example": "カッターナイフで紙を切ってください。",
+   "examplePt": "Corte o papel com o estilete, por favor.",
+   "pron": "kat-TAA nai-fu — 'tt' faz pausa; o 'f' é suave, quase um 'h' soprado",
+   "curiosity": "O cúter com lâmina destacável é uma invenção japonesa."
+  },
+  "pr51-08": {
+   "word": "金床",
+   "translit": "Kanatoko",
+   "example": "金床の上で熱い鉄をたたきます。",
+   "examplePt": "Bato o ferro quente sobre a bigorna.",
+   "pron": "ka-na-TO-ko — quatro sílabas curtas e regulares",
+   "curiosity": "金床 junta 金(metal) e 床(base, piso); lê-se 'kanatoko', não 'kintoko'."
+  },
+  "pr52-01": {
+   "word": "エンジン",
+   "translit": "Enjin",
+   "example": "エンジンの音が大きいですね。",
+   "examplePt": "O barulho do motor é alto, não é?",
+   "pron": "EN-djin — o 'j' soa como 'dj' e o 'n' final fica nasal",
+   "curiosity": "Em japonês, 'エンジンがかかる' também diz que alguém 'engrenou' e começou a render."
+  },
+  "pr52-02": {
+   "word": "ボンネット",
+   "translit": "Bonnetto",
+   "example": "ボンネットを開けて中を見ましょう。",
+   "examplePt": "Vamos abrir o capô e olhar dentro.",
+   "pron": "bon-NET-to — 'nn' e 'tt' marcam pausas; o 'o' final é fraco",
+   "curiosity": "ボンネット vem do inglês britânico 'bonnet', que significa 'capô' e também 'touca'."
+  },
+  "pr52-03": {
+   "word": "燃料タンク",
+   "translit": "Nenryō tanku",
+   "example": "燃料タンクがもうすぐ空っぽです。",
+   "examplePt": "O tanque de combustível está quase vazio.",
+   "pron": "nen-RYOO TAN-ku — 'ryō' é um 'rio' alongado, sem 'i' forte",
+   "curiosity": "燃料 quer dizer 'combustível'; 燃(queimar) + 料(material)."
+  },
+  "pr52-04": {
+   "word": "グリース",
+   "translit": "Gurīsu",
+   "example": "ギアにグリースをぬりましょう。",
+   "examplePt": "Vamos passar graxa na engrenagem.",
+   "pron": "gu-RII-su — o 'rī' é longo; o 'u' final quase some",
+   "curiosity": "グリース vem do inglês 'grease'; 'graxa de sapato' é 靴墨."
+  },
+  "pr52-05": {
+   "word": "速度計",
+   "translit": "Sokudokei",
+   "example": "速度計は壊れていませんか？",
+   "examplePt": "O velocímetro não está quebrado?",
+   "pron": "so-ku-do-KEI — 'kei' soa como 'quei' em 'queijo'",
+   "curiosity": "速度計 = 速度(velocidade) + 計(medidor); 計 aparece em 体温計 (termômetro)."
+  },
+  "pr52-06": {
+   "word": "点火プラグ",
+   "translit": "Tenka puragu",
+   "example": "点火プラグを新しいものに変えます。",
+   "examplePt": "Troco a vela de ignição por uma nova.",
+   "pron": "TEN-ka pu-RA-gu — o 'u' de 'pu' é fraco; 'gu' final leve",
+   "curiosity": "点火 = 'acender, ignição'; プラグ vem do inglês 'plug'."
+  },
+  "pr52-07": {
+   "word": "サスペンション",
+   "translit": "Sasupenshon",
+   "example": "この車はサスペンションがやわらかいです。",
+   "examplePt": "Este carro tem a suspensão macia.",
+   "pron": "sa-su-PEN-shon — 'sh' como 'ch' do português; o 'su' perde o 'u'",
+   "curiosity": "サスペンション lembra o inglês 'suspension' e é o nome do conjunto de amortecimento."
+  },
+  "pr52-08": {
+   "word": "ホイールレンチ",
+   "translit": "Hoīru renchi",
+   "example": "ホイールレンチでタイヤのねじを回します。",
+   "examplePt": "Giro os parafusos do pneu com a chave de roda.",
+   "pron": "ho-II-ru REN-chi — 'ī' longo; o 'r' é um toque de língua leve",
+   "curiosity": "レンチ vem de 'wrench'; ホイール vem de 'wheel' (roda)."
+  },
+  "pr53-01": {
+   "word": "カラーコーン",
+   "translit": "Karā kōn",
+   "example": "道にカラーコーンが並んでいます。",
+   "examplePt": "Há cones coloridos enfileirados na rua.",
+   "pron": "ka-RAA KOON — dois sons longos: 'rā' e 'kō'",
+   "curiosity": "カラー é 'cor' e コーン é 'cone'; esse nome é muito usado em obras."
+  },
+  "pr53-02": {
+   "word": "耳栓",
+   "translit": "Mimisen",
+   "example": "うるさいので耳栓をつけました。",
+   "examplePt": "Como é barulhento, coloquei protetores de ouvido.",
+   "pron": "mi-mi-SEN — três sílabas curtas; o 'n' final é nasal",
+   "curiosity": "耳 é 'orelha' e 栓 é 'tampa/rolha'; a mesma palavra 栓 está em 栓抜き."
+  },
+  "pr53-03": {
+   "word": "保護メガネ",
+   "translit": "Hogo megane",
+   "example": "作業の前に保護メガネをかけます。",
+   "examplePt": "Antes do trabalho, coloco os óculos de proteção.",
+   "pron": "HO-go me-GA-ne — a letra 'g' tem som de 'g' de 'gato'",
+   "curiosity": "保護 significa 'proteção'; メガネ é 'óculos', tradicionalmente 眼鏡."
+  },
+  "pr53-04": {
+   "word": "包帯",
+   "translit": "Hōtai",
+   "example": "包帯はどこにありますか？",
+   "examplePt": "Onde estão as ataduras?",
+   "pron": "hoo-TAI — o 'hō' é longo; 'tai' soa como 'tai' de 'tailandês'",
+   "curiosity": "包 (envolver) + 帯 (faixa): a palavra descreve bem uma faixa que envolve."
+  },
+  "pr53-05": {
+   "word": "三角巾",
+   "translit": "Sankakkin",
+   "example": "腕をけがして三角巾でつりました。",
+   "examplePt": "Machuquei o braço e o apoiei numa tipoia.",
+   "pron": "san-KAK-kin — 'kk' faz uma pequena pausa antes do 'k'",
+   "curiosity": "三角巾 é 'pano triangular' (三=três, 角=ângulo, 巾=pano)."
+  },
+  "pr53-06": {
+   "word": "火災報知器",
+   "translit": "Kasai hōchiki",
+   "example": "火災報知器が大きな音を出しました。",
+   "examplePt": "O alarme de incêndio fez um barulho alto.",
+   "pron": "ka-SAI hoo-CHI-ki — 'ch' como 'tch'; 'hō' é longo",
+   "curiosity": "火災 = incêndio, 報知 = avisar, 器 = aparelho; a palavra diz o que ele faz."
+  },
+  "pr53-07": {
+   "word": "避雷針",
+   "translit": "Hiraishin",
+   "example": "高い塔の上に避雷針があります。",
+   "examplePt": "Há um para-raios no alto da torre.",
+   "pron": "hi-RAI-shin — 'rai' é como 'rái'; 'shin' soa como 'chin'",
+   "curiosity": "避雷針 junta 避(evitar), 雷(trovão) e 針(agulha, haste)."
+  },
+  "pr53-08": {
+   "word": "消火栓",
+   "translit": "Shōkasen",
+   "example": "消火栓の前に車を止めてはいけません。",
+   "examplePt": "Não se deve parar o carro diante do hidrante.",
+   "pron": "shoo-KA-sen — 'shō' longo, com 'sh' de 'chuva'",
+   "curiosity": "消火栓: 消(apagar) + 火(fogo) + 栓(torneira); aparece em placas vermelhas."
+  },
+  "pr54-01": {
+   "word": "ボタン",
+   "translit": "Botan",
+   "example": "コートのボタンが取れました。",
+   "examplePt": "O botão do casaco caiu.",
+   "pron": "BO-tan — o 'o' é fechado, como em 'boca'",
+   "curiosity": "ボタン vem do português 'botão' — palavra de empréstimo antiga."
+  },
+  "pr54-02": {
+   "word": "ファスナー",
+   "translit": "Fasunā",
+   "example": "ファスナーを閉めてもいいですか？",
+   "examplePt": "Posso fechar o zíper?",
+   "pron": "fa-su-NAA — o 'f' é suave; 'nā' é longo",
+   "curiosity": "No Japão, 'ファスナー' é o nome técnico; também se diz チャック."
+  },
+  "pr54-03": {
+   "word": "待ち針",
+   "translit": "Machibari",
+   "example": "布に待ち針をさしてください。",
+   "examplePt": "Prenda o tecido com alfinetes, por favor.",
+   "pron": "ma-chi-BA-ri — 'ch' como 'tch'; o 'b' vem da mudança de 'h'",
+   "curiosity": "待ち針 é o alfinete que marca a posição antes de costurar; 針 é 'agulha, alfinete'."
+  },
+  "pr54-04": {
+   "word": "テープ",
+   "translit": "Tēpu",
+   "example": "プレゼントにテープをはりました。",
+   "examplePt": "Colei a fita no presente.",
+   "pron": "TEE-pu — 'tē' longo, o 'u' final quase não soa",
+   "curiosity": "テープ vem do inglês 'tape' e cobre fita adesiva e fita de gravar."
+  },
+  "pr54-05": {
+   "word": "編み物",
+   "translit": "Amimono",
+   "example": "冬の前に編み物を始めます。",
+   "examplePt": "Começo a tricotar antes do inverno.",
+   "pron": "a-mi-MO-no — todas as sílabas curtas",
+   "curiosity": "編み物 = 編む (tecer, trançar) + 物 (coisa); vale para tricô e crochê."
+  },
+  "pr54-06": {
+   "word": "刺繍",
+   "translit": "Shishū",
+   "example": "ハンカチに花の刺繍をしました。",
+   "examplePt": "Fiz um bordado de flor no lenço.",
+   "pron": "shi-SHUU — 'sh' como 'ch'; o 'shū' final é longo",
+   "curiosity": "刺繍 usa kanji difíceis, mas aparece muito em lenços e uniformes."
+  },
+  "pr54-07": {
+   "word": "靴ひも",
+   "translit": "Kutsuhimo",
+   "example": "靴ひもがほどけていますよ。",
+   "examplePt": "O cadarço está desamarrado!",
+   "pron": "ku-tsu-HI-mo — o 'ts' é como o 't' + 's' de 'tsunami'",
+   "curiosity": "靴 (kutsu) é 'sapato' e ひも é 'cordão'; juntos formam 'cordão do sapato'."
+  },
+  "pr54-08": {
+   "word": "糸巻き",
+   "translit": "Itomaki",
+   "example": "糸巻きに青い糸を巻きます。",
+   "examplePt": "Enrolo linha azul no carretel.",
+   "pron": "i-to-MA-ki — quatro sílabas curtas, fácil",
+   "curiosity": "糸 é 'linha' e 巻き é 'enrolar'; 巻き寿司 também usa 巻き."
+  },
+  "pr55-01": {
+   "word": "エアコン",
+   "translit": "Eakon",
+   "example": "エアコンをつけてもいいですか？",
+   "examplePt": "Posso ligar o ar-condicionado?",
+   "pron": "e-a-KON — as vogais 'e' e 'a' vêm separadas",
+   "curiosity": "エアコン é abreviação de 'air conditioner'; é palavra do dia a dia."
+  },
+  "pr55-02": {
+   "word": "ストーブ",
+   "translit": "Sutōbu",
+   "example": "冬は教室のストーブが暖かいです。",
+   "examplePt": "No inverno, o aquecedor da sala é quentinho.",
+   "pron": "su-TOO-bu — o 'tō' é longo",
+   "curiosity": "ストーブ vem do inglês 'stove', mas no Japão designa aquecedores."
+  },
+  "pr55-03": {
+   "word": "シャンデリア",
+   "translit": "Shanderia",
+   "example": "ホテルの広間に大きなシャンデリアがあります。",
+   "examplePt": "Há um grande lustre no salão do hotel.",
+   "pron": "shan-de-RI-a — 'sh' de 'chuva'; 'ri' leve",
+   "curiosity": "O nome japonês vem do francês 'chandelier'; é um empréstimo katakana."
+  },
+  "pr55-04": {
+   "word": "タービン",
+   "translit": "Tābin",
+   "example": "風でタービンが回っています。",
+   "examplePt": "A turbina gira com o vento.",
+   "pron": "TAA-bin — 'tā' é longo; 'n' final nasal",
+   "curiosity": "タービン vem do inglês 'turbine'; ターボ (turbo) tem a mesma origem, o latim 'turbo'."
+  },
+  "pr55-05": {
+   "word": "レーダー",
+   "translit": "Rēdā",
+   "example": "レーダーで飛行機を見つけます。",
+   "examplePt": "Encontro o avião com o radar.",
+   "pron": "REE-daa — dois sons longos seguidos",
+   "curiosity": "レーダー vem da sigla inglesa 'radar' (radio detection and ranging)."
+  },
+  "pr55-06": {
+   "word": "ルーター",
+   "translit": "Rūtā",
+   "example": "ルーターを新しくしたいです。",
+   "examplePt": "Quero trocar o roteador por um novo.",
+   "pron": "RUU-taa — 'rū' e 'tā' longos; 'r' bem leve",
+   "curiosity": "ルーター vem do inglês 'router'; o 'ー' final é a vogal longa de empréstimos como コンピューター."
+  },
+  "pr55-07": {
+   "word": "延長コード",
+   "translit": "Enchō kōdo",
+   "example": "延長コードをもう一本ください。",
+   "examplePt": "Dê-me mais uma extensão, por favor.",
+   "pron": "en-CHOO KOO-do — 'chō' e 'kō' longos",
+   "curiosity": "延長 = 'prolongamento'; コード vem do inglês 'cord'."
+  },
+  "pr55-08": {
+   "word": "投光器",
+   "translit": "Tōkōki",
+   "example": "夜の工事は投光器で明るくします。",
+   "examplePt": "As obras noturnas são iluminadas com holofotes.",
+   "pron": "TOO-koo-ki — dois 'o' longos seguidos",
+   "curiosity": "投光器 = 投(lançar) + 光(luz) + 器(aparelho)."
+  },
+  "pr56-01": {
+   "word": "急須",
+   "translit": "Kyūsu",
+   "example": "急須でお茶をいれましょうか？",
+   "examplePt": "Vamos preparar chá no bule?",
+   "pron": "KYUU-su — 'kyū' longo; o 'u' final quase some",
+   "curiosity": "急須 é o bule japonês com cabo na lateral, usado para chá verde."
+  },
+  "pr56-02": {
+   "word": "ワインセラー",
+   "translit": "Wain serā",
+   "example": "ワインセラーには古い瓶が並んでいます。",
+   "examplePt": "Há garrafas antigas enfileiradas na adega.",
+   "pron": "WAIN se-RAA — 'wain' soa como 'uain'",
+   "curiosity": "セラー vem do inglês 'cellar' (porão); ワインセラー guarda vinho em local fresco."
+  },
+  "pr56-03": {
+   "word": "ワイングラス",
+   "translit": "Wain gurasu",
+   "example": "ワイングラスをていねいにみがきます。",
+   "examplePt": "Lustro as taças de vinho com cuidado.",
+   "pron": "WAIN gu-RA-su — 'gu' leve; o 'u' final quase some",
+   "curiosity": "グラス é 'copo de vidro'; 'ワイン' vem do inglês 'wine'."
+  },
+  "pr56-04": {
+   "word": "お盆",
+   "translit": "Obon",
+   "example": "お盆に料理をのせて運びます。",
+   "examplePt": "Levo a comida na bandeja.",
+   "pron": "o-BON — o 'o' é fechado",
+   "curiosity": "お盆 também é o nome de uma festa de verão em que se honra os antepassados."
+  },
+  "pr56-05": {
+   "word": "ワインオープナー",
+   "translit": "Wain ōpunā",
+   "example": "ワインオープナーが見つかりません。",
+   "examplePt": "Não encontro o saca-rolhas.",
+   "pron": "wain OO-pu-NAA — 'ō' e 'nā' longos",
+   "curiosity": "オープナー vem do inglês 'opener' (abridor)."
+  },
+  "pr56-06": {
+   "word": "コンロ",
+   "translit": "Konro",
+   "example": "コンロの火はついていますか？",
+   "examplePt": "A chama do fogão está acesa?",
+   "pron": "KON-ro — o 'n' é nasal; 'ro' sai com 'r' leve",
+   "curiosity": "コンロ é a boca do fogão; o nome se usa para o fogareiro de mesa também."
+  },
+  "pr56-07": {
+   "word": "すりこぎ",
+   "translit": "Surikogi",
+   "example": "すりこぎでごまをつぶしましょう。",
+   "examplePt": "Vamos amassar o gergelim com o pilão.",
+   "pron": "su-ri-KO-gi — o 'g' tem som de 'g' de 'gato'",
+   "curiosity": "O すりこぎ trabalha com o すり鉢, um almofariz de cerâmica com sulcos por dentro."
+  },
+  "pr56-08": {
+   "word": "樽",
+   "translit": "Taru",
+   "example": "ワインを大きな樽に入れます。",
+   "examplePt": "Coloco o vinho num grande tonel.",
+   "pron": "TA-ru — o 'r' é leve, quase um 'd'",
+   "curiosity": "樽 vem do kanji 木+尊; o saquê tradicional é guardado em 樽 de madeira."
+  },
+  "pr57-01": {
+   "word": "フランスパン",
+   "translit": "Furansu pan",
+   "example": "朝はフランスパンにバターをぬります。",
+   "examplePt": "De manhã, passo manteiga no pão francês.",
+   "pron": "fu-RAN-su PAN — 'fu' é suave",
+   "curiosity": "O nome literal é 'pão da França'; パン vem do português 'pão'."
+  },
+  "pr57-02": {
+   "word": "ブリオッシュ",
+   "translit": "Burioshu",
+   "example": "ブリオッシュを食べたことがありますか？",
+   "examplePt": "Você já comeu brioche?",
+   "pron": "bu-ri-OS-shu — 'ss' faz pausa; 'sh' como 'ch'",
+   "curiosity": "ブリオッシュ é um empréstimo francês; pães assim são macios e amarelos."
+  },
+  "pr57-03": {
+   "word": "パネトーネ",
+   "translit": "Panetōne",
+   "example": "クリスマスにパネトーネを食べますか？",
+   "examplePt": "Você come panetone no Natal?",
+   "pron": "pa-ne-TOO-ne — o 'tō' é longo",
+   "curiosity": "パネトーネ vem do italiano 'panettone', famoso no fim do ano."
+  },
+  "pr57-04": {
+   "word": "ドーナッツ",
+   "translit": "Dōnattsu",
+   "example": "ドーナッツの真ん中には穴があります。",
+   "examplePt": "No meio do donut há um buraco.",
+   "pron": "DOO-nat-tsu — 'dō' longo; 'tts' faz pausa",
+   "curiosity": "ドーナッツ também se escreve ドーナツ; as duas grafias existem."
+  },
+  "pr57-05": {
+   "word": "ブラウニー",
+   "translit": "Buraunī",
+   "example": "ブラウニーはチョコの味が濃いです。",
+   "examplePt": "O brownie tem sabor forte de chocolate.",
+   "pron": "bu-ra-U-nii — o 'nī' é longo",
+   "curiosity": "ブラウニーはアメリカ生まれのお菓子; o nome é de origem inglesa."
+  },
+  "pr57-06": {
+   "word": "ムース",
+   "translit": "Mūsu",
+   "example": "冷たいムースがデザートです。",
+   "examplePt": "A sobremesa é uma mousse gelada.",
+   "pron": "MUU-su — 'mū' longo",
+   "curiosity": "ムース vem do francês 'mousse' (espuma), e existe também no cabelo."
+  },
+  "pr57-07": {
+   "word": "ひと切れ",
+   "translit": "Hitokire",
+   "example": "ケーキをひと切れください。",
+   "examplePt": "Dê-me uma fatia de bolo, por favor.",
+   "pron": "hi-to-KI-re — o 'ki' é claro; o 'e' final aberto",
+   "curiosity": "ひと切れ é 'um pedaço cortado'; 切れ vem de 切る (cortar)."
+  },
+  "pr57-08": {
+   "word": "プレッツェル",
+   "translit": "Purettseru",
+   "example": "プレッツェルは結んだ形をしています。",
+   "examplePt": "O pretzel tem forma de nó.",
+   "pron": "pu-RET-tse-ru — 'tts' faz pausa; 'e' aberto",
+   "curiosity": "プレッツェルはドイツ生まれのパン; o nome vem do alemão."
+  },
+  "pr58-01": {
+   "word": "サーモン",
+   "translit": "Sāmon",
+   "example": "サーモンのおすしが好きです。",
+   "examplePt": "Gosto de sushi de salmão.",
+   "pron": "SAA-mon — 'sā' longo",
+   "curiosity": "サーモン é o nome katakana do salmão e aparece em muitos cardápios de sushi."
+  },
+  "pr58-02": {
+   "word": "ムール貝",
+   "translit": "Mūrugai",
+   "example": "ムール貝は白ワインで蒸します。",
+   "examplePt": "Cozinha-se o mexilhão no vapor com vinho branco.",
+   "pron": "MUU-ru-GAI — 'g' tem som de 'g' de 'gato'",
+   "curiosity": "貝 é 'molusco com concha'; o 'g' de 'gai' vem de 'kai' por rendaku."
+  },
+  "pr58-03": {
+   "word": "ピッカーニャ",
+   "translit": "Pikkānya",
+   "example": "ピッカーニャは肉の部位の名前です。",
+   "examplePt": "Picanha é o nome de um corte de carne.",
+   "pron": "pik-KAA-nya — 'kk' pausa; 'nya' soa como 'nha'",
+   "curiosity": "ピッカーニャ é adaptação do português 'picanha' no Japão."
+  },
+  "pr58-04": {
+   "word": "ソーセージ",
+   "translit": "Sōsēji",
+   "example": "ソーセージを焼きましょうか？",
+   "examplePt": "Vamos grelhar a linguiça?",
+   "pron": "SOO-see-ji — 'sō' e 'sē' longos; 'ji' como 'dji'",
+   "curiosity": "ソーセージ vem do inglês 'sausage'; 'ウインナー' também designa um tipo."
+  },
+  "pr58-05": {
+   "word": "もも肉",
+   "translit": "Momoniku",
+   "example": "鶏のもも肉は柔らかいです。",
+   "examplePt": "A coxa de frango é macia.",
+   "pron": "mo-mo-NI-ku — 'mo' repetido",
+   "curiosity": "もも 'coxa' é 'pêssego' em hiragana também; só o contexto diferencia."
+  },
+  "pr58-06": {
+   "word": "ベーコン",
+   "translit": "Bēkon",
+   "example": "朝ごはんにベーコンを焼きます。",
+   "examplePt": "Frito bacon no café da manhã.",
+   "pron": "BEE-kon — 'bē' longo",
+   "curiosity": "ベーコン vem do inglês 'bacon'; no café da manhã japonês aparece com ovos."
+  },
+  "pr58-07": {
+   "word": "マグロ",
+   "translit": "Maguro",
+   "example": "マグロは大きな魚です。",
+   "examplePt": "O atum é um peixe grande.",
+   "pron": "ma-GU-ro — o 'g' tem som de 'g' de 'gato'",
+   "curiosity": "O atum é muito usado em sushi; 'マグロ' também se escreve 鮪."
+  },
+  "pr58-08": {
+   "word": "サラミ",
+   "translit": "Sarami",
+   "example": "サラミを薄く切ってパンにのせます。",
+   "examplePt": "Corto o salame fino e ponho no pão.",
+   "pron": "sa-RA-mi — todas as sílabas curtas",
+   "curiosity": "サラミ vem do italiano; no Japão fatias finas vão em pizzas e lanches."
+  },
+  "pr59-01": {
+   "word": "ブリガデイロ",
+   "translit": "Burigadeiro",
+   "example": "ブリガデイロはブラジルの甘いお菓子です。",
+   "examplePt": "Brigadeiro é um doce brasileiro.",
+   "pron": "bu-ri-ga-DEI-ro — empréstimo do português; 'ro' sem 'r' forte",
+   "curiosity": "ブリガデイロ é palavra emprestada do português do Brasil."
+  },
+  "pr59-02": {
+   "word": "綿あめ",
+   "translit": "Watame",
+   "example": "お祭りで綿あめを買いました。",
+   "examplePt": "Comprei algodão-doce na festa.",
+   "pron": "wa-TA-me — 'wa' soa como 'ua'",
+   "curiosity": "綿あめ = 綿 (algodão) + あめ (bala/doce); o nome compara o doce a um tufo de algodão."
+  },
+  "pr59-03": {
+   "word": "オムレツ",
+   "translit": "Omuretsu",
+   "example": "オムレツに卵を何個使いますか？",
+   "examplePt": "Quantos ovos usa no omelete?",
+   "pron": "o-mu-RE-tsu — 'ts' como em 'tsunami'",
+   "curiosity": "オムレツ vem do francês 'omelette'; 'ふわふわ' descreve algo fofo."
+  },
+  "pr59-04": {
+   "word": "黄身",
+   "translit": "Kimi",
+   "example": "卵の黄身は黄色いです。",
+   "examplePt": "A gema do ovo é amarela.",
+   "pron": "KI-mi — duas sílabas curtas",
+   "curiosity": "黄身 'gema' e 白身 'clara' formam um par muito usado na cozinha."
+  },
+  "pr59-05": {
+   "word": "生クリーム",
+   "translit": "Nama kurīmu",
+   "example": "ケーキに生クリームをのせます。",
+   "examplePt": "Coloco chantilly no bolo.",
+   "pron": "NA-ma ku-RII-mu — 'rī' longo",
+   "curiosity": "生 (nama) quer dizer 'cru, fresco'; também aparece em 生ビール."
+  },
+  "pr59-06": {
+   "word": "コンポート",
+   "translit": "Konpōto",
+   "example": "りんごのコンポートはおいしいです。",
+   "examplePt": "A compota de maçã é gostosa.",
+   "pron": "kon-POO-to — 'pō' longo",
+   "curiosity": "コンポート vem do francês 'compote'; é fruta cozida em calda."
+  },
+  "pr59-07": {
+   "word": "クリームチーズ",
+   "translit": "Kurīmu chīzu",
+   "example": "パンにクリームチーズをぬります。",
+   "examplePt": "Passo cream cheese no pão.",
+   "pron": "ku-RII-mu CHII-zu — 'rī' e 'chī' longos",
+   "curiosity": "チーズ vem de 'cheese'; no Japão se come cream cheese no pão e em bolos."
+  },
+  "pr59-08": {
+   "word": "キャラメル",
+   "translit": "Kyarameru",
+   "example": "キャラメルは甘くてやわらかいです。",
+   "examplePt": "O caramelo é doce e macio.",
+   "pron": "kya-RA-me-ru — 'kya' soa como 'quia'",
+   "curiosity": "キャラメル vem do francês 'caramel'."
+  },
+  "pr60-01": {
+   "word": "ズッキーニ",
+   "translit": "Zukkīni",
+   "example": "ズッキーニは細長い野菜です。",
+   "examplePt": "A abobrinha é uma verdura comprida.",
+   "pron": "zuk-KII-ni — 'kk' pausa; 'kī' longo",
+   "curiosity": "ズッキーニ vem do italiano 'zucchini'."
+  },
+  "pr60-02": {
+   "word": "キャベツ",
+   "translit": "Kyabetsu",
+   "example": "キャベツを細く切ってサラダにします。",
+   "examplePt": "Corto o repolho fino e faço salada.",
+   "pron": "kya-BE-tsu — 'kya' soa como 'quia'",
+   "curiosity": "No Japão, キャベツ cortado fino acompanha o tonkatsu."
+  },
+  "pr60-03": {
+   "word": "キャッサバ",
+   "translit": "Kyassaba",
+   "example": "キャッサバは根の野菜です。",
+   "examplePt": "A mandioca é um tubérculo.",
+   "pron": "kyas-SA-ba — 'ss' faz pausa",
+   "curiosity": "キャッサバ é palavra de origem estrangeira para mandioca."
+  },
+  "pr60-04": {
+   "word": "ピーマン",
+   "translit": "Pīman",
+   "example": "ピーマンは好きですか？",
+   "examplePt": "Você gosta de pimentão?",
+   "pron": "PII-man — 'pī' longo",
+   "curiosity": "ピーマン vem do francês 'piment' (pimenta), mas é verde e suave."
+  },
+  "pr60-05": {
+   "word": "えんどう豆",
+   "translit": "Endōmame",
+   "example": "えんどう豆はさやに入っています。",
+   "examplePt": "A ervilha vem dentro de uma vagem.",
+   "pron": "en-DOO-ma-me — 'dō' longo",
+   "curiosity": "豆 (mame) é 'grão, feijão' e aparece em 大豆 (soja) e 枝豆 (soja verde na vagem)."
+  },
+  "pr60-06": {
+   "word": "ほうれん草",
+   "translit": "Hōrensō",
+   "example": "ほうれん草は緑色の葉の野菜です。",
+   "examplePt": "O espinafre é uma verdura de folhas verdes.",
+   "pron": "hoo-REN-soo — 'hō' e 'sō' longos",
+   "curiosity": "草 (kusa) é 'erva'; vira 'sō' em palavras compostas como ほうれん草."
+  },
+  "pr60-07": {
+   "word": "山芋",
+   "translit": "Yamaimo",
+   "example": "山芋をすりおろして食べます。",
+   "examplePt": "Como o inhame ralado.",
+   "pron": "ya-MAI-mo — 'mai' soa como 'mái'",
+   "curiosity": "山芋 ralado vira uma pasta viscosa chamada とろろ, comida com arroz."
+  },
+  "pr60-08": {
+   "word": "ポロねぎ",
+   "translit": "Poro negi",
+   "example": "ポロねぎはスープに使います。",
+   "examplePt": "O alho-poró é usado na sopa.",
+   "pron": "PO-ro NE-gi — 'g' como em 'gato'",
+   "curiosity": "ねぎ é a cebolinha/alho-porro japonês; ポロねぎ é o tipo grosso de estilo europeu."
+  },
+  "pr61-01": {
+   "word": "滑走路",
+   "translit": "Kassōro",
+   "example": "飛行機が滑走路を走ります。",
+   "examplePt": "O avião corre pela pista.",
+   "pron": "kas-SOO-ro — 'ss' pausa; 'sō' longo",
+   "curiosity": "滑走路 = 滑(deslizar) + 走(correr) + 路(caminho)."
+  },
+  "pr61-02": {
+   "word": "管制塔",
+   "translit": "Kanseitō",
+   "example": "管制塔はどこにありますか？",
+   "examplePt": "Onde fica a torre de controle?",
+   "pron": "kan-SEI-too — 'tō' longo",
+   "curiosity": "管制 = controle; 塔 = torre; a palavra é bem direta."
+  },
+  "pr61-03": {
+   "word": "ジェット機",
+   "translit": "Jettoki",
+   "example": "ジェット機はとても速いです。",
+   "examplePt": "O jato é muito veloz.",
+   "pron": "jet-TO-ki — 'tt' faz pausa",
+   "curiosity": "ジェット vem do inglês 'jet'; 機 é a terminação para máquinas e aviões."
+  },
+  "pr61-04": {
+   "word": "グライダー",
+   "translit": "Guraidā",
+   "example": "グライダーは風に乗って飛びます。",
+   "examplePt": "O planador voa levado pelo vento.",
+   "pron": "gu-RAI-daa — 'dā' longo",
+   "curiosity": "グライダー vem do inglês 'glider'; 'gliding' é deslizar sem motor."
+  },
+  "pr61-05": {
+   "word": "飛行船",
+   "translit": "Hikōsen",
+   "example": "空に大きな飛行船が浮かんでいます。",
+   "examplePt": "Uma grande aeronave flutua no céu.",
+   "pron": "hi-KOO-sen — 'kō' longo",
+   "curiosity": "飛行船 = 飛行(voo) + 船(navio); 'navio de voo'."
+  },
+  "pr61-06": {
+   "word": "搭乗券",
+   "translit": "Tōjōken",
+   "example": "搭乗券を見せてください。",
+   "examplePt": "Mostre o cartão de embarque, por favor.",
+   "pron": "TOO-joo-ken — dois 'o' longos",
+   "curiosity": "搭乗券 = 搭乗 (embarcar) + 券 (bilhete)."
+  },
+  "pr61-07": {
+   "word": "手荷物受取所",
+   "translit": "Tenimotsu uketorijo",
+   "example": "手荷物受取所で荷物を待ちます。",
+   "examplePt": "Espero a bagagem na área de retirada.",
+   "pron": "te-ni-MOT-su u-ke-to-RI-jo — palavra longa; leia por partes",
+   "curiosity": "手荷物 = 'bagagem de mão'; 受取 = 'receber'; 所 = 'lugar'."
+  },
+  "pr61-08": {
+   "word": "搭乗口",
+   "translit": "Tōjōguchi",
+   "example": "搭乗口はどこですか？",
+   "examplePt": "Onde fica o portão de embarque?",
+   "pron": "TOO-joo-GU-chi — 'g' como em 'gato'",
+   "curiosity": "搭乗口 usa 口 (boca, entrada); 口 é 'guchi' em palavras compostas."
+  },
+  "pr62-01": {
+   "word": "料金所",
+   "translit": "Ryōkinjo",
+   "example": "高速道路の料金所で止まります。",
+   "examplePt": "Paro no pedágio da rodovia.",
+   "pron": "ryoo-KIN-jo — 'ryō' longo; 'j' como 'dj'",
+   "curiosity": "料金 = tarifa; 所 = lugar; a mesma 所 está em 案内所."
+  },
+  "pr62-02": {
+   "word": "横断歩道",
+   "translit": "Ōdan hodō",
+   "example": "横断歩道はどこですか？",
+   "examplePt": "Onde fica a faixa de pedestres?",
+   "pron": "OO-dan ho-DOO — 'ō' longos",
+   "curiosity": "横断 é 'atravessar'; 歩道 é 'calçada'; o nome junta as duas ideias."
+  },
+  "pr62-03": {
+   "word": "クラクション",
+   "translit": "Kurakushon",
+   "example": "後ろの車がクラクションを鳴らしました。",
+   "examplePt": "O carro de trás tocou a buzina.",
+   "pron": "ku-RA-ku-shon — 'sh' como 'ch'",
+   "curiosity": "クラクション vem de uma marca antiga de buzina, hoje é nome comum."
+  },
+  "pr62-04": {
+   "word": "バックミラー",
+   "translit": "Bakku mirā",
+   "example": "バックミラーで後ろを確認します。",
+   "examplePt": "Verifico atrás pelo retrovisor.",
+   "pron": "BAK-ku mi-RAA — 'kk' faz pausa",
+   "curiosity": "バックミラー é 'wasei-eigo': palavra japonesa feita com inglês."
+  },
+  "pr62-05": {
+   "word": "バン",
+   "translit": "Ban",
+   "example": "荷物を白いバンに積みます。",
+   "examplePt": "Coloco a bagagem na van branca.",
+   "pron": "BAN — uma sílaba só, 'n' nasal no fim",
+   "curiosity": "バン é 'van' do inglês; o 'v' vira 'b' no japonês."
+  },
+  "pr62-06": {
+   "word": "ピックアップトラック",
+   "translit": "Pikkuappu torakku",
+   "example": "ピックアップトラックは荷台が広いです。",
+   "examplePt": "A caminhonete tem caçamba ampla.",
+   "pron": "pik-ku-AP-pu to-RAK-ku — 'kk' e 'pp' fazem pausa",
+   "curiosity": "荷台 é 'caçamba'; 荷 (carga) + 台 (plataforma)."
+  },
+  "pr62-07": {
+   "word": "ジープ",
+   "translit": "Jīpu",
+   "example": "ジープは山道に強いです。",
+   "examplePt": "O jipe se dá bem em estradas de montanha.",
+   "pron": "JII-pu — 'jī' longo",
+   "curiosity": "ジープ vem do inglês 'jeep' e hoje nomeia qualquer utilitário de tração nas quatro rodas."
+  },
+  "pr62-08": {
+   "word": "ブレーキ",
+   "translit": "Burēki",
+   "example": "ブレーキを強くふみました。",
+   "examplePt": "Pisei forte no freio.",
+   "pron": "bu-REE-ki — 'rē' longo",
+   "curiosity": "ブレーキ vem do inglês 'brake'; 急ブレーキ é 'freada brusca'."
+  },
+  "pr63-01": {
+   "word": "クルーザー",
+   "translit": "Kurūzā",
+   "example": "友達とクルーザーで島へ行きました。",
+   "examplePt": "Fui à ilha de iate com meus amigos.",
+   "pron": "ku-RUU-zaa — 'rū' e 'zā' longos",
+   "curiosity": "クルーザー vem do inglês 'cruiser'; 'cruising' é navegar em passeio."
+  },
+  "pr63-02": {
+   "word": "いかだ",
+   "translit": "Ikada",
+   "example": "川をいかだで下ります。",
+   "examplePt": "Desço o rio de jangada.",
+   "pron": "i-KA-da — 3 sílabas curtas",
+   "curiosity": "いかだ também se escreve 筏; é feito de madeira amarrada."
+  },
+  "pr63-03": {
+   "word": "豪華客船",
+   "translit": "Gōka kyakusen",
+   "example": "豪華客船に乗ったことがありますか？",
+   "examplePt": "Você já viajou num transatlântico?",
+   "pron": "GOO-ka KYA-ku-sen — 'gō' longo",
+   "curiosity": "豪華 = luxuoso; 客船 = navio de passageiros."
+  },
+  "pr63-04": {
+   "word": "人力車",
+   "translit": "Jinrikisha",
+   "example": "京都で人力車に乗りました。",
+   "examplePt": "Andei de riquixá em Quioto.",
+   "pron": "jin-ri-KI-sha — 'sh' como 'ch'",
+   "curiosity": "人力車 literalmente é 'carro de força humana'; a palavra 'riquixá' vem dele."
+  },
+  "pr63-05": {
+   "word": "二輪馬車",
+   "translit": "Nirin basha",
+   "example": "二輪馬車が坂道を上ります。",
+   "examplePt": "A charrete sobe a ladeira.",
+   "pron": "ni-RIN BA-sha — 'sh' como 'ch'",
+   "curiosity": "二輪 = duas rodas; 馬車 = carruagem puxada por cavalos."
+  },
+  "pr63-06": {
+   "word": "プラットホーム",
+   "translit": "Purattohōmu",
+   "example": "電車がプラットホームに入ります。",
+   "examplePt": "O trem entra na plataforma.",
+   "pron": "pu-rat-to-HOO-mu — 'tt' pausa; 'hō' longo",
+   "curiosity": "No Japão se diz também ホーム; é a versão curta."
+  },
+  "pr63-07": {
+   "word": "車両",
+   "translit": "Sharyō",
+   "example": "先頭の車両は空いています。",
+   "examplePt": "O primeiro vagão está vazio.",
+   "pron": "sha-RYOO — 'sh' como 'ch'; 'ryō' longo",
+   "curiosity": "車両 é 'veículo ferroviário'; também vale para carros em geral."
+  },
+  "pr63-08": {
+   "word": "ゴンドラ",
+   "translit": "Gondora",
+   "example": "ゴンドラで町の川をまわります。",
+   "examplePt": "Passeio pelos canais da cidade de gôndola.",
+   "pron": "gon-DO-ra — 'n' nasal",
+   "curiosity": "ゴンドラ também é a cabine de um teleférico no Japão."
+  },
+  "pr64-01": {
+   "word": "民宿",
+   "translit": "Minshuku",
+   "example": "山の民宿に二日泊まりました。",
+   "examplePt": "Fiquei dois dias numa pousada na montanha.",
+   "pron": "min-SHUKU — 'sh' como 'ch'; o 'u' final quase some",
+   "curiosity": "民宿 é uma pousada familiar japonesa, com refeições caseiras."
+  },
+  "pr64-02": {
+   "word": "ホステル",
+   "translit": "Hosuteru",
+   "example": "ホステルは安くて便利です。",
+   "examplePt": "O albergue é barato e prático.",
+   "pron": "ho-SU-te-ru — 'su' perde o 'u'",
+   "curiosity": "ホステル vem do inglês 'hostel'; é bom para quem viaja com pouco dinheiro."
+  },
+  "pr64-03": {
+   "word": "リゾート",
+   "translit": "Rizōto",
+   "example": "夏はリゾートで泳ぎます。",
+   "examplePt": "No verão, nado no resort.",
+   "pron": "ri-ZOO-to — 'zō' longo",
+   "curiosity": "リゾート vem do inglês 'resort'; リゾート地 é 'local de veraneio'."
+  },
+  "pr64-04": {
+   "word": "ミニバー",
+   "translit": "Minibā",
+   "example": "ミニバーの飲み物は有料です。",
+   "examplePt": "As bebidas do frigobar são pagas.",
+   "pron": "mi-ni-BAA — 'bā' longo",
+   "curiosity": "ミニバー é 'mini + bar'; os quartos de hotel costumam ter um."
+  },
+  "pr64-05": {
+   "word": "記念品",
+   "translit": "Kinenhin",
+   "example": "旅の記念品を友達に渡します。",
+   "examplePt": "Dou uma lembrança da viagem à minha amiga.",
+   "pron": "ki-NEN-hin — 'n' nasal",
+   "curiosity": "記念 é 'comemoração'; 品 é 'item'; 'お土産' é outra opção."
+  },
+  "pr64-06": {
+   "word": "絵はがき",
+   "translit": "Ehagaki",
+   "example": "絵はがきはいくらですか？",
+   "examplePt": "Quanto custa o cartão-postal?",
+   "pron": "e-ha-GA-ki — 'g' como em 'gato'",
+   "curiosity": "絵 é 'desenho'; はがき é 'cartão postal'; juntos viram a palavra."
+  },
+  "pr64-07": {
+   "word": "遠足",
+   "translit": "Ensoku",
+   "example": "明日はクラスで遠足に行きます。",
+   "examplePt": "Amanhã a turma vai a uma excursão.",
+   "pron": "en-SO-ku — 'n' nasal",
+   "curiosity": "遠足 é um passeio escolar a pé; 遠(longe) + 足(pé)."
+  },
+  "pr64-08": {
+   "word": "展望台",
+   "translit": "Tenbōdai",
+   "example": "展望台から町が全部見えます。",
+   "examplePt": "Do mirante vejo a cidade inteira.",
+   "pron": "ten-BOO-dai — 'bō' longo",
+   "curiosity": "展望 é 'vista panorâmica'; 台 é 'plataforma'."
+  },
+  "pr65-01": {
+   "word": "ラップトップ",
+   "translit": "Rappu toppu",
+   "example": "ラップトップを持って旅行します。",
+   "examplePt": "Viajo levando o laptop.",
+   "pron": "rap-pu TOP-pu — 'pp' e 'tt' fazem pausas",
+   "curiosity": "ラップトップ vem do inglês 'laptop'; ノートパソコン é outra forma."
+  },
+  "pr65-02": {
+   "word": "タブレット",
+   "translit": "Taburetto",
+   "example": "タブレットを借りてもいいですか？",
+   "examplePt": "Posso pegar o tablet emprestado?",
+   "pron": "ta-bu-RET-to — 'tt' pausa",
+   "curiosity": "タブレット também significa 'comprimido' em contexto de remédio."
+  },
+  "pr65-03": {
+   "word": "モニター",
+   "translit": "Monitā",
+   "example": "新しいモニターは画面が大きいです。",
+   "examplePt": "O monitor novo tem tela grande.",
+   "pron": "MO-ni-TAA — 'tā' longo",
+   "curiosity": "モニター também pode ser 'quem testa um produto' no Japão."
+  },
+  "pr65-04": {
+   "word": "ウェブカメラ",
+   "translit": "Webu kamera",
+   "example": "ウェブカメラで友達と話します。",
+   "examplePt": "Falo com amigos pela webcam.",
+   "pron": "UE-bu KA-me-ra — 'we' soa como 'ue'",
+   "curiosity": "ウェブ vem de 'web'; カメラ vem de 'camera'."
+  },
+  "pr65-05": {
+   "word": "メモリーカード",
+   "translit": "Memorī kādo",
+   "example": "メモリーカードに写真を保存します。",
+   "examplePt": "Salvo as fotos no cartão de memória.",
+   "pron": "me-mo-RII KAA-do — dois sons longos",
+   "curiosity": "メモリー vem de 'memory'; カード de 'card'."
+  },
+  "pr65-06": {
+   "word": "ゲーム機",
+   "translit": "Gēmuki",
+   "example": "新しいゲーム機がほしいです。",
+   "examplePt": "Quero um console de jogos novo.",
+   "pron": "GEE-mu-ki — 'gē' longo",
+   "curiosity": "機 aparece em muitas máquinas: 洗濯機, 飛行機, ゲーム機."
+  },
+  "pr65-07": {
+   "word": "スマートウォッチ",
+   "translit": "Sumāto uotchi",
+   "example": "スマートウォッチで歩数を見ます。",
+   "examplePt": "Vejo os passos no smartwatch.",
+   "pron": "su-MAA-to UOT-chi — 'tch' como em 'tchau'",
+   "curiosity": "ウォッチ vem de 'watch'; 時計 é a palavra japonesa de relógio."
+  },
+  "pr65-08": {
+   "word": "スピーカー",
+   "translit": "Supīkā",
+   "example": "スピーカーの音が大きすぎます。",
+   "examplePt": "O som da caixa de som está alto demais.",
+   "pron": "su-PII-kaa — 'pī' e 'kā' longos",
+   "curiosity": "スピーカー vem de 'speaker'; também significa 'orador' em inglês."
+  },
+  "pr66-01": {
+   "word": "サーバー",
+   "translit": "Sābā",
+   "example": "サーバーが止まって動きません。",
+   "examplePt": "O servidor parou e não funciona.",
+   "pron": "SAA-baa — duas vogais longas",
+   "curiosity": "サーバー vem do inglês 'server'; ビールサーバー é a chopeira de bares."
+  },
+  "pr66-02": {
+   "word": "ブラウザ",
+   "translit": "Burauza",
+   "example": "ブラウザで地図を開きます。",
+   "examplePt": "Abro o mapa no navegador.",
+   "pron": "bu-RAU-za — 'rau' soa como 'rau'",
+   "curiosity": "ブラウザ vem de 'browser'; 'browse' é 'folhear'."
+  },
+  "pr66-03": {
+   "word": "ダウンロード",
+   "translit": "Daunrōdo",
+   "example": "写真をダウンロードしました。",
+   "examplePt": "Baixei a foto.",
+   "pron": "dau-n-ROO-do — o 'n' nasal; 'rō' longo",
+   "curiosity": "ダウンロード é 'download'; o 'ロ' é 'ro', não 'lo'."
+  },
+  "pr66-04": {
+   "word": "ウイルス対策ソフト",
+   "translit": "Uirusu taisaku sofuto",
+   "example": "ウイルス対策ソフトは入れましたか？",
+   "examplePt": "Você instalou o antivírus?",
+   "pron": "U-i-RU-su TAI-sa-ku SO-fu-to — palavra longa",
+   "curiosity": "対策 = medida contra; ソフト = software."
+  },
+  "pr66-05": {
+   "word": "ハッカー",
+   "translit": "Hakkā",
+   "example": "ハッカーは暗号を調べます。",
+   "examplePt": "O hacker estuda os códigos.",
+   "pron": "hak-KAA — 'kk' pausa",
+   "curiosity": "ハッカー vem do inglês 'hacker'; no cotidiano é neutro."
+  },
+  "pr66-06": {
+   "word": "プロフィール",
+   "translit": "Purofīru",
+   "example": "プロフィールの写真を変えました。",
+   "examplePt": "Troquei a foto do perfil.",
+   "pron": "pu-ro-FII-ru — 'fī' longo",
+   "curiosity": "プロフィール vem de 'profile'; também significa 'perfil' de pessoa."
+  },
+  "pr66-07": {
+   "word": "ハッシュタグ",
+   "translit": "Hasshu tagu",
+   "example": "写真にハッシュタグをつけます。",
+   "examplePt": "Coloco hashtag na foto.",
+   "pron": "has-SHU TA-gu — 'ss' pausa; 'sh' como 'ch'",
+   "curiosity": "ハッシュ vem de 'hash' (#), タグ vem de 'tag'."
+  },
+  "pr66-08": {
+   "word": "通知",
+   "translit": "Tsūchi",
+   "example": "スマホに通知が来ました。",
+   "examplePt": "Chegou uma notificação no celular.",
+   "pron": "TSUU-chi — 'tsū' longo",
+   "curiosity": "通知 = 通(passar) + 知(saber); 'avisar' em geral."
+  },
+  "pr67-01": {
+   "word": "報道",
+   "translit": "Hōdō",
+   "example": "昨夜の報道を見ましたか？",
+   "examplePt": "Você viu a reportagem de ontem à noite?",
+   "pron": "HOO-doo — dois sons longos",
+   "curiosity": "報道 é 'reportagem' e 'divulgação de notícia'."
+  },
+  "pr67-02": {
+   "word": "見出し",
+   "translit": "Midashi",
+   "example": "新聞の見出しは大きい文字です。",
+   "examplePt": "A manchete do jornal tem letras grandes.",
+   "pron": "mi-da-SHI — 'sh' como 'ch'",
+   "curiosity": "見出し = 見(ver) + 出し(sair): 'o que salta aos olhos'."
+  },
+  "pr67-03": {
+   "word": "予告編",
+   "translit": "Yokokuhen",
+   "example": "映画の予告編が始まりました。",
+   "examplePt": "O trailer do filme começou.",
+   "pron": "yo-ko-ku-HEN — 'hen' soa como 'hen' em 'rendimento'",
+   "curiosity": "予告 = aviso prévio; 編 = parte editada."
+  },
+  "pr67-04": {
+   "word": "エピソード",
+   "translit": "Episōdo",
+   "example": "今週のエピソードは面白かったです。",
+   "examplePt": "O episódio desta semana foi divertido.",
+   "pron": "e-pi-SOO-do — 'sō' longo",
+   "curiosity": "エピソード também quer dizer 'anedota' ou 'fato curioso' em japonês."
+  },
+  "pr67-05": {
+   "word": "字幕",
+   "translit": "Jimaku",
+   "example": "日本語の字幕はありますか？",
+   "examplePt": "Há legendas em japonês?",
+   "pron": "ji-MA-ku — 'j' como 'dj'",
+   "curiosity": "字幕 = 字(letra) + 幕(cortina); as letras são como cortina na tela."
+  },
+  "pr67-06": {
+   "word": "オーケストラ",
+   "translit": "Ōkesutora",
+   "example": "町のオーケストラが演奏します。",
+   "examplePt": "A orquestra da cidade toca.",
+   "pron": "OO-ke-su-to-ra — 'ō' longo",
+   "curiosity": "オーケストラ vem do grego 'orchestra', o espaço à frente do palco do teatro antigo."
+  },
+  "pr67-07": {
+   "word": "フェスティバル",
+   "translit": "Fesutibaru",
+   "example": "夏のフェスティバルが楽しみです。",
+   "examplePt": "Estou ansioso pelo festival de verão.",
+   "pron": "fe-su-ti-BA-ru — 'fe' suave",
+   "curiosity": "フェスティバル é 'festival'; também se encurta para フェス."
+  },
+  "pr67-08": {
+   "word": "アニメ",
+   "translit": "Anime",
+   "example": "子供はアニメが大好きです。",
+   "examplePt": "As crianças adoram desenho animado.",
+   "pron": "a-NI-me — 'a' aberto, 'me' no fim",
+   "curiosity": "アニメ é abreviação de アニメーション; no Brasil usa-se também 'anime'."
+  },
+  "pr68-01": {
+   "word": "アンドロイド",
+   "translit": "Andoroido",
+   "example": "アンドロイドは泣くでしょうか？",
+   "examplePt": "Será que um androide chora?",
+   "pron": "an-do-ro-I-do — 'n' nasal",
+   "curiosity": "アンドロイド vem do grego 'andros', homem, e 'eidos', forma."
+  },
+  "pr68-02": {
+   "word": "ホログラム",
+   "translit": "Horoguramu",
+   "example": "ホログラムが空中に絵を映します。",
+   "examplePt": "O holograma projeta uma imagem no ar.",
+   "pron": "ho-ro-GU-ra-mu — 'gu' leve",
+   "curiosity": "ホログラム vem do inglês 'hologram'; o 'ム' final é 'mu'."
+  },
+  "pr68-03": {
+   "word": "仮想現実",
+   "translit": "Kasō genjitsu",
+   "example": "仮想現実の世界を歩きます。",
+   "examplePt": "Caminho pelo mundo da realidade virtual.",
+   "pron": "ka-SOO gen-JI-tsu — 'sō' longo",
+   "curiosity": "仮想 = imaginário; 現実 = realidade; combinam bem."
+  },
+  "pr68-04": {
+   "word": "クローン",
+   "translit": "Kurōn",
+   "example": "クローンは同じ遺伝子を持ちます。",
+   "examplePt": "O clone tem os mesmos genes.",
+   "pron": "ku-ROON — 'rō' longo",
+   "curiosity": "クローン vem do inglês 'clone', do grego 'klon' (broto)."
+  },
+  "pr68-05": {
+   "word": "回路",
+   "translit": "Kairo",
+   "example": "電子回路に電気が流れます。",
+   "examplePt": "A eletricidade flui pelo circuito eletrônico.",
+   "pron": "KAI-ro — 'kai' soa como 'cai'",
+   "curiosity": "回 (girar) + 路 (caminho): a corrente percorre um percurso fechado."
+  },
+  "pr68-06": {
+   "word": "宇宙探査機",
+   "translit": "Uchū tansaki",
+   "example": "宇宙探査機が火星に着きました。",
+   "examplePt": "A sonda chegou a Marte.",
+   "pron": "u-CHUU tan-SA-ki — 'chū' longo; 'n' nasal",
+   "curiosity": "宇宙 (cosmos) + 探査 (exploração) + 機 (máquina)."
+  },
+  "pr68-07": {
+   "word": "宇宙服",
+   "translit": "Uchūfuku",
+   "example": "宇宙服を着て外へ出ます。",
+   "examplePt": "Visto o traje espacial e saio.",
+   "pron": "u-CHUU-fu-ku — 'chū' longo",
+   "curiosity": "宇宙 = cosmos; 服 = roupa; juntos viram 'roupa do cosmos'."
+  },
+  "pr68-08": {
+   "word": "レーザー",
+   "translit": "Rēzā",
+   "example": "レーザーの光はまっすぐ進みます。",
+   "examplePt": "A luz do laser segue em linha reta.",
+   "pron": "REE-zaa — sons longos",
+   "curiosity": "レーザー vem da sigla inglesa 'laser' (amplificação de luz por emissão estimulada)."
+  },
+  "pr69-01": {
+   "word": "差出人",
+   "translit": "Sashidashinin",
+   "example": "差出人の名前が書いてありません。",
+   "examplePt": "O nome do remetente não está escrito.",
+   "pron": "sa-shi-da-SHI-nin — 'sh' como 'ch'",
+   "curiosity": "差出人 = 差し出す(enviar) + 人(pessoa)."
+  },
+  "pr69-02": {
+   "word": "宛先",
+   "translit": "Atesaki",
+   "example": "宛先はここで合っていますか？",
+   "examplePt": "O endereço do destinatário está certo aqui?",
+   "pron": "a-te-SA-ki — quatro sílabas curtas",
+   "curiosity": "宛先 é 'destino'; 宛 (endereçar) + 先 (à frente)."
+  },
+  "pr69-03": {
+   "word": "封印",
+   "translit": "Fūin",
+   "example": "手紙に赤い封印を押します。",
+   "examplePt": "Aplico um lacre vermelho na carta.",
+   "pron": "FUU-in — 'fū' longo",
+   "curiosity": "封印 = 封(selar) + 印(carimbo)."
+  },
+  "pr69-04": {
+   "word": "インク壺",
+   "translit": "Inkutsubo",
+   "example": "インク壺に筆をひたします。",
+   "examplePt": "Molho o pincel no tinteiro.",
+   "pron": "in-ku-TSU-bo — 'ts' como em 'tsunami'",
+   "curiosity": "壺 (tsubo) é 'pote'; inkutsubo é 'pote de tinta'."
+  },
+  "pr69-05": {
+   "word": "印刷所",
+   "translit": "Insatsujo",
+   "example": "印刷所でチラシを作ります。",
+   "examplePt": "Faço folhetos na gráfica.",
+   "pron": "in-SAT-su-jo — 'ts' como em 'tsunami'",
+   "curiosity": "印刷 = imprimir; 所 = lugar."
+  },
+  "pr69-06": {
+   "word": "チラシ",
+   "translit": "Chirashi",
+   "example": "駅前でチラシをもらいました。",
+   "examplePt": "Recebi um panfleto em frente à estação.",
+   "pron": "chi-RA-shi — 'ch' como 'tch'",
+   "curiosity": "チラシ vem de 散らす (espalhar); folhetos são 'espalhados'."
+  },
+  "pr69-07": {
+   "word": "電報",
+   "translit": "Denpō",
+   "example": "昔は電報で急ぎの知らせを送りました。",
+   "examplePt": "Antigamente enviavam-se avisos urgentes por telegrama.",
+   "pron": "den-POO — 'pō' longo",
+   "curiosity": "電報 = 電(elétrico) + 報(aviso)."
+  },
+  "pr69-08": {
+   "word": "レターヘッド",
+   "translit": "Retāheddo",
+   "example": "レターヘッドには会社の名前があります。",
+   "examplePt": "O papel timbrado tem o nome da empresa.",
+   "pron": "re-taa-HED-do — 'dd' pausa",
+   "curiosity": "レターヘッド vem do inglês 'letterhead'."
+  },
+  "pr70-01": {
+   "word": "カードゲーム",
+   "translit": "Kādo gēmu",
+   "example": "カードゲームで夜遅くまで遊びました。",
+   "examplePt": "Brinquei até tarde com jogo de cartas.",
+   "pron": "KAA-do GEE-mu — sons longos",
+   "curiosity": "カード é 'carta' e ゲーム é 'jogo'; juntos formam 'jogo de cartas'."
+  },
+  "pr70-02": {
+   "word": "ルーレット",
+   "translit": "Rūretto",
+   "example": "ルーレットの玉が回っています。",
+   "examplePt": "A bolinha da roleta está girando.",
+   "pron": "RUU-ret-to — 'tt' pausa",
+   "curiosity": "ルーレットは 'roleta' em francês; também existe em jogos de festa."
+  },
+  "pr70-03": {
+   "word": "ポーカー",
+   "translit": "Pōkā",
+   "example": "ポーカーは顔に出さないゲームです。",
+   "examplePt": "O pôquer é um jogo de cara fechada.",
+   "pron": "POO-kaa — dois sons longos",
+   "curiosity": "ポーカー é 'poker'; 'ポーカーフェイス' quer dizer 'cara de paisagem'."
+  },
+  "pr70-04": {
+   "word": "ビンゴ",
+   "translit": "Bingo",
+   "example": "ビンゴ大会で一等が当たりました。",
+   "examplePt": "Ganhei o primeiro prêmio no bingo.",
+   "pron": "BIN-go — 'g' de 'gato'",
+   "curiosity": "ビンゴ também é exclamação quando a resposta é certa."
+  },
+  "pr70-05": {
+   "word": "宝くじ",
+   "translit": "Takarakuji",
+   "example": "宝くじは当たりましたか？",
+   "examplePt": "Você ganhou na loteria?",
+   "pron": "ta-ka-ra-KU-ji — 'ji' como 'dji'",
+   "curiosity": "宝 = tesouro; くじ = sorteio: 'sorteio do tesouro'."
+  },
+  "pr70-06": {
+   "word": "ドミノ",
+   "translit": "Domino",
+   "example": "ドミノを並べて倒します。",
+   "examplePt": "Alinho e derrubo as peças de dominó.",
+   "pron": "do-MI-no — três sílabas curtas",
+   "curiosity": "ドミノ vem do inglês 'domino'; 'ドミノ倒し' é o efeito cascata."
+  },
+  "pr70-07": {
+   "word": "抽選",
+   "translit": "Chūsen",
+   "example": "抽選で旅行券が当たります。",
+   "examplePt": "Ganha-se uma passagem de viagem por sorteio.",
+   "pron": "CHUU-sen — 'chū' longo",
+   "curiosity": "抽選 = 抽(tirar) + 選(escolher); 'tirar na sorte'."
+  },
+  "pr70-08": {
+   "word": "賭け",
+   "translit": "Kake",
+   "example": "この試合に賭けるのはやめます。",
+   "examplePt": "Vou parar de apostar nesta partida.",
+   "pron": "KA-ke — duas sílabas curtas",
+   "curiosity": "賭け é 'aposta'; 賭ける é o verbo 'apostar'."
+  },
+  "pr71-01": {
+   "word": "スーツ",
+   "translit": "Sūtsu",
+   "example": "お父さんは毎日スーツを着ます。",
+   "examplePt": "Meu pai veste terno todo dia.",
+   "pron": "SUU-tsu — 'sū' longo; 'ts' como em 'tsunami'",
+   "curiosity": "スーツ vem do inglês 'suit'; 'スーツケース' é 'mala'."
+  },
+  "pr71-02": {
+   "word": "ジーンズ",
+   "translit": "Jīnzu",
+   "example": "ジーンズは丈夫で人気があります。",
+   "examplePt": "O jeans é resistente e popular.",
+   "pron": "JIIN-zu — 'jī' longo",
+   "curiosity": "ジーンズ vem do inglês 'jeans', e é sempre usado no plural."
+  },
+  "pr71-03": {
+   "word": "スカート",
+   "translit": "Sukāto",
+   "example": "このスカートは何色ですか？",
+   "examplePt": "De que cor é esta saia?",
+   "pron": "su-KAA-to — 'kā' longo",
+   "curiosity": "スカート vem do inglês 'skirt'."
+  },
+  "pr71-04": {
+   "word": "ショートパンツ",
+   "translit": "Shōto pantsu",
+   "example": "夏はショートパンツで出かけます。",
+   "examplePt": "No verão, saio de shorts.",
+   "pron": "SHOO-to PAN-tsu — 'shō' longo",
+   "curiosity": "パンツ no Japão pode significar 'calça' ou 'cueca'."
+  },
+  "pr71-05": {
+   "word": "ポンチョ",
+   "translit": "Poncho",
+   "example": "雨の日はポンチョを着ます。",
+   "examplePt": "Em dias de chuva, visto um poncho.",
+   "pron": "PON-cho — 'ch' como 'tch'",
+   "curiosity": "ポンチョ é escrito em katakana, como muitas roupas de origem estrangeira."
+  },
+  "pr71-06": {
+   "word": "チュチュ",
+   "translit": "Chuchu",
+   "example": "バレリーナはチュチュを着ています。",
+   "examplePt": "A bailarina veste um tutu.",
+   "pron": "CHU-chu — 'ch' como 'tch'",
+   "curiosity": "チュチュ vem do francês 'tutu'; é a saia do balé."
+  },
+  "pr71-07": {
+   "word": "アノラック",
+   "translit": "Anorakku",
+   "example": "寒い山ではアノラックが役に立ちます。",
+   "examplePt": "Em montanhas frias, o anoraque ajuda.",
+   "pron": "a-no-RAK-ku — 'kk' pausa",
+   "curiosity": "アノラック é um casaco com capuz que protege do vento e da chuva leve."
+  },
+  "pr71-08": {
+   "word": "カーディガン",
+   "translit": "Kādigan",
+   "example": "寒いのでカーディガンを着ます。",
+   "examplePt": "Como está frio, visto um cardigã.",
+   "pron": "KAA-di-gan — 'kā' longo; 'di' é 'di' direto",
+   "curiosity": "カーディガン vem do inglês 'cardigan'."
+  },
+  "pr72-01": {
+   "word": "ローファー",
+   "translit": "Rōfā",
+   "example": "学校にはローファーで行きます。",
+   "examplePt": "Vou à escola de mocassim.",
+   "pron": "ROO-faa — 'rō' e 'fā' longos",
+   "curiosity": "ローファー vem do inglês 'loafer'."
+  },
+  "pr72-02": {
+   "word": "バレエシューズ",
+   "translit": "Bareeshūzu",
+   "example": "バレエシューズは軽くてやわらかいです。",
+   "examplePt": "A sapatilha de balé é leve e macia.",
+   "pron": "ba-REE-e SHUU-zu — 'ē' longo",
+   "curiosity": "バレエ vem do francês 'ballet'; シューズ de 'shoes'."
+  },
+  "pr72-03": {
+   "word": "編み上げ靴",
+   "translit": "Amiage gutsu",
+   "example": "山登りには編み上げ靴が必要です。",
+   "examplePt": "Para escalar montanhas, é preciso um coturno.",
+   "pron": "a-mi-A-ge GU-tsu — 'g' de 'gato'",
+   "curiosity": "編み上げ = 'amarrado em cruz'; 靴 = sapato."
+  },
+  "pr72-04": {
+   "word": "スパイク",
+   "translit": "Supaiku",
+   "example": "サッカーのスパイクを新しく買いました。",
+   "examplePt": "Comprei chuteiras novas de futebol.",
+   "pron": "su-PAI-ku — 'pai' soa como 'pai'",
+   "curiosity": "スパイク é 'spike' (ponta de metal), nome das chuteiras."
+  },
+  "pr72-05": {
+   "word": "ティアラ",
+   "translit": "Tiara",
+   "example": "お姫様は頭にティアラをつけます。",
+   "examplePt": "A princesa usa uma tiara na cabeça.",
+   "pron": "TI-a-ra — o 'ti' é 'ti' direto, como 'tia'",
+   "curiosity": "O som 'ティ' (ti) só existe em palavras estrangeiras; antes se dizia 'chi' em empréstimos."
+  },
+  "pr72-06": {
+   "word": "ブレスレット",
+   "translit": "Buresuretto",
+   "example": "ブレスレットを手首にまきます。",
+   "examplePt": "Coloco a pulseira no pulso.",
+   "pron": "bu-re-su-RET-to — 'tt' pausa",
+   "curiosity": "ブレスレット vem do inglês 'bracelet'."
+  },
+  "pr72-07": {
+   "word": "長靴",
+   "translit": "Nagagutsu",
+   "example": "長靴は玄関にありますか？",
+   "examplePt": "As galochas estão na entrada?",
+   "pron": "na-ga-GU-tsu — 'g' de 'gato'",
+   "curiosity": "長靴 = 長(comprido) + 靴(sapato), uma bota de borracha."
+  },
+  "pr72-08": {
+   "word": "ストール",
+   "translit": "Sutōru",
+   "example": "冬はストールを首にまきます。",
+   "examplePt": "No inverno, enrolo o xale no pescoço.",
+   "pron": "su-TOO-ru — 'tō' longo",
+   "curiosity": "ストール vem do inglês 'stole'; é um xale leve."
+  },
+  "pr73-01": {
+   "word": "マスカラ",
+   "translit": "Masukara",
+   "example": "マスカラでまつげを長く見せます。",
+   "examplePt": "Faço os cílios parecerem longos com rímel.",
+   "pron": "ma-su-KA-ra — 'su' perde o 'u'",
+   "curiosity": "マスカラ é katakana; 'まつげ' é o cílio, e 'まつげエクステ' é o alongamento."
+  },
+  "pr73-02": {
+   "word": "香水",
+   "translit": "Kōsui",
+   "example": "この香水は花のにおいがします。",
+   "examplePt": "Este perfume tem cheiro de flor.",
+   "pron": "KOO-sui — 'kō' longo",
+   "curiosity": "香水 = 香(aroma) + 水(água): 'água perfumada'."
+  },
+  "pr73-03": {
+   "word": "シャンプー",
+   "translit": "Shanpū",
+   "example": "このシャンプーはいい香りですか？",
+   "examplePt": "Este xampu tem bom cheiro?",
+   "pron": "shan-PUU — 'sh' como 'ch'; 'pū' longo",
+   "curiosity": "シャンプー vem do inglês 'shampoo', do hindi."
+  },
+  "pr73-04": {
+   "word": "くし",
+   "translit": "Kushi",
+   "example": "くしで髪をとかします。",
+   "examplePt": "Penteio o cabelo com o pente.",
+   "pron": "KU-shi — 'sh' como 'ch'",
+   "curiosity": "くし também aparece em 串 (espeto) — o mesmo som, kanji diferente."
+  },
+  "pr73-05": {
+   "word": "ドライヤー",
+   "translit": "Doraiyā",
+   "example": "ドライヤーで髪をかわかします。",
+   "examplePt": "Seco o cabelo com o secador.",
+   "pron": "do-RAI-yaa — 'yā' longo",
+   "curiosity": "ドライヤー vem do inglês 'dryer'; o 'ヤー' final é longo."
+  },
+  "pr73-06": {
+   "word": "マニキュア",
+   "translit": "Manikyua",
+   "example": "赤いマニキュアをぬりました。",
+   "examplePt": "Passei esmalte vermelho.",
+   "pron": "ma-NI-kyu-a — 'kyu' soa como 'quiu'",
+   "curiosity": "マニキュア vem do francês 'manucure'; 'ペディキュア' é para os pés."
+  },
+  "pr73-07": {
+   "word": "毛抜き",
+   "translit": "Kenuki",
+   "example": "毛抜きでとげをぬきます。",
+   "examplePt": "Tiro o espinho com a pinça.",
+   "pron": "ke-NU-ki — três sílabas curtas",
+   "curiosity": "毛抜き = 毛(pelo) + 抜き(tirar)."
+  },
+  "pr73-08": {
+   "word": "ヘアカラー",
+   "translit": "Heakarā",
+   "example": "ヘアカラーで髪を明るくしました。",
+   "examplePt": "Deixei o cabelo mais claro com tintura.",
+   "pron": "HE-a ka-RAA — 'kā' longo",
+   "curiosity": "ヘアカラー é 'hair color'; é uma palavra katakana comum."
+  },
+  "pr74-01": {
+   "word": "色鉛筆",
+   "translit": "Iroenpitsu",
+   "example": "色鉛筆で花の絵を描きます。",
+   "examplePt": "Desenho uma flor com lápis de cor.",
+   "pron": "i-ro-EN-pit-su — 'ts' como em 'tsunami'",
+   "curiosity": "色鉛筆 = 色(cor) + 鉛筆(lápis)."
+  },
+  "pr74-02": {
+   "word": "蛍光ペン",
+   "translit": "Keikō pen",
+   "example": "大事な所に蛍光ペンで線を引きます。",
+   "examplePt": "Traço os pontos importantes com marca-texto.",
+   "pron": "KEI-koo PEN — 'kō' longo",
+   "curiosity": "蛍光 é 'fluorescência'; ペン é 'caneta'."
+  },
+  "pr74-03": {
+   "word": "鉛筆削り",
+   "translit": "Enpitsu kezuri",
+   "example": "鉛筆削りで鉛筆を削ります。",
+   "examplePt": "Apuro o lápis com o apontador.",
+   "pron": "en-PIT-su ke-ZU-ri — 'ts' como em 'tsunami'",
+   "curiosity": "鉛筆削り = 鉛筆(lápis) + 削り(raspar)."
+  },
+  "pr74-04": {
+   "word": "コンパス",
+   "translit": "Konpasu",
+   "example": "コンパスで円を描きます。",
+   "examplePt": "Desenho um círculo com o compasso.",
+   "pron": "kon-PA-su — o 'n' é nasal",
+   "curiosity": "コンパス é a mesma palavra do compasso de bússola."
+  },
+  "pr74-05": {
+   "word": "油粘土",
+   "translit": "Aburanendo",
+   "example": "油粘土で動物を作ります。",
+   "examplePt": "Faço animais com massinha.",
+   "pron": "a-bu-ra-NEN-do — 'n' nasal",
+   "curiosity": "油粘土 = 油(óleo) + 粘土(argila); não seca."
+  },
+  "pr74-06": {
+   "word": "筆箱",
+   "translit": "Fudebako",
+   "example": "筆箱は持ってきましたか？",
+   "examplePt": "Você trouxe o estojo?",
+   "pron": "fu-de-BA-ko — 'f' suave; 'b' em 'bako'",
+   "curiosity": "筆箱 = 筆(pincel) + 箱(caixa); 'caixa de pincéis'."
+  },
+  "pr74-07": {
+   "word": "お弁当箱",
+   "translit": "Obentōbako",
+   "example": "お弁当箱にご飯を詰めます。",
+   "examplePt": "Coloco arroz na marmita.",
+   "pron": "o-ben-TOO-ba-ko — 'tō' longo",
+   "curiosity": "お弁当箱 = お弁当(marmita) + 箱(caixa)."
+  },
+  "pr74-08": {
+   "word": "地図帳",
+   "translit": "Chizuchō",
+   "example": "地図帳で国の位置を調べます。",
+   "examplePt": "Procuro a posição do país no atlas.",
+   "pron": "chi-zu-CHOO — 'ch' como 'tch'; 'chō' longo",
+   "curiosity": "地図帳 = 地図(mapa) + 帳(caderno)."
+  },
+  "pr75-01": {
+   "word": "成績表",
+   "translit": "Seisekihyō",
+   "example": "成績表を親に見せました。",
+   "examplePt": "Mostrei o boletim aos meus pais.",
+   "pron": "SEI-se-ki-hyoo — 'hyō' longo",
+   "curiosity": "成績 é 'resultado, nota'; 表 é 'tabela'; juntos formam o boletim do aluno."
+  },
+  "pr75-02": {
+   "word": "休み時間",
+   "translit": "Yasumijikan",
+   "example": "休み時間にみんなで遊びます。",
+   "examplePt": "No recreio, todos brincam juntos.",
+   "pron": "ya-su-mi-JI-kan — 'j' como 'dj'",
+   "curiosity": "休み = descanso; 時間 = tempo."
+  },
+  "pr75-03": {
+   "word": "給食",
+   "translit": "Kyūshoku",
+   "example": "今日の給食は何ですか？",
+   "examplePt": "O que é a merenda de hoje?",
+   "pron": "KYUU-sho-ku — 'kyū' longo",
+   "curiosity": "給食 é a refeição servida nas escolas japonesas; em muitas, os alunos servem a comida."
+  },
+  "pr75-04": {
+   "word": "大学入試",
+   "translit": "Daigaku nyūshi",
+   "example": "大学入試はいつですか？",
+   "examplePt": "Quando é o vestibular?",
+   "pron": "dai-GA-ku NYUU-shi — 'nyū' longo",
+   "curiosity": "入試 é abreviação de 入学試験 (prova de ingresso)."
+  },
+  "pr75-05": {
+   "word": "授業料",
+   "translit": "Jugyōryō",
+   "example": "授業料は毎月はらいます。",
+   "examplePt": "A mensalidade é paga todo mês.",
+   "pron": "ju-GYOO-ryoo — 'gyō' e 'ryō' longos",
+   "curiosity": "授業 = aula; 料 = taxa, valor cobrado; vale também em 料金."
+  },
+  "pr75-06": {
+   "word": "奨学金",
+   "translit": "Shōgakukin",
+   "example": "奨学金で大学に通っています。",
+   "examplePt": "Estudo na universidade com bolsa.",
+   "pron": "SHOO-ga-ku-kin — 'shō' longo",
+   "curiosity": "奨学金 = 奨(incentivar) + 学(estudo) + 金(dinheiro)."
+  },
+  "pr75-07": {
+   "word": "階段教室",
+   "translit": "Kaidan kyōshitsu",
+   "example": "階段教室は席が高くなっています。",
+   "examplePt": "No anfiteatro, os assentos sobem em degraus.",
+   "pron": "KAI-dan KYOO-shi-tsu — 'kyō' longo",
+   "curiosity": "階段 = escada; 教室 = sala de aula."
+  },
+  "pr75-08": {
+   "word": "キャンパス",
+   "translit": "Kyanpasu",
+   "example": "キャンパスは広いですか？",
+   "examplePt": "O campus é grande?",
+   "pron": "KYAN-pa-su — 'kya' soa como 'quia'",
+   "curiosity": "キャンパス vem do inglês 'campus'; do latim 'campus'."
+  },
+  "pr76-01": {
+   "word": "ガラスビーカー",
+   "translit": "Garasu bīkā",
+   "example": "水をガラスビーカーに入れます。",
+   "examplePt": "Coloco água no béquer de vidro.",
+   "pron": "GA-ra-su BII-kaa — 'bī' e 'kā' são vogais longas, segure o som",
+   "curiosity": "O ビーカー vem do inglês 'beaker'; na escola costuma ter marcas de volume."
+  },
+  "pr76-02": {
+   "word": "丸底フラスコ",
+   "translit": "Marusoko furasuko",
+   "example": "丸底フラスコで液体を温めます。",
+   "examplePt": "Aqueço o líquido no balão de fundo redondo.",
+   "pron": "ma-ru-SO-ko fu-ra-SU-ko — 'su' final quase mudo",
+   "curiosity": "丸底 quer dizer 'fundo redondo': o nome descreve o formato do balão."
+  },
+  "pr76-03": {
+   "word": "モルモット",
+   "translit": "Morumotto",
+   "example": "モルモットにそっとさわります。",
+   "examplePt": "Toco a cobaia com delicadeza.",
+   "pron": "mo-ru-MOT-to — o 'tt' é uma pausa curtinha antes do 'to'",
+   "curiosity": "モルモット também se usa em sentido figurado, para quem 'serve de teste'."
+  },
+  "pr76-04": {
+   "word": "方程式",
+   "translit": "Hōteishiki",
+   "example": "この方程式は解けますか？",
+   "examplePt": "Você consegue resolver esta equação?",
+   "pron": "hoo-tei-SHI-ki — 'hō' longo, 'ei' soa como 'êi', 'shi' como 'chi' suave",
+   "curiosity": "式 (shiki) é 'expressão'; é a mesma peça de 数式, a fórmula matemática."
+  },
+  "pr76-05": {
+   "word": "分子",
+   "translit": "Bunshi",
+   "example": "水の分子はとても小さいです。",
+   "examplePt": "A molécula da água é muito pequena.",
+   "pron": "BUN-shi — 'shi' parecido com 'xi' em 'xixi'",
+   "curiosity": "分子 também é o numerador de uma fração; o denominador é 分母."
+  },
+  "pr76-06": {
+   "word": "菌類",
+   "translit": "Kinrui",
+   "example": "菌類は森の木かげで育ちます。",
+   "examplePt": "Os fungos crescem à sombra da floresta.",
+   "pron": "KIN-ru-i — o 'r' japonês é um toque leve da língua, entre 'r' e 'l'",
+   "curiosity": "類 indica 'categoria': 菌類 é o grupo (reino) de todos os fungos."
+  },
+  "pr76-07": {
+   "word": "虫めがね",
+   "translit": "Mushimegane",
+   "example": "虫めがねで小さい葉を見ます。",
+   "examplePt": "Olho a folhinha com a lupa.",
+   "pron": "MU-shi-me-GA-ne — o 'u' de 'mu' é curto; 'g' como em 'gato'",
+   "curiosity": "虫 (inseto) + めがね (óculos): literalmente 'óculos para ver insetos'."
+  },
+  "pr76-08": {
+   "word": "仮説",
+   "translit": "Kasetsu",
+   "example": "先生は仮説を立てましたか？",
+   "examplePt": "O professor levantou uma hipótese?",
+   "pron": "KA-se-tsu — 'ts' soa como o 'ts' de 'tsé-tsé', numa só emissão",
+   "curiosity": "仮 significa 'provisório': 仮説 é uma explicação ainda por comprovar."
+  },
+  "pr77-01": {
+   "word": "おつり",
+   "translit": "Otsuri",
+   "example": "おつりは百円です。",
+   "examplePt": "O troco é de cem ienes.",
+   "pron": "o-TSU-ri — 'tsu' com língua nos dentes, sem vogal forte",
+   "curiosity": "Ao pagar, diz-se 'おつりです' ao devolver o troco; o prefixo お dá tom polido."
+  },
+  "pr77-02": {
+   "word": "金庫",
+   "translit": "Kinko",
+   "example": "金庫のかぎをなくしました。",
+   "examplePt": "Perdi a chave do cofre.",
+   "pron": "KIN-ko — as duas sílabas têm a mesma força",
+   "curiosity": "金 (ouro/dinheiro) + 庫 (depósito): um 'depósito de dinheiro'."
+  },
+  "pr77-03": {
+   "word": "レジ",
+   "translit": "Reji",
+   "example": "レジはどこにありますか？",
+   "examplePt": "Onde fica a caixa registradora?",
+   "pron": "RE-ji — 'ji' como o 'dji' de 'djim', bem curto",
+   "curiosity": "レジ é abreviação de レジスター, do inglês 'register'."
+  },
+  "pr77-04": {
+   "word": "家賃",
+   "translit": "Yachin",
+   "example": "毎月、家賃をはらいます。",
+   "examplePt": "Pago o aluguel todo mês.",
+   "pron": "YA-chin — 'ya' como em 'yakisoba', 'chin' como 'tchin'",
+   "curiosity": "家 (casa) + 賃 (pagamento): 'pagamento da casa'. 賃 aparece em 運賃, a tarifa."
+  },
+  "pr77-05": {
+   "word": "おこづかい",
+   "translit": "Okozukai",
+   "example": "兄は毎週おこづかいをもらいます。",
+   "examplePt": "Meu irmão recebe mesada toda semana.",
+   "pron": "o-ko-ZU-ka-i — 'zu' vem do 'tsu' com som sonoro, como 'dzu'",
+   "curiosity": "Escreve-se também お小遣い; vem de 小遣い, 'pequeno gasto'."
+  },
+  "pr77-06": {
+   "word": "金の延べ棒",
+   "translit": "Kin no nobebō",
+   "example": "金の延べ棒はとても重いです。",
+   "examplePt": "A barra de ouro é muito pesada.",
+   "pron": "kin no no-be-BOO — 'bō' longo no final",
+   "curiosity": "延べ棒 é uma barra de metal 'esticada'; 延べる quer dizer estender."
+  },
+  "pr77-07": {
+   "word": "遺産",
+   "translit": "Isan",
+   "example": "祖父の遺産を家族で分けます。",
+   "examplePt": "A família divide a herança do avô.",
+   "pron": "I-san — 'i' curto e claro, 'san' com 'n' nasal",
+   "curiosity": "遺 sugere 'deixar para trás' e 産 'bens': o que alguém deixou."
+  },
+  "pr77-08": {
+   "word": "明細",
+   "translit": "Meisai",
+   "example": "カードの明細を見ましたか？",
+   "examplePt": "Você viu o extrato do cartão?",
+   "pron": "MEI-sa-i — 'mei' soa como 'mêi'",
+   "curiosity": "明細 significa 'detalhes' e dá nome a extratos e discriminações de contas."
+  },
+  "pr78-01": {
+   "word": "競売",
+   "translit": "Kyōbai",
+   "example": "この絵は競売に出されます。",
+   "examplePt": "Este quadro vai a leilão.",
+   "pron": "kyoo-BA-i — 'kyō' é um 'kio' longo, uma só sílaba",
+   "curiosity": "競 é 'competir' e 売 é 'vender': vender entre quem disputa."
+  },
+  "pr78-02": {
+   "word": "質屋",
+   "translit": "Shichiya",
+   "example": "質屋で古い時計を見ました。",
+   "examplePt": "Vi um relógio antigo na casa de penhores.",
+   "pron": "SHI-chi-ya — 'chi' como 'tchi' macio",
+   "curiosity": "屋 indica loja ou profissão (パン屋, 本屋); aqui é a 'loja de garantias'."
+  },
+  "pr78-03": {
+   "word": "保険",
+   "translit": "Hoken",
+   "example": "家族みんなが保険に入っています。",
+   "examplePt": "Toda a família tem seguro.",
+   "pron": "HO-ken — o 'e' é como o de 'ela', o 'n' final fica nasal",
+   "curiosity": "保 'proteger' + 険 'risco': proteção contra o risco."
+  },
+  "pr78-04": {
+   "word": "物価上昇",
+   "translit": "Bukka jōshō",
+   "example": "物価上昇で、パンも高くなりました。",
+   "examplePt": "Com a inflação, até o pão ficou caro.",
+   "pron": "BUK-ka joo-shoo — 'kk' é uma pequena pausa, 'jō' e 'shō' longos",
+   "curiosity": "物価 é 'preço das coisas' e 上昇 'subida': a inflação em duas palavras."
+  },
+  "pr78-05": {
+   "word": "相場",
+   "translit": "Sōba",
+   "example": "今日の金の相場は高いですか？",
+   "examplePt": "O preço de mercado do ouro está alto hoje?",
+   "pron": "SOO-ba — 'sō' longo; não confunda com 'soba' (macarrão)",
+   "curiosity": "Em 相場, 場 é 'lugar': o 'lugar' onde se compara e se fixa o preço."
+  },
+  "pr78-06": {
+   "word": "予算",
+   "translit": "Yosan",
+   "example": "旅行の予算は足りますか？",
+   "examplePt": "O orçamento da viagem é suficiente?",
+   "pron": "YO-san — 'yo' curto, 'san' com 'n' nasal",
+   "curiosity": "予 'de antemão' + 算 'calcular': o que se calcula antes de gastar."
+  },
+  "pr78-07": {
+   "word": "倒産",
+   "translit": "Tōsan",
+   "example": "大きな店が倒産しました。",
+   "examplePt": "Uma loja grande faliu.",
+   "pron": "TOO-san — 'tō' longo; não confunda com 'tosan' sem alongar",
+   "curiosity": "倒 'cair' + 産 'bens/produção': a empresa 'cai'."
+  },
+  "pr78-08": {
+   "word": "卸売",
+   "translit": "Oroshiuri",
+   "example": "この店は卸売もしています。",
+   "examplePt": "Esta loja também faz venda no atacado.",
+   "pron": "o-RO-shi-u-ri — o 'ro' tem um 'r' bem leve",
+   "curiosity": "O oposto de 卸売 é 小売, a venda no varejo, direto ao consumidor."
+  },
+  "pr79-01": {
+   "word": "探偵",
+   "translit": "Tantei",
+   "example": "探偵は静かに家を見ています。",
+   "examplePt": "O detetive observa a casa em silêncio.",
+   "pron": "TAN-tei — 'tei' como 'têi'",
+   "curiosity": "探 'procurar' + 偵 'espiar': quem procura pistas."
+  },
+  "pr79-02": {
+   "word": "曲芸師",
+   "translit": "Kyokugeishi",
+   "example": "曲芸師は高い所で回ります。",
+   "examplePt": "O acrobata gira lá no alto.",
+   "pron": "kyo-ku-GEI-shi — 'kyo' é 'kio' curto; 'gei' soa como 'guêi'",
+   "curiosity": "曲芸 é 'arte de truques' e 師 'mestre': mestre de acrobacias."
+  },
+  "pr79-03": {
+   "word": "見張り",
+   "translit": "Mihari",
+   "example": "門の前に見張りがいます。",
+   "examplePt": "Há um vigia diante do portão.",
+   "pron": "mi-HA-ri — 'ri' com 'r' leve",
+   "curiosity": "見張る é 'vigiar'; 見張り é o nome da ação e de quem vigia."
+  },
+  "pr79-04": {
+   "word": "手品師",
+   "translit": "Tejinashi",
+   "example": "手品師が帽子から花を出しました。",
+   "examplePt": "O mágico tirou flores do chapéu.",
+   "pron": "te-JI-na-shi — 'ji' como 'dji'",
+   "curiosity": "手品 é 'truque de mão' e 師 é 'mestre': mestre dos truques."
+  },
+  "pr79-05": {
+   "word": "猛獣使い",
+   "translit": "Mōjū tsukai",
+   "example": "猛獣使いはライオンを呼びました。",
+   "examplePt": "O domador chamou o leão.",
+   "pron": "moo-JUU tsu-KA-i — 'mō' e 'jū' longos",
+   "curiosity": "猛獣 é 'fera' e 使い 'quem manobra': quem lida com feras."
+  },
+  "pr79-06": {
+   "word": "執事",
+   "translit": "Shitsuji",
+   "example": "執事は朝からお茶を用意します。",
+   "examplePt": "O mordomo prepara o chá desde cedo.",
+   "pron": "shi-TSU-ji — 'shi' como 'xi'; o 'tsu' é curto",
+   "curiosity": "執 'cuidar' + 事 'assunto': quem cuida dos assuntos da casa."
+  },
+  "pr79-07": {
+   "word": "ウェイター",
+   "translit": "Weitā",
+   "example": "ウェイターがメニューを持ってきます。",
+   "examplePt": "O garçom traz o cardápio.",
+   "pron": "UEI-taa — 'ui' rápido; o 'tā' final é longo",
+   "curiosity": "ウェイター vem do inglês 'waiter'; em japonês puro diz-se 給仕."
+  },
+  "pr79-08": {
+   "word": "英雄",
+   "translit": "Eiyū",
+   "example": "この町の英雄はだれですか？",
+   "examplePt": "Quem é o herói desta cidade?",
+   "pron": "EI-yuu — 'yū' é longo",
+   "curiosity": "英 'excelente' + 雄 'másculo/valente': pessoa de valor extraordinário."
+  },
+  "pr80-01": {
+   "word": "狼男",
+   "translit": "Ōkami otoko",
+   "example": "映画の狼男はこわかったです。",
+   "examplePt": "O lobisomem do filme era assustador.",
+   "pron": "oo-KA-mi o-TO-ko — 'ō' longo no início",
+   "curiosity": "狼 'lobo' + 男 'homem': a palavra traduz literalmente 'homem-lobo'."
+  },
+  "pr80-02": {
+   "word": "魔女",
+   "translit": "Majo",
+   "example": "魔女は大きななべをかき混ぜます。",
+   "examplePt": "A bruxa mexe um caldeirão grande.",
+   "pron": "MA-jo — 'jo' como 'djo'",
+   "curiosity": "魔 'mal/magia' + 女 'mulher': 'mulher mágica'."
+  },
+  "pr80-03": {
+   "word": "怪物",
+   "translit": "Kaibutsu",
+   "example": "怪物は洞くつにすんでいます。",
+   "examplePt": "O monstro mora em uma caverna.",
+   "pron": "KAI-bu-tsu — 'ai' como em 'pai'",
+   "curiosity": "怪 'estranho' + 物 'coisa': uma 'coisa estranha'."
+  },
+  "pr80-04": {
+   "word": "エルフ",
+   "translit": "Erufu",
+   "example": "エルフは森で弓を使います。",
+   "examplePt": "O elfo usa arco na floresta.",
+   "pron": "E-ru-fu — o 'fu' sai com sopro leve, sem lábios firmes",
+   "curiosity": "エルフ vem do inglês 'elf'; aparece em muitos jogos e livros."
+  },
+  "pr80-05": {
+   "word": "ケンタウロス",
+   "translit": "Kentaurosu",
+   "example": "ケンタウロスは馬の体を持っています。",
+   "examplePt": "O centauro tem corpo de cavalo.",
+   "pron": "ken-ta-U-ro-su — 'au' vira 'a-u' em duas sílabas",
+   "curiosity": "Palavra de origem grega, escrita em katakana como outros nomes de mitos."
+  },
+  "pr80-06": {
+   "word": "首なし馬",
+   "translit": "Kubinashi uma",
+   "example": "首なし馬の話を聞きましたか？",
+   "examplePt": "Você ouviu a história da mula sem cabeça?",
+   "pron": "ku-bi-NA-shi U-ma — 'u' curto",
+   "curiosity": "首なし 'sem pescoço/cabeça' + 馬 'cavalo': é uma lenda de cavalo, à moda japonesa."
+  },
+  "pr80-07": {
+   "word": "トロール",
+   "translit": "Torōru",
+   "example": "トロールは橋の下にかくれます。",
+   "examplePt": "O troll se esconde debaixo da ponte.",
+   "pron": "to-ROO-ru — o 'rō' é longo",
+   "curiosity": "トロール vem do nórdico e do inglês 'troll'; também há 'trolar' na internet."
+  },
+  "pr80-08": {
+   "word": "ノーム",
+   "translit": "Nōmu",
+   "example": "ノームは小さな帽子をかぶります。",
+   "examplePt": "O gnomo usa um chapeuzinho.",
+   "pron": "NOO-mu — 'nō' longo",
+   "curiosity": "O 'ー' no katakana alonga a vogal: ノーム = 'nōmu'."
+  },
+  "pr81-01": {
+   "word": "暖炉",
+   "translit": "Danro",
+   "example": "冬は暖炉の前が暖かいです。",
+   "examplePt": "No inverno é quentinho junto à lareira.",
+   "pron": "DAN-ro — 'ro' com 'r' leve",
+   "curiosity": "暖 'quente' + 炉 'fogareiro': 'fogareiro que aquece'."
+  },
+  "pr81-02": {
+   "word": "あばら屋",
+   "translit": "Abaraya",
+   "example": "山の上に古いあばら屋があります。",
+   "examplePt": "Há um casebre velho no alto da montanha.",
+   "pron": "a-ba-RA-ya — 'ra' com 'r' leve",
+   "curiosity": "あばら屋 é um barraco simples; se usa para falar de casa modesta e arruinada."
+  },
+  "pr81-03": {
+   "word": "天幕",
+   "translit": "Tenmaku",
+   "example": "広場に大きな天幕を立てます。",
+   "examplePt": "Montamos uma tenda grande na praça.",
+   "pron": "TEN-ma-ku — 'ten' com 'n' nasal",
+   "curiosity": "天 'céu' + 幕 'cortina': uma 'cortina sobre o céu'."
+  },
+  "pr81-04": {
+   "word": "ドアノブ",
+   "translit": "Doa nobu",
+   "example": "ドアノブが少しゆるいです。",
+   "examplePt": "A maçaneta está um pouco frouxa.",
+   "pron": "DO-a NO-bu — 'oa' separado em duas vogais",
+   "curiosity": "ノブ vem do inglês 'knob'; a 'maçaneta' do português é este ドアノブ."
+  },
+  "pr81-05": {
+   "word": "塀",
+   "translit": "Hei",
+   "example": "庭には高い塀があります。",
+   "examplePt": "O jardim tem um muro alto.",
+   "pron": "HEI — soa como 'rêi' sem o 'r' e com 'h' suave",
+   "curiosity": "塀 é um muro ao redor de casa; muro geral usa 壁 (parede)."
+  },
+  "pr81-06": {
+   "word": "井戸",
+   "translit": "Ido",
+   "example": "村の井戸の水は冷たいです。",
+   "examplePt": "A água do poço do vilarejo é fria.",
+   "pron": "I-do — 'do' curto, sem alongar",
+   "curiosity": "井 'poço' + 戸 'porta': 戸 só aparece como sufixo."
+  },
+  "pr81-07": {
+   "word": "温室",
+   "translit": "Onshitsu",
+   "example": "温室でトマトを育てます。",
+   "examplePt": "Cultivo tomates na estufa.",
+   "pron": "ON-shi-tsu — o 'i' de 'shi' sai fraco",
+   "curiosity": "温 'quente' + 室 'sala': 'sala quente'."
+  },
+  "pr81-08": {
+   "word": "錠前",
+   "translit": "Jōmae",
+   "example": "古い錠前は開きません。",
+   "examplePt": "A fechadura antiga não abre.",
+   "pron": "joo-MA-e — 'jō' longo",
+   "curiosity": "錠 'trava' + 前 'frente': trava que fica à frente da porta."
+  },
+  "pr82-01": {
+   "word": "ひじ掛けいす",
+   "translit": "Hijikake isu",
+   "example": "ひじ掛けいすに座ります。",
+   "examplePt": "Sento na poltrona.",
+   "pron": "hi-ji-KA-ke I-su — 'ji' como 'dji'",
+   "curiosity": "ひじ 'cotovelo' + 掛け 'apoiar': cadeira que apoia o cotovelo."
+  },
+  "pr82-02": {
+   "word": "ゆりかご",
+   "translit": "Yurikago",
+   "example": "赤ちゃんはゆりかごで眠ります。",
+   "examplePt": "O bebê dorme no berço.",
+   "pron": "yu-ri-KA-go — 'go' com 'g' de 'gato'",
+   "curiosity": "ゆりかご vem de 揺り 'balançar' + かご 'cesto': um cesto que balança."
+  },
+  "pr82-03": {
+   "word": "本棚",
+   "translit": "Hondana",
+   "example": "本棚に辞書が三冊あります。",
+   "examplePt": "Há três dicionários na estante.",
+   "pron": "hon-DA-na — 'hon' com 'n' nasal, 'da' vem de 'tana'",
+   "curiosity": "棚 vira だな depois de 本: 本+棚 = ほんだな (soa sonoro)."
+  },
+  "pr82-04": {
+   "word": "掛け時計",
+   "translit": "Kakedokei",
+   "example": "掛け時計の音が聞こえますか？",
+   "examplePt": "Dá para ouvir o tique-taque do relógio de parede?",
+   "pron": "ka-ke-DO-kei — 'kei' soa como 'quêi'",
+   "curiosity": "掛ける é 'pendurar'; 時計 é 'relógio'. Junte: 'relógio pendurado'."
+  },
+  "pr82-05": {
+   "word": "写真立て",
+   "translit": "Shashin tate",
+   "example": "写真立てに家族の写真を入れます。",
+   "examplePt": "Coloco a foto da família no porta-retrato.",
+   "pron": "SHA-shin TA-te — 'sha' como 'xa' em 'xarope'",
+   "curiosity": "立て vem de 立てる, 'pôr de pé': 'o que mantém a foto em pé'."
+  },
+  "pr82-06": {
+   "word": "電気スタンド",
+   "translit": "Denki sutando",
+   "example": "電気スタンドを消してください。",
+   "examplePt": "Apague o abajur, por favor.",
+   "pron": "DEN-ki su-TAN-do — 'su' quase mudo",
+   "curiosity": "電気 'eletricidade' + スタンド 'suporte': 'luz com suporte'."
+  },
+  "pr82-07": {
+   "word": "二段ベッド",
+   "translit": "Nidan beddo",
+   "example": "弟と二段ベッドで寝ます。",
+   "examplePt": "Durmo no beliche com meu irmão menor.",
+   "pron": "ni-DAN bed-do — 'dd' vira pausa curta",
+   "curiosity": "二段 'dois níveis' + ベッド 'cama': cama de dois andares."
+  },
+  "pr82-08": {
+   "word": "デッキチェア",
+   "translit": "Dekki chea",
+   "example": "デッキチェアで海を見ます。",
+   "examplePt": "Olho o mar da espreguiçadeira.",
+   "pron": "DEK-ki CHE-a — 'kk' como pausa curta",
+   "curiosity": "デッキチェア vem do inglês 'deck chair', a cadeira de convés de navio."
+  },
+  "pr83-01": {
+   "word": "くわ",
+   "translit": "Kuwa",
+   "example": "父はくわで畑をたがやします。",
+   "examplePt": "Meu pai lavra a horta com a enxada.",
+   "pron": "KU-wa — 'wa' como em 'água'",
+   "curiosity": "Existe 桑 (amoreira) com a mesma pronúncia; o contexto mostra qual é."
+  },
+  "pr83-02": {
+   "word": "じょうろ",
+   "translit": "Jōro",
+   "example": "じょうろで花に水をやります。",
+   "examplePt": "Rego as flores com o regador.",
+   "pron": "joo-RO — 'jō' longo",
+   "curiosity": "じょうろ vem de 如雨露, grafia antiga; hoje se escreve em hiragana."
+  },
+  "pr83-03": {
+   "word": "剪定ばさみ",
+   "translit": "Sentei basami",
+   "example": "剪定ばさみで枝を切ります。",
+   "examplePt": "Corto os galhos com a tesoura de poda.",
+   "pron": "sen-TEI ba-SA-mi — 'ha' vira 'ba' em compostos",
+   "curiosity": "はさみ vira ばさみ em palavra composta: som sonoro."
+  },
+  "pr83-04": {
+   "word": "バラの木",
+   "translit": "Bara no ki",
+   "example": "庭のバラの木に花がさきました。",
+   "examplePt": "A roseira do jardim floriu.",
+   "pron": "BA-ra no KI — 'no' liga as duas partes",
+   "curiosity": "Em japonês, 'roseira' é literalmente 'árvore da rosa'."
+  },
+  "pr83-05": {
+   "word": "蜂の巣",
+   "translit": "Hachi no su",
+   "example": "木に大きな蜂の巣があります。",
+   "examplePt": "Há uma colmeia grande na árvore.",
+   "pron": "ha-CHI no SU — 'chi' como 'tchi'",
+   "curiosity": "蜂 'abelha' + 巣 'ninho': o ninho de abelhas."
+  },
+  "pr83-06": {
+   "word": "アリの巣",
+   "translit": "Ari no su",
+   "example": "アリの巣を見つけました。",
+   "examplePt": "Encontrei um formigueiro.",
+   "pron": "A-ri no SU — 'ri' com 'r' leve",
+   "curiosity": "アリ também se escreve 蟻; os kanji são menos comuns no dia a dia."
+  },
+  "pr83-07": {
+   "word": "まゆ",
+   "translit": "Mayu",
+   "example": "まゆの中でさなぎが眠ります。",
+   "examplePt": "A pupa dorme dentro do casulo.",
+   "pron": "MA-yu — 'yu' como 'iu'",
+   "curiosity": "繭 (まゆ) é o casulo; o bicho-da-seda faz casulos usados na seda."
+  },
+  "pr83-08": {
+   "word": "ホタル",
+   "translit": "Hotaru",
+   "example": "夏の夜にホタルを見ました。",
+   "examplePt": "Vi vaga-lumes numa noite de verão.",
+   "pron": "ho-TA-ru — 'ru' leve",
+   "curiosity": "ホタル se escreve em katakana por ser nome de animal; kanji: 蛍."
+  },
+  "pr84-01": {
+   "word": "警察署",
+   "translit": "Keisatsusho",
+   "example": "警察署は駅の近くです。",
+   "examplePt": "A delegacia fica perto da estação.",
+   "pron": "kei-SA-tsu-sho — 'ts' em uma emissão só",
+   "curiosity": "警察 'polícia' + 署 'repartição': repartição da polícia."
+  },
+  "pr84-02": {
+   "word": "水族館",
+   "translit": "Suizokukan",
+   "example": "水族館でイルカを見ました。",
+   "examplePt": "Vi golfinhos no aquário.",
+   "pron": "sui-ZO-ku-kan — 'ui' ditongo rápido",
+   "curiosity": "水 'água' + 族 'tribo/grupo' + 館 'edifício': 'prédio da família da água'."
+  },
+  "pr84-03": {
+   "word": "プラネタリウム",
+   "translit": "Puranetariumu",
+   "example": "プラネタリウムで星を見ませんか？",
+   "examplePt": "Que tal ver estrelas no planetário?",
+   "pron": "pu-ra-ne-ta-RI-u-mu — 'ri' tônico",
+   "curiosity": "Vem do inglês 'planetarium'; sala escura com projeção de estrelas."
+  },
+  "pr84-04": {
+   "word": "兵舎",
+   "translit": "Heisha",
+   "example": "兵舎の朝は早いです。",
+   "examplePt": "A manhã no quartel começa cedo.",
+   "pron": "HEI-sha — 'sha' como 'xa'",
+   "curiosity": "兵 'soldado' + 舎 'alojamento': alojamento de soldados."
+  },
+  "pr84-05": {
+   "word": "墓地",
+   "translit": "Bochi",
+   "example": "町の外れに墓地があります。",
+   "examplePt": "Há um cemitério na periferia da cidade.",
+   "pron": "BO-chi — 'chi' como 'tchi'",
+   "curiosity": "墓 'túmulo' + 地 'terreno': terreno de túmulos."
+  },
+  "pr84-06": {
+   "word": "刑務所",
+   "translit": "Keimusho",
+   "example": "刑務所の中は静かですか？",
+   "examplePt": "Dentro da penitenciária é silencioso?",
+   "pron": "kei-MU-sho — 'mu' curto",
+   "curiosity": "刑務 'cumprir pena' + 所 'lugar': lugar onde se cumpre pena."
+  },
+  "pr84-07": {
+   "word": "陸橋",
+   "translit": "Rikkyō",
+   "example": "陸橋をわたって駅に行きます。",
+   "examplePt": "Atravesso a passarela e vou à estação.",
+   "pron": "rik-KYOO — 'kk' pausa; 'kyō' longo",
+   "curiosity": "陸 'terra' + 橋 'ponte': ponte sobre vias de terra, como ruas."
+  },
+  "pr84-08": {
+   "word": "寺",
+   "translit": "Tera",
+   "example": "京都の寺はとても古いです。",
+   "examplePt": "Os templos de Quioto são muito antigos.",
+   "pron": "TE-ra — duas sílabas curtas",
+   "curiosity": "寺 se lê 'tera' sozinho e 'ji' em nomes de templos, como 金閣寺."
+  },
+  "pr85-01": {
+   "word": "軽い",
+   "translit": "Karui",
+   "example": "この箱はとても軽いです。",
+   "examplePt": "Esta caixa é muito leve.",
+   "pron": "ka-RU-i — 'ru' com 'r' leve",
+   "curiosity": "O oposto de 軽い é 重い (omoi), 'pesado'."
+  },
+  "pr85-02": {
+   "word": "素早い",
+   "translit": "Subayai",
+   "example": "猫の動きは素早いです。",
+   "examplePt": "O gato se mexe com rapidez.",
+   "pron": "su-BA-ya-i — 'ba' tônico",
+   "curiosity": "素 'simples/puro' + 早い 'rápido': 'rápido sem rodeios'."
+  },
+  "pr85-03": {
+   "word": "凍える",
+   "translit": "Kogoeru",
+   "example": "外は凍えるほど寒いです。",
+   "examplePt": "Lá fora está um frio de congelar.",
+   "pron": "ko-GO-e-ru — 'go' com 'g' de 'gato'",
+   "curiosity": "凍える é verbo; refere-se a quem sente muito frio, não ao objeto gelado."
+  },
+  "pr85-04": {
+   "word": "鋭い",
+   "translit": "Surudoi",
+   "example": "このナイフはとても鋭いです。",
+   "examplePt": "Esta faca é muito afiada.",
+   "pron": "su-RU-do-i — 'ru' leve",
+   "curiosity": "鋭い também descreve um olhar ou uma crítica 'cortante'."
+  },
+  "pr85-05": {
+   "word": "ざらざら",
+   "translit": "Zarazara",
+   "example": "この紙はざらざらしています。",
+   "examplePt": "Este papel é áspero.",
+   "pron": "za-RA-za-ra — repita duas vezes: 'za-ra' + 'za-ra'",
+   "curiosity": "ざらざら é uma onomatopeia de textura; a repetição reforça a ideia."
+  },
+  "pr85-06": {
+   "word": "ねばねば",
+   "translit": "Nebaneba",
+   "example": "納豆はねばねばしています。",
+   "examplePt": "O natto é pegajoso.",
+   "pron": "ne-BA-ne-ba — repetição de 'ne-ba'",
+   "curiosity": "ねばねば descreve algo grudento; é um estilo típico de onomatopeia."
+  },
+  "pr85-07": {
+   "word": "滑りやすい",
+   "translit": "Suberiyasui",
+   "example": "雨の日の道は滑りやすいです。",
+   "examplePt": "A rua em dia de chuva é escorregadia.",
+   "pron": "su-be-ri-ya-SU-i — 'ri' com 'r' leve",
+   "curiosity": "滑る 'escorregar' + やすい 'fácil de': 'fácil de escorregar'."
+  },
+  "pr85-08": {
+   "word": "透明",
+   "translit": "Tōmei",
+   "example": "この水はとても透明です。",
+   "examplePt": "Esta água é muito transparente.",
+   "pron": "TOO-mei — 'tō' longo",
+   "curiosity": "透 'atravessar' + 明 'claro': a luz atravessa, tudo fica claro."
+  },
+  "pr86-01": {
+   "word": "くたくた",
+   "translit": "Kutakuta",
+   "example": "走りすぎて、くたくたです。",
+   "examplePt": "Corri demais e estou exausto.",
+   "pron": "ku-TA-ku-ta — repetição de 'ku-ta'",
+   "curiosity": "くたくた descreve cansaço total; vem da ideia de pano 'mole'."
+  },
+  "pr86-02": {
+   "word": "ふらふら",
+   "translit": "Furafura",
+   "example": "熱があって、ふらふらします。",
+   "examplePt": "Estou com febre e atordoado.",
+   "pron": "fu-RA-fu-ra — o 'fu' sai com sopro leve",
+   "curiosity": "ふらふら é onomatopeia de quem anda sem firmeza, tonto."
+  },
+  "pr86-03": {
+   "word": "激怒",
+   "translit": "Gekido",
+   "example": "父は激怒して立ち上がりました。",
+   "examplePt": "Meu pai se levantou furioso.",
+   "pron": "GE-ki-do — 'ge' com 'g' de 'gato'",
+   "curiosity": "激 'violento' + 怒 'raiva': raiva intensa; 激怒する é o verbo."
+  },
+  "pr86-04": {
+   "word": "おびえる",
+   "translit": "Obieru",
+   "example": "小さな犬が雷におびえます。",
+   "examplePt": "O cachorrinho se assusta com o trovão.",
+   "pron": "o-BI-e-ru — 'bi' tônico",
+   "curiosity": "おびえる é 'ficar com medo'; o 'おびえた' (passado) descreve quem ficou assustado."
+  },
+  "pr86-05": {
+   "word": "恥ずかしい",
+   "translit": "Hazukashii",
+   "example": "みんなの前で話すのは恥ずかしいです。",
+   "examplePt": "É vergonhoso falar diante de todos.",
+   "pron": "ha-zu-KA-shii — 'shii' longo",
+   "curiosity": "恥 'vergonha': 恥ずかしい pode ser 'tímido' ou 'constrangido'."
+  },
+  "pr86-06": {
+   "word": "晴れやか",
+   "translit": "Hareyaka",
+   "example": "彼女の顔はとても晴れやかです。",
+   "examplePt": "O rosto dela está radiante.",
+   "pron": "ha-re-YA-ka — 'ya' tônico",
+   "curiosity": "晴れ 'céu limpo' + やか 'jeito de': rosto claro como céu aberto."
+  },
+  "pr86-07": {
+   "word": "気持ち悪い",
+   "translit": "Kimochi warui",
+   "example": "船に乗ると気持ち悪いです。",
+   "examplePt": "Fico enjoado quando embarco num navio.",
+   "pron": "ki-MO-chi wa-RU-i — 'chi' como 'tchi'",
+   "curiosity": "気持ち 'sentimento' + 悪い 'ruim': literalmente 'sentimento ruim'."
+  },
+  "pr86-08": {
+   "word": "風邪気味",
+   "translit": "Kazegimi",
+   "example": "今日は少し風邪気味です。",
+   "examplePt": "Hoje estou meio gripado.",
+   "pron": "ka-ze-GI-mi — 'gi' com 'g' de 'gato'",
+   "curiosity": "気味 indica 'tendência': 風邪気味 é 'com sinais de resfriado'."
+  },
+  "pr87-01": {
+   "word": "金髪",
+   "translit": "Kinpatsu",
+   "example": "金髪の少女が手をふりました。",
+   "examplePt": "A menina loira acenou.",
+   "pron": "kin-PA-tsu — 'p' soa depois do 'n'",
+   "curiosity": "金 'ouro' + 髪 'cabelo': cabelo cor de ouro."
+  },
+  "pr87-02": {
+   "word": "ひげ面",
+   "translit": "Higezura",
+   "example": "ひげ面のおじさんが笑いました。",
+   "examplePt": "O senhor barbudo riu.",
+   "pron": "hi-ge-ZU-ra — 'zu' vem de 'tsura'",
+   "curiosity": "面 'rosto': ひげ面 é 'rosto com barba'."
+  },
+  "pr87-03": {
+   "word": "白髪",
+   "translit": "Shiraga",
+   "example": "祖母の白髪はとてもきれいです。",
+   "examplePt": "O cabelo grisalho da minha avó é lindo.",
+   "pron": "shi-RA-ga — 'ga' vem de 'kami' (cabelo)",
+   "curiosity": "髪 'cabelo' vira 'ga' em 白髪: 'cabelo branco'."
+  },
+  "pr87-04": {
+   "word": "赤毛",
+   "translit": "Akage",
+   "example": "赤毛の子がわたしの友だちです。",
+   "examplePt": "O ruivo é meu amigo.",
+   "pron": "a-KA-ge — 'ge' com 'g' de 'gato'",
+   "curiosity": "赤 'vermelho' + 毛 'pelo': pelo vermelho, cor do cabelo."
+  },
+  "pr87-05": {
+   "word": "筋肉質",
+   "translit": "Kinnikushitsu",
+   "example": "兄は筋肉質な体をしています。",
+   "examplePt": "Meu irmão tem um corpo musculoso.",
+   "pron": "kin-NI-ku-shi-tsu — 'nn' é nasal alongado",
+   "curiosity": "筋肉 'músculo' + 質 'natureza': de natureza musculosa."
+  },
+  "pr87-06": {
+   "word": "はだし",
+   "translit": "Hadashi",
+   "example": "夏は、はだしで砂浜を歩きます。",
+   "examplePt": "No verão ando descalço na areia.",
+   "pron": "ha-DA-shi — 'da' tônico",
+   "curiosity": "足 'pé' + 無し 'sem' leva à ideia; hoje se escreve はだし ou 裸足."
+  },
+  "pr87-07": {
+   "word": "にこにこ",
+   "translit": "Nikoniko",
+   "example": "弟はいつもにこにこしています。",
+   "examplePt": "Meu irmão menor está sempre sorridente.",
+   "pron": "ni-KO-ni-ko — repita 'ni-ko'",
+   "curiosity": "にこにこ descreve um sorriso suave e simpático."
+  },
+  "pr87-08": {
+   "word": "化粧",
+   "translit": "Keshō",
+   "example": "母は毎朝、化粧をします。",
+   "examplePt": "Minha mãe se maquia toda manhã.",
+   "pron": "ke-SHOO — 'shō' longo",
+   "curiosity": "化粧 vira 'お化粧' em fala educada; o verbo é 化粧する."
+  },
+  "pr88-01": {
+   "word": "正午",
+   "translit": "Shōgo",
+   "example": "正午に昼ごはんを食べます。",
+   "examplePt": "Almoço ao meio-dia.",
+   "pron": "SHOO-go — 'shō' longo",
+   "curiosity": "午 vem do horário tradicional 'cavalo'; 正午 é o meio-dia exato."
+  },
+  "pr88-02": {
+   "word": "真夜中",
+   "translit": "Mayonaka",
+   "example": "真夜中に雨の音が聞こえました。",
+   "examplePt": "Ouvi a chuva de madrugada, no meio da noite.",
+   "pron": "ma-yo-NA-ka — 'na' tônico",
+   "curiosity": "真 'verdadeiro' + 夜中 'meio da noite': a noite mais profunda."
+  },
+  "pr88-03": {
+   "word": "明け方",
+   "translit": "Akegata",
+   "example": "明け方の空は青くて静かです。",
+   "examplePt": "O céu da alvorada é azul e calmo.",
+   "pron": "a-ke-GA-ta — 'ga' tônico",
+   "curiosity": "明け 'amanhecer' + 方 'altura': a hora do amanhecer."
+  },
+  "pr88-04": {
+   "word": "暴風",
+   "translit": "Bōfū",
+   "example": "暴風で木がたおれました。",
+   "examplePt": "Com o vendaval, uma árvore caiu.",
+   "pron": "boo-FUU — 'bō' e 'fū' longos",
+   "curiosity": "暴 'violento' + 風 'vento': vento violento."
+  },
+  "pr88-05": {
+   "word": "タイムゾーン",
+   "translit": "Taimuzōn",
+   "example": "タイムゾーンはどこで変わりますか？",
+   "examplePt": "Onde muda o fuso horário?",
+   "pron": "TAI-mu-zoon — 'zō' longo",
+   "curiosity": "タイムゾーン vem do inglês 'time zone'; também se diz 時間帯."
+  },
+  "pr88-06": {
+   "word": "二週間",
+   "translit": "Nishūkan",
+   "example": "二週間後に会いましょう。",
+   "examplePt": "Vamos nos encontrar daqui a duas semanas.",
+   "pron": "ni-SHUU-kan — 'shū' longo",
+   "curiosity": "週間 conta 'semanas': 二週間 = duas semanas, ou uma quinzena."
+  },
+  "pr88-07": {
+   "word": "十年間",
+   "translit": "Jūnenkan",
+   "example": "十年間、同じ町に住んでいます。",
+   "examplePt": "Moro na mesma cidade há dez anos.",
+   "pron": "JUU-nen-kan — 'jū' longo",
+   "curiosity": "年間 conta 'anos': 十年間 = dez anos, uma década."
+  },
+  "pr88-08": {
+   "word": "半年",
+   "translit": "Hantoshi",
+   "example": "半年前に日本語を始めました。",
+   "examplePt": "Comecei o japonês há seis meses.",
+   "pron": "han-TO-shi — 'to' tônico",
+   "curiosity": "半 'metade' + 年 'ano': meio ano, ou um semestre."
+  },
+  "pr89-01": {
+   "word": "ゆっくり",
+   "translit": "Yukkuri",
+   "example": "ゆっくり話してください。",
+   "examplePt": "Fale devagar, por favor.",
+   "pron": "yuk-KU-ri — 'kk' com pausa curta",
+   "curiosity": "ゆっくり também quer dizer 'com calma, à vontade'."
+  },
+  "pr89-02": {
+   "word": "急いで",
+   "translit": "Isoide",
+   "example": "急いで、電車が来ますよ！",
+   "examplePt": "Depressa, o trem está chegando!",
+   "pron": "i-SO-i-de — 'so' tônico",
+   "curiosity": "急いで é a forma 'て' de 急ぐ; serve como pedido: 'faça depressa'."
+  },
+  "pr89-03": {
+   "word": "一人で",
+   "translit": "Hitori de",
+   "example": "一人で買い物に行けますか？",
+   "examplePt": "Você consegue ir às compras sozinho?",
+   "pron": "hi-TO-ri de — 'ri' leve",
+   "curiosity": "一人 'uma pessoa' + で 'por conta de': 'por si só'."
+  },
+  "pr89-04": {
+   "word": "生放送",
+   "translit": "Namahōsō",
+   "example": "この番組は生放送です。",
+   "examplePt": "Este programa é ao vivo.",
+   "pron": "na-ma-HOO-soo — 'hō' e 'sō' longos",
+   "curiosity": "生 'cru/vivo' + 放送 'transmissão': transmissão 'crua'."
+  },
+  "pr89-05": {
+   "word": "ただで",
+   "translit": "Tada de",
+   "example": "この本はただでもらいました。",
+   "examplePt": "Ganhei este livro de graça.",
+   "pron": "TA-da de — 'ta' tônico",
+   "curiosity": "ただ também significa 'apenas'; ただで indica algo sem pagar."
+  },
+  "pr89-06": {
+   "word": "徒歩",
+   "translit": "Toho",
+   "example": "駅まで徒歩で十分です。",
+   "examplePt": "São dez minutos a pé até a estação.",
+   "pron": "TO-ho — duas sílabas curtas",
+   "curiosity": "徒 'a pé' + 歩 'passo': dois kanji que dizem 'caminhar'."
+  },
+  "pr89-07": {
+   "word": "馬で",
+   "translit": "Uma de",
+   "example": "昔は馬で手紙を運びました。",
+   "examplePt": "Antigamente se levavam cartas a cavalo.",
+   "pron": "U-ma de — 'u' curto",
+   "curiosity": "で marca o meio de transporte: 馬で = 'montado em cavalo'."
+  },
+  "pr89-08": {
+   "word": "もう一度",
+   "translit": "Mō ichido",
+   "example": "もう一度言ってくれますか？",
+   "examplePt": "Pode dizer mais uma vez?",
+   "pron": "moo I-chi-do — 'mō' longo",
+   "curiosity": "一度 'uma vez'; もう 'mais': 'mais uma vez'."
+  },
+  "pr90-01": {
+   "word": "年代物",
+   "translit": "Nendaimono",
+   "example": "この時計は年代物です。",
+   "examplePt": "Este relógio é bem antigo.",
+   "pron": "nen-DAI-mo-no — 'dai' tônico",
+   "curiosity": "年代 'época' + 物 'coisa': coisa de outra época, valiosa."
+  },
+  "pr90-02": {
+   "word": "ぴかぴか",
+   "translit": "Pikapika",
+   "example": "くつがぴかぴかです。",
+   "examplePt": "Os sapatos estão reluzentes.",
+   "pron": "pi-KA-pi-ka — repetição de 'pi-ka'",
+   "curiosity": "ぴかぴか vem do brilho 'pika' de uma faísca; dá ideia de limpeza."
+  },
+  "pr90-03": {
+   "word": "散らかった",
+   "translit": "Chirakatta",
+   "example": "散らかった部屋をかたづけます。",
+   "examplePt": "Arrumo o quarto bagunçado.",
+   "pron": "chi-ra-KAT-ta — 'tt' pausa curta",
+   "curiosity": "散らかる 'espalhar-se': 散らかった é 'que ficou espalhado'."
+  },
+  "pr90-04": {
+   "word": "晴れ",
+   "translit": "Hare",
+   "example": "明日は晴れでしょうか？",
+   "examplePt": "Será que amanhã fará sol?",
+   "pron": "HA-re — 'ha' tônico",
+   "curiosity": "晴れ 'céu limpo'; 晴れる é o verbo 'clarear'."
+  },
+  "pr90-05": {
+   "word": "曇り",
+   "translit": "Kumori",
+   "example": "今日は一日中曇りです。",
+   "examplePt": "Hoje o dia todo está nublado.",
+   "pron": "ku-MO-ri — 'mo' tônico",
+   "curiosity": "曇り vem de 曇る 'turvar': 'tornar-se turvo'."
+  },
+  "pr90-06": {
+   "word": "雨降り",
+   "translit": "Amefuri",
+   "example": "雨降りの日は本を読みます。",
+   "examplePt": "Nos dias de chuva eu leio.",
+   "pron": "a-me-FU-ri — 'fu' com sopro leve",
+   "curiosity": "雨 'chuva' + 降り 'cair': 'queda de chuva'."
+  },
+  "pr90-07": {
+   "word": "埃だらけ",
+   "translit": "Hokoridarake",
+   "example": "部屋は埃だらけです。",
+   "examplePt": "O quarto está cheio de poeira.",
+   "pron": "ho-ko-ri-da-RA-ke — 'ra' tônico",
+   "curiosity": "だらけ indica 'coberto de': 埃だらけ é 'coberto de pó'."
+  },
+  "pr90-08": {
+   "word": "雪景色",
+   "translit": "Yukigeshiki",
+   "example": "朝、庭は雪景色でした。",
+   "examplePt": "De manhã o jardim estava coberto de neve.",
+   "pron": "yu-ki-GE-shi-ki — 'ge' com 'g' de 'gato'",
+   "curiosity": "景色 é 'paisagem': 雪景色 é a paisagem de neve."
+  },
+  "pr91-01": {
+   "word": "平和",
+   "translit": "Heiwa",
+   "example": "世界の平和をいのります。",
+   "examplePt": "Rezo pela paz do mundo.",
+   "pron": "HEI-wa — 'ei' como 'êi'",
+   "curiosity": "平 'plano/calmo' + 和 'harmonia': a harmonia calma."
+  },
+  "pr91-02": {
+   "word": "戦争",
+   "translit": "Sensō",
+   "example": "戦争は二度とあってはいけません。",
+   "examplePt": "Nunca mais pode haver guerra.",
+   "pron": "sen-SOO — 'sō' longo",
+   "curiosity": "戦 'batalha' + 争 'disputa': luta entre grupos."
+  },
+  "pr91-03": {
+   "word": "真実",
+   "translit": "Shinjitsu",
+   "example": "真実を話してください。",
+   "examplePt": "Diga a verdade, por favor.",
+   "pron": "shin-JI-tsu — 'ji' como 'dji'",
+   "curiosity": "真 'verdadeiro' + 実 'fruto': o fruto real, sem enfeite."
+  },
+  "pr91-04": {
+   "word": "うそ",
+   "translit": "Uso",
+   "example": "うそをつくのはよくありません。",
+   "examplePt": "Mentir não é bom.",
+   "pron": "U-so — 'u' curto",
+   "curiosity": "Diz-se うそをつく, literalmente 'colocar uma mentira'."
+  },
+  "pr91-05": {
+   "word": "勝利",
+   "translit": "Shōri",
+   "example": "チームは大きな勝利を喜びました。",
+   "examplePt": "O time comemorou a grande vitória.",
+   "pron": "SHOO-ri — 'shō' longo",
+   "curiosity": "勝 'vencer' + 利 'ganho': ganhar vantagem."
+  },
+  "pr91-06": {
+   "word": "敗北",
+   "translit": "Haiboku",
+   "example": "敗北から多くを学びました。",
+   "examplePt": "Aprendi muito com a derrota.",
+   "pron": "HAI-bo-ku — 'ai' como em 'pai'",
+   "curiosity": "敗 'perder' + 北 'norte', mas aqui 北 vem de 'fugir': soldados que recuam."
+  },
+  "pr91-07": {
+   "word": "不運",
+   "translit": "Fuun",
+   "example": "今日は不運な一日でしたか？",
+   "examplePt": "Hoje foi um dia de azar?",
+   "pron": "FU-un — separe as duas vogais 'u-u'",
+   "curiosity": "不 'não' + 運 'sorte': 'sem sorte'."
+  },
+  "pr91-08": {
+   "word": "正義",
+   "translit": "Seigi",
+   "example": "正義はどんな時も大切です。",
+   "examplePt": "A justiça é importante sempre.",
+   "pron": "SEI-gi — 'ei' como 'êi'",
+   "curiosity": "正 'correto' + 義 'dever': o dever do que é correto."
+  },
+  "pr92-01": {
+   "word": "笑い",
+   "translit": "Warai",
+   "example": "部屋は笑いでいっぱいでした。",
+   "examplePt": "O quarto estava cheio de risos.",
+   "pron": "wa-RA-i — 'ra' leve",
+   "curiosity": "笑い é o substantivo de 笑う (rir); também significa 'riso'."
+  },
+  "pr92-02": {
+   "word": "涙",
+   "translit": "Namida",
+   "example": "映画を見て、涙が出ました。",
+   "examplePt": "Chorei vendo o filme.",
+   "pron": "na-MI-da — 'mi' tônico",
+   "curiosity": "Em japonês, 'chorar' é 'sair lágrimas': 涙が出る."
+  },
+  "pr92-03": {
+   "word": "自由",
+   "translit": "Jiyū",
+   "example": "自由な時間がほしいですか？",
+   "examplePt": "Você quer tempo livre?",
+   "pron": "ji-YUU — 'ji' como 'dji'; 'yū' longo",
+   "curiosity": "自 'si mesmo' + 由 'motivo': agir por si próprio."
+  },
+  "pr92-04": {
+   "word": "牢獄",
+   "translit": "Rōgoku",
+   "example": "王は牢獄に入れられました。",
+   "examplePt": "O rei foi posto na prisão.",
+   "pron": "ROO-go-ku — 'rō' longo",
+   "curiosity": "牢獄 aparece mais em textos antigos; hoje se diz 刑務所."
+  },
+  "pr92-05": {
+   "word": "病気",
+   "translit": "Byōki",
+   "example": "母は病気で休んでいます。",
+   "examplePt": "Minha mãe está de cama, doente.",
+   "pron": "BYOO-ki — 'byō' longo",
+   "curiosity": "病 'doença' + 気 'ânimo': o 'estado' ruim."
+  },
+  "pr92-06": {
+   "word": "健康",
+   "translit": "Kenkō",
+   "example": "毎日の運動は健康に良いです。",
+   "examplePt": "Fazer exercício todo dia faz bem à saúde.",
+   "pron": "ken-KOO — 'kō' longo",
+   "curiosity": "健 'forte' + 康 'tranquilo': corpo forte e tranquilo."
+  },
+  "pr92-07": {
+   "word": "秘密",
+   "translit": "Himitsu",
+   "example": "これは二人だけの秘密です。",
+   "examplePt": "Isto é um segredo só nosso.",
+   "pron": "hi-MI-tsu — 'tsu' curto",
+   "curiosity": "秘 'oculto' + 密 'denso': muito escondido."
+  },
+  "pr92-08": {
+   "word": "若さ",
+   "translit": "Wakasa",
+   "example": "祖父は若さの秘けつを話しました。",
+   "examplePt": "Meu avô contou o segredo da juventude.",
+   "pron": "wa-KA-sa — 'ka' tônico",
+   "curiosity": "若い 'jovem' + さ: transforma adjetivo em substantivo, 'juventude'."
+  },
+  "pr93-01": {
+   "word": "上り",
+   "translit": "Nobori",
+   "example": "この道は上りが急です。",
+   "examplePt": "Esta estrada tem subida íngreme.",
+   "pron": "no-BO-ri — 'bo' tônico",
+   "curiosity": "上り aparece em trens: 上り é o sentido rumo a Tóquio."
+  },
+  "pr93-02": {
+   "word": "下り",
+   "translit": "Kudari",
+   "example": "下りの電車は空いていますか？",
+   "examplePt": "O trem no sentido de descida está vazio?",
+   "pron": "ku-DA-ri — 'da' tônico",
+   "curiosity": "下り é o oposto de 上り; 下る é 'descer'."
+  },
+  "pr93-03": {
+   "word": "戻り",
+   "translit": "Modori",
+   "example": "戻りの電車は何時ですか？",
+   "examplePt": "A que horas é o trem de volta?",
+   "pron": "mo-DO-ri — 'do' tônico",
+   "curiosity": "戻る é 'voltar'; 戻り é o nome do retorno."
+  },
+  "pr93-04": {
+   "word": "回転",
+   "translit": "Kaiten",
+   "example": "地球は一日に一回転します。",
+   "examplePt": "A Terra faz uma rotação por dia.",
+   "pron": "KAI-ten — 'ai' como em 'pai'",
+   "curiosity": "回転寿司 é o sushi que gira numa esteira: 回転 é 'girar'."
+  },
+  "pr93-05": {
+   "word": "前進",
+   "translit": "Zenshin",
+   "example": "船はゆっくり前進します。",
+   "examplePt": "O barco avança devagar.",
+   "pron": "zen-SHIN — 'n' final nasal",
+   "curiosity": "前 'frente' + 進 'avançar': 'ir adiante'."
+  },
+  "pr93-06": {
+   "word": "停止",
+   "translit": "Teishi",
+   "example": "バスはここで停止します。",
+   "examplePt": "O ônibus para aqui.",
+   "pron": "TEI-shi — 'ei' como 'êi'",
+   "curiosity": "停 'parar' + 止 'deter': parada firme; aparece em 停止線 (linha de parada)."
+  },
+  "pr93-07": {
+   "word": "混合",
+   "translit": "Kongō",
+   "example": "色の混合は楽しいですね。",
+   "examplePt": "Misturar cores é divertido, não é?",
+   "pron": "kon-GOO — 'gō' longo",
+   "curiosity": "混 'misturar' + 合 'juntar': misturar e unir."
+  },
+  "pr93-08": {
+   "word": "繰り返し",
+   "translit": "Kurikaeshi",
+   "example": "毎日、繰り返しの練習をします。",
+   "examplePt": "Faço treino de repetição todo dia.",
+   "pron": "ku-ri-KA-e-shi — 'e' separado de 'a'",
+   "curiosity": "繰り返す é 'repetir'; 繰り返し é o nome da repetição."
+  },
+  "pr94-01": {
+   "word": "合意",
+   "translit": "Gōi",
+   "example": "両方の国が合意しました。",
+   "examplePt": "Os dois países chegaram a um acordo.",
+   "pron": "GOO-i — 'gō' longo",
+   "curiosity": "合 'unir' + 意 'vontade': vontades que se juntam."
+  },
+  "pr94-02": {
+   "word": "目標",
+   "translit": "Mokuhyō",
+   "example": "今年の目標を決めましたか？",
+   "examplePt": "Você definiu a meta deste ano?",
+   "pron": "mo-ku-HYOO — 'hyō' longo",
+   "curiosity": "目 'olho' + 標 'sinal': um alvo à vista."
+  },
+  "pr94-03": {
+   "word": "提案",
+   "translit": "Teian",
+   "example": "新しい提案を聞かせてください。",
+   "examplePt": "Conte-me a nova proposta.",
+   "pron": "te-AN — 'e' e 'a' separados",
+   "curiosity": "提 'oferecer' + 案 'plano': oferecer um plano."
+  },
+  "pr94-04": {
+   "word": "署名",
+   "translit": "Shomei",
+   "example": "ここに署名をお願いします。",
+   "examplePt": "Assine aqui, por favor.",
+   "pron": "SHO-mei — 'mei' como 'mêi'",
+   "curiosity": "署 'repartição' + 名 'nome': nome posto à mão."
+  },
+  "pr94-05": {
+   "word": "共同経営者",
+   "translit": "Kyōdō keieisha",
+   "example": "彼は店の共同経営者です。",
+   "examplePt": "Ele é sócio da loja.",
+   "pron": "kyoo-DOO kei-EI-sha — 'ei' como 'êi'",
+   "curiosity": "共同 'em conjunto' + 経営者 'gestor': 'gestor em conjunto'."
+  },
+  "pr94-06": {
+   "word": "広告",
+   "translit": "Kōkoku",
+   "example": "新聞に広告が出ています。",
+   "examplePt": "Há um anúncio no jornal.",
+   "pron": "KOO-ko-ku — 'kō' longo",
+   "curiosity": "広 'amplo' + 告 'avisar': avisar a muita gente."
+  },
+  "pr94-07": {
+   "word": "顧客",
+   "translit": "Kokyaku",
+   "example": "お店は顧客を大切にします。",
+   "examplePt": "A loja valoriza os clientes.",
+   "pron": "ko-KYA-ku — 'kya' como 'kia'",
+   "curiosity": "顧 'olhar para trás' + 客 'visita': o cliente que volta."
+  },
+  "pr94-08": {
+   "word": "報告書",
+   "translit": "Hōkokusho",
+   "example": "報告書は明日までに出します。",
+   "examplePt": "Entrego o relatório até amanhã.",
+   "pron": "hoo-ko-KU-sho — 'hō' longo",
+   "curiosity": "報告 'informar' + 書 'texto': texto que informa."
+  },
+  "pr95-01": {
+   "word": "特売",
+   "translit": "Tokubai",
+   "example": "今日は卵が特売です。",
+   "examplePt": "Hoje os ovos estão em oferta.",
+   "pron": "to-KU-ba-i — 'ku' curto",
+   "curiosity": "特 'especial' + 売 'vender': venda especial."
+  },
+  "pr95-02": {
+   "word": "配達",
+   "translit": "Haitatsu",
+   "example": "荷物の配達は明日ですか？",
+   "examplePt": "A entrega da encomenda é amanhã?",
+   "pron": "hai-TA-tsu — 'ai' como 'ai'",
+   "curiosity": "配 'distribuir' + 達 'chegar': fazer chegar."
+  },
+  "pr95-03": {
+   "word": "競争",
+   "translit": "Kyōsō",
+   "example": "店どうしの競争が激しいです。",
+   "examplePt": "A concorrência entre as lojas é forte.",
+   "pron": "kyoo-SOO — 'kyō' e 'sō' longos",
+   "curiosity": "競 'competir' + 争 'disputar': disputa entre rivais."
+  },
+  "pr95-04": {
+   "word": "税金",
+   "translit": "Zeikin",
+   "example": "税金は毎年はらいます。",
+   "examplePt": "Pago imposto todo ano.",
+   "pron": "ZEI-kin — 'ei' como 'êi'",
+   "curiosity": "税 'imposto' + 金 'dinheiro': dinheiro do imposto."
+  },
+  "pr95-05": {
+   "word": "在庫",
+   "translit": "Zaiko",
+   "example": "この商品は在庫がありません。",
+   "examplePt": "Este produto está sem estoque.",
+   "pron": "ZAI-ko — 'ai' como 'ai'",
+   "curiosity": "在 'estar' + 庫 'depósito': o que 'está' no depósito."
+  },
+  "pr95-06": {
+   "word": "赤字",
+   "translit": "Akaji",
+   "example": "今月は店が赤字でした。",
+   "examplePt": "Este mês a loja deu prejuízo.",
+   "pron": "a-KA-ji — 'ji' como 'dji'",
+   "curiosity": "赤字 vem de 'números em vermelho'; o lucro é 黒字 (números pretos)."
+  },
+  "pr95-07": {
+   "word": "仕入れ先",
+   "translit": "Shiire saki",
+   "example": "仕入れ先を変えますか？",
+   "examplePt": "Vamos trocar de fornecedor?",
+   "pron": "shi-I-re sa-KI — 'ii' em duas partes",
+   "curiosity": "仕入れ 'compra para revenda' + 先 'destino': de onde se compra."
+  },
+  "pr95-08": {
+   "word": "フランチャイズ",
+   "translit": "Furanchaizu",
+   "example": "この店はフランチャイズです。",
+   "examplePt": "Esta loja é uma franquia.",
+   "pron": "fu-ran-CHAI-zu — 'ch' como 'tch'",
+   "curiosity": "フランチャイズ vem do inglês 'franchise'."
+  },
+  "pr96-01": {
+   "word": "桟敷席",
+   "translit": "Sajiki seki",
+   "example": "桟敷席から舞台がよく見えます。",
+   "examplePt": "Do camarote se vê bem o palco.",
+   "pron": "sa-JI-ki SE-ki — 'ji' como 'dji'",
+   "curiosity": "桟敷 é uma plataforma elevada, comum em teatros antigos."
+  },
+  "pr96-02": {
+   "word": "コーラス",
+   "translit": "Kōrasu",
+   "example": "学校のコーラスに入りたいです。",
+   "examplePt": "Quero entrar no coral da escola.",
+   "pron": "KOO-ra-su — 'kō' longo",
+   "curiosity": "コーラス vem do inglês 'chorus'."
+  },
+  "pr96-03": {
+   "word": "舞台装置",
+   "translit": "Butai sōchi",
+   "example": "舞台装置は昨日できました。",
+   "examplePt": "O cenário ficou pronto ontem.",
+   "pron": "bu-TAI soo-CHI — 'sō' longo",
+   "curiosity": "舞台 'palco' + 装置 'equipamento': o cenário do palco."
+  },
+  "pr96-04": {
+   "word": "舞台裏",
+   "translit": "Butaiura",
+   "example": "舞台裏はいつも忙しいです。",
+   "examplePt": "Os bastidores estão sempre ocupados.",
+   "pron": "bu-tai-U-ra — 'u' separado",
+   "curiosity": "舞台 'palco' + 裏 'lado de trás': 'atrás do palco'."
+  },
+  "pr96-05": {
+   "word": "司会者",
+   "translit": "Shikaisha",
+   "example": "司会者は笑顔で話します。",
+   "examplePt": "O apresentador fala sorrindo.",
+   "pron": "shi-KAI-sha — 'ai' como 'ai'",
+   "curiosity": "司会 'conduzir reunião' + 者 'pessoa': quem conduz."
+  },
+  "pr96-06": {
+   "word": "吹き替え",
+   "translit": "Fukikae",
+   "example": "この映画は吹き替えで見ます。",
+   "examplePt": "Vejo este filme dublado.",
+   "pron": "fu-ki-KA-e — 'ka' tônico",
+   "curiosity": "吹き替え 'trocar com sopro': troca a voz original por outra."
+  },
+  "pr96-07": {
+   "word": "連続ドラマ",
+   "translit": "Renzoku dorama",
+   "example": "連続ドラマを毎晩見ますか？",
+   "examplePt": "Você assiste à novela toda noite?",
+   "pron": "ren-ZO-ku do-RA-ma — 'ra' tônico",
+   "curiosity": "連続 'contínuo' + ドラマ 'drama': drama em capítulos."
+  },
+  "pr96-08": {
+   "word": "ライブ",
+   "translit": "Raibu",
+   "example": "今夜のライブは楽しみです。",
+   "examplePt": "Estou ansioso pelo show desta noite.",
+   "pron": "RA-i-bu — 'bu' quase mudo",
+   "curiosity": "ライブ vem do inglês 'live': apresentação ao vivo."
+  },
+  "pr97-01": {
+   "word": "タキシード",
+   "translit": "Takishīdo",
+   "example": "彼はタキシードで結婚式に行きます。",
+   "examplePt": "Ele vai ao casamento de smoking.",
+   "pron": "ta-ki-SHII-do — 'shī' longo",
+   "curiosity": "タキシード vem do inglês 'tuxedo'."
+  },
+  "pr97-02": {
+   "word": "ブレザー",
+   "translit": "Burezā",
+   "example": "学校のブレザーは紺色です。",
+   "examplePt": "O blazer da escola é azul-marinho.",
+   "pron": "bu-RE-zaa — 'zā' longo",
+   "curiosity": "ブレザー vem do inglês 'blazer'; muitos uniformes escolares o usam."
+  },
+  "pr97-03": {
+   "word": "パジャマ",
+   "translit": "Pajama",
+   "example": "パジャマに着がえます。",
+   "examplePt": "Troco de roupa e visto o pijama.",
+   "pron": "pa-JA-ma — 'ja' como 'dja'",
+   "curiosity": "パジャマ vem do inglês 'pajamas'."
+  },
+  "pr97-04": {
+   "word": "仮装",
+   "translit": "Kasō",
+   "example": "ハロウィンの仮装は楽しいです。",
+   "examplePt": "A fantasia de Halloween é divertida.",
+   "pron": "ka-SOO — 'sō' longo",
+   "curiosity": "仮 'provisório' + 装 'vestir': vestir-se temporariamente."
+  },
+  "pr97-05": {
+   "word": "レインコート",
+   "translit": "Reinkōto",
+   "example": "レインコートを忘れましたか？",
+   "examplePt": "Você esqueceu a capa de chuva?",
+   "pron": "REIN-koo-to — 'kō' longo",
+   "curiosity": "レインコート vem do inglês 'raincoat'."
+  },
+  "pr97-06": {
+   "word": "つなぎ",
+   "translit": "Tsunagi",
+   "example": "兄はつなぎを着て働きます。",
+   "examplePt": "Meu irmão trabalha de macacão.",
+   "pron": "tsu-NA-gi — 'gi' com 'g' de 'gato'",
+   "curiosity": "つなぎ vem de 繋ぐ 'unir': roupa de uma peça só."
+  },
+  "pr97-07": {
+   "word": "バスローブ",
+   "translit": "Basurōbu",
+   "example": "お風呂のあとバスローブを着ます。",
+   "examplePt": "Depois do banho visto o roupão.",
+   "pron": "ba-su-ROO-bu — 'rō' longo",
+   "curiosity": "バスローブ vem de 'bathrobe', em inglês."
+  },
+  "pr97-08": {
+   "word": "ネグリジェ",
+   "translit": "Negurije",
+   "example": "姉はネグリジェで寝ます。",
+   "examplePt": "Minha irmã dorme de camisola.",
+   "pron": "ne-gu-RI-je — 'ji' como 'dji'",
+   "curiosity": "ネグリジェ vem do francês 'négligé'."
+  },
+  "pr98-01": {
+   "word": "握手",
+   "translit": "Akushu",
+   "example": "会議の前に握手をします。",
+   "examplePt": "Damos um aperto de mão antes da reunião.",
+   "pron": "A-ku-shu — 'shu' como 'xu'",
+   "curiosity": "握 'agarrar' + 手 'mão': segurar a mão."
+  },
+  "pr98-02": {
+   "word": "手を振る",
+   "translit": "Te o furu",
+   "example": "遠くの友だちに手を振ります。",
+   "examplePt": "Aceno para o amigo distante.",
+   "pron": "te o FU-ru — 'o' é partícula",
+   "curiosity": "振る é 'balançar': 手を振る é 'balançar a mão'."
+  },
+  "pr98-03": {
+   "word": "おじぎ",
+   "translit": "Ojigi",
+   "example": "先生に深くおじぎをします。",
+   "examplePt": "Faço uma reverência profunda ao professor.",
+   "pron": "o-JI-gi — 'ji' como 'dji'",
+   "curiosity": "おじぎ é um cumprimento muito comum no Japão, em escolas e empresas."
+  },
+  "pr98-04": {
+   "word": "拍手",
+   "translit": "Hakushu",
+   "example": "大きな拍手が会場に広がりました。",
+   "examplePt": "Aplausos fortes se espalharam pelo salão.",
+   "pron": "HA-ku-shu — 'shu' como 'xu'",
+   "curiosity": "拍 'bater' + 手 'mão': bater as mãos."
+  },
+  "pr98-05": {
+   "word": "キス",
+   "translit": "Kisu",
+   "example": "映画でキスのシーンを見ました。",
+   "examplePt": "Vi uma cena de beijo no filme.",
+   "pron": "KI-su — 'su' quase mudo",
+   "curiosity": "キス vem do inglês 'kiss'; também é o nome de um peixe, 鱚."
+  },
+  "pr98-06": {
+   "word": "ハグ",
+   "translit": "Hagu",
+   "example": "友だちと別れるときにハグします。",
+   "examplePt": "Dou um abraço ao me despedir do amigo.",
+   "pron": "HA-gu — 'gu' como 'gu' de 'gula'",
+   "curiosity": "ハグ vem do inglês 'hug'; 抱擁 é a palavra mais formal."
+  },
+  "pr98-07": {
+   "word": "祈り",
+   "translit": "Inori",
+   "example": "朝、静かに祈りをささげます。",
+   "examplePt": "De manhã faço uma prece em silêncio.",
+   "pron": "i-NO-ri — 'no' tônico",
+   "curiosity": "祈る é 'rezar'; 祈り é o nome da prece."
+  },
+  "pr98-08": {
+   "word": "ウインク",
+   "translit": "Uinku",
+   "example": "彼はこっそりウインクしました。",
+   "examplePt": "Ele piscou discretamente.",
+   "pron": "U-in-ku — 'u' e 'i' separados",
+   "curiosity": "ウインク vem do inglês 'wink'."
+  },
+  "pr99-01": {
+   "word": "証明書",
+   "translit": "Shōmeisho",
+   "example": "証明書は事務所でもらえますか？",
+   "examplePt": "Posso pegar o certificado no escritório?",
+   "pron": "shoo-MEI-sho — 'shō' longo",
+   "curiosity": "証明 'provar' + 書 'texto': texto que prova algo."
+  },
+  "pr99-02": {
+   "word": "判子",
+   "translit": "Hanko",
+   "example": "書類に判子をおします。",
+   "examplePt": "Carimbo o documento com o hanko.",
+   "pron": "HAN-ko — 'n' nasal",
+   "curiosity": "判子 é um carimbo pessoal usado no lugar da assinatura em muitos papéis."
+  },
+  "pr99-03": {
+   "word": "用紙",
+   "translit": "Yōshi",
+   "example": "この用紙に名前を書いてください。",
+   "examplePt": "Escreva seu nome neste formulário.",
+   "pron": "YOO-shi — 'yō' longo",
+   "curiosity": "用 'uso' + 紙 'papel': papel para uso específico."
+  },
+  "pr99-04": {
+   "word": "身分証",
+   "translit": "Mibunshō",
+   "example": "身分証を見せてください。",
+   "examplePt": "Mostre o documento de identidade.",
+   "pron": "mi-bun-SHOO — 'shō' longo",
+   "curiosity": "身分 'condição social' + 証 'prova': comprovante de identidade."
+  },
+  "pr99-05": {
+   "word": "法律",
+   "translit": "Hōritsu",
+   "example": "新しい法律が決まりました。",
+   "examplePt": "Uma nova lei foi aprovada.",
+   "pron": "hoo-RI-tsu — 'hō' longo",
+   "curiosity": "法 'regra' + 律 'norma': conjunto de regras."
+  },
+  "pr99-06": {
+   "word": "受付番号",
+   "translit": "Uketsuke bangō",
+   "example": "受付番号は何番ですか？",
+   "examplePt": "Qual é o número do protocolo?",
+   "pron": "u-ke-TSU-ke ban-GOO — 'gō' longo",
+   "curiosity": "受付 'recepção' + 番号 'número': número dado ao receber."
+  },
+  "pr99-07": {
+   "word": "証人",
+   "translit": "Shōnin",
+   "example": "証人は法廷で話しました。",
+   "examplePt": "A testemunha falou no tribunal.",
+   "pron": "shoo-NIN — 'shō' longo",
+   "curiosity": "証 'provar' + 人 'pessoa': quem prova o fato."
+  },
+  "pr99-08": {
+   "word": "委任状",
+   "translit": "Ininjō",
+   "example": "委任状に名前を書きました。",
+   "examplePt": "Escrevi meu nome na procuração.",
+   "pron": "i-nin-JOO — 'jō' longo",
+   "curiosity": "委任 'delegar' + 状 'carta': carta que delega poderes."
   }
  }
 }

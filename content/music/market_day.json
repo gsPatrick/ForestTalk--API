@@ -1,0 +1,163 @@
+{
+ "id": "market_day",
+ "title": "Market Day",
+ "language": "en",
+ "level": "A2",
+ "theme": "Compras",
+ "icon": "storefront",
+ "colors": [
+  "#F7971E",
+  "#FFD200"
+ ],
+ "style": {
+  "positive": [
+   "sung in English",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "jazzy swing pop",
+   "upright bass, brushed drums and ukulele",
+   "playful female vocal",
+   "bouncy 108 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 18000,
+   "lines": [
+    {
+     "t": "On Saturday I go to the market",
+     "pt": "No sábado eu vou à feira",
+     "gap": {
+      "word": "Saturday",
+      "options": [
+       "Sunday",
+       "Monday",
+       "Saturday"
+      ]
+     }
+    },
+    {
+     "t": "With a basket and some money",
+     "pt": "Com uma cesta e um pouco de dinheiro",
+     "gap": {
+      "word": "money",
+      "options": [
+       "books",
+       "money",
+       "apples"
+      ]
+     }
+    },
+    {
+     "t": "I buy tomatoes, two or three",
+     "pt": "Eu compro tomates, dois ou três",
+     "gap": {
+      "word": "tomatoes",
+      "options": [
+       "tomatoes",
+       "potatoes",
+       "onions"
+      ]
+     }
+    },
+    {
+     "t": "How much is it, please tell me",
+     "pt": "Quanto custa, por favor me diga"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 21000,
+   "lines": [
+    {
+     "t": "One for me, two for you",
+     "pt": "Um para mim, dois para você",
+     "gap": {
+      "word": "two",
+      "options": [
+       "ten",
+       "five",
+       "two"
+      ]
+     }
+    },
+    {
+     "t": "Three for the dog and four for the cat",
+     "pt": "Três para o cachorro e quatro para o gato"
+    },
+    {
+     "t": "Buy and sell, it is a good day",
+     "pt": "Comprar e vender, é um bom dia",
+     "gap": {
+      "word": "sell",
+      "options": [
+       "smell",
+       "sell",
+       "tell"
+      ]
+     }
+    },
+    {
+     "t": "Market day is where it is at",
+     "pt": "Dia de feira é onde tudo acontece"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "The farmer has big yellow corn",
+     "pt": "O fazendeiro tem milho amarelo grande",
+     "gap": {
+      "word": "corn",
+      "options": [
+       "corn",
+       "cheese",
+       "fish"
+      ]
+     }
+    },
+    {
+     "t": "The baker has warm bread",
+     "pt": "O padeiro tem pão quentinho",
+     "gap": {
+      "word": "warm",
+      "options": [
+       "cold",
+       "old",
+       "warm"
+      ]
+     }
+    },
+    {
+     "t": "I pay and say thank you",
+     "pt": "Eu pago e digo obrigado",
+     "gap": {
+      "word": "pay",
+      "options": [
+       "stay",
+       "pay",
+       "play"
+      ]
+     }
+    },
+    {
+     "t": "And take my basket home",
+     "pt": "E levo minha cesta para casa"
+    }
+   ]
+  }
+ ]
+}

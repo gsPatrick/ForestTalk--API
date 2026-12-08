@@ -43,7 +43,7 @@ test('planos exigem auth e devolvem Premium e Sem anúncios', async () => {
       price: 'R$ 39,90',
       period: '/mês',
       highlighted: true,
-      note: 'Sem anúncios + Professor de IA + Simulações + vidas infinitas',
+      note: 'Sem anúncios + Professor de IA + Simulações',
     },
     { id: 'ads_free_monthly', title: 'Sem anúncios', price: 'R$ 9,90', period: '/mês', note: 'Remove os anúncios' },
   ]);

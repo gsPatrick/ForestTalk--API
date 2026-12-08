@@ -1,0 +1,163 @@
+{
+ "id": "little_by_little",
+ "title": "Little by Little",
+ "language": "en",
+ "level": "B1",
+ "theme": "Hábitos e aprendizado",
+ "icon": "school",
+ "colors": [
+  "#0BA360",
+  "#3CBA92"
+ ],
+ "style": {
+  "positive": [
+   "sung in English",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "modern acoustic pop",
+   "bright acoustic guitar, light bass and claps",
+   "encouraging female vocal",
+   "upbeat 100 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 19000,
+   "lines": [
+    {
+     "t": "Every morning I practice for an hour",
+     "pt": "Toda manhã eu pratico por uma hora",
+     "gap": {
+      "word": "practice",
+      "options": [
+       "forget",
+       "travel",
+       "practice"
+      ]
+     }
+    },
+    {
+     "t": "I read a page and write a line",
+     "pt": "Eu leio uma página e escrevo uma linha",
+     "gap": {
+      "word": "page",
+      "options": [
+       "map",
+       "page",
+       "song"
+      ]
+     }
+    },
+    {
+     "t": "Sometimes I forget a word",
+     "pt": "Às vezes eu esqueço uma palavra",
+     "gap": {
+      "word": "forget",
+      "options": [
+       "forget",
+       "learn",
+       "lose"
+      ]
+     }
+    },
+    {
+     "t": "But that is fine, I try again",
+     "pt": "Mas tudo bem, eu tento de novo"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Little by little, step by step",
+     "pt": "Pouco a pouco, passo a passo",
+     "gap": {
+      "word": "step",
+      "options": [
+       "stop",
+       "stay",
+       "step"
+      ]
+     }
+    },
+    {
+     "t": "I am getting better every day",
+     "pt": "Eu estou ficando melhor a cada dia",
+     "gap": {
+      "word": "better",
+      "options": [
+       "later",
+       "better",
+       "bigger"
+      ]
+     }
+    },
+    {
+     "t": "Little by little, word by word",
+     "pt": "Pouco a pouco, palavra por palavra",
+     "gap": {
+      "word": "word",
+      "options": [
+       "word",
+       "world",
+       "work"
+      ]
+     }
+    },
+    {
+     "t": "I can find my own way",
+     "pt": "Eu consigo encontrar meu caminho"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 18000,
+   "lines": [
+    {
+     "t": "Last week I could not understand",
+     "pt": "Semana passada eu não conseguia entender",
+     "gap": {
+      "word": "understand",
+      "options": [
+       "remember",
+       "answer",
+       "understand"
+      ]
+     }
+    },
+    {
+     "t": "Now I can speak with a smile",
+     "pt": "Agora eu consigo falar com um sorriso",
+     "gap": {
+      "word": "speak",
+      "options": [
+       "sing",
+       "speak",
+       "sleep"
+      ]
+     }
+    },
+    {
+     "t": "If you keep going, you will see",
+     "pt": "Se você continuar, você vai ver"
+    },
+    {
+     "t": "That it was worth the while",
+     "pt": "Que valeu a pena"
+    }
+   ]
+  }
+ ]
+}

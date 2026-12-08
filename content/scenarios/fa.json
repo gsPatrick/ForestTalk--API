@@ -1,0 +1,1015 @@
+{
+ "language": "fa",
+ "scenarios": {
+  "sc01": {
+   "npcName": "علی",
+   "turns": [
+    {
+     "npc": "سلام! گذرنامه لطفا.",
+     "npcPt": "Olá! Passaporte, por favor.",
+     "translit": "Salam! Gozarnameh lotfan.",
+     "options": [
+      {
+       "text": "بفرمایید.",
+       "textPt": "Aqui está.",
+       "translit": "Befarmaayid."
+      },
+      {
+       "text": "من یک گذرنامه هستم.",
+       "textPt": "Eu sou um passaporte.",
+       "translit": "Man yek gozarnameh hastam.",
+       "hint": "Soa como se você fosse o documento. Ao entregar, diga apenas 'بفرمایید' (befarmaayid)."
+      },
+      {
+       "text": "ممنون، خداحافظ.",
+       "textPt": "Obrigado, tchau.",
+       "translit": "Mamnun, khodaafez.",
+       "hint": "Ainda não é hora de se despedir: 'خداحافظ' fica para o fim; primeiro entregue o passaporte."
+      }
+     ]
+    },
+    {
+     "npc": "چمدان دارید؟",
+     "npcPt": "Você tem uma mala?",
+     "translit": "Chamedaan daarid?",
+     "options": [
+      {
+       "text": "بله، خوشحالم.",
+       "textPt": "Sim, estou feliz.",
+       "translit": "Bale, khoshhaalam.",
+       "hint": "Não responde ao que foi perguntado: diga se tem mala ('چمدان'), não como se sente."
+      },
+      {
+       "text": "بله، یک چمدان.",
+       "textPt": "Sim, uma mala.",
+       "translit": "Bale, yek chamedaan."
+      },
+      {
+       "text": "من چمدان دوست دارم.",
+       "textPt": "Eu gosto de malas.",
+       "translit": "Man chamedaan dust daaram.",
+       "hint": "Frase possível, mas não responde: diga 'بله' ou 'نه' e quantas malas tem."
+      }
+     ]
+    },
+    {
+     "npc": "کنار پنجره یا کنار راهرو؟",
+     "npcPt": "Janela ou corredor?",
+     "translit": "Kenaar-e panjere yaa kenaar-e raahro?",
+     "options": [
+      {
+       "text": "بله، لطفا.",
+       "textPt": "Sim, por favor.",
+       "translit": "Bale, lotfan.",
+       "hint": "A pergunta com 'یا' (ou) oferece duas opções; 'بله' não escolhe nenhuma."
+      },
+      {
+       "text": "صندلی خوب است.",
+       "textPt": "Assento é bom.",
+       "translit": "Sandali khub ast.",
+       "hint": "Frase estranha e sem escolha. Diga qual lugar você quer: janela ou corredor."
+      },
+      {
+       "text": "کنار پنجره، لطفا.",
+       "textPt": "Janela, por favor.",
+       "translit": "Kenaar-e panjere, lotfan."
+      }
+     ]
+    },
+    {
+     "npc": "این هم کارت پروازتان.",
+     "npcPt": "Aqui está seu cartão de embarque.",
+     "translit": "In ham kaart-e parvaaztaan.",
+     "options": [
+      {
+       "text": "ممنون! گیت کدام است؟",
+       "textPt": "Obrigado! Qual é o portão?",
+       "translit": "Mamnun! Gayt kodaam ast?"
+      },
+      {
+       "text": "قابلی ندارد.",
+       "textPt": "De nada.",
+       "translit": "Ghaabeli nadaarad.",
+       "hint": "'قابلی ندارد' é o que quem atende diz ao agradecimento, não o passageiro."
+      },
+      {
+       "text": "شب بخیر، آقا.",
+       "textPt": "Boa noite, senhor.",
+       "translit": "Shab bekheyr, aagha.",
+       "hint": "Fora de contexto: você ainda precisa saber o portão (گیت)."
+      }
+     ]
+    }
+   ]
+  },
+  "sc02": {
+   "npcName": "سارا",
+   "turns": [
+    {
+     "npc": "خوش آمدید! چند نفر؟",
+     "npcPt": "Bem-vindo! Quantas pessoas?",
+     "translit": "Khosh aamadid! Chand nafar?",
+     "options": [
+      {
+       "text": "حالم خوب است.",
+       "textPt": "Estou bem.",
+       "translit": "Haalam khub ast.",
+       "hint": "Responde a 'حال شما چطور است؟', não à quantidade de pessoas."
+      },
+      {
+       "text": "دو نفر، لطفا.",
+       "textPt": "Duas, por favor.",
+       "translit": "Do nafar, lotfan."
+      },
+      {
+       "text": "یک میز بزرگ است.",
+       "textPt": "Uma mesa é grande.",
+       "translit": "Yek miz bozorg ast.",
+       "hint": "Não responde à pergunta. Diga o número de pessoas com 'نفر'."
+      }
+     ]
+    },
+    {
+     "npc": "چه میل دارید؟",
+     "npcPt": "O que você gostaria?",
+     "translit": "Che meyl daarid?",
+     "options": [
+      {
+       "text": "من پیتزا دوست دارم.",
+       "textPt": "Eu gosto de pizza.",
+       "translit": "Man pitzaa dust daaram.",
+       "hint": "'دوست دارم' fala de gosto geral. Para pedir, diga 'یک پیتزا، لطفا'."
+      },
+      {
+       "text": "پیتزا بده!",
+       "textPt": "Me dá pizza!",
+       "translit": "Pitzaa bede!",
+       "hint": "Soa seco e mandão (imperativo informal). Prefira 'یک پیتزا، لطفا'."
+      },
+      {
+       "text": "یک پیتزا، لطفا.",
+       "textPt": "Uma pizza, por favor.",
+       "translit": "Yek pitzaa, lotfan."
+      }
+     ]
+    },
+    {
+     "npc": "نوشیدنی میل دارید؟",
+     "npcPt": "Algo para beber?",
+     "translit": "Noshidani meyl daarid?",
+     "options": [
+      {
+       "text": "آب، لطفا.",
+       "textPt": "Água, por favor.",
+       "translit": "Aab, lotfan."
+      },
+      {
+       "text": "من می‌نوشم، بله.",
+       "textPt": "Eu bebo, sim.",
+       "translit": "Man mi-nushamm, bale.",
+       "hint": "Estranho: diga o que você quer beber, não que você bebe."
+      },
+      {
+       "text": "نخوردن، ممنون.",
+       "textPt": "Não comer, obrigado.",
+       "translit": "Nakhordan, mamnun.",
+       "hint": "'خوردن' é comer e vem no infinitivo; a pergunta é sobre bebida. Diga 'آب، لطفا'."
+      }
+     ]
+    },
+    {
+     "npc": "این هم غذای شما. نوش جان!",
+     "npcPt": "Aqui está sua comida. Aproveite!",
+     "translit": "In ham ghazaa-ye shomaa. Nush-e jaan!",
+     "options": [
+      {
+       "text": "ببخشید.",
+       "textPt": "Sinto muito.",
+       "translit": "Bebakhshid.",
+       "hint": "Não há motivo para pedir desculpas aqui."
+      },
+      {
+       "text": "ممنون! خوش‌مزه به نظر می‌رسد.",
+       "textPt": "Obrigado! Parece bom.",
+       "translit": "Mamnun! Khoshmazeh be nazar mi-resad."
+      },
+      {
+       "text": "خداحافظ!",
+       "textPt": "Tchau!",
+       "translit": "Khodaafez!",
+       "hint": "Você acabou de receber a comida; ainda não vai embora."
+      }
+     ]
+    }
+   ]
+  },
+  "sc03": {
+   "npcName": "رضا",
+   "turns": [
+    {
+     "npc": "سلام! من رضا هستم. اسم شما چیست؟",
+     "npcPt": "Oi! Eu sou o Sam. Qual é o seu nome?",
+     "translit": "Salam! Man Rezaa hastam. Esm-e shomaa chist?",
+     "options": [
+      {
+       "text": "من خودم را الکس صدا می‌زنم.",
+       "textPt": "Eu me chamo Alex.",
+       "translit": "Man khodam raa Aleks sedaa mi-zanam.",
+       "hint": "Calque de 'eu me chamo'. Em persa diga 'من الکس هستم' ou 'اسم من الکس است'."
+      },
+      {
+       "text": "خوشبختم! من الکس هستم.",
+       "textPt": "Prazer! Eu sou o Alex.",
+       "translit": "Khoshbakhtam! Man Aleks hastam."
+      },
+      {
+       "text": "خوبم، ممنون.",
+       "textPt": "Bem, obrigado.",
+       "translit": "Khubam, mamnun.",
+       "hint": "Responde a 'حال شما چطور است؟', não ao nome."
+      }
+     ]
+    },
+    {
+     "npc": "خوشبختم! اهل کجایید؟",
+     "npcPt": "Prazer! De onde você é?",
+     "translit": "Khoshbakhtam! Ahl-e kojaayid?",
+     "options": [
+      {
+       "text": "من برزیل هستم.",
+       "textPt": "Eu sou Brasil.",
+       "translit": "Man Berezil hastam.",
+       "hint": "Diz que você É o país. Use 'من اهل برزیل هستم' ou 'من برزیلی هستم'."
+      },
+      {
+       "text": "من از برزیلی هستم.",
+       "textPt": "Eu sou de brasileiro.",
+       "translit": "Man az Berezili hastam.",
+       "hint": "'برزیل' é o país e 'برزیلی' a nacionalidade; não misture com 'از'. Diga 'اهل برزیل'."
+      },
+      {
+       "text": "من اهل برزیل هستم.",
+       "textPt": "Sou do Brasil.",
+       "translit": "Man ahl-e Berezil hastam."
+      }
+     ]
+    },
+    {
+     "npc": "به چه چیزی علاقه دارید؟",
+     "npcPt": "O que você gosta de fazer?",
+     "translit": "Be che chizi alaagheh daarid?",
+     "options": [
+      {
+       "text": "به موسیقی و فوتبال علاقه دارم.",
+       "textPt": "Eu gosto de música e futebol.",
+       "translit": "Be musighi va futbaal alaagheh daaram."
+      },
+      {
+       "text": "من در حال دوست داشتن فوتبال هستم.",
+       "textPt": "Eu estou gostando de futebol.",
+       "translit": "Man dar haal-e dust daashtan-e futbaal hastam.",
+       "hint": "Calque de 'estou gostando'. Em persa diga simplesmente 'فوتبال دوست دارم'."
+      },
+      {
+       "text": "من سرگرمی فوتبال دارم.",
+       "textPt": "Eu tenho hobby futebol.",
+       "translit": "Man sargarmi-ye futbaal daaram.",
+       "hint": "Calque de 'tenho hobby futebol'. Diga 'سرگرمی من فوتبال است'."
+      }
+     ]
+    },
+    {
+     "npc": "بیایید در تماس باشیم. شماره‌تان چیست؟",
+     "npcPt": "Vamos manter contato. Qual é o seu número?",
+     "translit": "Biyaayid dar tamaas baashim. Shomaareh-taan chist?",
+     "options": [
+      {
+       "text": "بله، من در تماس می‌مانم.",
+       "textPt": "Sim, eu fico em contato.",
+       "translit": "Bale, man dar tamaas mi-maanam.",
+       "hint": "Não responde à pergunta: diga o seu número."
+      },
+      {
+       "text": "شماره‌ام ۵۵۵-۰۱۲۳ است. شما چطور؟",
+       "textPt": "É 555-0123. E o seu?",
+       "translit": "Shomaareh-am panj-panj-panj sefr-yek-do-se ast. Shomaa chetor?"
+      },
+      {
+       "text": "۵۵۵-۰۱۲۳. تو چطور؟",
+       "textPt": "É 555-0123. E você?",
+       "translit": "Panj-panj-panj sefr-yek-do-se. To chetor?",
+       "hint": "Usar 'تو' com alguém que acabou de conhecer soa íntimo demais; use 'شما'. Faltou também o verbo 'است'."
+      }
+     ]
+    }
+   ]
+  },
+  "sc04": {
+   "npcName": "نیما",
+   "turns": [
+    {
+     "npc": "شب بخیر. اسم شما، لطفا؟",
+     "npcPt": "Boa noite. Seu nome, por favor?",
+     "translit": "Shab bekheyr. Esm-e shomaa, lotfan?",
+     "options": [
+      {
+       "text": "خسته هستم.",
+       "textPt": "Estou cansado.",
+       "translit": "Khaste hastam.",
+       "hint": "Pode ser verdade, mas pediram seu nome."
+      },
+      {
+       "text": "اسم من الکس است.",
+       "textPt": "Meu nome é Alex.",
+       "translit": "Esm-e man Aleks ast."
+      },
+      {
+       "text": "شب بخیر، خداحافظ.",
+       "textPt": "Boa noite, tchau.",
+       "translit": "Shab bekheyr, khodaafez.",
+       "hint": "Você acabou de chegar; 'خداحافظ' é para se despedir."
+      }
+     ]
+    },
+    {
+     "npc": "رزرو دارید؟",
+     "npcPt": "Você tem uma reserva?",
+     "translit": "Rezerv daarid?",
+     "options": [
+      {
+       "text": "بله، برای دو شب.",
+       "textPt": "Sim, para duas noites.",
+       "translit": "Bale, baraaye do shab."
+      },
+      {
+       "text": "بله، من یک اتاق دارم.",
+       "textPt": "Sim, eu tenho um quarto.",
+       "translit": "Bale, man yek otaagh daaram.",
+       "hint": "Soa como se você já tivesse o quarto. Diga que tem uma reserva ('رزرو')."
+      },
+      {
+       "text": "نه، ممنون.",
+       "textPt": "Não, obrigado.",
+       "translit": "Na, mamnun.",
+       "hint": "'نه، ممنون' recusa uma oferta; aqui a pergunta é sobre reserva."
+      }
+     ]
+    },
+    {
+     "npc": "این هم کلیدتان. اتاق دویست و چهار.",
+     "npcPt": "Aqui está sua chave. Quarto 204.",
+     "translit": "In ham kelidtaan. Otaagh-e devist o chahaar.",
+     "options": [
+      {
+       "text": "کلید کجاست؟",
+       "textPt": "Onde está a chave?",
+       "translit": "Kelid kojaast?",
+       "hint": "Ela acabou de entregar a chave."
+      },
+      {
+       "text": "من دویست و چهار هستم.",
+       "textPt": "Eu sou 204.",
+       "translit": "Man devist o chahaar hastam.",
+       "hint": "Você não é o número do quarto; o quarto é que tem o número."
+      },
+      {
+       "text": "ممنون. آسانسور کجاست؟",
+       "textPt": "Obrigado. Onde fica o elevador?",
+       "translit": "Mamnun. Aasansor kojaast?"
+      }
+     ]
+    },
+    {
+     "npc": "همان‌جا، سمت چپ.",
+     "npcPt": "Ali, à esquerda.",
+     "translit": "Hamaan-jaa, semt-e chap.",
+     "options": [
+      {
+       "text": "ببخشید، چی؟",
+       "textPt": "Desculpe, o quê?",
+       "translit": "Bebakhshid, chi?",
+       "hint": "Pedir para repetir é válido, mas a explicação foi simples; agradecer é mais natural."
+      },
+      {
+       "text": "عالی، ممنون!",
+       "textPt": "Ótimo, obrigado!",
+       "translit": "Aali, mamnun!"
+      },
+      {
+       "text": "بله، من چپ دوست دارم.",
+       "textPt": "Sim, eu gosto de esquerda.",
+       "translit": "Bale, man chap dust daaram.",
+       "hint": "Não responde nem agradece. Fora de contexto."
+      }
+     ]
+    }
+   ]
+  },
+  "sc05": {
+   "npcName": "مریم",
+   "turns": [
+    {
+     "npc": "صبح بخیر. درباره پروژه گزارش می‌دهید؟",
+     "npcPt": "Bom dia. Pode nos atualizar sobre o projeto?",
+     "translit": "Sobh bekheyr. Darbaareh-ye proje gozaaresh mi-dahid?",
+     "options": [
+      {
+       "text": "حتما. پروژه خوب پیش می‌رود.",
+       "textPt": "Claro. O projeto está indo bem.",
+       "translit": "Hatman. Proje khub pish mi-ravad."
+      },
+      {
+       "text": "پروژه در مسیر خوب است.",
+       "textPt": "O projeto está em bom caminho.",
+       "translit": "Proje dar masir-e khub ast.",
+       "hint": "Calque de 'em bom caminho'. Em persa diga 'خوب پیش می‌رود'."
+      },
+      {
+       "text": "نه، نمی‌خواهم.",
+       "textPt": "Não, eu não quero.",
+       "translit": "Na, nemi-khaaham.",
+       "hint": "Seco demais para uma reunião. Diga 'حتما' ou 'بله، البته'."
+      }
+     ]
+    },
+    {
+     "npc": "چه کارهایی هنوز باقی مانده؟",
+     "npcPt": "O que ainda precisamos fazer?",
+     "translit": "Che kaarhaayi hanuz baaghi maandeh?",
+     "options": [
+      {
+       "text": "ما نیاز داریم آزمایش برنامه.",
+       "textPt": "Precisamos testar o app.",
+       "translit": "Maa niyaaz daarim aazmaayesh-e barnaameh.",
+       "hint": "Falta o verbo: 'نیاز داریم برنامه را آزمایش کنیم'."
+      },
+      {
+       "text": "باید برنامه را دیروز آزمایش کنیم.",
+       "textPt": "Temos que testar o app ontem.",
+       "translit": "Baayad barnaameh raa diruz aazmaayesh konim.",
+       "hint": "'دیروز' é passado; aqui você fala do que falta fazer."
+      },
+      {
+       "text": "هنوز باید برنامه را آزمایش کنیم.",
+       "textPt": "Ainda precisamos testar o aplicativo.",
+       "translit": "Hanuz baayad barnaameh raa aazmaayesh konim."
+      }
+     ]
+    },
+    {
+     "npc": "نظرتان درباره طراحی جدید چیست؟",
+     "npcPt": "O que você acha do novo design?",
+     "translit": "Nazartaan darbaareh-ye tarrahi-ye jadid chist?",
+     "options": [
+      {
+       "text": "من در توافق هستم، جالب است.",
+       "textPt": "Eu sou de acordo, é legal.",
+       "translit": "Man dar tavaafogh hastam, jaaleb ast.",
+       "hint": "Calque de 'sou de acordo'. Em persa o verbo é 'موافقم'."
+      },
+      {
+       "text": "فکر می‌کنم واضح و مدرن است.",
+       "textPt": "Acho que está claro e moderno.",
+       "translit": "Fekr mi-konam vaazeh va modern ast."
+      },
+      {
+       "text": "نمی‌دانم، فرقی نمی‌کند.",
+       "textPt": "Não sei, tanto faz.",
+       "translit": "Nemi-daanam, farghi nemi-konad.",
+       "hint": "Soa desinteressado numa reunião; dê uma opinião, como 'فکر می‌کنم...'."
+      }
+     ]
+    },
+    {
+     "npc": "کی می‌توانید تمامش کنید؟",
+     "npcPt": "Quando você consegue terminar?",
+     "translit": "Key mi-tavaanid tamaamash konid?",
+     "options": [
+      {
+       "text": "من تمام می‌کنم جمعه.",
+       "textPt": "Eu termino até sexta.",
+       "translit": "Man tamaam mi-konam jom'e.",
+       "hint": "Ordem do PT: em persa o verbo vem no fim. Para prazo use 'تا جمعه'."
+      },
+      {
+       "text": "می‌توانم در جمعه تمام کنم.",
+       "textPt": "Consigo terminar em sexta.",
+       "translit": "Mi-tavaanam dar jom'e tamaam konam.",
+       "hint": "Com prazo (até sexta) a preposição é 'تا', não 'در'."
+      },
+      {
+       "text": "تا جمعه می‌توانم تمامش کنم.",
+       "textPt": "Consigo terminar até sexta.",
+       "translit": "Taa jom'e mi-tavaanam tamaamash konam."
+      }
+     ]
+    }
+   ]
+  },
+  "sc06": {
+   "npcName": "کاوه",
+   "turns": [
+    {
+     "npc": "سلام! کمک لازم دارید؟",
+     "npcPt": "Oi! Você precisa de ajuda?",
+     "translit": "Salam! Komak laazem daarid?",
+     "options": [
+      {
+       "text": "بله. کلاس کدام ساعت است؟",
+       "textPt": "Sim. Qual hora é a aula?",
+       "translit": "Bale. Kelaas kodaam saa'at ast?",
+       "hint": "Calque de 'qual hora'. Para horário diga 'کلاس چه ساعتی است؟'."
+      },
+      {
+       "text": "بله. کلاس چند است؟",
+       "textPt": "Sim. Quanto custa a aula?",
+       "translit": "Bale. Kelaas chand ast?",
+       "hint": "'چند' pergunta preço ou quantidade, não horário."
+      },
+      {
+       "text": "بله. کلاس چه ساعتی است؟",
+       "textPt": "Sim. Que horas é a aula?",
+       "translit": "Bale. Kelaas che saa'ati ast?"
+      }
+     ]
+    },
+    {
+     "npc": "کلاس ساعت ده است. سؤال دیگری دارید؟",
+     "npcPt": "A aula é às dez. Mais alguma dúvida?",
+     "translit": "Kelaas saa'at-e dah ast. Soaal-e digari daarid?",
+     "options": [
+      {
+       "text": "بله. تحویل تکلیف کی است؟",
+       "textPt": "Sim. Quando é a entrega do trabalho?",
+       "translit": "Bale. Tahvil-e taklif key ast?"
+      },
+      {
+       "text": "بله. کار برای تحویل دادن کی است؟",
+       "textPt": "Sim. Quando é o trabalho para entregar?",
+       "translit": "Bale. Kaar baraaye tahvil daadan key ast?",
+       "hint": "Calque de 'para entregar'. Prazo de entrega é 'تحویل تکلیف'."
+      },
+      {
+       "text": "بله. من یک شک دارم.",
+       "textPt": "Sim. Eu tenho uma dúvida.",
+       "translit": "Bale. Man yek shak daaram.",
+       "hint": "Falso cognato: 'شک' é incerteza/suspeita. Para dúvida diga 'من یک سؤال دارم'."
+      }
+     ]
+    },
+    {
+     "npc": "برای دوشنبه است. چیز دیگری؟",
+     "npcPt": "É para segunda. Mais alguma coisa?",
+     "translit": "Baraaye doshanbeh ast. Chiz-e digari?",
+     "options": [
+      {
+       "text": "بله. کتاب‌فروشی کجاست؟",
+       "textPt": "Sim. Onde fica a livraria?",
+       "translit": "Bale. Ketaab-foroshi kojaast?",
+       "hint": "Falso amigo: 'کتاب‌فروشی' é livraria (loja). Biblioteca é 'کتابخانه'."
+      },
+      {
+       "text": "بله. کتابخانه کجاست؟",
+       "textPt": "Sim. Onde fica a biblioteca?",
+       "translit": "Bale. Ketaabkhaaneh kojaast?"
+      },
+      {
+       "text": "بله. کتابخانه است کجا؟",
+       "textPt": "Sim. Biblioteca onde fica?",
+       "translit": "Bale. Ketaabkhaaneh ast kojaa?",
+       "hint": "Ordem errada. Em persa: 'کتابخانه کجاست؟'."
+      }
+     ]
+    },
+    {
+     "npc": "ته راهرو، سمت چپ.",
+     "npcPt": "No fim do corredor, à esquerda.",
+     "translit": "Tah-e raahro, semt-e chap.",
+     "options": [
+      {
+       "text": "عالی، ممنون! الان باز است؟",
+       "textPt": "Ótimo, obrigado! Está aberta agora?",
+       "translit": "Aali, mamnun! Alaan baaz ast?"
+      },
+      {
+       "text": "ممنون. الان باز؟",
+       "textPt": "Obrigado. Está aberta agora?",
+       "translit": "Mamnun. Alaan baaz?",
+       "hint": "Faltou o verbo 'است'; soa seco e incompleto."
+      },
+      {
+       "text": "خواهش می‌کنم.",
+       "textPt": "De nada.",
+       "translit": "Khaahesh mi-konam.",
+       "hint": "'خواهش می‌کنم' responde a um agradecimento; aqui é você quem agradece."
+      }
+     ]
+    }
+   ]
+  },
+  "sc07": {
+   "npcName": "پریسا",
+   "turns": [
+    {
+     "npc": "سلام! دنبال چیزی می‌گردید؟",
+     "npcPt": "Oi! Você procura algo?",
+     "translit": "Salam! Donbaal-e chizi mi-gardid?",
+     "options": [
+      {
+       "text": "بله، یک ژاکت می‌خواهم.",
+       "textPt": "Sim, preciso de uma jaqueta.",
+       "translit": "Bale, yek zhaaket mi-khaaham."
+      },
+      {
+       "text": "من به شما نگاه می‌کنم.",
+       "textPt": "Eu olho para você.",
+       "translit": "Man be shomaa negaah mi-konam.",
+       "hint": "'نگاه کردن' é olhar para algo; a pergunta é sobre procurar ('دنبال... گشتن')."
+      },
+      {
+       "text": "بله، من ژاکت نگاه می‌کنم.",
+       "textPt": "Sim, eu olho jaqueta.",
+       "translit": "Bale, man zhaaket negaah mi-konam.",
+       "hint": "Para procurar diga 'دنبال ژاکت می‌گردم'; 'نگاه' é apenas olhar."
+      }
+     ]
+    },
+    {
+     "npc": "سایز شما چند است؟",
+     "npcPt": "Qual é o seu tamanho?",
+     "translit": "Saayz-e shomaa chand ast?",
+     "options": [
+      {
+       "text": "بیست سال دارم.",
+       "textPt": "Tenho vinte anos.",
+       "translit": "Bist saal daaram.",
+       "hint": "Tamanho não é idade."
+      },
+      {
+       "text": "سایز من آبی است.",
+       "textPt": "Meu tamanho é azul.",
+       "translit": "Saayz-e man aabi ast.",
+       "hint": "Azul é cor; diga o tamanho (کوچک، متوسط، بزرگ)."
+      },
+      {
+       "text": "مدیوم، فکر می‌کنم.",
+       "textPt": "Médio, acho.",
+       "translit": "Midiyom, fekr mi-konam."
+      }
+     ]
+    },
+    {
+     "npc": "اتاق پرو آن‌جاست.",
+     "npcPt": "O provador é ali.",
+     "translit": "Otaagh-e pro aan-jaast.",
+     "options": [
+      {
+       "text": "می‌خواهم آن‌جا بخوابم.",
+       "textPt": "Quero dormir lá.",
+       "translit": "Mi-khaaham aan-jaa bekhaabam.",
+       "hint": "Estranho: o provador (اتاق پرو) é só para experimentar roupas."
+      },
+      {
+       "text": "ممنون. می‌روم بپوشم.",
+       "textPt": "Obrigado. Vou experimentar.",
+       "translit": "Mamnun. Mi-ravam bepushamm."
+      },
+      {
+       "text": "اتاق قشنگ است.",
+       "textPt": "O quarto é bonito.",
+       "translit": "Otaagh ghashang ast.",
+       "hint": "Não é um quarto qualquer; agradeça e vá experimentar."
+      }
+     ]
+    },
+    {
+     "npc": "چطور شد؟",
+     "npcPt": "Como ficou?",
+     "translit": "Chetor shod?",
+     "options": [
+      {
+       "text": "کوچک است. بزرگ‌ترش هست؟",
+       "textPt": "Está pequeno. Tem um maior?",
+       "translit": "Kuchek ast. Bozorg-tarash hast?"
+      },
+      {
+       "text": "خیلی گران است.",
+       "textPt": "É muito caro.",
+       "translit": "Kheyli geraan ast.",
+       "hint": "Ela perguntou do caimento, não do preço."
+      },
+      {
+       "text": "من جا می‌شوم، ممنون.",
+       "textPt": "Eu caibo, obrigado.",
+       "translit": "Man jaa mi-shavam, mamnun.",
+       "hint": "Não diga isso de si: descreva a roupa, 'اندازه است' ou 'کوچک است'."
+      }
+     ]
+    }
+   ]
+  },
+  "sc08": {
+   "npcName": "نگار",
+   "turns": [
+    {
+     "npc": "به نظر گم شده‌اید. کمک می‌خواهید؟",
+     "npcPt": "Você parece perdido. Posso ajudar?",
+     "translit": "Be nazar gom shodeh-id. Komak mi-khaahid?",
+     "options": [
+      {
+       "text": "نه، من توریست هستم.",
+       "textPt": "Não, sou turista.",
+       "translit": "Na, man turist hastam.",
+       "hint": "Não é errado, mas você perde a chance de pedir ajuda."
+      },
+      {
+       "text": "بله، ایستگاه مترو کجاست؟",
+       "textPt": "Sim, onde fica a estação de metrô?",
+       "translit": "Bale, istgaah-e metro kojaast?"
+      },
+      {
+       "text": "بله، من گم هستم در خیابان.",
+       "textPt": "Sim, estou perdido a rua.",
+       "translit": "Bale, man gom hastam dar khiyaabaan.",
+       "hint": "Gramática errada. Diga 'گم شده‌ام' ou pergunte onde fica o lugar."
+      }
+     ]
+    },
+    {
+     "npc": "دو خیابان مستقیم بروید.",
+     "npcPt": "Siga reto por duas quadras.",
+     "translit": "Do khiyaabaan mostaghim beravid.",
+     "options": [
+      {
+       "text": "دو خیابان مستقیم. بعدش؟",
+       "textPt": "Reto duas quadras. E depois?",
+       "translit": "Do khiyaabaan mostaghim. Ba'dash?"
+      },
+      {
+       "text": "من دیروز مستقیم رفتم.",
+       "textPt": "Eu fui reto ontem.",
+       "translit": "Man diruz mostaghim raftam.",
+       "hint": "Ela deu uma instrução, não falou do passado."
+      },
+      {
+       "text": "دو خیابان دور است.",
+       "textPt": "Duas quadras é longe.",
+       "translit": "Do khiyaabaan dur ast.",
+       "hint": "É um comentário; confirme e pergunte o próximo passo."
+      }
+     ]
+    },
+    {
+     "npc": "بعد در بانک به چپ بپیچید.",
+     "npcPt": "Depois vire à esquerda no banco.",
+     "translit": "Ba'd dar baank be chap bepichid.",
+     "options": [
+      {
+       "text": "پیچیدن چپ است بانک؟",
+       "textPt": "Vire esquerda é banco?",
+       "translit": "Pichidan chap ast baank?",
+       "hint": "Pergunta confusa e sem estrutura. Confirme: 'چپ در بانک، درست است؟'."
+      },
+      {
+       "text": "من به راست می‌پیچم.",
+       "textPt": "Eu viro à direita.",
+       "translit": "Man be raast mi-pichim.",
+       "hint": "Ela disse esquerda ('چپ'), não direita ('راست')."
+      },
+      {
+       "text": "چپ در بانک. فهمیدم.",
+       "textPt": "Esquerda no banco. Entendi.",
+       "translit": "Chap dar baank. Fahmidam."
+      }
+     ]
+    },
+    {
+     "npc": "کنار پارک است.",
+     "npcPt": "Fica ao lado do parque.",
+     "translit": "Kenaar-e paark ast.",
+     "options": [
+      {
+       "text": "کنار هست یک پارک.",
+       "textPt": "Ao lado é um parque.",
+       "translit": "Kenaar hast yek paark.",
+       "hint": "Frase invertida e desnecessária; não precisa repetir."
+      },
+      {
+       "text": "عالی! از کمکتان ممنون.",
+       "textPt": "Ótimo! Obrigado pela ajuda.",
+       "translit": "Aali! Az komaktaan mamnun."
+      },
+      {
+       "text": "من پارک دوست ندارم.",
+       "textPt": "Não gosto de parques.",
+       "translit": "Man paark dust nadaaram.",
+       "hint": "Fora de contexto: agradeça pela ajuda."
+      }
+     ]
+    }
+   ]
+  },
+  "sc09": {
+   "npcName": "دکتر احمدی",
+   "turns": [
+    {
+     "npc": "صبح بخیر. چه مشکلی دارید؟",
+     "npcPt": "Bom dia. O que traz você aqui?",
+     "translit": "Sobh bekheyr. Che moshkeli daarid?",
+     "options": [
+      {
+       "text": "از دوشنبه تب هستم.",
+       "textPt": "Estou com febre desde segunda.",
+       "translit": "Az doshanbeh tab hastam.",
+       "hint": "Em persa não se 'é' febre: diga 'تب دارم' (tenho febre)."
+      },
+      {
+       "text": "از گلویم سیر شده‌ام.",
+       "textPt": "Estou farto da minha garganta.",
+       "translit": "Az galuyam sir shodeh-am.",
+       "hint": "'سیر شدن' é ficar farto, no sentido de comida. Diga 'گلودرد دارم'."
+      },
+      {
+       "text": "چند روز است گلودرد دارم.",
+       "textPt": "Estou com dor de garganta há dias.",
+       "translit": "Chand ruz ast galudard daaram."
+      }
+     ]
+    },
+    {
+     "npc": "آلرژی دارید؟",
+     "npcPt": "Você tem alguma alergia?",
+     "translit": "Aalerzhi daarid?",
+     "options": [
+      {
+       "text": "نه، من آلرژی نیستم.",
+       "textPt": "Não, eu não sou alergia.",
+       "translit": "Na, man aalerzhi nistam.",
+       "hint": "Você não 'é' alergia; diga 'آلرژی ندارم' (não tenho alergia)."
+      },
+      {
+       "text": "نه، تا جایی که می‌دانم، نه.",
+       "textPt": "Não, nenhuma que eu saiba.",
+       "translit": "Na, taa jaayi ke mi-daanam, na."
+      },
+      {
+       "text": "بله، آلرژی از گردو دارم.",
+       "textPt": "Sim, tenho alergia de nozes.",
+       "translit": "Bale, aalerzhi az gerdu daaram.",
+       "hint": "A preposição é 'به': 'آلرژی به گردو دارم'."
+      }
+     ]
+    },
+    {
+     "npc": "دهانتان را باز کنید و بگویید آ.",
+     "npcPt": "Abra a boca e diga aah.",
+     "translit": "Dahaantaan raa baaz konid va begu'id aa.",
+     "options": [
+      {
+       "text": "آآآ... جدی است، دکتر؟",
+       "textPt": "Aah... É sério, doutor?",
+       "translit": "Aaaa... Jeddi ast, doktor?"
+      },
+      {
+       "text": "آآآ... جدی؟",
+       "textPt": "Aah... É sério?",
+       "translit": "Aaaa... Jeddi?",
+       "hint": "Faltou o verbo 'است'; soa seco com o médico."
+      },
+      {
+       "text": "نمی‌خواهم، ببخشید.",
+       "textPt": "Não quero, desculpe.",
+       "translit": "Nemi-khaaham, bebakhshid.",
+       "hint": "Seco e incompleto; o exame é importante e rápido."
+      }
+     ]
+    },
+    {
+     "npc": "عفونت خفیف است. استراحت کنید، آب بنوشید.",
+     "npcPt": "É uma infecção leve. Descanse e beba água.",
+     "translit": "Ofunat khafif ast. Esteraahat konid, aab benushid.",
+     "options": [
+      {
+       "text": "من باید استراحت می‌کنم، ممنون.",
+       "textPt": "Eu devo descansar, obrigado.",
+       "translit": "Man baayad esteraahat mi-konam, mamnun.",
+       "hint": "Depois de 'باید' use o subjuntivo: 'باید استراحت کنم'."
+      },
+      {
+       "text": "من باید کار بروم؟",
+       "textPt": "Eu tenho que ir ao trabalho?",
+       "translit": "Man baayad kaar beravam?",
+       "hint": "Falta a preposição: 'باید سر کار بروم؟' (ir trabalhar)."
+      },
+      {
+       "text": "ممنون، دکتر. دارو بخورم؟",
+       "textPt": "Obrigado, doutor. Devo tomar remédio?",
+       "translit": "Mamnun, doktor. Daaru bekhoram?"
+      }
+     ]
+    }
+   ]
+  },
+  "sc10": {
+   "npcName": "روزبه",
+   "turns": [
+    {
+     "npc": "ممنون که آمدید. از خودتان بگویید.",
+     "npcPt": "Obrigada por vir. Fale sobre você.",
+     "translit": "Mamnun ke aamadid. Az khodtaan beguyid.",
+     "options": [
+      {
+       "text": "بیست و پنج ساله‌ام و پیتزا دوست دارم.",
+       "textPt": "Tenho 25 anos e gosto de pizza.",
+       "translit": "Bist o panj saaleh-am va pitzaa dust daaram.",
+       "hint": "A entrevista pede foco profissional; idade e pizza não ajudam."
+      },
+      {
+       "text": "طراحم و سه سال سابقه دارم.",
+       "textPt": "Sou designer com três anos de experiência.",
+       "translit": "Tarraham va se saal sabeqeh daaram."
+      },
+      {
+       "text": "اسمم روی کاغذ است.",
+       "textPt": "Meu nome está no papel.",
+       "translit": "Esmam ru-ye kaaghaz ast.",
+       "hint": "Fora de contexto: ela quer saber da sua experiência."
+      }
+     ]
+    },
+    {
+     "npc": "چرا این شغل را می‌خواهید؟",
+     "npcPt": "Por que você quer este emprego?",
+     "translit": "Chera in shoghl raa mi-khaahid?",
+     "options": [
+      {
+       "text": "کار تیمی دوست دارم و می‌خواهم پیشرفت کنم.",
+       "textPt": "Gosto de trabalho em equipe e quero crescer.",
+       "translit": "Kaar-e timi dust daaram va mi-khaaham pishraft konam."
+      },
+      {
+       "text": "چون پول لازم دارم، همین.",
+       "textPt": "Porque preciso de dinheiro, só isso.",
+       "translit": "Chon pul laazem daaram, hamin.",
+       "hint": "Honesto, mas mostra pouco interesse pela vaga."
+      },
+      {
+       "text": "چون باحال است، می‌خواهم.",
+       "textPt": "Quero porque é legal.",
+       "translit": "Chon baahaal ast, mi-khaaham.",
+       "hint": "Gíria demais para uma entrevista, e a resposta é vaga."
+      }
+     ]
+    },
+    {
+     "npc": "بزرگ‌ترین نقطه قوت شما چیست؟",
+     "npcPt": "Qual é o seu maior ponto forte?",
+     "translit": "Bozorgtarin noghteh ghovvat-e shomaa chist?",
+     "options": [
+      {
+       "text": "من بهترین دنیا هستم.",
+       "textPt": "Sou o melhor do mundo.",
+       "translit": "Man behtarin donyaa hastam.",
+       "hint": "Exagerado e sem sentido; prefira algo concreto e humilde."
+      },
+      {
+       "text": "نقطه قوتم وزنه زدن است.",
+       "textPt": "Meu ponto forte é levantar peso.",
+       "translit": "Noghteh ghovvatam vazneh zadan ast.",
+       "hint": "Possível, mas não é relevante para a vaga."
+      },
+      {
+       "text": "منظم هستم و زود یاد می‌گیرم.",
+       "textPt": "Sou organizado e aprendo rápido.",
+       "translit": "Monazzam hastam va zud yaad mi-giram."
+      }
+     ]
+    },
+    {
+     "npc": "سؤالی از ما دارید؟",
+     "npcPt": "Você tem alguma pergunta para nós?",
+     "translit": "Soaali az maa daarid?",
+     "options": [
+      {
+       "text": "سؤال ندارم. خداحافظ.",
+       "textPt": "Sem perguntas. Tchau.",
+       "translit": "Soaal nadaaram. Khodaafez.",
+       "hint": "Seco demais; mostre interesse."
+      },
+      {
+       "text": "بله. یک روز معمولی چطور است؟",
+       "textPt": "Sim. Como é um dia típico?",
+       "translit": "Bale. Yek ruz-e ma'muli chetor ast?"
+      },
+      {
+       "text": "بله، فردا چقدر حقوق می‌گیرم؟",
+       "textPt": "Sim, quanto vou ganhar amanhã?",
+       "translit": "Bale, fardaa cheghadr hoghugh mi-giram?",
+       "hint": "Perguntar o salário logo assim soa pouco natural; antes mostre interesse pela vaga."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

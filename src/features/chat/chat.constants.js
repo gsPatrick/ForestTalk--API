@@ -8,7 +8,7 @@ const CHARACTERS = [
   { id: 'teacher_carlos', emoji: '👨‍🏫', name: 'Prof. Logan', description: 'Foco em pronúncia e dia a dia.', kind: 'teacher', persona: 'Professor Logan, a teacher focused on pronunciation and everyday language' },
 ];
 
-const LANGUAGE_NAMES = { en: 'English', es: 'Spanish', fr: 'French', it: 'Italian', ru: 'Russian', de: 'German', th: 'Thai', ja: 'Japanese', zh: 'Mandarin Chinese (Simplified)' };
+const LANGUAGE_NAMES = { en: 'English', es: 'Spanish', fr: 'French', it: 'Italian', ru: 'Russian', de: 'German', th: 'Thai', ja: 'Japanese', zh: 'Mandarin Chinese (Simplified)', ar: 'Modern Standard Arabic', ko: 'Korean', fa: 'Persian (Farsi, Iran)', pl: 'Polish' };
 const MAX_TEXT = 500;
 // Memória: quantas trocas (aluno + personagem) vão no prompt e quantas mensagens ficam guardadas.
 const HISTORY_TURNS = 6;

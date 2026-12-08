@@ -1,0 +1,155 @@
+{
+ "id": "last_train_home",
+ "title": "Last Train Home",
+ "language": "en",
+ "level": "B1",
+ "theme": "Viagem e passado",
+ "icon": "train",
+ "colors": [
+  "#355C7D",
+  "#C06C84"
+ ],
+ "style": {
+  "positive": [
+   "sung in English",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "warm indie pop",
+   "acoustic guitar, brushed drums and soft organ",
+   "warm female vocal",
+   "steady 96 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 18000,
+   "lines": [
+    {
+     "t": "Yesterday I took the early train",
+     "pt": "Ontem eu peguei o trem cedo",
+     "gap": {
+      "word": "train",
+      "options": [
+       "train",
+       "plane",
+       "boat"
+      ]
+     }
+    },
+    {
+     "t": "I watched the fields go by",
+     "pt": "Eu vi os campos passando",
+     "gap": {
+      "word": "fields",
+      "options": [
+       "rivers",
+       "cities",
+       "fields"
+      ]
+     }
+    },
+    {
+     "t": "I met a man who told me stories",
+     "pt": "Eu conheci um homem que me contou hist\u00f3rias",
+     "gap": {
+      "word": "stories",
+      "options": [
+       "songs",
+       "stories",
+       "jokes"
+      ]
+     }
+    },
+    {
+     "t": "About the places he had seen",
+     "pt": "Sobre os lugares que ele tinha visto"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 18000,
+   "lines": [
+    {
+     "t": "Take me home, take me home",
+     "pt": "Leve-me para casa, leve-me para casa",
+     "gap": {
+      "word": "home",
+      "options": [
+       "home",
+       "away",
+       "out"
+      ]
+     }
+    },
+    {
+     "t": "On the last train tonight",
+     "pt": "No \u00faltimo trem desta noite",
+     "gap": {
+      "word": "last",
+      "options": [
+       "first",
+       "next",
+       "last"
+      ]
+     }
+    },
+    {
+     "t": "I have traveled far and wide",
+     "pt": "Eu viajei longe e por toda parte",
+     "gap": {
+      "word": "traveled",
+      "options": [
+       "lived",
+       "traveled",
+       "walked"
+      ]
+     }
+    },
+    {
+     "t": "But my heart knows where to go",
+     "pt": "Mas meu cora\u00e7\u00e3o sabe para onde ir"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 21000,
+   "lines": [
+    {
+     "t": "I forgot my bag at the station",
+     "pt": "Eu esqueci minha mala na esta\u00e7\u00e3o",
+     "gap": {
+      "word": "forgot",
+      "options": [
+       "forgot",
+       "lost",
+       "left"
+      ]
+     }
+    },
+    {
+     "t": "But I did not feel upset",
+     "pt": "Mas eu n\u00e3o fiquei chateada"
+    },
+    {
+     "t": "Because the city lights were shining",
+     "pt": "Porque as luzes da cidade brilhavam"
+    },
+    {
+     "t": "And the best was yet to come",
+     "pt": "E o melhor ainda estava por vir"
+    }
+   ]
+  }
+ ]
+}

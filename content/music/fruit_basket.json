@@ -1,0 +1,155 @@
+{
+ "id": "fruit_basket",
+ "title": "Fruit Basket Song",
+ "language": "en",
+ "level": "A1",
+ "theme": "Comida",
+ "icon": "apple",
+ "colors": [
+  "#FF6B6B",
+  "#FFD93D"
+ ],
+ "style": {
+  "positive": [
+   "sung in English",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "playful pop",
+   "light percussion and ukulele",
+   "bright female vocal",
+   "bouncy 100 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "I have a big red apple",
+     "pt": "Eu tenho uma maçã vermelha grande",
+     "gap": {
+      "word": "apple",
+      "options": [
+       "pear",
+       "peach",
+       "apple"
+      ]
+     }
+    },
+    {
+     "t": "I have a yellow banana",
+     "pt": "Eu tenho uma banana amarela",
+     "gap": {
+      "word": "yellow",
+      "options": [
+       "green",
+       "yellow",
+       "blue"
+      ]
+     }
+    },
+    {
+     "t": "I have an orange too",
+     "pt": "Eu também tenho uma laranja"
+    },
+    {
+     "t": "And a grape for you",
+     "pt": "E uma uva para você"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Fruit, fruit, I like fruit",
+     "pt": "Fruta, fruta, eu gosto de fruta",
+     "gap": {
+      "word": "like",
+      "options": [
+       "like",
+       "hate",
+       "make"
+      ]
+     }
+    },
+    {
+     "t": "It is sweet and it is good",
+     "pt": "É doce e é gostosa",
+     "gap": {
+      "word": "sweet",
+      "options": [
+       "salty",
+       "bitter",
+       "sweet"
+      ]
+     }
+    },
+    {
+     "t": "Fruit, fruit, I eat fruit",
+     "pt": "Fruta, fruta, eu como fruta",
+     "gap": {
+      "word": "eat",
+      "options": [
+       "drink",
+       "eat",
+       "cook"
+      ]
+     }
+    },
+    {
+     "t": "Every day, I should",
+     "pt": "Todo dia, eu devo"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 14000,
+   "lines": [
+    {
+     "t": "Do you want some water",
+     "pt": "Você quer um pouco de água"
+    },
+    {
+     "t": "Or some milk with me",
+     "pt": "Ou um pouco de leite comigo",
+     "gap": {
+      "word": "milk",
+      "options": [
+       "milk",
+       "juice",
+       "tea"
+      ]
+     }
+    },
+    {
+     "t": "I have bread and cheese",
+     "pt": "Eu tenho pão e queijo",
+     "gap": {
+      "word": "cheese",
+      "options": [
+       "rice",
+       "fish",
+       "cheese"
+      ]
+     }
+    },
+    {
+     "t": "Come and sit with me",
+     "pt": "Venha sentar comigo"
+    }
+   ]
+  }
+ ]
+}

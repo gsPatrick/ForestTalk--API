@@ -1,5 +1,6 @@
 const { TOTAL_CHAPTERS, PHASES_PER_CHAPTER, PHASES_PER_GAME, SMALL_CHEST_PHASE } = require('../../config/constants');
 const { CHAPTER_SEEDS, GAME_TYPES } = require('./progress.constants');
+const { getAvailablePhaseNumbers } = require('../../providers/content/content.provider');
 const { getProgress } = require('./progress-state.service');
 
 const gameTypeOf = (n) => GAME_TYPES[Math.min(Math.floor((n - 1) / PHASES_PER_GAME), GAME_TYPES.length - 1)];
@@ -32,11 +33,12 @@ function buildPhase(number, chapter, completed, highest) {
   };
 }
 
-/** Os 12 capítulos × 10 fases, com status derivado do progresso (igual ao MockChapterFactory); cada jogo começa liberado. */
+/** Os 50 capítulos × 10 fases, com status derivado do progresso (igual ao MockChapterFactory); cada jogo começa liberado. */
 async function getChapters(deviceId, code) {
   const progress = await getProgress(deviceId, code);
   const opened = new Set(progress.openedChests);
   const highest = highestDoneByGame(progress.completedPhases);
+  const playable = new Set(getAvailablePhaseNumbers(code));
   const chest = (afterPhaseNumber, tier) => ({ afterPhaseNumber, tier, opened: opened.has(afterPhaseNumber) });
 
   return Array.from({ length: TOTAL_CHAPTERS }, (_, i) => {
@@ -44,15 +46,18 @@ async function getChapters(deviceId, code) {
     const first = i * PHASES_PER_CHAPTER + 1;
     const last = number * PHASES_PER_CHAPTER;
     const phases = [];
-    for (let n = first; n <= last; n++) phases.push(buildPhase(n, number, progress.completedPhases, highest));
+    // Fases sem conteúdo no idioma ficam ocultas ("em breve"): o capítulo some se nenhuma estiver pronta.
+    for (let n = first; n <= last; n++) {
+      if (playable.has(n)) phases.push(buildPhase(n, number, progress.completedPhases, highest));
+    }
     return {
       number,
       title: CHAPTER_SEEDS[i].title,
       theme: CHAPTER_SEEDS[i].theme,
       phases,
-      chests: [chest(first + SMALL_CHEST_PHASE - 1, 'small'), chest(last, 'big')],
+      chests: [chest(first + SMALL_CHEST_PHASE - 1, 'small'), chest(last, 'big')].filter((c) => playable.has(c.afterPhaseNumber)),
     };
-  });
+  }).filter((c) => c.phases.length > 0);
 }
 
 module.exports = { getChapters };

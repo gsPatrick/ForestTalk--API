@@ -1,0 +1,163 @@
+{
+ "id": "dream_big",
+ "title": "Dream Big",
+ "language": "en",
+ "level": "B1",
+ "theme": "Sonhos e futuro",
+ "icon": "rocket_launch",
+ "colors": [
+  "#4776E6",
+  "#8E54E9"
+ ],
+ "style": {
+  "positive": [
+   "sung in English",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "uplifting pop anthem",
+   "acoustic guitar, warm synth pads and steady drums",
+   "confident female vocal",
+   "mid tempo 104 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 19000,
+   "lines": [
+    {
+     "t": "When I was small, I used to dream",
+     "pt": "Quando eu era pequena, eu costumava sonhar",
+     "gap": {
+      "word": "dream",
+      "options": [
+       "dream",
+       "draw",
+       "drive"
+      ]
+     }
+    },
+    {
+     "t": "About the places I would go",
+     "pt": "Sobre os lugares aonde eu iria",
+     "gap": {
+      "word": "places",
+      "options": [
+       "faces",
+       "spaces",
+       "places"
+      ]
+     }
+    },
+    {
+     "t": "Now I am older, I know the plan",
+     "pt": "Agora que sou mais velha, eu sei o plano",
+     "gap": {
+      "word": "plan",
+      "options": [
+       "rule",
+       "plan",
+       "map"
+      ]
+     }
+    },
+    {
+     "t": "It takes some time to grow",
+     "pt": "Leva algum tempo para crescer"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "I will work hard every day",
+     "pt": "Eu vou trabalhar duro todos os dias",
+     "gap": {
+      "word": "work",
+      "options": [
+       "work",
+       "walk",
+       "wait"
+      ]
+     }
+    },
+    {
+     "t": "I will learn from every mistake",
+     "pt": "Eu vou aprender com cada erro",
+     "gap": {
+      "word": "learn",
+      "options": [
+       "leave",
+       "lose",
+       "learn"
+      ]
+     }
+    },
+    {
+     "t": "Dream big, dream big, never stop",
+     "pt": "Sonhe grande, sonhe grande, nunca pare",
+     "gap": {
+      "word": "stop",
+      "options": [
+       "hide",
+       "stop",
+       "sleep"
+      ]
+     }
+    },
+    {
+     "t": "Whatever it takes, I will make it",
+     "pt": "Custe o que custar, eu vou conseguir"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Maybe I will be a pilot",
+     "pt": "Talvez eu seja piloto",
+     "gap": {
+      "word": "pilot",
+      "options": [
+       "pilot",
+       "doctor",
+       "singer"
+      ]
+     }
+    },
+    {
+     "t": "Maybe I will cross the sea",
+     "pt": "Talvez eu atravesse o mar"
+    },
+    {
+     "t": "If I believe in myself",
+     "pt": "Se eu acreditar em mim mesma",
+     "gap": {
+      "word": "believe",
+      "options": [
+       "belong",
+       "behave",
+       "believe"
+      ]
+     }
+    },
+    {
+     "t": "Anything is possible for me",
+     "pt": "Tudo é possível para mim"
+    }
+   ]
+  }
+ ]
+}

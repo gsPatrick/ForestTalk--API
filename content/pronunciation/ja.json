@@ -643,6 +643,70 @@
    "pron": "GO-zen-CHŪ — o 'n' nasala e 'chū' é longo",
    "curiosity": "午前 é 'a.m.' e 午後 'p.m.': antes e depois do meio-dia, 午."
   },
+  "sp100-01": {
+   "word": "自分のために時間を取ると体にいいです",
+   "translit": "Jibun no tame ni jikan o toru to karada ni ii desu",
+   "example": "短くても十分です。",
+   "examplePt": "Mesmo curto, já basta.",
+   "pron": "ji-BUN no ta-ME ni ji-KAN o TO-ru to ka-RA-da ni Î dess — 'karada' tem 'ra' leve",
+   "curiosity": "体にいい é \"bom para o corpo\"; para a mente se diz 心にいい."
+  },
+  "sp100-02": {
+   "word": "深呼吸すると不安が落ち着きます",
+   "translit": "Shinkokyū suru to fuan ga ochitsukimasu",
+   "example": "吸って吐いてみましょう。",
+   "examplePt": "Vamos inspirar e expirar.",
+   "pron": "shin-ko-KYÛ su-ru to fu-AN ga o-tchi-tsu-ki-MASS — 'kyū' longo",
+   "curiosity": "深呼吸 (shinkokyū) junta 深 (profundo) e 呼吸 (respiração)."
+  },
+  "sp100-03": {
+   "word": "よく眠ることは心に大切です",
+   "translit": "Yoku nemuru koto wa kokoro ni taisetsu desu",
+   "example": "睡眠は薬のようなものです。",
+   "examplePt": "O sono é como remédio.",
+   "pron": "YO-ku ne-MU-ru ko-to wa ko-KO-ro ni tai-SE-tsu dess — 'kokoro' com 'ro' leve",
+   "curiosity": "心 (kokoro) é coração e também \"mente\": o japonês não separa os dois como o português."
+  },
+  "sp100-04": {
+   "word": "誰かに話すと気持ちが軽くなります",
+   "translit": "Dareka ni hanasu to kimochi ga karuku narimasu",
+   "example": "聞いてくれる人がいますか？",
+   "examplePt": "Há alguém que ouça você?",
+   "pron": "da-RE-ka ni ha-NA-su to ki-MO-tchi ga ka-RU-ku na-ri-MASS — 'kimochi' com 'tchi'",
+   "curiosity": "気持ち (kimochi) é \"sentimento\": 気 (espírito) + 持ち (ter)."
+  },
+  "sp100-05": {
+   "word": "外を歩くと気分がよくなります",
+   "translit": "Soto o aruku to kibun ga yoku narimasu",
+   "example": "空気がおいしいですね。",
+   "examplePt": "O ar está gostoso, não é?",
+   "pron": "SO-to o a-RU-ku to ki-BUN ga YO-ku na-ri-MASS — 'soto' tem 'o' fechado",
+   "curiosity": "気分 (kibun) é \"humor do momento\"; 機嫌 (kigen) também fala de humor."
+  },
+  "sp100-06": {
+   "word": "時には画面から離れるのもいいです",
+   "translit": "Toki ni wa gamen kara hanareru no mo ii desu",
+   "example": "目を休ませましょう。",
+   "examplePt": "Vamos descansar os olhos.",
+   "pron": "TO-ki ni wa GA-men ka-ra ha-na-RE-ru no mo Î dess — 'gamen' com 'g' duro",
+   "curiosity": "離れる (hanareru) é \"afastar-se\"; 放す (hanasu) é \"soltar\": cuidado com o som."
+  },
+  "sp100-07": {
+   "word": "一日一日、焦らずに進みましょう",
+   "translit": "Ichinichi ichinichi, aserazu ni susumimashō",
+   "example": "ゆっくりで構いません。",
+   "examplePt": "Pode ser devagar.",
+   "pron": "i-tchi-NI-tchi i-tchi-NI-tchi, a-SE-ra-zu ni su-su-mi-ma-SHÔ — 'ichinichi' repete 'tchi'",
+   "curiosity": "一日一日 (ichinichi ichinichi) é \"dia após dia\"; 日 se lê 'nichi' aqui."
+  },
+  "sp100-08": {
+   "word": "助けを求めるのは弱さではありません",
+   "translit": "Tasuke o motomeru no wa yowasa dewa arimasen",
+   "example": "誰にでもあることです。",
+   "examplePt": "Acontece com qualquer pessoa.",
+   "pron": "ta-SU-ke o mo-TO-me-ru no wa yo-WA-sa de-wa a-ri-MA-sen — 'sa' em 'yowasa' é curto",
+   "curiosity": "弱さ (yowasa) vem de 弱い + さ: o sufixo さ torna adjetivos em substantivos."
+  },
   "sp11-01": {
    "word": "少しいかがですか？",
    "translit": "Sukoshi ikaga desu ka?",
@@ -3202,6 +3266,3142 @@
    "examplePt": "Obrigado, vamos nos encontrar de novo.",
    "pron": "MA-ta A-u HI MA-de, ko-KO-ro o ko-ME-te — 'au' sai 'a-u'",
    "curiosity": "心 (kokoro) é coração e mente: 心を込める é 'pôr o coração' no que se faz, com dedicação."
+  },
+  "sp51-01": {
+   "word": "四人のテーブルを予約したいです",
+   "translit": "Yonin no tēburu o yoyaku shitai desu",
+   "example": "何時ごろがよろしいですか？",
+   "examplePt": "A que horas seria bom para vocês?",
+   "pron": "yo-NIN no TÊ-bu-ru o yo-YA-ku shi-TAI dess — o 'u' final de 'desu' quase some",
+   "curiosity": "四人 lê-se 'yonin', não 'shinin': para quatro, o japonês prefere 'yo'."
+  },
+  "sp51-02": {
+   "word": "夜の八時に予約しています",
+   "translit": "Yoru no hachiji ni yoyaku shite imasu",
+   "example": "お名前をお伺いできますか？",
+   "examplePt": "Posso saber o seu nome?",
+   "pron": "YO-ru no ha-tchi-JI ni yo-YA-ku shi-TE i-mas — 'ch' como o 'tch' de 'tchau'",
+   "curiosity": "時 (ji) é o sufixo das horas: basta pôr o número antes, como em 八時."
+  },
+  "sp51-03": {
+   "word": "窓の近くの席がいいです",
+   "translit": "Mado no chikaku no seki ga ii desu",
+   "example": "景色がきれいですからね。",
+   "examplePt": "A vista é bonita, não é?",
+   "pron": "MA-do no tchi-KA-ku no SÊ-ki ga ÍI dess — 'ii' é um 'i' longo",
+   "curiosity": "Dizer 〜がいいです ('prefiro') soa mais suave do que exigir algo com 〜をください."
+  },
+  "sp51-04": {
+   "word": "メニューを持ってきてもらえますか？",
+   "translit": "Menyū o motte kite moraemasu ka",
+   "example": "はい、すぐにお持ちします。",
+   "examplePt": "Claro, já trago.",
+   "pron": "me-NYÛ o MOT-te KI-te mo-ra-E-mas ka — 'tt' é uma pequena pausa antes do 't'",
+   "curiosity": "〜てもらえますか é um pedido educado: literalmente 'posso receber o favor de…?'."
+  },
+  "sp51-05": {
+   "word": "私は海の幸にアレルギーがあります",
+   "translit": "Watashi wa umi no sachi ni arerugī ga arimasu",
+   "example": "ほかにもありますか？",
+   "examplePt": "Tem mais algum?",
+   "pron": "wa-TA-shi wa U-mi no SA-tchi ni a-RE-ru-GHÎ ga a-ri-MAS — 'g' duro",
+   "curiosity": "海の幸 ('presentes do mar') é o jeito poético de dizer frutos do mar."
+  },
+  "sp51-06": {
+   "word": "おすすめのワインは何ですか？",
+   "translit": "Osusume no wain wa nan desu ka",
+   "example": "軽めの白はいかがですか。",
+   "examplePt": "Que tal um branco leve?",
+   "pron": "o-su-SU-me no WA-in wa NAN dess ka — 'su' do meio é curtinho",
+   "curiosity": "Ao pedir uma sugestão do chef, diga おすすめ: palavra que todo cardápio entende."
+  },
+  "sp51-07": {
+   "word": "三人で割り勘にしませんか？",
+   "translit": "San'nin de warikan ni shimasen ka",
+   "example": "はい、均等に分けましょう。",
+   "examplePt": "Sim, vamos dividir igualmente.",
+   "pron": "san-NIN de wa-ri-KAN ni shi-MA-sen ka — o 'n' de 'san' é longo, quase 'sannin'",
+   "curiosity": "割り勘 é dividir a conta em partes iguais, hábito comum entre amigos no Japão."
+  },
+  "sp51-08": {
+   "word": "今日のおすすめ料理は絶品でした",
+   "translit": "Kyō no osusume ryōri wa zeppin deshita",
+   "example": "また食べに来たいです。",
+   "examplePt": "Quero voltar para comer de novo.",
+   "pron": "KYÔ no o-su-SU-me RYÔ-ri wa ZEP-pin des-TA — 'ryô' lembra 'riô' bem rápido",
+   "curiosity": "絶品 quer dizer 'obra-prima' e é o maior elogio para um prato."
+  },
+  "sp52-01": {
+   "word": "私の名前で予約しました",
+   "translit": "Watashi no namae de yoyaku shimashita",
+   "example": "確認いたします、少々お待ちください。",
+   "examplePt": "Vou confirmar, aguarde um momento.",
+   "pron": "wa-TA-shi no na-MA-e de yo-YA-ku shi-MASH-ta — 'shi' soa 'xi'",
+   "curiosity": "予約 vale para restaurante, hotel e consulta: uma palavra só para tudo."
+  },
+  "sp52-02": {
+   "word": "今チェックインできますか？",
+   "translit": "Ima chekkuin dekimasu ka",
+   "example": "はい、お部屋は準備できています。",
+   "examplePt": "Sim, o quarto já está pronto.",
+   "pron": "i-ma tchék-ku-IN de-ki-MAS ka — 'kk' tem pequena pausa",
+   "curiosity": "チェックイン é escrito em katakana por ser palavra emprestada do inglês."
+  },
+  "sp52-03": {
+   "word": "部屋にシングルベッドは二つありますか？",
+   "translit": "Heya ni shinguru beddo wa futatsu arimasu ka",
+   "example": "はい、ツインのお部屋です。",
+   "examplePt": "Sim, é um quarto twin.",
+   "pron": "HE-ya ni SHIN-gu-ru BED-do wa fu-ta-TSU a-ri-MAS ka — 'dd' tem pausa curta",
+   "curiosity": "Para contar coisas, o japonês usa ひとつ, ふたつ, みっつ: 'futatsu' é dois."
+  },
+  "sp52-04": {
+   "word": "朝食は料金に含まれていますか？",
+   "translit": "Chōshoku wa ryōkin ni fukumarete imasu ka",
+   "example": "はい、七時から食べられます。",
+   "examplePt": "Sim, serve a partir das sete.",
+   "pron": "TCHÔ-sho-ku wa RYÔ-kin ni fu-ku-ma-RE-te i-mas ka — 'chô' tem 'o' longo",
+   "curiosity": "朝食 junta 朝 (manhã) e 食 (comida): café da manhã é literalmente 'comida da manhã'."
+  },
+  "sp52-05": {
+   "word": "ワイファイのパスワードを教えてください",
+   "translit": "Waifai no pasuwādo o oshiete kudasai",
+   "example": "紙に書いてお渡しします。",
+   "examplePt": "Escrevo num papel e entrego.",
+   "pron": "WAI-fai no pa-su-WÂ-do o o-shi-E-te ku-da-SAI — 'wai' soa como 'uai'",
+   "curiosity": "パスワード vem do inglês 'password' e termina em 'do' porque o japonês não fecha sílaba com 'd'."
+  },
+  "sp52-06": {
+   "word": "午後まで荷物を預かってもらえますか？",
+   "translit": "Gogo made nimotsu o azukatte moraemasu ka",
+   "example": "はい、フロントでお預かりします。",
+   "examplePt": "Sim, guardamos na recepção.",
+   "pron": "GO-go ma-DE ni-MO-tsu o a-zu-KAT-te mo-ra-E-mas ka — 'ts' é um 't' colado ao 's'",
+   "curiosity": "預かる é guardar algo que é de outra pessoa; 預ける é entregar para guardarem."
+  },
+  "sp52-07": {
+   "word": "チェックアウトの時間は何時ですか？",
+   "translit": "Chekkuauto no jikan wa nanji desu ka",
+   "example": "十一時までにお願いします。",
+   "examplePt": "Até as onze, por favor.",
+   "pron": "tchék-ku-AU-to no JI-kan wa NAN-ji dess ka — 'j' soa 'dj'",
+   "curiosity": "何時 (nanji) é 'que horas?': 何 vira 'nan' diante de palavras com 'j'."
+  },
+  "sp52-08": {
+   "word": "廊下がとてもうるさいです",
+   "translit": "Rōka ga totemo urusai desu",
+   "example": "別のお部屋をご用意します。",
+   "examplePt": "Vamos preparar outro quarto.",
+   "pron": "RÔ-ka ga to-TE-mo u-RU-sa-i dess — 'rô' com r suave, quase 'l'",
+   "curiosity": "うるさい significa 'barulhento' e também pode ser 'cala a boca' em tom rude: cuidado com o tom."
+  },
+  "sp53-01": {
+   "word": "パスポートと航空券です",
+   "translit": "Pasupōto to kōkūken desu",
+   "example": "では、確認させていただきます。",
+   "examplePt": "Então vou conferir.",
+   "pron": "pa-su-PÔ-to to KÔ-kû-KEN dess — 'ô' e 'û' são vogais longas",
+   "curiosity": "航空券 junta 航空 (aviação) e 券 (bilhete): um 'bilhete de aviação'."
+  },
+  "sp53-02": {
+   "word": "預ける荷物は一つだけです",
+   "translit": "Azukeru nimotsu wa hitotsu dake desu",
+   "example": "重さを量ってもよろしいですか？",
+   "examplePt": "Posso pesar a bagagem?",
+   "pron": "a-ZU-ke-ru ni-MO-tsu wa hi-to-TSU da-KE dess — o 'u' de 'azu' é fraco",
+   "curiosity": "だけ é 'apenas': coloque depois da palavra que quer limitar."
+  },
+  "sp53-03": {
+   "word": "搭乗口は何番ですか？",
+   "translit": "Tōjōguchi wa nanban desu ka",
+   "example": "十二番ゲートでございます。",
+   "examplePt": "É o portão doze.",
+   "pron": "TÔ-JÔ-gu-tchi wa NAN-ban dess ka — 'tô' e 'jô' com vogais longas",
+   "curiosity": "口 (kuchi) é 'boca' e também 'entrada': por isso 搭乗口 é a 'entrada de embarque'."
+  },
+  "sp53-04": {
+   "word": "飛行機は一時間遅れています",
+   "translit": "Hikōki wa ichijikan okurete imasu",
+   "example": "それは困りましたね。",
+   "examplePt": "Que situação complicada.",
+   "pron": "hi-KÔ-ki wa i-tchi-JI-kan o-ku-RE-te i-mas — 'ch' soa 'tch'",
+   "curiosity": "飛行機 é literalmente 'máquina de voar'; 機 aparece em muitas máquinas."
+  },
+  "sp53-05": {
+   "word": "数分の差で乗り継ぎに間に合いませんでした",
+   "translit": "Sūfun no sa de noritsugi ni ma ni aimasen deshita",
+   "example": "次の便を探しましょうか？",
+   "examplePt": "Procuramos o próximo voo?",
+   "pron": "SÛ-fun no SA de no-ri-TSU-gi ni ma ni ai-MA-sen DESH-ta — 'g' duro",
+   "curiosity": "間に合う é 'chegar a tempo'; com 〜ません é perder o horário."
+  },
+  "sp53-06": {
+   "word": "通路側の席がいいです",
+   "translit": "Tsūrogawa no seki ga ii desu",
+   "example": "かしこまりました、お取りします。",
+   "examplePt": "Certo, vou reservar para o senhor.",
+   "pron": "tsû-RÔ-ga-wa no SÊ-ki ga ÍI dess — 'tsû' começa com 't' colado ao 's'",
+   "curiosity": "側 (gawa) quer dizer 'lado': 窓側 é o lado da janela."
+  },
+  "sp53-07": {
+   "word": "私のスーツケースがまだ届いていません",
+   "translit": "Watashi no sūtsukēsu ga mada todoite imasen",
+   "example": "すぐに調べますので、お待ちください。",
+   "examplePt": "Vamos verificar já, aguarde.",
+   "pron": "wa-TA-shi no SÛ-tsu-KÊ-su ga MA-da to-DO-i-te i-ma-SEN — 'kê' longo",
+   "curiosity": "届く é 'chegar ao destino', usado para encomendas e bagagens."
+  },
+  "sp53-08": {
+   "word": "どうぞ良い旅を、お気をつけて",
+   "translit": "Dōzo yoi tabi o, oki o tsukete",
+   "example": "行ってきます、お土産を楽しみに。",
+   "examplePt": "Até já, espere os presentes.",
+   "pron": "DÔ-zo yo-i TA-bi o o-KI o tsu-KE-te — 'dô' longo, 'z' vibrado",
+   "curiosity": "気をつけて é 'cuide-se', a despedida carinhosa para quem vai viajar."
+  },
+  "sp54-01": {
+   "word": "昨日の夜から熱があります",
+   "translit": "Kinō no yoru kara netsu ga arimasu",
+   "example": "まず体温を測りましょう。",
+   "examplePt": "Primeiro, vamos medir a temperatura.",
+   "pron": "ki-NÔ no YO-ru KA-ra NE-tsu ga a-ri-MAS — 'nô' longo",
+   "curiosity": "熱 significa 'febre' e também 'calor': 熱がある é 'ter febre'."
+  },
+  "sp54-02": {
+   "word": "頭がひどく痛みます",
+   "translit": "Atama ga hidoku itamimasu",
+   "example": "いつから痛みますか？",
+   "examplePt": "Desde quando dói?",
+   "pron": "a-TA-ma ga hi-DO-ku i-ta-mi-MAS — o 'd' é suave, como em 'dado'",
+   "curiosity": "痛い é só 'dói'; 痛む é o verbo, e 頭が痛い é 'dor de cabeça'."
+  },
+  "sp54-03": {
+   "word": "薬は一日何回飲みますか？",
+   "translit": "Kusuri wa ichinichi nankai nomimasu ka",
+   "example": "朝と夜の二回です。",
+   "examplePt": "Duas vezes: de manhã e à noite.",
+   "pron": "KU-su-ri wa i-tchi-NI-tchi NAN-kai no-mi-MAS ka — o 'u' de 'ku' é fraco",
+   "curiosity": "Em japonês se 'bebe' o remédio: 薬を飲む, mesmo que seja comprimido."
+  },
+  "sp54-04": {
+   "word": "サッカーをして膝をけがしました",
+   "translit": "Sakkā o shite hiza o kega shimashita",
+   "example": "腫れていますね、見せてください。",
+   "examplePt": "Está inchado, deixe-me ver.",
+   "pron": "sak-KÂ o shi-TE HI-za o ke-GA shi-MASH-ta — 'kkâ' com pausa e vogal longa",
+   "curiosity": "けが é ferimento por acidente; 病気 é doença: palavras diferentes."
+  },
+  "sp54-05": {
+   "word": "飲み込むと喉がひりひりします",
+   "translit": "Nomikomu to nodo ga hirihiri shimasu",
+   "example": "喉を見せてください。",
+   "examplePt": "Mostre a garganta, por favor.",
+   "pron": "no-mi-KO-mu to NO-do ga HI-ri-HI-ri shi-MAS — repita 'hiri' bem leve",
+   "curiosity": "Em japonês, ひりひり imita a sensação de ardência: é onomatopeia de sensação."
+  },
+  "sp54-06": {
+   "word": "来週の再診を予約してください",
+   "translit": "Raishū no saishin o yoyaku shite kudasai",
+   "example": "はい、水曜日はいかがですか。",
+   "examplePt": "Que tal na quarta-feira?",
+   "pron": "rai-SHÛ no sai-SHIN o yo-YA-ku shi-TE ku-da-SAI — 'shû' é 'xu' longo",
+   "curiosity": "再診 é 'nova consulta': 再 quer dizer 'de novo', como em 再開 (reabrir)."
+  },
+  "sp54-07": {
+   "word": "血液検査は必要ですか？",
+   "translit": "Ketsueki kensa wa hitsuyō desu ka",
+   "example": "念のため、受けておきましょう。",
+   "examplePt": "Por precaução, vamos fazer.",
+   "pron": "ke-TSU-e-ki KEN-sa wa hi-TSU-yô dess ka — 'ts' colado, 'yô' longo",
+   "curiosity": "血液 é 'sangue' em tom técnico; no dia a dia se diz 血 (chi)."
+  },
+  "sp54-08": {
+   "word": "何日も夜よく眠れません",
+   "translit": "Nannichi mo yoru yoku nemuremasen",
+   "example": "ストレスがあるのでしょうか。",
+   "examplePt": "Será que é estresse?",
+   "pron": "nan-NI-tchi mo YO-ru YO-ku ne-mu-re-MA-sen — o 'n' de 'nan' é prolongado",
+   "curiosity": "眠れる é a forma potencial de 眠る: 'conseguir dormir'."
+  },
+  "sp55-01": {
+   "word": "ご縁に感謝いたします",
+   "translit": "Goen ni kansha itashimasu",
+   "example": "こちらこそ、よろしくお願いします。",
+   "examplePt": "Eu é que agradeço, conto com o senhor.",
+   "pron": "go-EN ni KAN-sha i-ta-shi-MAS — 'sha' soa 'xa'",
+   "curiosity": "いたします é a versão humilde de します: usada para falar de si em tom formal."
+  },
+  "sp55-02": {
+   "word": "営業の仕事を五年経験しました",
+   "translit": "Eigyō no shigoto o gonen keiken shimashita",
+   "example": "具体的に教えていただけますか？",
+   "examplePt": "Pode dar detalhes?",
+   "pron": "ÊÊ-gyô no shi-GO-to o GO-nen kêê-ken shi-MASH-ta — 'ei' soa 'êi'",
+   "curiosity": "経験 é 'experiência': palavra de ouro em qualquer currículo japonês."
+  },
+  "sp55-03": {
+   "word": "私の長所は整理整頓が得意なことです",
+   "translit": "Watashi no chōsho wa seiri seiton ga tokui na koto desu",
+   "example": "職場でも役に立ちそうですね。",
+   "examplePt": "Parece útil também no trabalho.",
+   "pron": "wa-TA-shi no TCHÔ-sho wa SÊÊ-ri SÊÊ-ton ga to-KU-i na KO-to dess — 'sê' longo",
+   "curiosity": "整理整頓 é uma expressão de quatro kanji que significa 'ordem e arrumação'."
+  },
+  "sp55-04": {
+   "word": "挑戦と成長を求めています",
+   "translit": "Chōsen to seichō o motomete imasu",
+   "example": "具体的な目標はありますか？",
+   "examplePt": "Tem alguma meta específica?",
+   "pron": "TCHÔ-sen to sêê-TCHÔ o mo-to-ME-te i-mas — 'chô' soa 'tchô' longo",
+   "curiosity": "成長 serve para pessoas, plantas e empresas: 'crescer, desenvolver-se'."
+  },
+  "sp55-05": {
+   "word": "チームで問題を解決するのが好きです",
+   "translit": "Chīmu de mondai o kaiketsu suru no ga suki desu",
+   "example": "協力は大切ですよね。",
+   "examplePt": "Cooperar é importante, não é?",
+   "pron": "TCHÎ-mu de MON-dai o kai-KE-tsu su-RU no ga SU-ki dess — 'chî' é 'tchi' longo",
+   "curiosity": "解決 junta 'soltar' e 'decidir': resolver um problema é 'desatar o nó'."
+  },
+  "sp55-06": {
+   "word": "この求人の給与はどのくらいですか？",
+   "translit": "Kono kyūjin no kyūyo wa dono kurai desu ka",
+   "example": "経験によって決まります。",
+   "examplePt": "Depende da experiência.",
+   "pron": "ko-NO kyû-JIN no KYÛ-yo wa DO-no KU-rai dess ka — 'kyû' é 'quiu' longo",
+   "curiosity": "求人 é a 'vaga de emprego' do ponto de vista de quem procura funcionários."
+  },
+  "sp55-07": {
+   "word": "来月からすぐ働けます",
+   "translit": "Raigetsu kara sugu hatarakemasu",
+   "example": "それは助かります。",
+   "examplePt": "Isso nos ajuda muito.",
+   "pron": "rai-GUE-tsu KA-ra SU-gu ha-ta-ra-KE-mas — o 'g' é duro",
+   "curiosity": "働く é 'trabalhar' e 働ける é 'poder trabalhar': a forma potencial muda o final."
+  },
+  "sp55-08": {
+   "word": "ご連絡をお待ちしております",
+   "translit": "Gorenraku o omachi shite orimasu",
+   "example": "結果は一週間以内にお送りします。",
+   "examplePt": "Enviamos o resultado em uma semana.",
+   "pron": "go-ren-RA-ku o o-MA-tchi shi-TE o-ri-MAS — 'ra' com r suave",
+   "curiosity": "お待ちしております é o fecho clássico, mais humilde que 待っています."
+  },
+  "sp56-01": {
+   "word": "今日の議題から始めましょう",
+   "translit": "Kyō no gidai kara hajimemashō",
+   "example": "資料は届いていますか？",
+   "examplePt": "Os materiais chegaram?",
+   "pron": "KYÔ no ghi-DAI ka-ra ha-ji-me-ma-SHÔ — 'g' duro, 'ji' soa 'dji'",
+   "curiosity": "議題 é a 'pauta' de uma reunião; 題 também está em 宿題 (lição de casa)."
+  },
+  "sp56-02": {
+   "word": "ほかに付け加えたい方はいますか？",
+   "translit": "Hoka ni tsukekuwaetai kata wa imasu ka",
+   "example": "一点だけ補足があります。",
+   "examplePt": "Só tenho um complemento.",
+   "pron": "HO-ka ni tsu-ke-ku-wa-E-ta-i KA-ta wa i-MAS ka — 'ts' colado",
+   "curiosity": "方 (kata) é o jeito educado de dizer 'pessoa': 方 no lugar de 人."
+  },
+  "sp56-03": {
+   "word": "決めるのに残り三十分しかありません",
+   "translit": "Kimeru no ni nokori sanjuppun shika arimasen",
+   "example": "では、急いで進めましょう。",
+   "examplePt": "Então vamos avançar rápido.",
+   "pron": "ki-ME-ru no ni no-KO-ri san-JUP-pun SHI-ka a-ri-MA-sen — 'pp' tem pausa",
+   "curiosity": "〜しか…ません sempre vem com negação: 'só há…' é dito como 'nada exceto…'."
+  },
+  "sp56-04": {
+   "word": "今四半期は売上が伸びました",
+   "translit": "Kon shihanki wa uriage ga nobimashita",
+   "example": "前年より何割増えましたか？",
+   "examplePt": "Quantos por cento a mais que no ano passado?",
+   "pron": "kon shi-HAN-ki wa u-ri-A-ge ga no-bi-MASH-ta — 'g' duro",
+   "curiosity": "売上 é 'vendas' no sentido de faturamento; 伸びる é 'crescer', como uma linha esticando."
+  },
+  "sp56-05": {
+   "word": "予算を見直す必要があります",
+   "translit": "Yosan o minaosu hitsuyō ga arimasu",
+   "example": "どこから削りましょうか？",
+   "examplePt": "Por onde cortamos?",
+   "pron": "yo-SAN o mi-NA-o-su hi-tsu-YÔ ga a-ri-MAS — 'yô' longo",
+   "curiosity": "見直す junta 'ver' e 'refazer': rever algo com novos olhos."
+  },
+  "sp56-06": {
+   "word": "金曜日までに納品することになりました",
+   "translit": "Kin'yōbi made ni nōhin suru koto ni narimashita",
+   "example": "承知しました、手配します。",
+   "examplePt": "Entendido, vou providenciar.",
+   "pron": "kin-YÔ-bi ma-DE ni NÔ-hin su-RU ko-to ni na-ri-MASH-ta — 'n' e 'yô' separados",
+   "curiosity": "〜ことになりました indica uma decisão tomada em conjunto, sem apontar o culpado."
+  },
+  "sp56-07": {
+   "word": "この決定を明日に延ばせませんか？",
+   "translit": "Kono kettei o ashita ni nobasemasen ka",
+   "example": "もう少し検討する時間が必要ですね。",
+   "examplePt": "Precisamos de mais tempo para pensar.",
+   "pron": "ko-NO ket-TÊÊ o a-SHI-ta ni no-ba-se-MA-sen ka — 'tt' com pausa",
+   "curiosity": "延ばす é 'adiar' e 'esticar': o prazo é esticado como um elástico."
+  },
+  "sp56-08": {
+   "word": "議事録は後でメールで送ります",
+   "translit": "Gijiroku wa ato de mēru de okurimasu",
+   "example": "メモを取る手間が省けます。",
+   "examplePt": "Poupa o trabalho de anotar.",
+   "pron": "ghi-JI-ro-ku wa A-to de MÊ-ru de o-ku-ri-MAS — 'g' duro",
+   "curiosity": "議事録 reúne 'assunto' e 'registro': é a ata da reunião."
+  },
+  "sp57-01": {
+   "word": "注文品の部品が壊れて届きました",
+   "translit": "Chūmonhin no buhin ga kowarete todokimashita",
+   "example": "大変失礼いたしました。",
+   "examplePt": "Peço sinceras desculpas.",
+   "pron": "tchû-MON-hin no BU-hin ga ko-wa-RE-te to-do-ki-MASH-ta — 'chû' longo",
+   "curiosity": "壊れる é quebrar sozinho; 壊す é quebrar algo de propósito ou sem querer."
+  },
+  "sp57-02": {
+   "word": "一時間近く待たされました",
+   "translit": "Ichijikan chikaku matasaremashita",
+   "example": "お待たせして申し訳ありません。",
+   "examplePt": "Perdão por fazê-lo esperar.",
+   "pron": "i-tchi-JI-kan TCHI-ka-ku ma-ta-sa-re-MASH-ta — 'ch' soa 'tch'",
+   "curiosity": "待たされる é o passivo causativo: 'fui obrigado a esperar', com ar de queixa."
+  },
+  "sp57-03": {
+   "word": "会計に間違いがあるようです",
+   "translit": "Kaikei ni machigai ga aru yō desu",
+   "example": "すぐに確認いたします。",
+   "examplePt": "Vou conferir agora mesmo.",
+   "pron": "KAI-kêê ni ma-TCHI-gai ga A-ru YÔ dess — 'kêê' longo",
+   "curiosity": "〜ようです suaviza a frase: 'parece que há…', sem acusar ninguém."
+  },
+  "sp57-04": {
+   "word": "この商品を交換したいのですが",
+   "translit": "Kono shōhin o kōkan shitai no desu ga",
+   "example": "レシートはお持ちですか？",
+   "examplePt": "O senhor tem o recibo?",
+   "pron": "ko-NO SHÔ-hin o KÔ-kan shi-TAI no dess ga — 'kô' longo",
+   "curiosity": "〜のですが no fim deixa o pedido em aberto e é mais gentil que um ponto final."
+  },
+  "sp57-05": {
+   "word": "全額返金してもらえますか？",
+   "translit": "Zengaku henkin shite moraemasu ka",
+   "example": "はい、現金でお返しします。",
+   "examplePt": "Sim, devolvemos em dinheiro.",
+   "pron": "ZEN-ga-ku hen-KIN shi-TE mo-ra-E-mas ka — 'g' duro",
+   "curiosity": "全額 junta 'todo' e 'quantia': o valor integral."
+  },
+  "sp57-06": {
+   "word": "責任者の方とお話しできますか？",
+   "translit": "Sekininsha no kata to ohanashi dekimasu ka",
+   "example": "少々お待ちください、呼んでまいります。",
+   "examplePt": "Um momento, vou chamá-lo.",
+   "pron": "se-KI-nin-sha no KA-ta to o-ha-NA-shi de-ki-MAS ka — 'sha' soa 'xa'",
+   "curiosity": "責任者 é a 'pessoa responsável': 者 indica gente, como em 医者 (médico)."
+  },
+  "sp57-07": {
+   "word": "機械が昨日から動かなくなりました",
+   "translit": "Kikai ga kinō kara ugokanaku narimashita",
+   "example": "電源は入りますか？",
+   "examplePt": "Liga na tomada?",
+   "pron": "KI-kai ga ki-NÔ ka-ra u-go-KA-na-ku na-ri-MASH-ta — 'kinô' tem 'ô' longo",
+   "curiosity": "動く é 'mexer, funcionar': 動かない é 'não funciona', como um brinquedo parado."
+  },
+  "sp57-08": {
+   "word": "ご対応に感謝いたします",
+   "translit": "Gotaiō ni kansha itashimasu",
+   "example": "こちらこそ、ありがとうございました。",
+   "examplePt": "Nós é que agradecemos.",
+   "pron": "go-tai-Ô ni KAN-sha i-ta-shi-MAS — 'ô' no fim de 'taiō' é longo",
+   "curiosity": "対応 é 'atender a um caso': tom típico do atendimento no Japão."
+  },
+  "sp58-01": {
+   "word": "これの大きいサイズはありますか？",
+   "translit": "Kore no ōkii saizu wa arimasu ka",
+   "example": "はい、ございます。こちらです。",
+   "examplePt": "Sim, temos o tamanho grande.",
+   "pron": "ko-RE no Ô-kii SAI-zu wa a-ri-MAS ka — 'ôkii' abre com 'o' longo",
+   "curiosity": "サイズ vem do inglês 'size' e é usado para roupas, sapatos e até para tamanhos de arquivos."
+  },
+  "sp58-02": {
+   "word": "試着してもいいですか？",
+   "translit": "Shichaku shite mo ii desu ka",
+   "example": "はい、あちらの更衣室です。",
+   "examplePt": "Sim, é o provador ali.",
+   "pron": "shi-TCHA-ku shi-TE mo ÍI dess ka — 'cha' soa 'tcha'",
+   "curiosity": "〜てもいいですか é a forma básica de pedir permissão: 'posso…?'."
+  },
+  "sp58-03": {
+   "word": "このシャツで色違いはありますか？",
+   "translit": "Kono shatsu de irochigai wa arimasu ka",
+   "example": "青と白がございます。",
+   "examplePt": "Temos azul e branco.",
+   "pron": "ko-NO SHA-tsu de i-ro-TCHI-gai wa a-ri-MAS ka — 'ts' colado",
+   "curiosity": "色違い significa 'outra cor do mesmo modelo': 違い é 'diferença'."
+  },
+  "sp58-04": {
+   "word": "これはセール中ですか？",
+   "translit": "Kore wa sēru-chū desu ka",
+   "example": "いいえ、新作です。",
+   "examplePt": "Não, é lançamento.",
+   "pron": "ko-RE wa SÊ-ru-tchû dess ka — 'chû' longo",
+   "curiosity": "中 após uma palavra indica 'em andamento': セール中 é 'em promoção'."
+  },
+  "sp58-05": {
+   "word": "ジャケットは肩が大きすぎます",
+   "translit": "Jaketto wa kata ga ōkisugimasu",
+   "example": "では、小さいサイズを持ってきます。",
+   "examplePt": "Então trago um menor.",
+   "pron": "ja-KET-to wa KA-ta ga Ô-ki-su-gi-MAS — 'j' soa 'dj'",
+   "curiosity": "〜すぎる adicionado a um adjetivo significa 'demais': 大きすぎる é 'grande demais'."
+  },
+  "sp58-06": {
+   "word": "この靴は少し足が痛いです",
+   "translit": "Kono kutsu wa sukoshi ashi ga itai desu",
+   "example": "もう少し大きいものを試しますか？",
+   "examplePt": "Quer testar um pouco maior?",
+   "pron": "ko-NO KU-tsu wa SU-ko-shi a-SHI ga i-TAI dess — 'ts' colado",
+   "curiosity": "靴 (kutsu) é sapato, 靴下 (kutsushita) é meia: 'embaixo do sapato'."
+  },
+  "sp58-07": {
+   "word": "カードの分割払いはできますか？",
+   "translit": "Kādo no bunkatsubarai wa dekimasu ka",
+   "example": "はい、三回まで可能です。",
+   "examplePt": "Sim, até três vezes.",
+   "pron": "KÂ-do no bun-ka-tsu-BA-rai wa de-ki-MAS ka — 'â' longo",
+   "curiosity": "払い vem de 払う (pagar): 分割払い é 'pagamento em partes'."
+  },
+  "sp58-08": {
+   "word": "二つとももらいます、ありがとう",
+   "translit": "Futatsu tomo moraimasu, arigatō",
+   "example": "お包みしますね。",
+   "examplePt": "Vou embalar para o senhor.",
+   "pron": "fu-ta-TSU to-mo mo-rai-MAS, a-ri-GA-tô — 'ts' colado",
+   "curiosity": "ともは 'ambos': 二つとも é 'os dois'; 全部 é 'todos'."
+  },
+  "sp59-01": {
+   "word": "国際免許証は必要ですか？",
+   "translit": "Kokusai menkyoshō wa hitsuyō desu ka",
+   "example": "はい、お持ちでしたら大丈夫です。",
+   "examplePt": "Sim, se tiver, está tudo certo.",
+   "pron": "ko-ku-SAI men-KYO-shô wa hi-tsu-YÔ dess ka — 'kyo' é 'quio'",
+   "curiosity": "免許証 junta 'permissão' e 'certificado': é a carteira de motorista."
+  },
+  "sp59-02": {
+   "word": "タンクは満タンで返しますか？",
+   "translit": "Tanku wa mantan de kaeshimasu ka",
+   "example": "はい、満タンでお願いします。",
+   "examplePt": "Sim, devolva cheio, por favor.",
+   "pron": "TAN-ku wa MAN-tan de kai-shi-MAS ka — 'n' nasaliza a vogal",
+   "curiosity": "満 é 'cheio': 満月 é a lua cheia e 満タン, o tanque cheio."
+  },
+  "sp59-03": {
+   "word": "保険は車の傷もカバーしますか？",
+   "translit": "Hoken wa kuruma no kizu mo kabā shimasu ka",
+   "example": "はい、基本プランに含まれます。",
+   "examplePt": "Sim, está no plano básico.",
+   "pron": "HO-ken wa ku-RU-ma no KI-zu mo ka-BÂ shi-MAS ka — 'ken' com 'n' firme",
+   "curiosity": "カバー vem do inglês 'cover', e usa-se tanto para seguros quanto para capas."
+  },
+  "sp59-04": {
+   "word": "一番いい道を教えてもらえますか？",
+   "translit": "Ichiban ii michi o oshiete moraemasu ka",
+   "example": "海沿いの道がおすすめです。",
+   "examplePt": "Recomendo a estrada à beira-mar.",
+   "pron": "i-tchi-BAN ÍI mi-tchi o o-shi-E-te mo-ra-E-mas ka — 'ban' nasal",
+   "curiosity": "一番 é 'número um' e também 'o mais': 一番いい é 'o melhor'."
+  },
+  "sp59-05": {
+   "word": "丸一週間借りたいです",
+   "translit": "Maru isshūkan karitai desu",
+   "example": "それでしたらお得な料金があります。",
+   "examplePt": "Para isso há uma tarifa melhor.",
+   "pron": "MA-ru is-SHÛ-kan ka-ri-TAI dess — 'ssh' tem pausa",
+   "curiosity": "丸〜 diante de uma duração significa 'inteiro': 丸一日 é 'um dia inteiro'."
+  },
+  "sp59-06": {
+   "word": "後ろのドアに傷を見つけました",
+   "translit": "Ushiro no doa ni kizu o mitsukemashita",
+   "example": "ここに印をつけましょう。",
+   "examplePt": "Vamos marcar aqui.",
+   "pron": "u-SHI-ro no DO-a ni KI-zu o mi-tsu-ke-MASH-ta — 'shi' soa 'xi'",
+   "curiosity": "傷 é arranhão, cicatriz e também 'ferida': a palavra cobre vários tipos de marca."
+  },
+  "sp59-07": {
+   "word": "車はどこに返せばいいですか？",
+   "translit": "Kuruma wa doko ni kaeseba ii desu ka",
+   "example": "空港のカウンターへどうぞ。",
+   "examplePt": "Pode ser no balcão do aeroporto.",
+   "pron": "ku-RU-ma wa DO-ko ni kae-SE-ba ÍI dess ka — 'ba' bem curto",
+   "curiosity": "〜ばいいですか é uma forma útil de perguntar 'o que devo fazer?'."
+  },
+  "sp59-08": {
+   "word": "この車には衛星ナビがありますか？",
+   "translit": "Kono kuruma ni wa eisei nabi ga arimasu ka",
+   "example": "はい、日本語にも対応しています。",
+   "examplePt": "Sim, também fala japonês.",
+   "pron": "ko-NO ku-RU-ma ni wa ÊÊ-sêê NA-bi ga a-ri-MAS ka — 'ei' soa 'êi'",
+   "curiosity": "ナビ é abreviação de ナビゲーション: o japonês adora encurtar palavras emprestadas."
+  },
+  "sp60-01": {
+   "word": "台所の蛇口から水が漏れています",
+   "translit": "Daidokoro no jaguchi kara mizu ga morete imasu",
+   "example": "修理の人を呼びましょう。",
+   "examplePt": "Vamos chamar o técnico.",
+   "pron": "dai-DO-ko-ro no JA-gu-tchi ka-ra MI-zu ga mo-RE-te i-mas — 'j' soa 'dj'",
+   "curiosity": "蛇口 é a torneira: literalmente 'boca de cobra'."
+  },
+  "sp60-02": {
+   "word": "居間だけ電気が来ません",
+   "translit": "Ima dake denki ga kimasen",
+   "example": "ブレーカーを見ましたか？",
+   "examplePt": "Já olhou o disjuntor?",
+   "pron": "i-MA da-KE den-KI ga ki-MA-sen — 'ma' acentuado",
+   "curiosity": "電気 junta 'raio' e 'energia': é eletricidade e também a luz acesa."
+  },
+  "sp60-03": {
+   "word": "担当者はいつ来られますか？",
+   "translit": "Tantōsha wa itsu koraremasu ka",
+   "example": "明日の午前中に伺います。",
+   "examplePt": "Passamos amanhã de manhã.",
+   "pron": "tan-TÔ-sha wa I-tsu ko-ra-re-MAS ka — 'tô' longo",
+   "curiosity": "担当 é 'estar encarregado': 担当者 é a pessoa que cuida do seu caso."
+  },
+  "sp60-04": {
+   "word": "修理代はだいたいいくらですか？",
+   "translit": "Shūridai wa daitai ikura desu ka",
+   "example": "見てみないと分かりません。",
+   "examplePt": "Só vendo para saber.",
+   "pron": "SHÛ-ri-dai wa DAI-tai i-KU-ra dess ka — 'dai' soa 'dai'",
+   "curiosity": "代 em 修理代 significa 'custo': como 食事代 (custo da refeição)."
+  },
+  "sp60-05": {
+   "word": "家全体の掃除をお願いしたいです",
+   "translit": "Ie zentai no sōji o onegai shitai desu",
+   "example": "広さを教えてください。",
+   "examplePt": "Diga o tamanho da casa.",
+   "pron": "i-E zen-TAI no SÔ-ji o o-NE-gai shi-TAI dess — 'sô' longo",
+   "curiosity": "大掃除 é a grande faxina de fim de ano, tradição japonesa."
+  },
+  "sp60-06": {
+   "word": "寝室を水色に塗りたいです",
+   "translit": "Shinshitsu o mizuiro ni nuritai desu",
+   "example": "ペンキは私が選びます。",
+   "examplePt": "Eu escolho a tinta.",
+   "pron": "shin-SHI-tsu o mi-zu-Í-ro ni nu-ri-TAI dess — 'n' nasal",
+   "curiosity": "水色 significa 'cor da água', o azul-claro; 青 é o azul comum."
+  },
+  "sp60-07": {
+   "word": "コンセントで火花が出ます",
+   "translit": "Konsento de hibana ga demasu",
+   "example": "それは危ないですね、触らないでください。",
+   "examplePt": "Perigoso, não toque.",
+   "pron": "kon-SEN-to de hi-BA-na ga de-MAS — 'n' nasal",
+   "curiosity": "火花 é 'flor de fogo': nome poético das faíscas."
+  },
+  "sp60-08": {
+   "word": "月曜日に予定を変えられますか？",
+   "translit": "Getsuyōbi ni yotei o kaeraremasu ka",
+   "example": "はい、朝なら大丈夫です。",
+   "examplePt": "Sim, de manhã dá.",
+   "pron": "GUE-tsu-yô-bi ni yo-TÊÊ o kae-ra-re-MAS ka — 'g' duro",
+   "curiosity": "曜日 é 'dia da semana'; 月曜日 é 'dia da lua'."
+  },
+  "sp61-01": {
+   "word": "遅れてしまって申し訳ありません",
+   "translit": "Okurete shimatte mōshiwake arimasen",
+   "example": "いいえ、お気になさらないでください。",
+   "examplePt": "Não se preocupe, por favor.",
+   "pron": "o-ku-RE-te shi-MAT-te mô-shi-WA-ke a-ri-MA-sen — 'tt' tem pausa",
+   "curiosity": "申し訳ありません é um pedido de desculpas formal: 'não há desculpa'."
+  },
+  "sp61-02": {
+   "word": "約束を忘れてしまい、失礼しました",
+   "translit": "Yakusoku o wasurete shimai, shitsurei shimashita",
+   "example": "次からは気をつけてくださいね。",
+   "examplePt": "Cuide-se da próxima vez.",
+   "pron": "ya-KU-so-ku o wa-su-RE-te shi-MAI, shi-TSU-rêê shi-MASH-ta — 'shi' soa 'xi'",
+   "curiosity": "失礼 junta 'perder' e 'etiqueta': 'falta de educação', mas também serve para pedir licença."
+  },
+  "sp61-03": {
+   "word": "私のミスです、すぐに直します",
+   "translit": "Watashi no misu desu, sugu ni naoshimasu",
+   "example": "恩に着ます、本当に助かります。",
+   "examplePt": "Fico em dívida, ajudou muito.",
+   "pron": "wa-TA-shi no MI-su dess, SU-gu ni na-o-shi-MAS — 'mi' curto",
+   "curiosity": "ミス vem do inglês 'miss' e significa 'erro, falha' em japonês."
+  },
+  "sp61-04": {
+   "word": "あなたを傷つけるつもりはありませんでした",
+   "translit": "Anata o kizutsukeru tsumori wa arimasen deshita",
+   "example": "分かっています、大丈夫ですよ。",
+   "examplePt": "Eu sei, está tudo bem.",
+   "pron": "a-NA-ta o ki-zu-tsu-KE-ru tsu-MO-ri wa a-ri-MA-sen DESH-ta — 'ts' colado",
+   "curiosity": "つもり é 'intenção': 〜つもりはない nega que houve a intenção de fazer algo."
+  },
+  "sp61-05": {
+   "word": "大雨のせいで遅れました",
+   "translit": "Ōame no sei de okuremashita",
+   "example": "電車が止まったのですか？",
+   "examplePt": "O trem parou?",
+   "pron": "Ô-a-me no SÊÊ de o-ku-re-MASH-ta — 'ôa' vogal longa",
+   "curiosity": "せい indica culpa ou causa negativa; 〜のおかげで indica causa boa."
+  },
+  "sp61-06": {
+   "word": "この誤解は水に流しませんか？",
+   "translit": "Kono gokai wa mizu ni nagashimasen ka",
+   "example": "はい、もう忘れましょう。",
+   "examplePt": "Sim, vamos esquecer.",
+   "pron": "ko-NO go-KAI wa MI-zu ni na-ga-shi-MA-sen ka — 'g' duro",
+   "curiosity": "水に流す é 'jogar na água': a expressão para perdoar e esquecer."
+  },
+  "sp61-07": {
+   "word": "私のお詫びを受け入れてくれますか？",
+   "translit": "Watashi no owabi o ukeirete kuremasu ka",
+   "example": "もちろん、気にしていません。",
+   "examplePt": "Claro, não ligo.",
+   "pron": "wa-TA-shi no o-WA-bi o u-ke-I-re-te ku-re-MAS ka — 'u' inicial bem leve",
+   "curiosity": "お詫び é pedido de desculpas mais formal que ごめん e que すみません."
+  },
+  "sp61-08": {
+   "word": "二度とこんなことはしません",
+   "translit": "Nido to konna koto wa shimasen",
+   "example": "その言葉を信じますね。",
+   "examplePt": "Eu acredito na sua palavra.",
+   "pron": "NI-do to KON-na KO-to wa shi-MA-sen — 'nn' é prolongado",
+   "curiosity": "二度と…ません é 'nunca mais': sempre com negação."
+  },
+  "sp62-01": {
+   "word": "私の誕生日会に来ませんか？",
+   "translit": "Watashi no tanjōbikai ni kimasen ka",
+   "example": "はい、ぜひ行きます。",
+   "examplePt": "Sim, com certeza vou.",
+   "pron": "wa-TA-shi no tan-JÔ-bi-KAI ni ki-MA-sen ka — 'jô' longo",
+   "curiosity": "〜ませんか para convidar é literalmente 'não quer vir?', sem pressionar."
+  },
+  "sp62-02": {
+   "word": "週末に海へ行くのはどうですか？",
+   "translit": "Shūmatsu ni umi e iku no wa dō desu ka",
+   "example": "天気次第ですが、行けそうです。",
+   "examplePt": "Depende do tempo, mas dá para ir.",
+   "pron": "shû-MA-tsu ni U-mi e I-ku no wa DÔ dess ka — 'shû' longo",
+   "curiosity": "週末 é o 'final de semana': 週 é 'semana' e 末 é 'fim'."
+  },
+  "sp62-03": {
+   "word": "行きたいのですが、先約があります",
+   "translit": "Ikitai no desu ga, sen'yaku ga arimasu",
+   "example": "それは残念ですね。",
+   "examplePt": "Que pena.",
+   "pron": "i-ki-TAI no dess ga, sen-YA-ku ga a-ri-MAS — 'n' e 'ya' separados",
+   "curiosity": "先約 é 'compromisso anterior': 先 quer dizer 'antes, à frente'."
+  },
+  "sp62-04": {
+   "word": "来てくれてうれしいです",
+   "translit": "Kite kurete ureshii desu",
+   "example": "こちらこそ、招待ありがとう。",
+   "examplePt": "Eu que agradeço o convite.",
+   "pron": "ki-TE ku-RE-te u-RE-shii dess — o 'r' é um 'l' leve",
+   "curiosity": "〜てくれて é 'obrigado por ter feito': mostra gratidão por um favor."
+  },
+  "sp62-05": {
+   "word": "金曜の夜に食事へ行きませんか？",
+   "translit": "Kin'yō no yoru ni shokuji e ikimasen ka",
+   "example": "駅前の新しい店を探します。",
+   "examplePt": "Procuro o restaurante novo da estação.",
+   "pron": "kin-YÔ no YO-ru ni sho-KU-ji e i-ki-MA-sen ka — 'n' e 'yô' separados",
+   "curiosity": "食事 é 'refeição' em tom educado; ご飯 é mais cotidiano."
+  },
+  "sp62-06": {
+   "word": "今日は疲れていて、無理です",
+   "translit": "Kyō wa tsukarete ite, muri desu",
+   "example": "それなら、また今度にしましょう。",
+   "examplePt": "Então fica para a próxima.",
+   "pron": "KYÔ wa tsu-ka-RE-te I-te, MU-ri dess — 'ts' colado",
+   "curiosity": "無理 é 'impossível ou forçado': a recusa japonesa que não precisa de explicação."
+  },
+  "sp62-07": {
+   "word": "来週あたりはどうでしょうか？",
+   "translit": "Raishū atari wa dō deshō ka",
+   "example": "予定を確認してから連絡します。",
+   "examplePt": "Confiro a agenda e aviso você.",
+   "pron": "rai-SHÛ a-TA-ri wa DÔ des-SHÔ ka — 'shû' longo",
+   "curiosity": "あたり depois de um tempo quer dizer 'por volta de': 来週あたり é 'lá pela semana que vem'."
+  },
+  "sp62-08": {
+   "word": "みんなで分けるお菓子を持ってきてください",
+   "translit": "Minna de wakeru okashi o motte kite kudasai",
+   "example": "チョコレートを用意しますね。",
+   "examplePt": "Vou preparar chocolate.",
+   "pron": "MIN-na de wa-KE-ru o-KA-shi o MOT-te KI-te ku-da-SAI — 'tt' com pausa",
+   "curiosity": "お菓子 leva o prefixo お para soar delicado, como em お茶 e お金."
+  },
+  "sp63-01": {
+   "word": "料理が本当に素晴らしかったです",
+   "translit": "Ryōri ga hontō ni subarashikatta desu",
+   "example": "お口に合って良かったです。",
+   "examplePt": "Que bom que agradou ao paladar.",
+   "pron": "RYÔ-ri ga hon-TÔ ni su-ba-ra-shi-KAT-ta dess — 'ryô' lembra 'riô'",
+   "curiosity": "素晴らしい vira 素晴らしかった no passado: o final -い troca por -かった."
+  },
+  "sp63-02": {
+   "word": "素敵な仕事ぶり、おめでとうございます",
+   "translit": "Suteki na shigotoburi, omedetō gozaimasu",
+   "example": "恐れ入ります、励みになります。",
+   "examplePt": "Muito obrigado, me motiva.",
+   "pron": "su-TE-ki na shi-go-to-BU-ri, o-me-de-TÔ go-zai-MAS — 'g' duro",
+   "curiosity": "ぶり depois de um nome significa 'jeito de': 仕事ぶり é 'o jeito de trabalhar'."
+  },
+  "sp63-03": {
+   "word": "あなたの家はとても居心地がいいです",
+   "translit": "Anata no ie wa totemo igokochi ga ii desu",
+   "example": "では、お言葉に甘えて座ります。",
+   "examplePt": "Então aceito e me sento.",
+   "pron": "a-NA-ta no I-e wa to-TE-mo i-go-ko-tchi ga ÍI dess — 'g' duro",
+   "curiosity": "居心地 é a sensação de bem-estar num lugar: literalmente 'conforto de estar'."
+  },
+  "sp63-04": {
+   "word": "温かい贈り物をありがとうございます",
+   "translit": "Atatakai okurimono o arigatō gozaimasu",
+   "example": "気に入ってもらえて嬉しいです。",
+   "examplePt": "Fico feliz que tenha gostado.",
+   "pron": "a-ta-TA-kai o-ku-ri-MO-no o a-ri-GA-tô go-zai-MAS — 'ta' repetido, bem seco",
+   "curiosity": "温かい é calor agradável (comida, abraço); 暖かい é o clima ameno: sons iguais, kanji diferentes."
+  },
+  "sp63-05": {
+   "word": "あなたにはすごい才能がありますね",
+   "translit": "Anata ni wa sugoi sainō ga arimasu ne",
+   "example": "いえいえ、まだまだです。",
+   "examplePt": "Que nada, ainda estou aprendendo.",
+   "pron": "a-NA-ta ni wa SU-goi sai-NÔ ga a-ri-MAS ne — 'g' duro",
+   "curiosity": "まだまだです é a humildade típica: 'ainda estou longe'."
+  },
+  "sp63-06": {
+   "word": "心から感謝しています",
+   "translit": "Kokoro kara kansha shite imasu",
+   "example": "私こそ、助けられました。",
+   "examplePt": "Eu é que fui ajudado.",
+   "pron": "ko-KO-ro ka-ra KAN-sha shi-TE i-MAS — 'ko-ko-ro' bem separado",
+   "curiosity": "心から é 'do fundo do coração': 心 é 'coração, mente'."
+  },
+  "sp63-07": {
+   "word": "今日の発表がとても良かったです",
+   "translit": "Kyō no happyō ga totemo yokatta desu",
+   "example": "聞いてくれて嬉しいです。",
+   "examplePt": "Fico feliz que tenha ouvido.",
+   "pron": "KYÔ no hap-PYÔ ga to-TE-mo yo-KAT-ta dess — 'pp' tem pausa",
+   "curiosity": "良い vira 良かった no passado: 'ii' é irregular e usa 'yo-' em todas as formas."
+  },
+  "sp63-08": {
+   "word": "思いがけない嬉しい驚きでした",
+   "translit": "Omoigakenai ureshii odoroki deshita",
+   "example": "私も同じ気持ちですよ。",
+   "examplePt": "Eu sinto o mesmo.",
+   "pron": "o-MOI-ga-ke-NAI u-RE-shii o-DO-ro-ki DESH-ta — 'oi' soa 'ói'",
+   "curiosity": "思いがけない significa 'inesperado': literalmente 'sem ter pensado'."
+  },
+  "sp64-01": {
+   "word": "土曜の早朝に山歩きをしましょう",
+   "translit": "Doyō no sōchō ni yamaaruki o shimashō",
+   "example": "お弁当を作って出かけます。",
+   "examplePt": "Faço marmitas e saio.",
+   "pron": "do-YÔ no SÔ-tchô ni ya-ma-A-ru-ki o shi-ma-SHÔ — 'ô' longos",
+   "curiosity": "早朝 é 'manhã cedinho': 朝 é manhã e 早 é 'cedo'."
+  },
+  "sp64-02": {
+   "word": "家で映画を観ようと思っています",
+   "translit": "Ie de eiga o miyō to omotte imasu",
+   "example": "どんな映画ですか？",
+   "examplePt": "Que tipo de filme?",
+   "pron": "i-E de ÊÊ-ga o mi-YÔ to o-MOT-te i-mas — 'ga' duro",
+   "curiosity": "〜ようと思う é 'penso em fazer': expressa um plano ainda sem certeza."
+  },
+  "sp64-03": {
+   "word": "公園でピクニックはどうですか？",
+   "translit": "Kōen de pikunikku wa dō desu ka",
+   "example": "サンドイッチを持っていきます。",
+   "examplePt": "Levo sanduíches.",
+   "pron": "KÔ-en de pi-ku-NIK-ku wa DÔ dess ka — 'kk' com pausa",
+   "curiosity": "公園 é 'jardim público': 公 é 'público' e 園 é 'jardim'."
+  },
+  "sp64-04": {
+   "word": "昼ごはんの前に市場へ行きます",
+   "translit": "Hirugohan no mae ni ichiba e ikimasu",
+   "example": "新鮮な野菜を買ってきてね。",
+   "examplePt": "Traga verduras frescas.",
+   "pron": "hi-ru-GO-han no MA-e ni i-tchi-BA e i-ki-MAS — 'g' duro",
+   "curiosity": "前 (mae) vale para 'antes' no tempo e 'à frente' no espaço."
+  },
+  "sp64-05": {
+   "word": "みんなでボウリングに行きませんか？",
+   "translit": "Minna de bōringu ni ikimasen ka",
+   "example": "競争して勝った人が奢りましょう。",
+   "examplePt": "Quem ganhar paga o lanche.",
+   "pron": "MIN-na de BÔ-rin-gu ni i-ki-MA-sen ka — 'n' nasal em 'rin'",
+   "curiosity": "ボウリング é escrito com ウ, mas lê-se 'bôringu' com 'ô' longo."
+  },
+  "sp64-06": {
+   "word": "日曜日は一日中ゆっくり休みたいです",
+   "translit": "Nichiyōbi wa ichinichijū yukkuri yasumitai desu",
+   "example": "それは大事ですね。",
+   "examplePt": "Isso é importante.",
+   "pron": "ni-tchi-YÔ-bi wa i-tchi-ni-tchi-JÛ yuk-KU-ri ya-su-mi-TAI dess — 'kk' com pausa",
+   "curiosity": "〜中 lido 'jū' é 'durante todo': 一日中 é 'o dia inteiro'."
+  },
+  "sp64-07": {
+   "word": "海辺で自転車に乗れますか？",
+   "translit": "Umibe de jitensha ni noremasu ka",
+   "example": "はい、貸し自転車があります。",
+   "examplePt": "Sim, há bicicletas de aluguel.",
+   "pron": "u-MI-be de ji-TEN-sha ni no-re-MAS ka — 'ji' soa 'dji'",
+   "curiosity": "乗る é o verbo para bicicleta, trem, ônibus e cavalo: 'subir e andar'."
+  },
+  "sp64-08": {
+   "word": "何をするか、まだ決めていません",
+   "translit": "Nani o suru ka, mada kimete imasen",
+   "example": "それなら一緒に考えましょう。",
+   "examplePt": "Então vamos pensar juntos.",
+   "pron": "NA-ni o SU-ru ka, MA-da ki-ME-te i-ma-SEN — 'ni' curto",
+   "curiosity": "まだ…ていません é 'ainda não…' : 'mada' com negação indica algo que não aconteceu."
+  },
+  "sp65-01": {
+   "word": "今日は昨日よりずっと寒いです",
+   "translit": "Kyō wa kinō yori zutto samui desu",
+   "example": "上着を着たほうがいいですよ。",
+   "examplePt": "É melhor vestir um casaco.",
+   "pron": "KYÔ wa ki-NÔ yo-ri ZUT-to SA-mui dess — 'tt' com pausa",
+   "curiosity": "より marca a comparação: 'A は B より…' é 'A é mais… que B'."
+  },
+  "sp65-02": {
+   "word": "午後は雨が降るので傘を持ってください",
+   "translit": "Gogo wa ame ga furu node kasa o motte kudasai",
+   "example": "折りたたみ傘があります。",
+   "examplePt": "Tenho um guarda-chuva dobrável.",
+   "pron": "GO-go wa A-me ga FU-ru NO-de KA-sa o MOT-te ku-da-SAI — 'ame' com 'a' tônico",
+   "curiosity": "雨 (ame) e 飴 (ame, bala) se escrevem diferente e mudam só a altura da voz."
+  },
+  "sp65-03": {
+   "word": "嵐のあとに太陽が出ました",
+   "translit": "Arashi no ato ni taiyō ga demashita",
+   "example": "虹は見えましたか？",
+   "examplePt": "Dava para ver o arco-íris?",
+   "pron": "a-RA-shi no A-to ni TAI-yô ga de-MASH-ta — 'shi' soa 'xi'",
+   "curiosity": "嵐 é a tempestade forte; já 夕立 é a chuva de verão repentina no fim da tarde."
+  },
+  "sp65-04": {
+   "word": "風が強くて椅子が倒れました",
+   "translit": "Kaze ga tsuyokute isu ga taoremashita",
+   "example": "大丈夫でしたか？",
+   "examplePt": "Ninguém se machucou?",
+   "pron": "KA-ze ga tsu-YO-ku-te I-su ga ta-o-re-MASH-ta — 'ts' colado",
+   "curiosity": "強くて é a forma de ligar adjetivos: tira-se o -い e põe-se 〜くて."
+  },
+  "sp65-05": {
+   "word": "秋は私の一番好きな季節です",
+   "translit": "Aki wa watashi no ichiban sukina kisetsu desu",
+   "example": "紅葉がきれいですからね。",
+   "examplePt": "As folhas ficam lindas.",
+   "pron": "A-ki wa wa-TA-shi no i-tchi-BAN su-ki-NA ki-SE-tsu dess — 'ts' colado",
+   "curiosity": "紅葉 pode ser lido 'kōyō' (folhas coloridas) e 'momiji' (bordo): mesma grafia."
+  },
+  "sp65-06": {
+   "word": "今年の夏は例年より暑いです",
+   "translit": "Kotoshi no natsu wa reinen yori atsui desu",
+   "example": "水分をたくさん取りましょう。",
+   "examplePt": "Vamos beber bastante água.",
+   "pron": "ko-TO-shi no na-TSU wa rêê-nen yo-ri a-TSU-i dess — 'tsu' com 't' colado",
+   "curiosity": "暑い é calor de clima; 熱い é quente ao toque: o som 'atsui' é o mesmo."
+  },
+  "sp65-07": {
+   "word": "山では雪が降るそうです",
+   "translit": "Yama de wa yuki ga furu sō desu",
+   "example": "スキーに行きたいですね。",
+   "examplePt": "Dá vontade de esquiar.",
+   "pron": "ya-MA de wa YU-ki ga fu-RU sô dess — 'sô' longo",
+   "curiosity": "〜そうです depois da forma de dicionário significa 'dizem que': informação de segunda mão."
+  },
+  "sp65-08": {
+   "word": "雨のあとの虹を見てください",
+   "translit": "Ame no ato no niji o mite kudasai",
+   "example": "本当にきれいですね。",
+   "examplePt": "É lindo mesmo.",
+   "pron": "A-me no A-to no NI-ji o MI-te ku-da-SAI — 'ji' soa 'dji'",
+   "curiosity": "Arco-íris é 虹 (niji), e 虹色 é 'cor de arco-íris', usada para dizer multicolorido."
+  },
+  "sp66-01": {
+   "word": "たった一分の差でバスに乗り遅れました",
+   "translit": "Tatta ippun no sa de basu ni noriokuremashita",
+   "example": "次のバスは何時ですか？",
+   "examplePt": "A que horas passa o próximo?",
+   "pron": "TAT-ta ip-PUN no SA de BA-su ni no-ri-o-ku-re-MASH-ta — 'tt' e 'pp' com pausa",
+   "curiosity": "乗り遅れる junta 'subir' e 'atrasar': perder o ônibus ou o trem por pouco."
+  },
+  "sp66-02": {
+   "word": "家の中に鍵を置いてきたことに気づきました",
+   "translit": "Ie no naka ni kagi o oite kita koto ni kidzukimashita",
+   "example": "それは大変でしたね。",
+   "examplePt": "Que trabalheira, hein.",
+   "pron": "i-E no NA-ka ni KA-gi o o-I-te KI-ta ko-to ni ki-ZU-ki-MASH-ta — 'g' duro",
+   "curiosity": "気づく é 'perceber': 気 é 'espírito', então é como notar com a mente."
+  },
+  "sp66-03": {
+   "word": "犬が郵便屋さんを追いかけました",
+   "translit": "Inu ga yūbinya-san o oikakemashita",
+   "example": "郵便屋さんは無事でしたか？",
+   "examplePt": "O carteiro está bem?",
+   "pron": "I-nu ga YÛ-bin-ya-san o oi-ka-ke-MASH-ta — 'yû' longo",
+   "curiosity": "屋 depois de um ofício, como em 郵便屋, 花屋 (floricultura) e 本屋 (livraria)."
+  },
+  "sp66-04": {
+   "word": "昨日、携帯電話を水に落としました",
+   "translit": "Kinō, keitai denwa o mizu ni otoshimashita",
+   "example": "乾かせば直るかもしれません。",
+   "examplePt": "Se secar, pode voltar.",
+   "pron": "ki-NÔ, kêê-tai DEN-wa o MI-zu ni o-to-shi-MASH-ta — 'ei' soa 'êi'",
+   "curiosity": "携帯 é 'portátil': 携帯電話 é o celular, ou só 携帯 no dia a dia."
+  },
+  "sp66-05": {
+   "word": "学校の抽選で旅行が当たりました",
+   "translit": "Gakkō no chūsen de ryokō ga atarimashita",
+   "example": "すごい、おめでとう！",
+   "examplePt": "Que máximo, parabéns!",
+   "pron": "gak-KÔ no tchû-SEN de ryo-KÔ ga a-ta-ri-MASH-ta — 'kk' com pausa",
+   "curiosity": "当たる é 'acertar': a loteria 'acerta' quem ganha, por isso 当たりました."
+  },
+  "sp66-06": {
+   "word": "渋滞で二時間も動けませんでした",
+   "translit": "Jūtai de nijikan mo ugokemasen deshita",
+   "example": "それは疲れたでしょう。",
+   "examplePt": "Deve ter cansado.",
+   "pron": "JÛ-tai de ni-JI-kan mo u-go-ke-MA-sen DESH-ta — 'jû' soa 'djû'",
+   "curiosity": "も depois de uma duração enfatiza que foi muito: 二時間も é 'nada menos que duas horas'."
+  },
+  "sp66-07": {
+   "word": "夕食の時に電気が消えてしまいました",
+   "translit": "Yūshoku no toki ni denki ga kiete shimaimashita",
+   "example": "ろうそくで食べましたか？",
+   "examplePt": "Comeram à luz de velas?",
+   "pron": "YÛ-sho-ku no TO-ki ni DEN-ki ga ki-E-te shi-MAI-mash-ta — 'ki-E-te' bem separado",
+   "curiosity": "〜てしまう indica algo que aconteceu sem querer, com um toque de pena."
+  },
+  "sp66-08": {
+   "word": "劇場に行ったのはそれが初めてでした",
+   "translit": "Gekijō ni itta no wa sore ga hajimete deshita",
+   "example": "どんな演目でしたか？",
+   "examplePt": "Que peça era?",
+   "pron": "ge-KI-jô ni IT-ta no wa so-RE ga ha-ji-ME-te DESH-ta — 'g' duro",
+   "curiosity": "初めて é 'pela primeira vez'; 初め é só 'começo': cuide do 'te' final."
+  },
+  "sp67-01": {
+   "word": "祖母がしてくれた昔話を思い出します",
+   "translit": "Sobo ga shite kureta mukashibanashi o omoidashimasu",
+   "example": "私も大好きでした。",
+   "examplePt": "Eu também amava.",
+   "pron": "SO-bo ga shi-TE ku-RE-ta mu-ka-shi-ba-NA-shi o o-mo-i-da-shi-MAS — 'bana' leva 'b'",
+   "curiosity": "昔話 é 'história antiga': 昔 quer dizer 'antigamente'. Muitas começam com 昔々."
+  },
+  "sp67-02": {
+   "word": "学校の友達が恋しいです",
+   "translit": "Gakkō no tomodachi ga koishii desu",
+   "example": "会いに行きませんか？",
+   "examplePt": "Que tal visitá-los?",
+   "pron": "gak-KÔ no to-mo-DA-tchi ga ko-Í-shii dess — 'tt' e 'kk' com pausa",
+   "curiosity": "恋しい é 'saudoso': usada para pessoas e lugares queridos, não só para amor."
+  },
+  "sp67-03": {
+   "word": "七月の休みが大好きでした",
+   "translit": "Shichigatsu no yasumi ga daisuki deshita",
+   "example": "海に行きましたか？",
+   "examplePt": "Ia ao mar?",
+   "pron": "shi-tchi-GA-tsu no ya-SU-mi ga dai-SU-ki DESH-ta — 'shi' soa 'xi'",
+   "curiosity": "七月 é 'sétimo mês': no japonês, os meses são só o número mais 月."
+  },
+  "sp67-04": {
+   "word": "私たちの家族の古い写真を見てください",
+   "translit": "Watashitachi no kazoku no furui shashin o mite kudasai",
+   "example": "みんな若いですね。",
+   "examplePt": "Todo mundo está jovem.",
+   "pron": "wa-ta-SHI-tchi no KA-zo-ku no fu-RU-i SHA-shin o MI-te ku-da-SAI — 'sha' soa 'xa'",
+   "curiosity": "写真 junta 'copiar' e 'verdade': a foto 'copia a verdade' do momento."
+  },
+  "sp67-05": {
+   "word": "川の近くの小さな町で育ちました",
+   "translit": "Kawa no chikaku no chiisana machi de sodachimashita",
+   "example": "のどかな所でしたか？",
+   "examplePt": "Era um lugar sossegado?",
+   "pron": "KA-wa no TCHI-ka-ku no TCHÎÎ-sa-na MA-tchi de so-da-tchi-MASH-ta — 'chii' é um 'i' longo",
+   "curiosity": "育つ é 'crescer' para crianças e plantas; 育てる é 'criar'."
+  },
+  "sp67-06": {
+   "word": "この曲を聞くと子供のころに戻ります",
+   "translit": "Kono kyoku o kiku to kodomo no koro ni modorimasu",
+   "example": "昔を思い出しますね。",
+   "examplePt": "Traz de volta o passado.",
+   "pron": "ko-NO kyo-KU o KI-ku to ko-DO-mo no KO-ro ni mo-do-ri-MAS — 'kyo' é 'quio'",
+   "curiosity": "〜と 'quando' liga causa e consequência: ouvir isso leva a lembrar."
+  },
+  "sp67-07": {
+   "word": "何年も会っていませんでしたね",
+   "translit": "Nannen mo atte imasen deshita ne",
+   "example": "本当に久しぶりですね。",
+   "examplePt": "Faz tanto tempo mesmo.",
+   "pron": "NAN-nen mo AT-te i-ma-SEN DESH-ta ne — 'nn' prolongado",
+   "curiosity": "久しぶり é 'faz tempo' e vale como cumprimento ao rever alguém."
+  },
+  "sp67-08": {
+   "word": "決して忘れない日々でした",
+   "translit": "Kesshite wasurenai hibi deshita",
+   "example": "私にとっても同じです。",
+   "examplePt": "Para mim também.",
+   "pron": "KESS-shi-te wa-su-RE-nai HI-bi DESH-ta — 'ss' tem pausa",
+   "curiosity": "決して só combina com negação: 決して忘れない é 'nunca vou esquecer'."
+  },
+  "sp68-01": {
+   "word": "明日の試験で緊張しています",
+   "translit": "Ashita no shiken de kinchō shite imasu",
+   "example": "深呼吸をしてみましょう。",
+   "examplePt": "Vamos respirar fundo.",
+   "pron": "a-SHI-ta no shi-KEN de kin-TCHÔ shi-TE i-mas — 'n' nasal em 'kin'",
+   "curiosity": "緊張 junta 'apertado' e 'esticado': o corpo duro de nervoso."
+  },
+  "sp68-02": {
+   "word": "あまりに待たされて、いらいらしました",
+   "translit": "Amari ni matasarete, iraira shimashita",
+   "example": "それは疲れますよね。",
+   "examplePt": "Isso cansa, né.",
+   "pron": "a-MA-ri ni ma-ta-sa-RE-te, i-RA-i-RA-i shi-MASH-ta — 'r' como 'l' rápido",
+   "curiosity": "いらいら é uma onomatopeia de nervosismo e impaciência."
+  },
+  "sp68-03": {
+   "word": "休暇が待ち遠しいです",
+   "translit": "Kyūka ga machidōshii desu",
+   "example": "どこへ行く予定ですか？",
+   "examplePt": "Aonde pretende ir?",
+   "pron": "KYÛ-ka ga ma-tchi-DÔ-shii dess — 'dô' longo",
+   "curiosity": "待ち遠しい é 'mal posso esperar': 遠 é 'longe' porque o tempo parece distante."
+  },
+  "sp68-04": {
+   "word": "その知らせを聞いて悲しくなりました",
+   "translit": "Sono shirase o kiite kanashiku narimashita",
+   "example": "私も胸が痛みます。",
+   "examplePt": "Também me dói o coração.",
+   "pron": "so-NO shi-RA-se o KI-i-te ka-na-shi-KU na-ri-MASH-ta — 'shi' soa 'xi'",
+   "curiosity": "〜くなる é 'ficar mais…': 悲しくなる é 'ficar triste'."
+  },
+  "sp68-05": {
+   "word": "やっと気持ちが楽になりました",
+   "translit": "Yatto kimochi ga raku ni narimashita",
+   "example": "ゆっくり休んでくださいね。",
+   "examplePt": "Descanse com calma.",
+   "pron": "YAT-to ki-MO-tchi ga RA-ku ni na-ri-MASH-ta — 'tt' com pausa",
+   "curiosity": "楽 pode ser 'fácil' e 'conforto'; é a base de 楽しい, 'divertido'."
+  },
+  "sp68-06": {
+   "word": "みんなの前で恥をかきました",
+   "translit": "Minna no mae de haji o kakimashita",
+   "example": "誰でも失敗しますよ。",
+   "examplePt": "Todo mundo erra.",
+   "pron": "MIN-na no MA-e de HA-ji o ka-ki-MASH-ta — 'ji' soa 'dji'",
+   "curiosity": "恥 (haji) é 'vergonha': 恥ずかしい é o adjetivo 'envergonhado'."
+  },
+  "sp68-07": {
+   "word": "私たちがしたことを誇りに思います",
+   "translit": "Watashitachi ga shita koto o hokori ni omoimasu",
+   "example": "本当によく頑張りましたね。",
+   "examplePt": "Vocês se esforçaram muito.",
+   "pron": "wa-ta-SHI-tchi ga SHI-ta KO-to o ho-KO-ri ni o-mo-i-MAS — 'ko' tônico",
+   "curiosity": "誇り é 'orgulho' no bom sentido; 自慢 é 'se gabar', mais discutível."
+  },
+  "sp68-08": {
+   "word": "本当に起きたとは信じられません",
+   "translit": "Hontō ni okita to wa shinjiraremasen",
+   "example": "私も夢みたいです。",
+   "examplePt": "Para mim também parece um sonho.",
+   "pron": "hon-TÔ ni o-KI-ta to wa shin-ji-ra-re-MA-sen — 'ji' soa 'dji'",
+   "curiosity": "信じられない é 'inacreditável': 信じる 'acreditar' mais 〜られる, 'não consigo'."
+  },
+  "sp69-01": {
+   "word": "一日に五キロほど走ります",
+   "translit": "Ichinichi ni gokiro hodo hashirimasu",
+   "example": "すごい体力ですね！",
+   "examplePt": "Que fôlego!",
+   "pron": "i-tchi-NI-tchi ni go-KI-ro HO-do ha-shi-ri-MAS — 'ki' tônico",
+   "curiosity": "ほど depois de uma quantidade é 'cerca de': 五キロほど é 'uns cinco quilômetros'."
+  },
+  "sp69-02": {
+   "word": "毎回の練習の前にストレッチをします",
+   "translit": "Maikai no renshū no mae ni sutoretchi o shimasu",
+   "example": "けが予防になりますね。",
+   "examplePt": "Ajuda a evitar lesões.",
+   "pron": "MAI-kai no ren-SHÛ no MA-e ni su-to-RET-tchi o shi-MAS — 'tchi' como em 'tchau'",
+   "curiosity": "ストレッチ é escrito com ッチ por causa do som 'tch' do inglês."
+  },
+  "sp69-03": {
+   "word": "水をたっぷり飲むのを忘れないでください",
+   "translit": "Mizu o tappuri nomu no o wasurenaide kudasai",
+   "example": "はい、ボトルを持ってきました。",
+   "examplePt": "Sim, trouxe uma garrafa.",
+   "pron": "MI-zu o tap-PU-ri NO-mu no o wa-su-RE-nai-de ku-da-SAI — 'pp' tem pausa",
+   "curiosity": "たっぷり é onomatopeia de 'à vontade, em abundância'."
+  },
+  "sp69-04": {
+   "word": "夏までに数キロ痩せたいです",
+   "translit": "Natsu made ni sūkiro yasetai desu",
+   "example": "無理はしないでくださいね。",
+   "examplePt": "Não exagere, hein.",
+   "pron": "NA-tsu ma-DE ni SÛ-ki-ro ya-SE-ta-i dess — 'sû' longo",
+   "curiosity": "までに é 'até' com prazo: 夏までに é 'antes do verão', e まで é só 'até'."
+  },
+  "sp69-05": {
+   "word": "今日の脚のトレーニングはきつかったです",
+   "translit": "Kyō no ashi no torēningu wa kitsukatta desu",
+   "example": "明日は筋肉痛でしょうね。",
+   "examplePt": "Amanhã vai estar dolorido.",
+   "pron": "KYÔ no a-SHI no to-RÊ-nin-gu wa ki-tsu-KAT-ta dess — 'rê' longo",
+   "curiosity": "きつい é um adjetivo coloquial: 'apertado, pesado, duro'."
+  },
+  "sp69-06": {
+   "word": "泳ぐのと重いものを持つのと、どちらが好きですか？",
+   "translit": "Oyogu no to omoi mono o motsu no to, dochira ga suki desu ka",
+   "example": "私は泳ぐほうが好きです。",
+   "examplePt": "Eu prefiro nadar.",
+   "pron": "o-YO-gu no to o-MOI mo-NO o MO-tsu no to, DO-tchi-ra ga SU-ki dess ka — 'tchi' como em 'tchau'",
+   "curiosity": "どちら é a pergunta usada para escolher entre duas opções."
+  },
+  "sp69-07": {
+   "word": "平日はなるべく体にいいものを食べます",
+   "translit": "Heijitsu wa narubeku karada ni ii mono o tabemasu",
+   "example": "いい習慣ですね。",
+   "examplePt": "É um bom hábito.",
+   "pron": "hêê-ji-tsu wa na-ru-BE-ku ka-RA-da ni ÍI mo-NO o ta-be-MAS — 'ji' soa 'dji'",
+   "curiosity": "平日 é 'dia comum', ou seja, de segunda a sexta, oposto de 休日."
+  },
+  "sp69-08": {
+   "word": "疲れ切ったけれど、気分は最高です",
+   "translit": "Tsukarekitta keredo, kibun wa saikō desu",
+   "example": "それが運動の良さですね。",
+   "examplePt": "É isso que o exercício faz.",
+   "pron": "tsu-ka-re-KIT-ta ke-RE-do, KI-bun wa sai-KÔ dess — 'ts' colado",
+   "curiosity": "〜切る depois de um verbo significa 'fazer até o fim': 疲れ切る é 'ficar exausto'."
+  },
+  "sp70-01": {
+   "word": "また家に充電器を忘れました",
+   "translit": "Mata ie ni jūdenki o wasuremashita",
+   "example": "私のを使ってください。",
+   "examplePt": "Use o meu.",
+   "pron": "MA-ta i-E ni jû-DEN-ki o wa-su-re-MASH-ta — 'jû' longo, 'j' como 'dj'",
+   "curiosity": "充電器 junta 'carregar', 'eletricidade' e 'aparelho': 器 é um sufixo de máquinas."
+  },
+  "sp70-02": {
+   "word": "安全のためにパスワードを変えてください",
+   "translit": "Anzen no tame ni pasuwādo o kaete kudasai",
+   "example": "はい、今すぐ変えます。",
+   "examplePt": "Sim, mudo agora.",
+   "pron": "AN-zen no TA-me ni pa-su-WÂ-do o ka-E-te ku-da-SAI — 'n' nasal",
+   "curiosity": "ために indica finalidade: 安全のために é 'por segurança'."
+  },
+  "sp70-03": {
+   "word": "今日は旅行の写真を投稿します",
+   "translit": "Kyō wa ryokō no shashin o tōkō shimasu",
+   "example": "楽しみにしています。",
+   "examplePt": "Estou ansioso.",
+   "pron": "KYÔ wa ryo-KÔ no SHA-shin o TÔ-kô shi-MAS — 'ryo' lembra 'rio' rápido",
+   "curiosity": "投稿 é 'enviar um texto ou foto' para publicação; 投 é 'lançar'."
+  },
+  "sp70-04": {
+   "word": "通話中に接続が切れました",
+   "translit": "Tsūwachū ni setsuzoku ga kiremashita",
+   "example": "もう一度かけ直しますか？",
+   "examplePt": "Quer ligar de novo?",
+   "pron": "tsû-wa-TCHÛ ni se-TSU-zo-ku ga ki-re-MASH-ta — 'chû' longo",
+   "curiosity": "切れる é 'cortar-se, cair': serve para ligação, corda e energia."
+  },
+  "sp70-05": {
+   "word": "会議中は携帯をマナーモードにしてください",
+   "translit": "Kaigichū wa keitai o manā mōdo ni shite kudasai",
+   "example": "はい、振動にします。",
+   "examplePt": "Sim, deixo no vibrar.",
+   "pron": "kai-ghi-TCHÛ wa kêê-tai o MA-nâ MÔ-do ni shi-TE ku-da-SAI — 'g' duro",
+   "curiosity": "マナーモード é o modo silencioso: palavra feita no Japão com pedaços do inglês."
+  },
+  "sp70-06": {
+   "word": "パソコンを更新する必要があります",
+   "translit": "Pasokon o kōshin suru hitsuyō ga arimasu",
+   "example": "時間がかかりますか？",
+   "examplePt": "Vai demorar?",
+   "pron": "pa-SO-kon o KÔ-shin su-RU hi-tsu-YÔ ga a-ri-MAS — 'kon' nasal",
+   "curiosity": "パソコン vem de 'personal computer' encurtado: パーソナルコンピューター."
+  },
+  "sp70-07": {
+   "word": "ファイルをあなたのメールに送りました",
+   "translit": "Fairu o anata no mēru ni okurimashita",
+   "example": "届きました、ありがとう。",
+   "examplePt": "Chegou, obrigado.",
+   "pron": "FAI-ru o a-NA-ta no MÊ-ru ni o-ku-ri-MASH-ta — 'fa' com 'f' suave",
+   "curiosity": "ファイル vem de 'file'; o 'r' final aparece como 'ru' em japonês."
+  },
+  "sp70-08": {
+   "word": "あの動画はあっという間に有名になりました",
+   "translit": "Ano dōga wa attoiu ma ni yūmei ni narimashita",
+   "example": "何回再生されたのですか？",
+   "examplePt": "Quantas vezes foi visto?",
+   "pron": "a-NO DÔ-ga wa at-TOI-u MA ni YÛ-mêê ni na-ri-MASH-ta — 'tt' com pausa",
+   "curiosity": "あっという間に é 'num piscar de olhos': literalmente 'no intervalo de dizer ah'."
+  },
+  "sp71-01": {
+   "word": "現金で払えば割引してもらえますか？",
+   "translit": "Genkin de haraeba waribiki shite moraemasu ka",
+   "example": "はい、一割引きます。",
+   "examplePt": "Sim, dou dez por cento.",
+   "pron": "GEN-kin de ha-ra-E-ba wa-ri-BI-ki shi-TE mo-ra-E-mas ka — 'g' duro",
+   "curiosity": "割引 é 'desconto': 一割 é dez por cento, 二割 é vinte, e assim vai."
+  },
+  "sp71-02": {
+   "word": "その値段は私の予算を超えています",
+   "translit": "Sono nedan wa watashi no yosan o koete imasu",
+   "example": "では、少し下げましょう。",
+   "examplePt": "Então baixo um pouco.",
+   "pron": "so-NO NE-dan wa wa-TA-shi no yo-SAN o ko-E-te i-mas — 'n' nasal em 'dan'",
+   "curiosity": "超える é 'ultrapassar': serve para limite, preço ou barreira."
+  },
+  "sp71-03": {
+   "word": "お互いに歩み寄れませんか？",
+   "translit": "Otagai ni ayumiyoremasen ka",
+   "example": "では真ん中の値段にしましょう。",
+   "examplePt": "Então fechamos no valor do meio.",
+   "pron": "o-ta-GAI ni a-yu-mi-yo-re-MA-sen ka — 'g' duro",
+   "curiosity": "歩み寄る é 'aproximar-se andando': a imagem perfeita para fazer concessões."
+  },
+  "sp71-04": {
+   "word": "同じ品を安く見つけました",
+   "translit": "Onaji shina o yasuku mitsukemashita",
+   "example": "では、その値段に合わせます。",
+   "examplePt": "Então acompanho esse preço.",
+   "pron": "o-NA-ji SHI-na o ya-SU-ku mi-tsu-ke-MASH-ta — 'ji' soa 'dji'",
+   "curiosity": "安い é 'barato': 安く é a forma que liga com verbos, como 'baratamente'."
+  },
+  "sp71-05": {
+   "word": "いちばん安い値段はいくらですか？",
+   "translit": "Ichiban yasui nedan wa ikura desu ka",
+   "example": "これ以上は下げられません。",
+   "examplePt": "Não consigo baixar mais.",
+   "pron": "i-tchi-BAN ya-SUI NE-dan wa i-KU-ra dess ka — 'ban' nasal",
+   "curiosity": "いくら é 'quanto custa?': a pergunta que todo viajante precisa saber."
+  },
+  "sp71-06": {
+   "word": "送料はこの金額に含まれていますか？",
+   "translit": "Sōryō wa kono kingaku ni fukumarete imasu ka",
+   "example": "いいえ、別料金です。",
+   "examplePt": "Não, é cobrado à parte.",
+   "pron": "SÔ-ryô wa ko-NO kin-GA-ku ni fu-ku-ma-RE-te i-mas ka — 'sô' longo",
+   "curiosity": "送料 junta 'enviar' e 'taxa': é o frete."
+  },
+  "sp71-07": {
+   "word": "決める前に少し考えさせてください",
+   "translit": "Kimeru mae ni sukoshi kangaesasete kudasai",
+   "example": "もちろん、ゆっくりどうぞ。",
+   "examplePt": "Claro, sem pressa.",
+   "pron": "ki-ME-ru MA-e ni su-KO-shi kan-GA-e-sa-SE-te ku-da-SAI — 'g' duro",
+   "curiosity": "〜させてください é 'deixe-me fazer': pede licença com muita educação."
+  },
+  "sp71-08": {
+   "word": "では、その値段でいただきます",
+   "translit": "Dewa, sono nedan de itadakimasu",
+   "example": "お包みしますので、少々お待ちください。",
+   "examplePt": "Vou embalar, aguarde um momento.",
+   "pron": "DE-wa, so-NO NE-dan de i-ta-da-ki-MAS — 'ta' repetido, bem seco",
+   "curiosity": "いただく é a forma humilde de 'receber' e também de 'comer': muito usada em lojas."
+  },
+  "sp72-01": {
+   "word": "このレポートを水曜までにお願いできますか？",
+   "translit": "Kono repōto o suiyō made ni onegai dekimasu ka",
+   "example": "はい、間に合わせます。",
+   "examplePt": "Sim, entrego a tempo.",
+   "pron": "ko-NO re-PÔ-to o sui-YÔ ma-DE ni o-NE-gai de-ki-MAS ka — 'yô' longo",
+   "curiosity": "水曜 é a quarta-feira, 'dia da água', abreviado de 水曜日."
+  },
+  "sp72-02": {
+   "word": "仕事はチームで分担します",
+   "translit": "Shigoto wa chīmu de buntan shimasu",
+   "example": "担当を決めましょう。",
+   "examplePt": "Vamos definir os encarregados.",
+   "pron": "shi-GO-to wa TCHÎ-mu de bun-TAN shi-MAS — 'chî' longo",
+   "curiosity": "分担 é 'dividir uma tarefa': 分 é 'parte' e 担 é 'carregar'."
+  },
+  "sp72-03": {
+   "word": "疑問があれば遠慮なく聞いてください",
+   "translit": "Gimon ga areba enryo naku kiite kudasai",
+   "example": "助かります、遠慮なく聞きますね。",
+   "examplePt": "Que bom, vou perguntar sem cerimônia.",
+   "pron": "GHI-mon ga A-re-ba EN-ryo NA-ku ki-I-te ku-da-SAI — 'g' duro",
+   "curiosity": "遠慮 é a reserva japonesa em pedir ajuda; 遠慮なく é 'sem cerimônia'."
+  },
+  "sp72-04": {
+   "word": "最終的な期限は月末です",
+   "translit": "Saishūteki na kigen wa getsumatsu desu",
+   "example": "余裕はありますか？",
+   "examplePt": "Há folga?",
+   "pron": "sai-SHÛ-te-ki na KI-gen wa gue-TSU-ma-TSU dess — 'g' duro",
+   "curiosity": "月末 é 'fim do mês': 末 aparece também em 週末, 'fim de semana'."
+  },
+  "sp72-05": {
+   "word": "送る前に数字を確認してください",
+   "translit": "Okuru mae ni sūji o kakunin shite kudasai",
+   "example": "はい、二回見直します。",
+   "examplePt": "Sim, reviso duas vezes.",
+   "pron": "o-KU-ru MA-e ni SÛ-ji o ka-KU-nin shi-TE ku-da-SAI — 'sû' longo",
+   "curiosity": "数字 é 'número, algarismo': 数 é 'quantidade' e 字 é 'caractere'."
+  },
+  "sp72-06": {
+   "word": "取引先に電話をかけておいてください",
+   "translit": "Torihikisaki ni denwa o kakete oite kudasai",
+   "example": "何時ごろがいいでしょうか？",
+   "examplePt": "Mais ou menos que horas?",
+   "pron": "to-ri-HI-ki-sa-ki ni DEN-wa o ka-KE-te o-I-te ku-da-SAI — 'ki-sa-ki' é bem ritmado",
+   "curiosity": "取引先 é 'parceiro comercial': 先 aponta o destino da negociação."
+  },
+  "sp72-07": {
+   "word": "新しい計画を終わらせることが最優先です",
+   "translit": "Atarashii keikaku o owaraseru koto ga saiyūsen desu",
+   "example": "分かりました、集中します。",
+   "examplePt": "Entendido, vou me concentrar.",
+   "pron": "a-ta-RA-shii kêê-KA-ku o o-wa-ra-SE-ru ko-to ga sai-YÛ-sen dess — 'ra' suave",
+   "curiosity": "最優先 é a 'maior prioridade': 最 é o 'mais', como em 最高 (o melhor)."
+  },
+  "sp72-08": {
+   "word": "あなたの仕事ぶりを心から信頼しています",
+   "translit": "Anata no shigotoburi o kokoro kara shinrai shite imasu",
+   "example": "期待に応えられるよう頑張ります。",
+   "examplePt": "Vou me esforçar para corresponder.",
+   "pron": "a-NA-ta no shi-go-to-BU-ri o ko-KO-ro ka-ra SHIN-rai shi-TE i-MAS — 'n' nasal",
+   "curiosity": "信頼 junta 'acreditar' e 'depender': é uma confiança profunda."
+  },
+  "sp73-01": {
+   "word": "本日はどのようなご用件でしょうか？",
+   "translit": "Honjitsu wa dono yō na goyōken deshō ka",
+   "example": "注文を変更したいのです。",
+   "examplePt": "Quero alterar um pedido.",
+   "pron": "hon-JI-tsu wa DO-no YÔ na go-YÔ-ken des-SHÔ ka — 'ji' soa 'dji'",
+   "curiosity": "ご用件 mostra respeito: ご vem antes de palavras ligadas ao cliente."
+  },
+  "sp73-02": {
+   "word": "今すぐお客様の登録情報を確認します",
+   "translit": "Ima sugu okyakusama no tōroku jōhō o kakunin shimasu",
+   "example": "電話番号は変わっていません。",
+   "examplePt": "Meu telefone não mudou.",
+   "pron": "i-MA SU-gu o-KYA-ku-sa-ma no TÔ-ro-ku JÔ-hô o ka-KU-nin shi-MAS — 'jô' longo",
+   "curiosity": "お客様 é a forma muito respeitosa de 'cliente' em lojas e hotéis."
+  },
+  "sp73-03": {
+   "word": "電話を切らずに少々お待ちいただけますか？",
+   "translit": "Denwa o kirazu ni shōshō omachi itadakemasu ka",
+   "example": "はい、このまま待ちます。",
+   "examplePt": "Sim, fico na linha.",
+   "pron": "DEN-wa o ki-RA-zu ni SHÔ-shô o-MA-tchi i-ta-da-ke-MAS ka — 'shô' longo",
+   "curiosity": "少々 é 'um instante': versão elegante de ちょっと."
+  },
+  "sp73-04": {
+   "word": "お届けまで、営業日で五日かかります",
+   "translit": "Otodoke made, eigyōbi de itsuka kakarimasu",
+   "example": "それなら間に合いそうです。",
+   "examplePt": "Então vai dar tempo.",
+   "pron": "o-to-DO-ke ma-DE, êê-GYÔ-bi de i-TSU-ka ka-ka-ri-MAS — 'ts' colado",
+   "curiosity": "五日 lê-se 'itsuka' e vale tanto 'dia cinco' quanto 'cinco dias'."
+  },
+  "sp73-05": {
+   "word": "申し訳ございません、すぐに対処します",
+   "translit": "Mōshiwake gozaimasen, sugu ni taisho shimasu",
+   "example": "よろしくお願いします。",
+   "examplePt": "Conto com o senhor.",
+   "pron": "mô-shi-WA-ke go-zai-MA-sen, SU-gu ni TAI-sho shi-MAS — 'g' duro",
+   "curiosity": "ございません é a versão elegante de ありません, usada em atendimento."
+  },
+  "sp73-06": {
+   "word": "確認のメッセージを送らせていただきます",
+   "translit": "Kakunin no messēji o okurasete itadakimasu",
+   "example": "メールで届きますか？",
+   "examplePt": "Chega por e-mail?",
+   "pron": "ka-KU-nin no mes-SÊ-ji o o-ku-RA-se-te i-ta-da-ki-MAS — 'ss' tem pausa",
+   "curiosity": "〜させていただきます é uma fórmula de humildade: 'permita-me fazer'."
+  },
+  "sp73-07": {
+   "word": "担当の者がお宅まで伺います",
+   "translit": "Tantō no mono ga otaku made ukagaimasu",
+   "example": "何時ごろになりますか？",
+   "examplePt": "Mais ou menos a que horas?",
+   "pron": "tan-TÔ no mo-NO ga o-TA-ku ma-DE u-ka-GAI-mas — 'g' duro",
+   "curiosity": "伺う é 'visitar' em modo humilde, e também 'perguntar' ou 'ouvir'."
+  },
+  "sp73-08": {
+   "word": "お客様のご意見は私たちにとって大切です",
+   "translit": "Okyakusama no goiken wa watashitachi ni totte taisetsu desu",
+   "example": "ご意見をお聞かせください。",
+   "examplePt": "Por favor, compartilhe sua opinião.",
+   "pron": "o-KYA-ku-sa-ma no go-I-ken wa wa-ta-SHI-tchi ni TOT-te tai-SE-tsu dess — 'tt' com pausa",
+   "curiosity": "にとって é 'para': 私にとって é 'do meu ponto de vista'."
+  },
+  "sp74-01": {
+   "word": "皆さん、おはようございます、ご来場ありがとうございます",
+   "translit": "Minasan, ohayō gozaimasu, goraijō arigatō gozaimasu",
+   "example": "今日は大事な発表です。",
+   "examplePt": "Hoje é uma apresentação importante.",
+   "pron": "mi-NA-san, o-ha-YÔ go-zai-MAS, go-rai-JÔ a-ri-GA-tô go-zai-MAS — 'g' duro",
+   "curiosity": "ご来場 é 'comparecimento' ao local de um evento, usado com cortesia."
+  },
+  "sp74-02": {
+   "word": "本日は半期の結果をご報告します",
+   "translit": "Honjitsu wa hanki no kekka o gohōkoku shimasu",
+   "example": "数字が気になりますね。",
+   "examplePt": "Os números chamam atenção.",
+   "pron": "hon-JI-tsu wa HAN-ki no KEK-ka o go-HÔ-ko-ku shi-MAS — 'kk' com pausa",
+   "curiosity": "報告 é 'relatar a quem manda': usado pelo funcionário ao chefe."
+  },
+  "sp74-03": {
+   "word": "グラフが示すように、数値が上がりました",
+   "translit": "Gurafu ga shimesu yō ni, sūchi ga agarimashita",
+   "example": "増加の理由は何でしょうか？",
+   "examplePt": "Qual é o motivo do aumento?",
+   "pron": "GU-ra-fu ga shi-ME-su YÔ ni, SÛ-tchi ga a-ga-ri-MASH-ta — 'fu' soa quase 'hu'",
+   "curiosity": "〜ように significa 'como'; 示すように é 'como mostra'."
+  },
+  "sp74-04": {
+   "word": "次の話題に移ります",
+   "translit": "Tsugi no wadai ni utsurimasu",
+   "example": "はい、お願いします。",
+   "examplePt": "Sim, por favor.",
+   "pron": "TSU-gi no wa-DAI ni u-tsu-ri-MAS — 'ts' colado",
+   "curiosity": "移る é 'mudar de lugar': com 話題 vira 'passar a outro assunto'."
+  },
+  "sp74-05": {
+   "word": "最後に、要点をまとめます",
+   "translit": "Saigo ni, yōten o matomemasu",
+   "example": "短くお願いしますね。",
+   "examplePt": "Seja breve, por favor.",
+   "pron": "SAI-go ni, YÔ-ten o ma-to-me-MAS — 'g' duro",
+   "curiosity": "まとめる é 'juntar, resumir': como reunir tudo em um só pacote."
+  },
+  "sp74-06": {
+   "word": "質問やご意見はありますか？",
+   "translit": "Shitsumon ya goiken wa arimasu ka",
+   "example": "一つ質問があります。",
+   "examplePt": "Tenho uma pergunta.",
+   "pron": "shi-TSU-mon ya go-I-ken wa a-ri-MAS ka — 'ts' colado",
+   "curiosity": "や liga itens como exemplos: 'perguntas e coisas assim', não uma lista fechada."
+  },
+  "sp74-07": {
+   "word": "データは最近の調査によるものです",
+   "translit": "Dēta wa saikin no chōsa ni yoru mono desu",
+   "example": "出典を教えてください。",
+   "examplePt": "Qual é a fonte?",
+   "pron": "DÊ-ta wa SAI-kin no TCHÔ-sa ni YO-ru mo-no dess — 'chô' longo",
+   "curiosity": "〜による é 'conforme': indica a fonte de informação."
+  },
+  "sp74-08": {
+   "word": "皆様、ご清聴ありがとうございました",
+   "translit": "Minasama, goseichō arigatō gozaimashita",
+   "example": "拍手が起こりました。",
+   "examplePt": "Houve aplausos.",
+   "pron": "mi-na-SA-ma, go-sêê-TCHÔ a-ri-GA-tô go-zai-MASH-ta — 'g' duro",
+   "curiosity": "ご清聴 é 'atenção de quem ouve': só se usa ao agradecer a plateia."
+  },
+  "sp75-01": {
+   "word": "会議中にカメラをつけてもらえますか？",
+   "translit": "Kaigichū ni kamera o tsukete moraemasu ka",
+   "example": "はい、今つけます。",
+   "examplePt": "Sim, ligo agora.",
+   "pron": "kai-ghi-TCHÛ ni KA-me-ra o tsu-KE-te mo-ra-E-mas ka — 'g' duro",
+   "curiosity": "つける é 'ligar' luz e câmera; 消す é 'apagar, desligar'."
+  },
+  "sp75-02": {
+   "word": "マイクがミュートです、聞こえません",
+   "translit": "Maiku ga myūto desu, kikoemasen",
+   "example": "あ、すみません、直します。",
+   "examplePt": "Ops, perdão, já arrumo.",
+   "pron": "MAI-ku ga MYÛ-to dess, ki-ko-E-ma-SEN — 'myu' lembra 'miu'",
+   "curiosity": "聞こえる é 'ouvir naturalmente'; 聞く é 'ouvir de propósito'."
+  },
+  "sp75-03": {
+   "word": "週に二回、家で仕事をします",
+   "translit": "Shū ni nikai, ie de shigoto o shimasu",
+   "example": "通勤は楽ですか？",
+   "examplePt": "O deslocamento é tranquilo?",
+   "pron": "SHÛ ni NI-kai, i-E de shi-GO-to o shi-MAS — 'shû' longo",
+   "curiosity": "週に二回 é 'duas vezes por semana': 〜に depois do período mostra a frequência."
+  },
+  "sp75-04": {
+   "word": "明日の朝に通話を設定しましょう",
+   "translit": "Ashita no asa ni tsūwa o settei shimashō",
+   "example": "九時ごろはどうですか？",
+   "examplePt": "Que tal pelas nove?",
+   "pron": "a-SHI-ta no A-sa ni tsû-WA o set-TÊÊ shi-ma-SHÔ — 'tt' com pausa",
+   "curiosity": "設定 é 'configurar, agendar': serve para reunião, tela ou despertador."
+  },
+  "sp75-05": {
+   "word": "画面を共有してもいいですか？",
+   "translit": "Gamen o kyōyū shite mo ii desu ka",
+   "example": "はい、見えています。",
+   "examplePt": "Sim, estou vendo.",
+   "pron": "GA-men o kyô-YÛ shi-TE mo ÍI dess ka — 'g' duro",
+   "curiosity": "共有 é 'compartilhar': 共 é 'junto' e 有 é 'ter'."
+  },
+  "sp75-06": {
+   "word": "今日は接続が不安定です",
+   "translit": "Kyō wa setsuzoku ga fuantei desu",
+   "example": "もう一度つなぎ直します。",
+   "examplePt": "Vou reconectar.",
+   "pron": "KYÔ wa se-TSU-zo-ku ga FU-an-têê dess — 'tsu' com 't' colado",
+   "curiosity": "不 antes de uma palavra a nega: 不安定 é 'não estável', como 不便."
+  },
+  "sp75-07": {
+   "word": "ときどき短い休憩を取って体を伸ばします",
+   "translit": "Tokidoki mijikai kyūkei o totte karada o nobashimasu",
+   "example": "体にも頭にもいいですね。",
+   "examplePt": "Faz bem ao corpo e à cabeça.",
+   "pron": "to-KI-do-ki mi-ji-KA-i kyû-KÊÊ o TOT-te ka-RA-da o no-ba-shi-MAS — 'ji' soa 'dji'",
+   "curiosity": "休憩 é pausa durante o trabalho; 休み é folga ou descanso mais longo."
+  },
+  "sp75-08": {
+   "word": "仕事と休みを分けるのは難しいです",
+   "translit": "Shigoto to yasumi o wakeru no wa muzukashii desu",
+   "example": "私も境目が分かりません。",
+   "examplePt": "Eu também perco o limite.",
+   "pron": "shi-GO-to to ya-SU-mi o wa-KE-ru no wa mu-zu-KA-shii dess — 'zu' vibrado",
+   "curiosity": "難しい é 'difícil'; 易しい (yasashii) e 優しい (yasashii) são 'fácil' e 'gentil'."
+  },
+  "sp76-01": {
+   "word": "私の評価についてお話しできますか？",
+   "translit": "Watashi no hyōka ni tsuite ohanashi dekimasu ka",
+   "example": "来週の月曜日はいかがですか？",
+   "examplePt": "Que tal a próxima segunda-feira?",
+   "pron": "WA-ta-shi no hyô-KA ni TSU-i-te o-ha-NA-shi de-KI-mass ka — 'ts' como em 'tsunami'",
+   "curiosity": "お話しする é forma humilde: você rebaixa a própria ação para honrar o outro."
+  },
+  "sp76-02": {
+   "word": "今年の目標はすべて達成しました",
+   "translit": "Kotoshi no mokuhyō wa subete tassei shimashita",
+   "example": "数字にも結果が出ています。",
+   "examplePt": "Os números também mostram o resultado.",
+   "pron": "ko-TO-shi no mo-KU-hyô wa su-BE-te tas-SÊ shi-MASH-ta — o 'ss' dobrado pede uma micropausa",
+   "curiosity": "達成 é o verbo certo para metas: junta \"alcançar\" e \"realizar\"."
+  },
+  "sp76-03": {
+   "word": "改善のご提案をお待ちしています",
+   "translit": "Kaizen no goteian o omachi shite imasu",
+   "example": "遠慮なくおっしゃってください。",
+   "examplePt": "Fale sem cerimônia, por favor.",
+   "pron": "KAI-zen no go-TÊ-an o o-MA-tchi shi-TE i-mass — 'ch' como o 'tch' de 'tchau'",
+   "curiosity": "改善 (kaizen) virou termo de gestão usado no mundo inteiro."
+  },
+  "sp76-04": {
+   "word": "ここでもっと責任を持ちたいです",
+   "translit": "Koko de motto sekinin o mochitai desu",
+   "example": "新しい仕事に挑戦したいです。",
+   "examplePt": "Quero encarar um trabalho novo.",
+   "pron": "KO-ko de MOT-to sê-KI-nin o mo-tchi-TAI dess — 'tt' pede uma pausinha antes do 't'",
+   "curiosity": "責任 junta 責 (dever) e 任 (encargo): quem tem 責任 carrega uma tarefa."
+  },
+  "sp76-05": {
+   "word": "給料の見直しについて相談したいです",
+   "translit": "Kyūryō no minaoshi ni tsuite sōdan shitai desu",
+   "example": "いつ頃お返事をいただけますか？",
+   "examplePt": "Quando posso receber a resposta?",
+   "pron": "kyû-RYÔ no mi-NA-ô-shi ni TSU-i-te SÔ-dan shi-TAI dess — 'ryô' é um 'r' leve + 'ô' longo",
+   "curiosity": "Em vez de exigir, o japonês pede 相談 (consulta): soa mais educado e abre diálogo."
+  },
+  "sp76-06": {
+   "word": "なるほど、率直なご意見ありがとうございます",
+   "translit": "Naruhodo, sotchoku na goiken arigatō gozaimasu",
+   "example": "参考にして、頑張ります。",
+   "examplePt": "Vou usar como referência e me esforçar.",
+   "pron": "na-ru-HÔ-do, so-TCHÔ-ku na go-Ï-ken a-ri-ga-TÔ go-ZAI-mass — 'ô' longo em 'hodo' e 'gatō'",
+   "curiosity": "なるほど mostra que você acompanhou e entendeu; é reação muito comum."
+  },
+  "sp76-07": {
+   "word": "今後のキャリアはどうなりますか？",
+   "translit": "Kongo no kyaria wa dō narimasu ka",
+   "example": "数年後の目標も知りたいです。",
+   "examplePt": "Também quero saber a meta de daqui a anos.",
+   "pron": "KON-go no KYA-ri-a wa DÔ na-ri-MASS ka — 'n' final de 'kon' nasaliza a vogal",
+   "curiosity": "今後 quer dizer \"de agora em diante\": 今 (agora) + 後 (depois)."
+  },
+  "sp76-08": {
+   "word": "数週間以内にお返事をお待ちしています",
+   "translit": "Sūshūkan inai ni henji o omachi shite imasu",
+   "example": "急がなくても大丈夫ですよ。",
+   "examplePt": "Não precisa ter pressa.",
+   "pron": "sû-SHÛ-kan I-nai ni HEN-ji o o-MA-tchi shi-TE i-mass — 'ū' longo em 'sū' e 'shū'",
+   "curiosity": "以内 inclui o próprio limite: \"dentro de três dias\" conta o terceiro dia."
+  },
+  "sp77-01": {
+   "word": "会議のための飛行機は朝が早いです",
+   "translit": "Kaigi no tame no hikōki wa asa ga hayai desu",
+   "example": "空港まで電車で行きます。",
+   "examplePt": "Vou ao aeroporto de trem.",
+   "pron": "KAI-gui no ta-me no hi-KÔ-ki wa A-sa ga HA-yai dess — 'g' de 'kaigi' é som de 'gui'",
+   "curiosity": "飛行機 junta 飛 (voar), 行 (ir) e 機 (máquina): literalmente \"máquina de voar\"."
+  },
+  "sp77-02": {
+   "word": "お客様との打ち合わせは市内です",
+   "translit": "Okyakusama to no uchiawase wa shinai desu",
+   "example": "駅から歩いて五分です。",
+   "examplePt": "É a cinco minutos a pé da estação.",
+   "pron": "o-KYA-ku-sa-ma to no u-tchi-A-wa-se wa SHI-nai dess — o 'u' de 'ku' quase não soa",
+   "curiosity": "打ち合わせ é a \"reunião de alinhamento\" típica do trabalho japonês."
+  },
+  "sp77-03": {
+   "word": "ホテルまでタクシーが必要です",
+   "translit": "Hoteru made takushī ga hitsuyō desu",
+   "example": "大きな荷物があるんです。",
+   "examplePt": "Tenho uma bagagem grande.",
+   "pron": "HÔ-te-ru ma-DE ta-ku-SHÎ ga hi-TSU-yô dess — 'hitsu' tem 'ts' e o 'u' quase mudo",
+   "curiosity": "Em muitos táxis do Japão, a porta de trás abre sozinha; não precisa tocar nela."
+  },
+  "sp77-04": {
+   "word": "領収書を取っておいてください",
+   "translit": "Ryōshūsho o totte oite kudasai",
+   "example": "あとで精算しますから。",
+   "examplePt": "Porque vou acertar as contas depois.",
+   "pron": "ryô-SHÛ-sho o TOT-te o-I-te ku-da-SAI — 'ry' é um 'r' leve com 'i' rápido",
+   "curiosity": "領収書 (ryōshūsho) é o recibo oficial, muito pedido em empresas japonesas."
+  },
+  "sp77-05": {
+   "word": "ここで両替はできますか？",
+   "translit": "Koko de ryōgae wa dekimasu ka",
+   "example": "円に替えたいです。",
+   "examplePt": "Quero trocar por ienes.",
+   "pron": "KO-ko de ryô-GA-e wa de-KI-mass ka — o 'g' de 'ryōgae' é um 'g' de 'gato'",
+   "curiosity": "両替 usa 両 (ambos) e 替 (trocar): trocar de um lado para o outro."
+  },
+  "sp77-06": {
+   "word": "木曜日まで事務所を離れます",
+   "translit": "Mokuyōbi made jimusho o hanaremasu",
+   "example": "急ぎの用は携帯へどうぞ。",
+   "examplePt": "Para algo urgente, ligue no celular.",
+   "pron": "mo-ku-YÔ-bi ma-DE ji-MU-sho o ha-na-re-MASS — 'j' como em 'dj' suave de 'jeans'",
+   "curiosity": "木曜日 significa \"dia da árvore\": cada dia da semana japonesa lembra um elemento."
+  },
+  "sp77-07": {
+   "word": "今夜は取引先と食事に行きます",
+   "translit": "Kon'ya wa torihikisaki to shokuji ni ikimasu",
+   "example": "おすすめの店はありますか？",
+   "examplePt": "Você tem algum restaurante a recomendar?",
+   "pron": "KON-ya wa to-ri-hi-ki-SA-ki to sho-KU-ji ni i-ki-MASS — 'n'ya' separa o 'n' do 'ya'",
+   "curiosity": "Em jantares de negócios, esperar o anfitrião dizer いただきます antes de comer é gentil."
+  },
+  "sp77-08": {
+   "word": "出張の報告書を書かなければなりません",
+   "translit": "Shutchō no hōkokusho o kakanakereba narimasen",
+   "example": "明日までに提出します。",
+   "examplePt": "Vou entregar até amanhã.",
+   "pron": "shut-TCHÔ no hô-KO-ku-sho o ka-ka-na-KE-re-ba na-ri-MA-sen — 'tchô' longo",
+   "curiosity": "なければなりません é a construção do \"ter que\": literalmente \"se não fizer, não dá\"."
+  },
+  "sp78-01": {
+   "word": "始める前にアイデアを出し合いましょう",
+   "translit": "Hajimeru mae ni aidea o dashiai mashō",
+   "example": "どんな意見でも歓迎です。",
+   "examplePt": "Toda opinião é bem-vinda.",
+   "pron": "ha-ji-ME-ru MAE ni ai-DÊ-a o da-SHI-ai ma-SHÔ — 'ai' soa como 'ai' de 'pai'",
+   "curiosity": "〜合う (-au) indica ação mútua: 出し合う é \"pôr ideias na mesa, um com o outro\"."
+  },
+  "sp78-02": {
+   "word": "発売までの段階はどうなっていますか？",
+   "translit": "Hatsubai made no dankai wa dō natte imasu ka",
+   "example": "大きな山場はいつですか？",
+   "examplePt": "Quando é a fase mais crítica?",
+   "pron": "ha-TSU-bai ma-DE no DAN-kai wa DÔ nat-TE i-mass ka — 'ts' como em 'tsunami'",
+   "curiosity": "段階 (dankai) também designa os \"degraus\" de uma escada, por isso serve para etapas."
+  },
+  "sp78-03": {
+   "word": "誰がこのチームに入りますか？",
+   "translit": "Dare ga kono chīmu ni hairimasu ka",
+   "example": "経験者がいると心強いです。",
+   "examplePt": "É reconfortante ter alguém experiente.",
+   "pron": "DA-re ga KO-no TCHÎ-mu ni ha-i-ri-MASS ka — 'chī' é um 'i' longo",
+   "curiosity": "Em japonês, 誰 (dare) vira 誰か (alguém) só com a partícula か."
+  },
+  "sp78-04": {
+   "word": "少し違う案があります",
+   "translit": "Sukoshi chigau an ga arimasu",
+   "example": "聞いていただけますか？",
+   "examplePt": "Poderia me ouvir?",
+   "pron": "SKO-shi tchi-GAU an ga a-ri-MASS — 'su' inicial perde o 'u'",
+   "curiosity": "案 é \"proposta/plano\"; também aparece em 名案 (ótima ideia)."
+  },
+  "sp78-05": {
+   "word": "最大のリスクは予算を超えることです",
+   "translit": "Saidai no risuku wa yosan o koeru koto desu",
+   "example": "早めに手を打ちましょう。",
+   "examplePt": "Vamos agir cedo.",
+   "pron": "sai-DAI no RIS-ku wa yo-SAN o ko-E-ru ko-to dess — 'r' japonês é um toque de língua rápido",
+   "curiosity": "予算 junta 予 (antecipar) e 算 (calcular): \"contar de antemão\"."
+  },
+  "sp78-06": {
+   "word": "まず計画の土台を決めましょう",
+   "translit": "Mazu keikaku no dodai o kimemashō",
+   "example": "急ぐより固める方が先です。",
+   "examplePt": "Antes de correr, é melhor firmar a base.",
+   "pron": "MA-zu KÊ-ka-ku no do-DAI o ki-me-ma-SHÔ — 'keikaku' tem 'ei' que soa 'ê' longo",
+   "curiosity": "土台 é literalmente o \"alicerce de terra\" de uma construção, usado também para planos."
+  },
+  "sp78-07": {
+   "word": "予定より少し遅れています",
+   "translit": "Yotei yori sukoshi okurete imasu",
+   "example": "取り戻せるでしょうか？",
+   "examplePt": "Será que dá para recuperar?",
+   "pron": "yo-TÊ yo-ri sko-SHI o-ku-RE-te i-mass — o 'u' de 'ku' é quase mudo",
+   "curiosity": "予定 (yotei) é o \"plano previsto\"; 予定通り quer dizer \"como previsto\"."
+  },
+  "sp78-08": {
+   "word": "最後に全体の評価を行います",
+   "translit": "Saigo ni zentai no hyōka o okonaimasu",
+   "example": "良かった点も書きましょう。",
+   "examplePt": "Vamos anotar também os pontos bons.",
+   "pron": "SAI-go ni ZEN-tai no hyô-KA o o-ko-NAI-mass — 'hyô' tem 'hi' rápido + 'ô' longo",
+   "curiosity": "行う (okonau) é o verbo formal para \"realizar\" avaliações e cerimônias."
+  },
+  "sp79-01": {
+   "word": "ここで普通口座を開きたいです",
+   "translit": "Koko de futsū kōza o hirakitai desu",
+   "example": "身分証明書は必要ですか？",
+   "examplePt": "Preciso de um documento de identidade?",
+   "pron": "KO-ko de fu-TSÛ KÔ-za o hi-ra-ki-TAI dess — 'fu' japonês é soprado, sem encostar os dentes",
+   "curiosity": "普通口座 é a \"conta comum\" japonesa, a mais usada para o dia a dia."
+  },
+  "sp79-02": {
+   "word": "カードの手数料がとても高いです",
+   "translit": "Kādo no tesūryō ga totemo takai desu",
+   "example": "他のカードと比べましょう。",
+   "examplePt": "Vamos comparar com outros cartões.",
+   "pron": "KÂ-do no te-SÛ-ryô ga to-TE-mo ta-KAI dess — 'kā' e 'sū' longos",
+   "curiosity": "手数料 (tesūryō) é a taxa de serviço: literalmente \"valor do trabalho de mãos\"."
+  },
+  "sp79-03": {
+   "word": "毎月、給料の一部を貯金しています",
+   "translit": "Maitsuki, kyūryō no ichibu o chokin shite imasu",
+   "example": "少しずつ増えています。",
+   "examplePt": "Vai aumentando aos poucos.",
+   "pron": "MAI-tsu-ki kyû-RYÔ no I-tchi-bu o tchô-KIN shi-TE i-mass — 'ts' como em 'tsunami'",
+   "curiosity": "貯金 (chokin) é guardar dinheiro; 金 lê-se 'kin' aqui e 'kane' em お金."
+  },
+  "sp79-04": {
+   "word": "マンションを購入するつもりです",
+   "translit": "Manshon o kōnyū suru tsumori desu",
+   "example": "頭金を貯めている最中です。",
+   "examplePt": "Estou juntando a entrada.",
+   "pron": "MAN-shon o KÔ-nyû su-ru tsu-MO-ri dess — 'nyū' tem 'ni' rápido + 'û' longo",
+   "curiosity": "No Japão, マンション é um apartamento de prédio, não uma mansão."
+  },
+  "sp79-05": {
+   "word": "今月の支出はどう確認しますか？",
+   "translit": "Kongetsu no shishutsu wa dō kakunin shimasu ka",
+   "example": "アプリで見られますか？",
+   "examplePt": "Dá para ver pelo aplicativo?",
+   "pron": "KON-guet-su no shi-SHUTSU wa DÔ ka-ku-NIN shi-MASS ka — 'getsu' tem 'ts' final suave",
+   "curiosity": "支出 (shishutsu) é \"gasto\", o oposto de 収入 (shūnyū), \"renda\"."
+  },
+  "sp79-06": {
+   "word": "カードをなくしたので止めたいです",
+   "translit": "Kādo o nakushita node tometai desu",
+   "example": "すぐに手続きをお願いします。",
+   "examplePt": "Faça o procedimento imediatamente, por favor.",
+   "pron": "KÂ-do o na-ku-SHI-ta no-DE to-me-TAI dess — 'node' liga a causa ao pedido",
+   "curiosity": "ので dá o motivo com suavidade; だから soa mais seco e direto."
+  },
+  "sp79-07": {
+   "word": "この投資は安全ですか？",
+   "translit": "Kono tōshi wa anzen desu ka",
+   "example": "元本は保証されますか？",
+   "examplePt": "O capital é garantido?",
+   "pron": "KO-no TÔ-shi wa AN-zen dess ka — 'tō' longo, 'z' de 'zen' vibra",
+   "curiosity": "安全 junta 安 (calmo) e 全 (inteiro): segurança é \"estar inteiro e tranquilo\"."
+  },
+  "sp79-08": {
+   "word": "過去数か月の明細が欲しいです",
+   "translit": "Kako sūkagetsu no meisai ga hoshii desu",
+   "example": "郵送でもらえますか？",
+   "examplePt": "Posso receber pelo correio?",
+   "pron": "KA-ko sû-KA-guet-su no MÊ-sai ga ho-SHÎ dess — 'meisai' é 'mêssai'",
+   "curiosity": "明細 quer dizer \"detalhes\": serve para extrato, holerite e nota fiscal."
+  },
+  "sp80-01": {
+   "word": "引っ越しのトラックは九時に来ます",
+   "translit": "Hikkoshi no torakku wa kuji ni kimasu",
+   "example": "朝から作業が始まります。",
+   "examplePt": "O trabalho começa de manhã.",
+   "pron": "hik-KOS-shi no to-RAK-ku wa KU-ji ni ki-MASS — 'kk' dobrado = pausa breve",
+   "curiosity": "九時 lê-se 'kuji', e não 'kyūji': o nove das horas é 'ku'."
+  },
+  "sp80-02": {
+   "word": "本を小さい箱に詰めました",
+   "translit": "Hon o chiisai hako ni tsumemashita",
+   "example": "重いからこれが一番です。",
+   "examplePt": "Como é pesado, isto é o melhor.",
+   "pron": "HON o tchi-Î-sai HA-ko ni tsu-me-MASH-ta — 'chiisai' tem 'i' longo",
+   "curiosity": "Livros pesados em caixas pequenas é dica universal de mudança."
+  },
+  "sp80-03": {
+   "word": "今日、新しい部屋の鍵をもらいました",
+   "translit": "Kyō, atarashii heya no kagi o moraimashita",
+   "example": "やっと自分の家です。",
+   "examplePt": "Finalmente é a minha casa.",
+   "pron": "KYÔ, a-ta-ra-SHÎ HE-ya no KA-gui o mo-rai-MASH-ta — 'kyō' tem som de 'kiô'",
+   "curiosity": "部屋 (heya) é o cômodo; no Japão, o tamanho do quarto é medido em esteiras tatami."
+  },
+  "sp80-04": {
+   "word": "ソファが狭いドアを通りません",
+   "translit": "Sofa ga semai doa o tōrimasen",
+   "example": "別の入口を探しましょう。",
+   "examplePt": "Vamos procurar outra entrada.",
+   "pron": "SÔ-fa ga se-MAI DÔ-a o tô-ri-MA-sen — 'doa' tem duas sílabas",
+   "curiosity": "通る (tōru) quer dizer \"passar por\"; 通り (tōri) também é \"rua\"."
+  },
+  "sp80-05": {
+   "word": "近所は静かでとても安全です",
+   "translit": "Kinjo wa shizuka de totemo anzen desu",
+   "example": "夜も安心して歩けます。",
+   "examplePt": "Dá para andar tranquilo à noite.",
+   "pron": "KIN-jo wa shi-ZU-ka de to-TE-mo AN-zen dess — 'kinjo' tem 'n' nasal antes do 'j'",
+   "curiosity": "近所 junta 近 (perto) e 所 (lugar): \"o lugar ao redor\"."
+  },
+  "sp80-06": {
+   "word": "電気と水道をつないでもらってください",
+   "translit": "Denki to suidō o tsunaide moratte kudasai",
+   "example": "今日中にお願いします。",
+   "examplePt": "Por favor, hoje ainda.",
+   "pron": "DEN-ki to SUI-dô o tsu-NAI-de mo-RAT-te ku-da-SAI — 'ts' no início de 'tsunaide'",
+   "curiosity": "電気 (denki) é \"energia elétrica\": 電 (raio) + 気 (espírito/ar)."
+  },
+  "sp80-07": {
+   "word": "郵便局に新しい住所を届けます",
+   "translit": "Yūbinkyoku ni atarashii jūsho o todokemasu",
+   "example": "転送の手続きもできますか？",
+   "examplePt": "Também dá para pedir o redirecionamento?",
+   "pron": "YÛ-bin-kyo-ku ni a-ta-ra-SHÎ JÛ-sho o to-do-ke-MASS — 'yū' longo",
+   "curiosity": "Os correios japoneses oferecem serviço de redirecionamento após mudança de endereço."
+  },
+  "sp80-08": {
+   "word": "引っ越しパーティーをしましょう",
+   "translit": "Hikkoshi pātī o shimashō",
+   "example": "友達を全員呼びましょうか？",
+   "examplePt": "Vamos chamar todos os amigos?",
+   "pron": "hik-KOS-shi PÂ-tî o shi-ma-SHÔ — 'ā' e 'ī' longos",
+   "curiosity": "パーティー vem do inglês \"party\", com o 'ī' final longo na escrita."
+  },
+  "sp81-01": {
+   "word": "理解できますが、私は違うと思います",
+   "translit": "Rikai dekimasu ga, watashi wa chigau to omoimasu",
+   "example": "別の見方もありますよね。",
+   "examplePt": "Há também outro ponto de vista, não é?",
+   "pron": "ri-KAI de-ki-MASS ga, WA-ta-shi wa tchi-GAU to o-mo-i-MASS — 'r' é um toque rápido da língua",
+   "curiosity": "Em japonês, 〜と思います suaviza a opinião: \"eu acho que...\", sem soar categórico."
+  },
+  "sp81-02": {
+   "word": "事実は別の結論を示しています",
+   "translit": "Jijitsu wa betsu no ketsuron o shimeshite imasu",
+   "example": "資料を見れば分かります。",
+   "examplePt": "Quem olha os documentos entende.",
+   "pron": "ji-JI-tsu wa BE-tsu no ke-TSU-ron o shi-me-SHI-te i-mass — 'ts' como em 'tsunami'",
+   "curiosity": "事実 (jijitsu) repete o 事: \"coisa\" + \"verdade\", ou seja, o que realmente aconteceu."
+  },
+  "sp81-03": {
+   "word": "もう少し慎重に調べるべきです",
+   "translit": "Mō sukoshi shinchō ni shiraberu beki desu",
+   "example": "急ぐと間違えやすいです。",
+   "examplePt": "Quem se apressa erra com facilidade.",
+   "pron": "MÔ sko-SHI shin-TCHÔ ni shi-RA-be-ru BE-ki dess — 'ō' longo em 'mō'",
+   "curiosity": "〜べき é a forma de \"deve-se\": mais forte que 〜たほうがいい."
+  },
+  "sp81-04": {
+   "word": "完全には賛成できません",
+   "translit": "Kanzen ni wa sansei dekimasen",
+   "example": "部分的には同じ意見です。",
+   "examplePt": "Em parte tenho a mesma opinião.",
+   "pron": "KAN-zen ni wa SAN-sê de-ki-MA-sen — 'z' de 'zen' vibra como em 'zebra'",
+   "curiosity": "Japoneses evitam o \"não\" seco: \"não posso concordar totalmente\" é a forma polida de discordar."
+  },
+  "sp81-05": {
+   "word": "一番大切なのは全員の安全です",
+   "translit": "Ichiban taisetsu na no wa zen'in no anzen desu",
+   "example": "誰にも否定できません。",
+   "examplePt": "Ninguém pode negar isso.",
+   "pron": "i-tchi-BAN tai-SE-tsu na no wa ZEN-in no AN-zen dess — 'zen'in' separa o 'n' do 'i'",
+   "curiosity": "大切 (taisetsu) também significa \"precioso\", usado para pessoas e coisas amadas."
+  },
+  "sp81-06": {
+   "word": "それは問題の一部しか説明しません",
+   "translit": "Sore wa mondai no ichibu shika setsumei shimasen",
+   "example": "他にも原因があります。",
+   "examplePt": "Existem outras causas também.",
+   "pron": "SO-re wa MON-dai no I-tchi-bu SHI-ka sê-TSU-mê shi-MA-sen — 'shika' + negativo = \"só\"",
+   "curiosity": "〜しか sempre exige negação: \"só isso\" se diz \"nada além de isso\"."
+  },
+  "sp81-07": {
+   "word": "少し大げさではないでしょうか？",
+   "translit": "Sukoshi ōgesa de wa nai deshō ka",
+   "example": "冷静に考えてみましょう。",
+   "examplePt": "Vamos pensar com calma.",
+   "pron": "sko-SHI Ô-gue-sa de wa nai de-SHÔ ka — 'ō' longo e 'g' duro",
+   "curiosity": "大げさ (ōgesa) quer dizer \"exagerado\" e vem de 大 (grande)."
+  },
+  "sp81-08": {
+   "word": "私はデータに基づいて意見を述べます",
+   "translit": "Watashi wa dēta ni motozuite iken o nobemasu",
+   "example": "数字が真実を語ります。",
+   "examplePt": "Os números contam a verdade.",
+   "pron": "WA-ta-shi wa DÊ-ta ni mo-to-ZUI-te I-ken o no-be-MASS — 'dē' tem 'ê' longo",
+   "curiosity": "基づく (motozuku) é \"basear-se em\", comum em textos científicos e jurídicos."
+  },
+  "sp82-01": {
+   "word": "その点はおっしゃる通りです",
+   "translit": "Sono ten wa ossharu tōri desu",
+   "example": "私もそう感じていました。",
+   "examplePt": "Eu também estava sentindo isso.",
+   "pron": "SO-no TEN wa os-SHA-ru TÔ-ri dess — 'ssh' dobrado, com pausa curta",
+   "curiosity": "おっしゃる é o verbo de \"dizer\" com respeito, usado só para a outra pessoa."
+  },
+  "sp82-02": {
+   "word": "ある意味では、あなたは正しいです",
+   "translit": "Aru imi de wa, anata wa tadashii desu",
+   "example": "ただ、全部ではありません。",
+   "examplePt": "Mas não é em tudo.",
+   "pron": "A-ru Ï-mi de wa, a-NA-ta wa ta-da-SHÎ dess — o 'i' de 'imi' é curto e limpo",
+   "curiosity": "あなた é pouco usado com superiores; costuma-se usar o nome da pessoa."
+  },
+  "sp82-03": {
+   "word": "失礼ですが、反対させてください",
+   "translit": "Shitsurei desu ga, hantai sasete kudasai",
+   "example": "理由をご説明します。",
+   "examplePt": "Explico o motivo.",
+   "pron": "shi-TSU-rêi dess ga, HAN-tai sa-SE-te ku-da-SAI — 'ts' como em 'tsunami'",
+   "curiosity": "〜させてください é \"deixe-me fazer\": pede licença antes de agir."
+  },
+  "sp82-04": {
+   "word": "両方に長所と短所があります",
+   "translit": "Ryōhō ni chōsho to tansho ga arimasu",
+   "example": "比べてみると面白いです。",
+   "examplePt": "É interessante comparar.",
+   "pron": "RYÔ-hô ni TCHÔ-sho to TAN-sho ga a-ri-MASS — 'ryō' e 'hō' longos",
+   "curiosity": "長所 (chōsho) e 短所 (tansho) são \"ponto forte\" e \"ponto fraco\": 長 e 短 são \"longo\" e \"curto\"."
+  },
+  "sp82-05": {
+   "word": "私は少し違う見方をしています",
+   "translit": "Watashi wa sukoshi chigau mikata o shite imasu",
+   "example": "立場が違うからでしょう。",
+   "examplePt": "Talvez seja por causa da posição de cada um.",
+   "pron": "WA-ta-shi wa sko-SHI tchi-GAU mi-KA-ta o shi-TE i-mass — 'ga' e 'gau' sem nasal",
+   "curiosity": "見方 (mikata) é \"modo de ver\"; 〜方 (kata) forma \"jeito de fazer\" com verbos."
+  },
+  "sp82-06": {
+   "word": "真ん中で合意できるかもしれません",
+   "translit": "Mannaka de gōi dekiru kamo shiremasen",
+   "example": "少し譲り合いましょう。",
+   "examplePt": "Vamos ceder um pouco cada um.",
+   "pron": "man-NA-ka de GÔ-i de-KI-ru KA-mo shi-re-MA-sen — 'nn' dobrado prolonga o 'n'",
+   "curiosity": "かもしれません quer dizer \"talvez\": é a forma educada de かも."
+  },
+  "sp82-07": {
+   "word": "意見を聞いてくださってありがとうございます",
+   "translit": "Iken o kiite kudasatte arigatō gozaimasu",
+   "example": "とても勉強になりました。",
+   "examplePt": "Aprendi muito.",
+   "pron": "I-ken o ki-Î-te ku-da-SAT-te a-ri-ga-TÔ go-ZAI-mass — 'kiite' tem 'i' longo",
+   "curiosity": "くださる é o \"dar\" respeitoso: aqui agradece por ter ouvido."
+  },
+  "sp82-08": {
+   "word": "まだ少し疑問が残っています",
+   "translit": "Mada sukoshi gimon ga nokotte imasu",
+   "example": "あとで質問してもいいですか？",
+   "examplePt": "Posso perguntar depois?",
+   "pron": "MA-da sko-SHI gui-MON ga no-KOT-te i-mass — 'gi' como 'gui' de 'guitarra'",
+   "curiosity": "疑問 (gimon) é dúvida; 質問 (shitsumon) é a pergunta feita a alguém."
+  },
+  "sp83-01": {
+   "word": "代わりの案を出してもいいですか？",
+   "translit": "Kawari no an o dashite mo ii desu ka",
+   "example": "時間は取らせません。",
+   "examplePt": "Não vou tomar muito tempo.",
+   "pron": "ka-WA-ri no an o da-SHI-te mo Î dess ka — 'ii' é um 'i' longo",
+   "curiosity": "代わり (kawari) quer dizer \"em vez de\" e também \"troca\": 代わりに é muito útil."
+  },
+  "sp83-02": {
+   "word": "もう少し長い期限が必要です",
+   "translit": "Mō sukoshi nagai kigen ga hitsuyō desu",
+   "example": "品質を守りたいからです。",
+   "examplePt": "É porque queremos manter a qualidade.",
+   "pron": "MÔ sko-SHI na-GAI KI-guen ga hi-TSU-yô dess — 'ge' é 'gue'",
+   "curiosity": "期限 (kigen) é prazo-limite; 期 (período) + 限 (limite)."
+  },
+  "sp83-03": {
+   "word": "金額を調整していただければ、お受けします",
+   "translit": "Kingaku o chōsei shite itadakereba ouke shimasu",
+   "example": "条件次第です。",
+   "examplePt": "Depende das condições.",
+   "pron": "KIN-ga-ku o tchô-SÊ shi-TE i-ta-da-ke-RE-ba o-U-ke shi-MASS — 'kin' tem 'n' nasal",
+   "curiosity": "〜ていただければ é um pedido muito educado que usa \"receber o favor\"."
+  },
+  "sp83-04": {
+   "word": "いくつかの点では譲歩しました",
+   "translit": "Ikutsu ka no ten de wa jōho shimashita",
+   "example": "代わりに他をお願いします。",
+   "examplePt": "Em troca, peço outras coisas.",
+   "pron": "i-KU-tsu ka no TEN de wa JÔ-ho shi-MASH-ta — 'jō' tem 'j' de 'djô'",
+   "curiosity": "譲歩 (jōho) é ceder em uma negociação; 譲 (ceder) + 歩 (passo)."
+  },
+  "sp83-05": {
+   "word": "これを全部書面に残しましょう",
+   "translit": "Kore o zenbu shomen ni nokoshimashō",
+   "example": "後で困らないようにです。",
+   "examplePt": "Para não ter problemas depois.",
+   "pron": "KO-re o ZEM-bu sho-MEN ni no-ko-shi-ma-SHÔ — 'nb' soa como 'mb'",
+   "curiosity": "書面 (shomen) é \"documento escrito\"; 書面で é a forma de pedir por escrito."
+  },
+  "sp83-06": {
+   "word": "この条件は私たちには譲れません",
+   "translit": "Kono jōken wa watashitachi ni wa yuzuremasen",
+   "example": "他の点なら相談できます。",
+   "examplePt": "Quanto a outros pontos, podemos conversar.",
+   "pron": "KO-no JÔ-ken wa wa-ta-shi-TA-tchi ni wa yu-zu-re-MA-sen — 'jō' longo",
+   "curiosity": "譲れません usa a forma potencial negativa: \"não é possível ceder\", firme porém educado."
+  },
+  "sp83-07": {
+   "word": "今週中に契約を結びたいです",
+   "translit": "Konshūchū ni keiyaku o musubitai desu",
+   "example": "準備はできていますか？",
+   "examplePt": "Está tudo pronto?",
+   "pron": "kon-SHÛ-tchû ni KÊ-ya-ku o mu-su-bi-TAI dess — 'shūchū' tem 'û' longos",
+   "curiosity": "結ぶ (musubu) também quer dizer \"atar\": contratos \"amarram\" as partes."
+  },
+  "sp83-08": {
+   "word": "双方が得をするべきです",
+   "translit": "Sōhō ga toku o suru beki desu",
+   "example": "それが本当の合意です。",
+   "examplePt": "Esse é o verdadeiro acordo.",
+   "pron": "SÔ-hô ga TO-ku o su-ru BE-ki dess — 'sō' e 'hō' longos",
+   "curiosity": "双方 (sōhō) é \"ambas as partes\"; 双 representa duas aves lado a lado."
+  },
+  "sp84-01": {
+   "word": "嵐のせいでイベントが中止になりました",
+   "translit": "Arashi no sei de ibento ga chūshi ni narimashita",
+   "example": "参加者はとても残念でした。",
+   "examplePt": "Todos ficaram muito tristes.",
+   "pron": "a-RA-shi no SÊ de i-BEN-to ga TCHÛ-shi ni na-ri-MASH-ta — 'chū' é 'tchû' longo",
+   "curiosity": "〜のせいで indica causa com um toque de culpa; 〜のおかげで dá crédito."
+  },
+  "sp84-02": {
+   "word": "売り上げが落ちたので経費を削りました",
+   "translit": "Uriage ga ochita node keihi o kezurimashita",
+   "example": "無駄をなくす必要がありました。",
+   "examplePt": "Era preciso eliminar o desperdício.",
+   "pron": "u-ri-A-ge ga o-TCHI-ta no-DE KÊ-hi o ke-zu-ri-MASH-ta — 'hi' soa como 'rri' suave",
+   "curiosity": "削る (kezuru) também é \"raspar\" madeira ou gelo: tirar camadas."
+  },
+  "sp84-03": {
+   "word": "今動かなければ問題は大きくなります",
+   "translit": "Ima ugokanakereba mondai wa ōkiku narimasu",
+   "example": "早いほど楽に解決できます。",
+   "examplePt": "Quanto antes, mais fácil de resolver.",
+   "pron": "I-ma u-go-ka-na-KE-re-ba mon-DAI wa Ô-ki-ku na-ri-MASS — 'ō' longo em 'ōkiku'",
+   "curiosity": "〜なければ forma a condição negativa: \"se não fizer...\"."
+  },
+  "sp84-04": {
+   "word": "停電したので、データが消えました",
+   "translit": "Teiden shita node, dēta ga kiemashita",
+   "example": "バックアップがあれば安心です。",
+   "examplePt": "Com backup ficamos tranquilos.",
+   "pron": "tê-DEN shi-ta no-DE, DÊ-ta ga ki-e-MASH-ta — 'tei' soa 'tê' longo",
+   "curiosity": "停電 (teiden) é \"queda de energia\": 停 (parar) + 電 (eletricidade)."
+  },
+  "sp84-05": {
+   "word": "皆さんの努力のおかげで勝てました",
+   "translit": "Minasan no doryoku no okage de katemashita",
+   "example": "本当にありがとうございます。",
+   "examplePt": "Muito obrigado de verdade.",
+   "pron": "mi-NA-san no DO-ryo-ku no o-KA-ge de ka-te-MASH-ta — 'ryo' é um 'r' leve + 'io'",
+   "curiosity": "おかげ se escreve 陰, que lembra \"sombra\" e \"proteção\": agradece a quem ajudou."
+  },
+  "sp84-06": {
+   "word": "書類がなければ誰も入れません",
+   "translit": "Shorui ga nakereba dare mo hairemasen",
+   "example": "入口で必ず確認します。",
+   "examplePt": "Sempre confirmamos na entrada.",
+   "pron": "sho-RUI ga na-KE-re-ba DA-re mo ha-i-re-MA-sen — 'rui' une 'ru' e 'i' numa sílaba",
+   "curiosity": "誰も + negativo = \"ninguém\"; sem negação, 誰も muda de sentido."
+  },
+  "sp84-07": {
+   "word": "機械が熱くなると止まります",
+   "translit": "Kikai ga atsuku naru to tomarimasu",
+   "example": "冷ましてから使ってください。",
+   "examplePt": "Use depois de esfriar.",
+   "pron": "KI-kai ga a-TSU-ku na-ru to to-ma-ri-MASS — 'tsu' inicial com 'ts'",
+   "curiosity": "〜と é a condição natural: \"sempre que X, acontece Y\"."
+  },
+  "sp84-08": {
+   "word": "結果は予想を超えていました",
+   "translit": "Kekka wa yosō o koete imashita",
+   "example": "全員が驚きました。",
+   "examplePt": "Todos ficaram surpresos.",
+   "pron": "KEK-ka wa yo-SÔ o ko-E-te i-ma-SHI-ta — 'kk' é dobrado, com pausa",
+   "curiosity": "超える (koeru) é \"ultrapassar\" e usa-se para limites, metas e montanhas."
+  },
+  "sp85-01": {
+   "word": "街は海辺よりずっとにぎやかです",
+   "translit": "Machi wa umibe yori zutto nigiyaka desu",
+   "example": "週末は人でいっぱいです。",
+   "examplePt": "No fim de semana está lotado.",
+   "pron": "MA-tchi wa u-MI-be yo-ri ZUT-to ni-gui-YA-ka dess — 'zutto' tem pausa no 'tt'",
+   "curiosity": "〜より marca o termo de comparação: \"A é mais X do que B\" vira B より A."
+  },
+  "sp85-02": {
+   "word": "このモデルはあれよりずっと軽いです",
+   "translit": "Kono moderu wa are yori zutto karui desu",
+   "example": "持ち運びが楽ですよ。",
+   "examplePt": "É fácil de carregar, sabe?",
+   "pron": "KO-no MO-de-ru wa A-re yo-ri ZUT-to ka-RUI dess — 'karui' tem 'rui' numa sílaba só",
+   "curiosity": "軽い (karui) é \"leve\" em peso e também \"leve\" no sentido de pouco sério."
+  },
+  "sp85-03": {
+   "word": "電車は飛行機より安いです",
+   "translit": "Densha wa hikōki yori yasui desu",
+   "example": "時間はかかりますけどね。",
+   "examplePt": "Embora leve mais tempo.",
+   "pron": "DEN-sha wa hi-KÔ-ki yo-ri ya-SUI dess — 'sha' é 'xa' de 'xadrez'",
+   "curiosity": "安い (yasui) é \"barato\"; escrito 安, também aparece em 安心 (tranquilidade)."
+  },
+  "sp85-04": {
+   "word": "本の方が映画よりずっといいです",
+   "translit": "Hon no hō ga eiga yori zutto ii desu",
+   "example": "想像する楽しみがあります。",
+   "examplePt": "Há o prazer de imaginar.",
+   "pron": "HON no HÔ ga Ê-ga yo-ri ZUT-to Î dess — 'eiga' tem 'ê' longo",
+   "curiosity": "〜の方が quer dizer \"o lado de\": é a estrutura para escolher entre duas coisas."
+  },
+  "sp85-05": {
+   "word": "彼は兄と同じくらい速く走ります",
+   "translit": "Kare wa ani to onaji kurai hayaku hashirimasu",
+   "example": "いつも競争しています。",
+   "examplePt": "Eles competem sempre.",
+   "pron": "KA-re wa A-ni to o-NA-ji KU-rai ha-YA-ku ha-shi-ri-MASS — 'onaji' tem 'j' suave",
+   "curiosity": "同じくらい significa \"tanto quanto\"; 〜くらい indica quantidade aproximada."
+  },
+  "sp85-06": {
+   "word": "ここの冬はずっと厳しいです",
+   "translit": "Koko no fuyu wa zutto kibishii desu",
+   "example": "雪も毎年たくさん降ります。",
+   "examplePt": "Neva muito todo ano.",
+   "pron": "KO-ko no fu-YU wa ZUT-to ki-bi-SHÎ dess — 'fu' japonês é soprado",
+   "curiosity": "厳しい (kibishii) vale para clima e também para professores e regras severas."
+  },
+  "sp85-07": {
+   "word": "チョコレートよりオレンジケーキが好きです",
+   "translit": "Chokorēto yori orenji kēki ga suki desu",
+   "example": "甘すぎないからです。",
+   "examplePt": "Porque não é doce demais.",
+   "pron": "tcho-ko-RÊ-to yo-ri o-REN-ji KÊ-ki ga SU-ki dess — o 'u' de 'suki' quase some",
+   "curiosity": "好き (suki) pede が: \"gosto de X\" é \"X é agradável para mim\"."
+  },
+  "sp85-08": {
+   "word": "これは断然、今年一番の日でした",
+   "translit": "Kore wa danzen, kotoshi ichiban no hi deshita",
+   "example": "一生忘れないでしょう。",
+   "examplePt": "Provavelmente nunca vou esquecer.",
+   "pron": "KO-re wa dan-ZEN, ko-TO-shi i-tchi-BAN no HI de-SHI-ta — 'dan' nasaliza o 'a'",
+   "curiosity": "一番 significa \"número um\" e também funciona como \"o mais\" antes de adjetivos."
+  },
+  "sp86-01": {
+   "word": "宝くじに当たったら、旅行に行きます",
+   "translit": "Takarakuji ni atattara, ryokō ni ikimasu",
+   "example": "世界一周もいいですね。",
+   "examplePt": "Dar a volta ao mundo também seria bom.",
+   "pron": "ta-ka-ra-KU-ji ni a-TAT-ta-ra, ryo-KÔ ni i-ki-MASS — 'tt' dobrado",
+   "curiosity": "〜たら forma o \"se\" mais natural da fala; 宝くじ é a loteria, 宝 = tesouro."
+  },
+  "sp86-02": {
+   "word": "雨なら、散歩は延期します",
+   "translit": "Ame nara, sanpo wa enki shimasu",
+   "example": "晴れた日にしましょう。",
+   "examplePt": "Vamos deixar para um dia de sol.",
+   "pron": "A-me NA-ra, SAM-po wa EN-ki shi-MASS — 'nara' dá a condição",
+   "curiosity": "雨 (ame) se pronuncia diferente de 飴 (doce) pelo tom, mas ambos têm o mesmo som."
+  },
+  "sp86-03": {
+   "word": "もっと時間があれば、別の言語を勉強します",
+   "translit": "Motto jikan ga areba, betsu no gengo o benkyō shimasu",
+   "example": "いつか実現させたいです。",
+   "examplePt": "Quero realizar isso algum dia.",
+   "pron": "MOT-to JI-kan ga a-RE-ba, BE-tsu no GUEN-go o ben-KYÔ shi-MASS — 'gengo' tem 'ng' fraco",
+   "curiosity": "言語 (gengo) junta 言 (dizer) e 語 (palavra): \"palavras ditas\"."
+  },
+  "sp86-04": {
+   "word": "柔軟なら、私は受け入れます",
+   "translit": "Jūnan nara, watashi wa ukeiremasu",
+   "example": "条件が合えばですが。",
+   "examplePt": "Se as condições combinarem.",
+   "pron": "JÛ-nan NA-ra, WA-ta-shi wa u-kê-i-re-MASS — 'jū' longo",
+   "curiosity": "受け入れる (ukeireru) é \"aceitar\" e também \"receber alguém\" em um lugar."
+  },
+  "sp86-05": {
+   "word": "うまくいけば、三月に開店します",
+   "translit": "Umaku ikeba, sangatsu ni kaiten shimasu",
+   "example": "準備は順調です。",
+   "examplePt": "Os preparativos vão bem.",
+   "pron": "u-MA-ku i-KE-ba, san-GA-tsu ni KAI-ten shi-MASS — 'gatsu' acaba num 'ts' suave",
+   "curiosity": "三月 é \"três lua\": os meses japoneses são o número + 月."
+  },
+  "sp86-06": {
+   "word": "もしかしたら、彼は後で来るかもしれません",
+   "translit": "Moshikashitara, kare wa ato de kuru kamo shiremasen",
+   "example": "待ってみましょうか？",
+   "examplePt": "Vamos esperar um pouco?",
+   "pron": "mo-shi-ka-SHI-ta-ra, KA-re wa A-to de KU-ru KA-mo shi-re-MA-sen — 'shi' é 'xi' leve",
+   "curiosity": "もしかしたら é \"quem sabe, talvez\": mais incerto que かもしれません sozinho."
+  },
+  "sp86-07": {
+   "word": "私があなたなら、上着を持っていきます",
+   "translit": "Watashi ga anata nara, uwagi o motte ikimasu",
+   "example": "夜は冷えますよ。",
+   "examplePt": "À noite esfria.",
+   "pron": "WA-ta-shi ga a-NA-ta NA-ra, u-WA-gui o MOT-te i-ki-MASS — 'gi' soa 'gui'",
+   "curiosity": "上着 (uwagi) é a roupa de cima; 上 (cima) + 着 (roupa vestida)."
+  },
+  "sp86-08": {
+   "word": "他の国で暮らせたら、幸せです",
+   "translit": "Hoka no kuni de kurasetara, shiawase desu",
+   "example": "文化を体験したいです。",
+   "examplePt": "Quero viver a cultura.",
+   "pron": "HO-ka no KU-ni de ku-ra-SE-ta-ra, shi-A-wa-se dess — 'shiawase' tem 'a' + 'wa'",
+   "curiosity": "暮らす (kurasu) é \"viver o dia a dia\"; 住む é só \"morar\" em um lugar."
+  },
+  "sp87-01": {
+   "word": "彼が来ることは絶対に間違いありません",
+   "translit": "Kare ga kuru koto wa zettai ni machigai arimasen",
+   "example": "約束してくれましたから。",
+   "examplePt": "Porque ele prometeu.",
+   "pron": "KA-re ga KU-ru ko-to wa ZET-tai ni ma-TCHI-gai a-ri-MA-sen — 'zettai' tem pausa no 'tt'",
+   "curiosity": "絶対 (zettai) significa \"absolutamente\"; muito usado em conversa."
+  },
+  "sp87-02": {
+   "word": "本当にうまくいくか分かりません",
+   "translit": "Hontō ni umaku iku ka wakarimasen",
+   "example": "やってみるしかないですね。",
+   "examplePt": "Só nos resta tentar, não é?",
+   "pron": "hon-TÔ ni u-MA-ku I-ku ka wa-ka-ri-MA-sen — 'hontō' é 'hon-tô' longo",
+   "curiosity": "分かる (wakaru) quer dizer \"compreender\" e também \"dá para saber\"."
+  },
+  "sp87-03": {
+   "word": "誰かが私の書類を触ったようです",
+   "translit": "Dareka ga watashi no shorui o sawatta yō desu",
+   "example": "机の上が違っています。",
+   "examplePt": "A mesa está diferente.",
+   "pron": "da-RE-ka ga WA-ta-shi no sho-RUI o sa-WAT-ta YÔ dess — 'dareka' tem 'ka' final",
+   "curiosity": "〜ようです indica uma impressão baseada em indícios, não em prova."
+  },
+  "sp87-04": {
+   "word": "彼女が招待を受ける可能性は高いです",
+   "translit": "Kanojo ga shōtai o ukeru kanōsei wa takai desu",
+   "example": "喜んでくれるでしょう。",
+   "examplePt": "Provavelmente ficará contente.",
+   "pron": "ka-NO-jo ga SHÔ-tai o u-KE-ru ka-NÔ-sei wa ta-KAI dess — 'kanō' tem 'ô' longo",
+   "curiosity": "可能性 (kanōsei) junta 可能 (possível) + 性 (qualidade): \"possibilidade\"."
+  },
+  "sp87-05": {
+   "word": "それが本当だなんて疑わしいです",
+   "translit": "Sore ga hontō da nante utagawashii desu",
+   "example": "もう一度確認しましょう。",
+   "examplePt": "Vamos conferir mais uma vez.",
+   "pron": "SO-re ga hon-TÔ da NAN-te u-ta-ga-WA-shî dess — 'ga' interno com 'g' duro",
+   "curiosity": "疑う (utagau) é \"duvidar\"; 疑わしい é \"duvidoso\", com o sufixo 〜しい."
+  },
+  "sp87-06": {
+   "word": "ニュースによると、道は空いています",
+   "translit": "Nyūsu ni yoru to, michi wa aite imasu",
+   "example": "今なら早く着けます。",
+   "examplePt": "Se formos agora, chegamos cedo.",
+   "pron": "NYÛ-su ni YO-ru to, MI-tchi wa a-I-te i-mass — 'nyū' tem 'ni' rápido",
+   "curiosity": "〜によると traz a fonte da informação: \"segundo...\"."
+  },
+  "sp87-07": {
+   "word": "何かを言う前にまず確かめましょう",
+   "translit": "Nanika o iu mae ni mazu tashikamemashō",
+   "example": "思い込みは危険です。",
+   "examplePt": "Achar sem saber é perigoso.",
+   "pron": "na-NI-ka o I-u MAE ni MA-zu ta-shi-ka-me-ma-SHÔ — 'iu' tem duas vogais separadas",
+   "curiosity": "確かめる (tashikameru) é \"conferir\"; 確か (tashika) significa \"certo\"."
+  },
+  "sp87-08": {
+   "word": "今のところは何も保証できません",
+   "translit": "Ima no tokoro wa nani mo hoshō dekimasen",
+   "example": "状況が分かり次第お伝えします。",
+   "examplePt": "Aviso assim que souber a situação.",
+   "pron": "I-ma no to-KO-ro wa NA-ni mo ho-SHÔ de-ki-MA-sen — 'hoshō' tem 'ô' longo",
+   "curiosity": "今のところ quer dizer \"por enquanto\"; 所 (tokoro) aqui é \"ponto no tempo\"."
+  },
+  "sp88-01": {
+   "word": "私があなたなら、彼と話してみます",
+   "translit": "Watashi ga anata nara, kare to hanashite mimasu",
+   "example": "直接伝えるのが一番です。",
+   "examplePt": "Dizer diretamente é o melhor.",
+   "pron": "WA-ta-shi ga a-NA-ta NA-ra, KA-re to ha-na-SHI-te mi-MASS — 'hanashite' tem 'shi' rápido",
+   "curiosity": "〜てみる é \"experimentar\": sugere fazer a ação como um teste."
+  },
+  "sp88-02": {
+   "word": "私の立場なら、あなたはどうしますか？",
+   "translit": "Watashi no tachiba nara, anata wa dō shimasu ka",
+   "example": "正直に教えてください。",
+   "examplePt": "Diga com sinceridade, por favor.",
+   "pron": "WA-ta-shi no ta-tchi-BA na-ra, a-NA-ta wa DÔ shi-MASS ka — 'tachiba' tem 'tchi'",
+   "curiosity": "立場 (tachiba) junta 立 (ficar de pé) e 場 (lugar): \"onde você se coloca\"."
+  },
+  "sp88-03": {
+   "word": "もう少し待った方がいいと思います",
+   "translit": "Mō sukoshi matta hō ga ii to omoimasu",
+   "example": "慌てると失敗しますよ。",
+   "examplePt": "Quem se apressa, falha.",
+   "pron": "MÔ sko-SHI MAT-ta HÔ ga Î to o-mo-i-MASS — 'tta' de 'matta' pede pausa",
+   "curiosity": "〜た方がいい (-ta hō ga ii) dá o conselho \"seria melhor fazer\"."
+  },
+  "sp88-04": {
+   "word": "よく寝て、明日落ち着いて決めてください",
+   "translit": "Yoku nete, ashita ochitsuite kimete kudasai",
+   "example": "夜は考えが暗くなりがちです。",
+   "examplePt": "À noite os pensamentos ficam mais sombrios.",
+   "pron": "YO-ku NE-te, a-SHI-ta o-tchi-TSUI-te ki-ME-te ku-da-SAI — 'tsui' tem 'ts' + 'ui'",
+   "curiosity": "落ち着く (ochitsuku) é \"acalmar-se, assentar\" e vem de \"cair + fixar-se\"."
+  },
+  "sp88-05": {
+   "word": "ゼロから始めることを恐れないでください",
+   "translit": "Zero kara hajimeru koto o osorenaide kudasai",
+   "example": "誰でも最初は初心者です。",
+   "examplePt": "Todo mundo começa como iniciante.",
+   "pron": "ZÊ-ro ka-ra ha-JI-me-ru ko-to o o-so-RE-nai-de ku-da-SAI — 'zero' tem 'ê' no meio",
+   "curiosity": "〜ないでください é o pedido educado \"por favor, não...\"."
+  },
+  "sp88-06": {
+   "word": "契約書は全部読むことをすすめます",
+   "translit": "Keiyakusho wa zenbu yomu koto o susumemasu",
+   "example": "分からない所は聞きましょう。",
+   "examplePt": "Se não entender algo, pergunte.",
+   "pron": "kê-YA-ku-sho wa ZEM-bu YO-mu ko-to o su-su-me-MASS — 'nb' soa 'mb'",
+   "curiosity": "すすめる pode ser 勧める (recomendar) ou 進める (avançar), com sons iguais."
+  },
+  "sp88-07": {
+   "word": "もう一つ意見を聞く価値があります",
+   "translit": "Mō hitotsu iken o kiku kachi ga arimasu",
+   "example": "比べると見えてきます。",
+   "examplePt": "Comparando, as coisas ficam claras.",
+   "pron": "MÔ hi-to-TSU I-ken o KI-ku KA-tchi ga a-ri-MASS — 'tsu' com 'ts'",
+   "curiosity": "価値 (kachi) significa \"valor\"; 〜する価値がある é \"vale a pena\"."
+  },
+  "sp88-08": {
+   "word": "自分を信じて前に進んでください",
+   "translit": "Jibun o shinjite mae ni susunde kudasai",
+   "example": "あなたならできます。",
+   "examplePt": "Você consegue.",
+   "pron": "ji-BUN o shin-JI-te MAE ni su-SUN-de ku-da-SAI — 'jibun' tem 'j' de 'djí'",
+   "curiosity": "自分 (jibun) é \"si mesmo\" e serve para qualquer pessoa, conforme o contexto."
+  },
+  "sp89-01": {
+   "word": "この書類はどうやって申請しますか？",
+   "translit": "Kono shorui wa dō yatte shinsei shimasu ka",
+   "example": "窓口はどちらですか？",
+   "examplePt": "Qual é o guichê?",
+   "pron": "KO-no sho-RUI wa DÔ yat-TE shin-SÊ shi-MASS ka — 'shorui' tem 'rui' numa sílaba",
+   "curiosity": "申請 (shinsei) é o pedido formal a órgãos públicos; 申 (dizer) + 請 (pedir)."
+  },
+  "sp89-02": {
+   "word": "この窓口の受付時間は何時ですか？",
+   "translit": "Kono madoguchi no uketsuke jikan wa nanji desu ka",
+   "example": "昼休みはありますか？",
+   "examplePt": "Há pausa para o almoço?",
+   "pron": "KO-no ma-do-GU-tchi no u-KE-tsu-ke ji-KAN wa NAN-ji dess ka — 'tsu' de 'uketsuke' tem 'ts'",
+   "curiosity": "窓口 é \"boca da janela\": o guichê onde se atende o público."
+  },
+  "sp89-03": {
+   "word": "登録にはどんな書類が必要ですか？",
+   "translit": "Tōroku ni wa donna shorui ga hitsuyō desu ka",
+   "example": "写真も要りますか？",
+   "examplePt": "Também preciso de foto?",
+   "pron": "TÔ-ro-ku ni wa DON-na sho-RUI ga hi-TSU-yô dess ka — 'tō' longo e 'donna' dobrado",
+   "curiosity": "登録 (tōroku) é \"registro\"; 登 também é \"subir\", como em 登山 (alpinismo)."
+  },
+  "sp89-04": {
+   "word": "この用紙はどこに署名しますか？",
+   "translit": "Kono yōshi wa doko ni shomei shimasu ka",
+   "example": "印鑑は使えますか？",
+   "examplePt": "Posso usar o carimbo pessoal?",
+   "pron": "KO-no YÔ-shi wa DO-ko ni sho-MÊ shi-MASS ka — 'shomei' com 'ê' longo",
+   "curiosity": "Muitos documentos japoneses usam 印鑑, o carimbo pessoal, em vez de assinatura."
+  },
+  "sp89-05": {
+   "word": "事務室は何階にありますか？",
+   "translit": "Jimushitsu wa nankai ni arimasu ka",
+   "example": "エレベーターはありますか？",
+   "examplePt": "Há elevador?",
+   "pron": "ji-MU-shi-tsu wa NAN-kai ni a-ri-MASS ka — 'shitsu' quase sem 'u'",
+   "curiosity": "何階 usa 階 como contador de andares: 一階, 二階, 三階..."
+  },
+  "sp89-06": {
+   "word": "校長先生に伝言を残せますか？",
+   "translit": "Kōchō sensei ni dengon o nokosemasu ka",
+   "example": "急ぎではありません。",
+   "examplePt": "Não é urgente.",
+   "pron": "KÔ-tchô sen-SÊ ni DEN-gon o no-ko-se-MASS ka — 'kōchō' tem dois 'ô' longos",
+   "curiosity": "先生 não é só \"professor\": também se usa para médicos e advogados."
+  },
+  "sp89-07": {
+   "word": "受領書は郵便で送られますか？",
+   "translit": "Juryōsho wa yūbin de okuraremasu ka",
+   "example": "届く日が知りたいです。",
+   "examplePt": "Quero saber o dia da chegada.",
+   "pron": "JU-ryô-sho wa YÛ-bin de o-ku-ra-re-MASS ka — 'ryō' é 'r' leve + 'ô' longo",
+   "curiosity": "郵便 (yūbin) significa \"correio\"; o símbolo 〒 marca os correios no mapa."
+  },
+  "sp89-08": {
+   "word": "お手数をおかけしますが、よろしくお願いします",
+   "translit": "Otesū o okake shimasu ga, yoroshiku onegai shimasu",
+   "example": "恐れ入ります。",
+   "examplePt": "Muito agradecido pela sua gentileza.",
+   "pron": "o-te-SÛ o o-ka-KE shi-MASS ga, yo-ro-SHI-ku o-ne-GAI shi-MASS — 'sū' longo",
+   "curiosity": "お手数をおかけします é um pedido de desculpas prévio por incomodar."
+  },
+  "sp90-01": {
+   "word": "道で起きた盗難を届けたいです",
+   "translit": "Michi de okita tōnan o todoketai desu",
+   "example": "財布が盗まれました。",
+   "examplePt": "Roubaram minha carteira.",
+   "pron": "MI-tchi de o-KI-ta TÔ-nan o to-do-ke-TAI dess — 'tō' longo",
+   "curiosity": "盗難 (tōnan) é \"roubo/furto\"; 難 (dificuldade) indica um infortúnio."
+  },
+  "sp90-02": {
+   "word": "旅行中に身分証をなくしました",
+   "translit": "Ryokōchū ni mibunshō o nakushimashita",
+   "example": "警察に行く必要がありますか？",
+   "examplePt": "Preciso ir à polícia?",
+   "pron": "ryo-KÔ-tchû ni mi-BUN-shô o na-ku-shi-MASH-ta — 'chū' = 'tchû' longo",
+   "curiosity": "身分証 (mibunshō) é o documento que prova \"quem você é\": 身分 (posição) + 証 (prova)."
+  },
+  "sp90-03": {
+   "word": "男の人が横の門から入るのを見ました",
+   "translit": "Otoko no hito ga yoko no mon kara hairu no o mimashita",
+   "example": "急いで逃げていきました。",
+   "examplePt": "Saiu correndo.",
+   "pron": "o-TO-ko no hi-TO ga YO-ko no MON ka-ra HAI-ru no o mi-MASH-ta — 'mon' é 'n' nasal",
+   "curiosity": "門 (mon) é o portão; 開門 e 閉門 aparecem em horários de parques."
+  },
+  "sp90-04": {
+   "word": "被害届を出していただけますか？",
+   "translit": "Higaitodoke o dashite itadakemasu ka",
+   "example": "時間はかかりますか？",
+   "examplePt": "Vai demorar?",
+   "pron": "hi-GAI-to-do-KE o da-SHI-te i-ta-da-ke-MASS ka — 'gai' é 'gai' como em 'gaita'",
+   "curiosity": "被害届 é o boletim de ocorrência: 被害 (dano) + 届 (notificação)."
+  },
+  "sp90-05": {
+   "word": "事故は角の近くで起こりました",
+   "translit": "Jiko wa kado no chikaku de okorimashita",
+   "example": "歩行者はけがをしています。",
+   "examplePt": "O pedestre está ferido.",
+   "pron": "JI-ko wa KA-do no TCHI-ka-ku de o-ko-ri-MASH-ta — 'chi' é 'tchi'",
+   "curiosity": "事故 (jiko) é acidente; 起こる (okoru) também é usado para \"acontecer\"."
+  },
+  "sp90-06": {
+   "word": "すぐに救急車を呼んでください",
+   "translit": "Sugu ni kyūkyūsha o yonde kudasai",
+   "example": "電話は百十九番です。",
+   "examplePt": "O telefone é cento e dezenove.",
+   "pron": "SU-gu ni kyû-KYÛ-sha o YON-de ku-da-SAI — 'kyūkyū' tem dois 'û' longos",
+   "curiosity": "No Japão, o número da ambulância e dos bombeiros é 119; o da polícia é 110."
+  },
+  "sp90-07": {
+   "word": "二階から煙が出ています",
+   "translit": "Nikai kara kemuri ga dete imasu",
+   "example": "消防署に連絡してください。",
+   "examplePt": "Avise os bombeiros.",
+   "pron": "ni-KAI ka-ra KE-mu-ri ga DE-te i-mass — 'ke' soa 'kê'",
+   "curiosity": "煙 (kemuri) é fumaça; 煙突 (entotsu) é chaminé."
+  },
+  "sp90-08": {
+   "word": "迷子になった子どもを探しています",
+   "translit": "Maigo ni natta kodomo o sagashite imasu",
+   "example": "八歳くらいの男の子です。",
+   "examplePt": "É um menino de uns oito anos.",
+   "pron": "MAI-go ni NAT-ta ko-DO-mo o sa-ga-SHI-te i-mass — 'maigo' é 'mai-go'",
+   "curiosity": "迷子 (maigo) é \"criança perdida\": 迷う (perder-se) + 子 (criança)."
+  },
+  "sp91-01": {
+   "word": "みんなに素晴らしい知らせがあります",
+   "translit": "Minna ni subarashii shirase ga arimasu",
+   "example": "聞いたら驚きますよ。",
+   "examplePt": "Vocês vão se surpreender ao ouvir.",
+   "pron": "MIN-na ni su-ba-ra-SHÎ shi-RA-se ga a-ri-MASS — 'subarashii' tem 'shii' longo",
+   "curiosity": "素晴らしい (subarashii) é \"magnífico\"; pode ser escrito só em hiragana também."
+  },
+  "sp91-02": {
+   "word": "残念ながら、悪い知らせがあります",
+   "translit": "Zannen nagara, warui shirase ga arimasu",
+   "example": "落ち着いて聞いてください。",
+   "examplePt": "Ouçam com calma.",
+   "pron": "zan-NEN na-GA-ra, wa-RUI shi-RA-se ga a-ri-MASS — 'zannen' é 'zan-nen' dobrado",
+   "curiosity": "残念ながら junta 残念 (pena) e ながら (embora): \"lamentavelmente\"."
+  },
+  "sp91-03": {
+   "word": "家族に赤ちゃんが生まれます",
+   "translit": "Kazoku ni akachan ga umaremasu",
+   "example": "来月が予定日です。",
+   "examplePt": "A data prevista é no mês que vem.",
+   "pron": "ka-ZO-ku ni a-KA-tchan ga u-ma-re-MASS — 'chan' tem o 'tch' de 'tchau'",
+   "curiosity": "ちゃん é sufixo carinhoso; 赤ちゃん é \"pequenino vermelho\", o bebê."
+  },
+  "sp91-04": {
+   "word": "ついに家を買うことができました",
+   "translit": "Tsui ni ie o kau koto ga dekimashita",
+   "example": "夢が叶いました。",
+   "examplePt": "O sonho se realizou.",
+   "pron": "TSUI ni I-e o KA-u ko-to ga de-ki-MASH-ta — 'tsui' começa com 'ts'",
+   "curiosity": "ついに indica o fim de uma longa espera; 家 pode ser lido 'ie' ou 'uchi'."
+  },
+  "sp91-05": {
+   "word": "ずっと望んでいた試験に受かりました",
+   "translit": "Zutto nozonde ita shiken ni ukarimashita",
+   "example": "努力が報われました。",
+   "examplePt": "O esforço foi recompensado.",
+   "pron": "ZUT-to no-ZON-de i-ta shi-KEN ni u-ka-ri-MASH-ta — 'zutto' tem pausa no 'tt'",
+   "curiosity": "受かる (ukaru) é \"passar\" em exames; 落ちる (ochiru) é \"cair\", ou seja, reprovar."
+  },
+  "sp91-06": {
+   "word": "うちの猫が病気で病院に行きました",
+   "translit": "Uchi no neko ga byōki de byōin ni ikimashita",
+   "example": "今は元気になりました。",
+   "examplePt": "Agora já está bem.",
+   "pron": "U-tchi no NE-ko ga BYÔ-ki de BYÔ-in ni i-ki-MASH-ta — 'byō' tem 'bi' rápido",
+   "curiosity": "病気 e 病院 compartilham 病: \"doença\" aparece nas duas palavras."
+  },
+  "sp91-07": {
+   "word": "父が小さな事故に遭いました",
+   "translit": "Chichi ga chiisana jiko ni aimashita",
+   "example": "軽いけがで済みました。",
+   "examplePt": "Foi só um ferimento leve.",
+   "pron": "TCHI-tchi ga tchi-Î-sa-na JI-ko ni ai-MASH-ta — 'chichi' tem dois 'tch'",
+   "curiosity": "遭う (au) é \"sofrer um acidente\" e se escreve diferente de 会う (encontrar)."
+  },
+  "sp91-08": {
+   "word": "結局、すべてうまくいきました",
+   "translit": "Kekkyoku, subete umaku ikimashita",
+   "example": "心配をかけてごめんなさい。",
+   "examplePt": "Desculpem por preocupar vocês.",
+   "pron": "KEK-kyo-ku, su-BE-te u-MA-ku i-ki-MASH-ta — 'kkyo' dobra a consoante",
+   "curiosity": "結局 (kekkyoku) quer dizer \"no fim das contas\"; 結 também forma 結果 (resultado)."
+  },
+  "sp92-01": {
+   "word": "映画館の前で会いませんか？",
+   "translit": "Eigakan no mae de aimasen ka",
+   "example": "ちょうどいい場所です。",
+   "examplePt": "É um lugar bem conveniente.",
+   "pron": "ê-GA-kan no MA-e de ai-MA-sen ka — 'eigakan' tem 'ê' longo",
+   "curiosity": "〜ませんか é o convite polido: literalmente \"não vamos...?\"."
+  },
+  "sp92-02": {
+   "word": "十分早く着くようにします",
+   "translit": "Juppun hayaku tsuku yō ni shimasu",
+   "example": "余裕を持ちたいです。",
+   "examplePt": "Quero ter folga.",
+   "pron": "JUP-pun ha-YA-ku TSU-ku YÔ ni shi-MASS — 'ppun' dobrado, com 'p' marcado",
+   "curiosity": "十分 (juppun) é \"dez minutos\"; 十分 (jūbun) é \"suficiente\", mesma escrita."
+  },
+  "sp92-03": {
+   "word": "近くまで来たら教えてください",
+   "translit": "Chikaku made kitara oshiete kudasai",
+   "example": "迎えに行きますから。",
+   "examplePt": "Vou buscar você.",
+   "pron": "tchi-KA-ku ma-DE ki-TA-ra o-shi-E-te ku-da-SAI — 'chi' é 'tchi'",
+   "curiosity": "〜たら aqui é \"quando\": avisa o momento em que algo acontecerá."
+  },
+  "sp92-04": {
+   "word": "急用ができて遅れそうです",
+   "translit": "Kyūyō ga dekite okure sō desu",
+   "example": "先に始めていてください。",
+   "examplePt": "Podem ir começando.",
+   "pron": "kyû-YÔ ga de-KI-te o-ku-re SÔ dess — 'yō' longo",
+   "curiosity": "〜そうです indica \"parece que\": a aparência de um atraso."
+  },
+  "sp92-05": {
+   "word": "次の時間に変更できますか？",
+   "translit": "Tsugi no jikan ni henkō dekimasu ka",
+   "example": "その方が都合がいいです。",
+   "examplePt": "Seria mais conveniente.",
+   "pron": "TSU-gui no ji-KAN ni hen-KÔ de-ki-MASS ka — 'tsugi' começa com 'ts'",
+   "curiosity": "都合 (tsugō) é a \"conveniência\" de agenda: 都合がいい é \"me convém\"."
+  },
+  "sp92-06": {
+   "word": "建物の入口が見つかりません",
+   "translit": "Tatemono no iriguchi ga mitsukarimasen",
+   "example": "目印を教えてください。",
+   "examplePt": "Diga um ponto de referência, por favor.",
+   "pron": "ta-te-MO-no no i-ri-GU-tchi ga mi-tsu-ka-ri-MA-sen — 'tsu' com 'ts'",
+   "curiosity": "見つかる é \"ser encontrado\": não é \"eu não acho\", e sim \"não é achado\"."
+  },
+  "sp92-07": {
+   "word": "了解です。ではそこで会いましょう",
+   "translit": "Ryōkai desu. Dewa soko de aimashō",
+   "example": "当日を楽しみにしています。",
+   "examplePt": "Estou ansioso pelo dia.",
+   "pron": "RYÔ-kai dess. DE-wa SO-ko de ai-ma-SHÔ — 'ryō' é 'r' leve + 'ô' longo",
+   "curiosity": "了解 é neutro entre colegas; 承知しました soa mais respeitoso com clientes."
+  },
+  "sp92-08": {
+   "word": "久しぶりに会えて本当にうれしいです",
+   "translit": "Hisashiburi ni aete hontō ni ureshii desu",
+   "example": "元気そうで安心しました。",
+   "examplePt": "Fiquei aliviado em vê-lo bem.",
+   "pron": "hi-sa-shi-BU-ri ni a-E-te hon-TÔ ni u-re-SHÎ dess — 'hisashi' tem 'shi' leve",
+   "curiosity": "久しぶり (\"faz tempo\") serve para saudar quem você não vê há muito."
+  },
+  "sp93-01": {
+   "word": "まず小麦粉と卵を混ぜてください",
+   "translit": "Mazu komugiko to tamago o mazete kudasai",
+   "example": "だまにならないように。",
+   "examplePt": "Para não formar grumos.",
+   "pron": "MA-zu ko-mu-GUI-ko to ta-MA-go o ma-ZE-te ku-da-SAI — 'ko' e 'go' com 'g' duro",
+   "curiosity": "小麦粉 (komugiko) é \"pó de trigo\": 小麦 (trigo) + 粉 (pó)."
+  },
+  "sp93-02": {
+   "word": "ネジをしっかり締めてください",
+   "translit": "Neji o shikkari shimete kudasai",
+   "example": "緩むと危険ですから。",
+   "examplePt": "Porque é perigoso se afrouxar.",
+   "pron": "NE-ji o shik-KA-ri shi-ME-te ku-da-SAI — 'kk' dobrado",
+   "curiosity": "締める (shimeru) é apertar; 閉める (shimeru) é fechar: mesmo som, kanji diferentes."
+  },
+  "sp93-03": {
+   "word": "画面の右上の青いボタンを押します",
+   "translit": "Gamen no migiue no aoi botan o oshimasu",
+   "example": "すると新しい窓が開きます。",
+   "examplePt": "Então abre uma janela nova.",
+   "pron": "GA-men no mi-GUI-u-e no a-Ô-i BO-tan o o-shi-MASS — 'aoi' tem 'ao' ditongado",
+   "curiosity": "青 (ao) cobre azul e, em alguns usos, verde: 青信号 é o sinal verde."
+  },
+  "sp93-04": {
+   "word": "それから廊下の突き当たりまで歩いてください",
+   "translit": "Sorekara rōka no tsukiatari made aruite kudasai",
+   "example": "右にドアがありますよ。",
+   "examplePt": "Há uma porta à direita.",
+   "pron": "so-re-KA-ra RÔ-ka no tsu-ki-A-ta-ri ma-DE a-RUI-te ku-da-SAI — 'rō' longo",
+   "curiosity": "突き当たり é o \"fim\" do corredor, onde ele bate numa parede."
+  },
+  "sp93-05": {
+   "word": "続ける前に結果をメモしてください",
+   "translit": "Tsuzukeru mae ni kekka o memo shite kudasai",
+   "example": "あとで見返せますから。",
+   "examplePt": "Assim dá para rever depois.",
+   "pron": "tsu-ZU-ke-ru MAE ni KEK-ka o MÊ-mo shi-TE ku-da-SAI — 'tsu' inicial com 'ts'",
+   "curiosity": "メモ vem de \"memorando\", mas hoje é qualquer anotação rápida."
+  },
+  "sp93-06": {
+   "word": "うまくいかなければ、もう一度やってください",
+   "translit": "Umaku ikanakereba, mō ichido yatte kudasai",
+   "example": "焦らなくて大丈夫です。",
+   "examplePt": "Não precisa ficar ansioso.",
+   "pron": "u-MA-ku i-ka-na-KE-re-ba, MÔ i-tchi-DO yat-TE ku-da-SAI — 'mō' longo",
+   "curiosity": "もう一度 é \"mais uma vez\" e um verbo de repetição como やり直す é \"refazer\"."
+  },
+  "sp93-07": {
+   "word": "二度測って、一度で切りましょう",
+   "translit": "Nido hakatte, ichido de kirimashō",
+   "example": "慎重さが大切ですね。",
+   "examplePt": "Cuidado é importante, não é?",
+   "pron": "ni-DO ha-KAT-te, i-tchi-DO de ki-ri-ma-SHÔ — 'ichido' tem 'tch'",
+   "curiosity": "測る (hakaru) é \"medir\"; 計る e 量る também existem, conforme o que se mede."
+  },
+  "sp93-08": {
+   "word": "はい、これでとても簡単になりました",
+   "translit": "Hai, kore de totemo kantan ni narimashita",
+   "example": "ほら、できましたね。",
+   "examplePt": "Veja, ficou pronto.",
+   "pron": "HAI, ko-RE de to-TE-mo kan-TAN ni na-ri-MASH-ta — 'kantan' é nasal duplo",
+   "curiosity": "簡単 (kantan) junta 簡 (simples) e 単 (único): \"simples e direto\"."
+  },
+  "sp94-01": {
+   "word": "今日一番つまらない冗談でした",
+   "translit": "Kyō ichiban tsumaranai jōdan deshita",
+   "example": "教室は静まり返りました。",
+   "examplePt": "Todo mundo ficou calado.",
+   "pron": "KYÔ i-tchi-BAN tsu-ma-RA-nai JÔ-dan de-SHI-ta — 'tsu' com 'ts'",
+   "curiosity": "冗談 (jōdan) é \"piada\" e 冗談でしょう é \"está brincando, né?\"."
+  },
+  "sp94-02": {
+   "word": "あの場面で死ぬほど笑いました",
+   "translit": "Ano bamen de shinu hodo waraimashita",
+   "example": "涙が出るほどでした。",
+   "examplePt": "Chorei de tanto rir.",
+   "pron": "A-no BA-men de shi-NU HO-do wa-rai-MASH-ta — 'shinu' é 'xi-nu'",
+   "curiosity": "〜ほど é exagero comum: \"a ponto de...\"; o japonês usa isso para expressar emoção."
+  },
+  "sp94-03": {
+   "word": "ニワトリはなぜ道を渡ったのですか？",
+   "translit": "Niwatori wa naze michi o watatta no desu ka",
+   "example": "答えはおもしろいですよ。",
+   "examplePt": "A resposta é divertida.",
+   "pron": "ni-wa-TO-ri wa NA-ze MI-tchi o wa-TAT-ta no dess ka — 'niwatori' tem 'ni-wa'",
+   "curiosity": "鶏 é a ave de criação; o 鳥 (tori) de ニワトリ significa \"ave\"."
+  },
+  "sp94-04": {
+   "word": "冗談でしょう？本当ですか？",
+   "translit": "Jōdan deshō? Hontō desu ka",
+   "example": "からかわないでください。",
+   "examplePt": "Não brinque comigo.",
+   "pron": "JÔ-dan de-SHÔ? hon-TÔ dess ka — 'jō' é 'djô' longo",
+   "curiosity": "からかう (karakau) é \"provocar de brincadeira\"; 〜ないでください pede para parar."
+  },
+  "sp94-05": {
+   "word": "本気にしないで、ただのいたずらです",
+   "translit": "Honki ni shinaide, tada no itazura desu",
+   "example": "ちょっと驚かせたかったんです。",
+   "examplePt": "Só queria dar um susto de leve.",
+   "pron": "HON-ki ni shi-NAI-de, TA-da no i-TA-zu-ra dess — 'zura' tem 'z' vibrante",
+   "curiosity": "本気 (honki) é \"a sério\": 本 (verdadeiro) + 気 (espírito)."
+  },
+  "sp94-06": {
+   "word": "彼は授業中でも立ったまま寝ます",
+   "translit": "Kare wa jugyōchū demo tatta mama nemasu",
+   "example": "先生も笑っていました。",
+   "examplePt": "A professora também riu.",
+   "pron": "KA-re wa ju-GYÔ-tchû de-mo TAT-ta MA-ma ne-MASS — 'gyō' tem 'gi' rápido",
+   "curiosity": "〜たまま indica \"permanecer em um estado\": 立ったまま é \"de pé\"."
+  },
+  "sp94-07": {
+   "word": "このマジックの仕掛けはすごいです",
+   "translit": "Kono majikku no shikake wa sugoi desu",
+   "example": "どうやるのか知りたいです。",
+   "examplePt": "Quero saber como se faz.",
+   "pron": "KO-no MA-jik-ku no shi-KA-ke wa su-GOI dess — 'jikku' dobrado",
+   "curiosity": "仕掛け (shikake) é o \"mecanismo\" escondido de um truque."
+  },
+  "sp94-08": {
+   "word": "ピザはきっとすぐなくなりますよ",
+   "translit": "Piza wa kitto sugu nakunarimasu yo",
+   "example": "早い者勝ちです。",
+   "examplePt": "Quem chega primeiro leva.",
+   "pron": "PI-za wa KIT-to SU-gu na-ku-na-ri-MASS yo — 'kitto' dobra o 't'",
+   "curiosity": "早い者勝ち é \"quem é rápido ganha\" e vale para brindes e promoções."
+  },
+  "sp95-01": {
+   "word": "幸運を祈ります、応援していますよ",
+   "translit": "Kōun o inorimasu, ōen shite imasu yo",
+   "example": "きっとうまくいきます。",
+   "examplePt": "Com certeza dará certo.",
+   "pron": "KÔ-un o i-no-ri-MASS, Ô-en shi-TE i-mass yo — 'kōun' tem 'ô-un'",
+   "curiosity": "応援 (ōen) é \"torcer\" ou \"apoiar\"; os japoneses o gritam em eventos esportivos."
+  },
+  "sp95-02": {
+   "word": "よく考えたら、気が変わりました",
+   "translit": "Yoku kangaetara, ki ga kawarimashita",
+   "example": "もう一度話しましょう。",
+   "examplePt": "Vamos conversar de novo.",
+   "pron": "YO-ku kan-GA-e-ta-ra, KI ga ka-wa-ri-MASH-ta — 'kangae' tem 'n' nasal",
+   "curiosity": "気が変わる é \"mudar de ideia\": literalmente \"o espírito mudou\"."
+  },
+  "sp95-03": {
+   "word": "それはどんな期待も超えています",
+   "translit": "Sore wa donna kitai mo koete imasu",
+   "example": "予想以上でした。",
+   "examplePt": "Foi além do esperado.",
+   "pron": "SO-re wa DON-na ki-TAI mo ko-E-te i-mass — 'donna' dobra o 'n'",
+   "curiosity": "どんな〜も quer dizer \"qualquer\": どんな期待も é \"qualquer expectativa\"."
+  },
+  "sp95-04": {
+   "word": "急がば回れと言いますから、落ち着いてください",
+   "translit": "Isogaba maware to iimasu kara, ochitsuite kudasai",
+   "example": "焦ると失敗します。",
+   "examplePt": "Quem se apressa falha.",
+   "pron": "i-SO-ga-ba ma-WA-re to ii-MASS ka-ra, o-tchi-TSUI-te ku-da-SAI — 'iimasu' com 'i' longo",
+   "curiosity": "急がば回れ (\"se tem pressa, dê a volta\") é um provérbio japonês."
+  },
+  "sp95-05": {
+   "word": "何事にも時があります",
+   "translit": "Nanigoto ni mo toki ga arimasu",
+   "example": "今は準備の時期です。",
+   "examplePt": "Agora é tempo de preparar.",
+   "pron": "na-ni-GO-to ni mo TO-ki ga a-ri-MASS — 'nanigoto' tem 'go' duro",
+   "curiosity": "何事にも é \"em tudo\": 何 (o quê) + 事 (coisa) + にも."
+  },
+  "sp95-06": {
+   "word": "何だかトラブルになりそうな気がします",
+   "translit": "Nandaka toraburu ni nari sō na ki ga shimasu",
+   "example": "様子を見ましょう。",
+   "examplePt": "Vamos ver como evolui.",
+   "pron": "nan-DA-ka to-RA-bu-ru ni NA-ri SÔ na KI ga shi-MASS — 'nandaka' com 'n' nasal",
+   "curiosity": "〜気がする é \"ter a sensação\": 気 aparece em muitas expressões."
+  },
+  "sp95-07": {
+   "word": "大丈夫です、何とかなりますよ",
+   "translit": "Daijōbu desu, nantoka narimasu yo",
+   "example": "皆で助け合いましょう。",
+   "examplePt": "Vamos nos ajudar.",
+   "pron": "dai-JÔ-bu dess, NAN-to-ka na-ri-MASS yo — 'jō' é 'djô' longo",
+   "curiosity": "何とかなる é uma frase de ânimo: \"de algum jeito se resolve\"."
+  },
+  "sp95-08": {
+   "word": "あなたにすべてがうまくいきますように",
+   "translit": "Anata ni subete ga umaku ikimasu yō ni",
+   "example": "心から祈っています。",
+   "examplePt": "Desejo de coração.",
+   "pron": "a-NA-ta ni su-BE-te ga u-MA-ku i-ki-MASS yô ni — 'yō ni' liga o desejo",
+   "curiosity": "〜ますように é a forma de desejar algo, usada em templos e cartões."
+  },
+  "sp96-01": {
+   "word": "その映画は最初から最後まで引き込まれます",
+   "translit": "Sono eiga wa saisho kara saigo made hikikomaremasu",
+   "example": "主人公がとても魅力的です。",
+   "examplePt": "O protagonista é muito cativante.",
+   "pron": "SO-no Ê-ga wa SAI-sho ka-ra SAI-go ma-DE hi-ki-ko-ma-re-MASS — 'eiga' com 'ê' longo",
+   "curiosity": "引き込まれる é \"ser puxado para dentro\": a imagem de uma história que prende."
+  },
+  "sp96-02": {
+   "word": "その小説を二日で読みました",
+   "translit": "Sono shōsetsu o futsuka de yomimashita",
+   "example": "続きが気になりました。",
+   "examplePt": "Fiquei curioso pela continuação.",
+   "pron": "SO-no SHÔ-se-tsu o fu-TSU-ka de yo-mi-MASH-ta — 'futsuka' tem 'tsu'",
+   "curiosity": "二日 lê-se 'futsuka', não 'nichi': é \"dois dias\" e \"dia 2\"."
+  },
+  "sp96-03": {
+   "word": "バンドは大好きな曲を演奏しました",
+   "translit": "Bando wa daisuki na kyoku o ensō shimashita",
+   "example": "会場が盛り上がりました。",
+   "examplePt": "O local ficou animadíssimo.",
+   "pron": "BAN-do wa dai-SU-ki na KYO-ku o en-SÔ shi-MASH-ta — 'kyoku' com 'kyo' rápido",
+   "curiosity": "大好き (daisuki) junta 大 (grande) + 好き (gostar): \"gostar muito\"."
+  },
+  "sp96-04": {
+   "word": "物語の結末に驚きました",
+   "translit": "Monogatari no ketsumatsu ni odorokimashita",
+   "example": "予想もしませんでした。",
+   "examplePt": "Nem imaginei.",
+   "pron": "mo-no-GA-ta-ri no ke-TSU-ma-tsu ni o-do-ro-ki-MASH-ta — 'ketsu' com 'ts'",
+   "curiosity": "物語 (monogatari) é \"história\" e 語る é \"contar\" em tom elevado."
+  },
+  "sp96-05": {
+   "word": "勉強するときはクラシック音楽が好きです",
+   "translit": "Benkyō suru toki wa kurashikku ongaku ga suki desu",
+   "example": "落ち着いて集中できます。",
+   "examplePt": "Dá para se concentrar com calma.",
+   "pron": "ben-KYÔ su-ru TO-ki wa ku-RA-shik-ku on-GA-ku ga SU-ki dess — 'ongaku' tem 'ng' leve",
+   "curiosity": "音楽 (ongaku) junta 音 (som) e 楽 (prazer): \"som que alegra\"."
+  },
+  "sp96-06": {
+   "word": "この素敵な歌を一緒に歌いましょう",
+   "translit": "Kono suteki na uta o issho ni utaimashō",
+   "example": "声を合わせて歌いたいです。",
+   "examplePt": "Quero cantar juntos.",
+   "pron": "KO-no su-TE-ki na U-ta o is-SHO ni u-ta-i-ma-SHÔ — 'issho' tem pausa no 'ss'",
+   "curiosity": "歌 (uta) é \"canção\" e 歌う (utau) é o verbo \"cantar\"."
+  },
+  "sp96-07": {
+   "word": "美術展は今週の土曜日に始まります",
+   "translit": "Bijutsuten wa konshū no doyōbi ni hajimarimasu",
+   "example": "入場は無料ですか？",
+   "examplePt": "A entrada é gratuita?",
+   "pron": "bi-JUTSU-ten wa kon-SHÛ no do-YÔ-bi ni ha-ji-ma-ri-MASS — 'jutsu' é 'djutsu'",
+   "curiosity": "美術 (bijutsu) é \"arte plástica\": 美 (belo) + 術 (técnica)."
+  },
+  "sp96-08": {
+   "word": "その演劇は二時間続きました",
+   "translit": "Sono engeki wa nijikan tsuzukimashita",
+   "example": "幕間に休憩がありました。",
+   "examplePt": "Houve intervalo entre os atos.",
+   "pron": "SO-no en-GUÊ-ki wa ni-ji-KAN tsu-zu-ki-MASH-ta — 'engeki' com 'ge' duro",
+   "curiosity": "二時間 (nijikan): 時 marca o horário, 時間 marca a duração."
+  },
+  "sp97-01": {
+   "word": "シャワーのお湯が出ません",
+   "translit": "Shawā no oyu ga demasen",
+   "example": "修理をお願いできますか？",
+   "examplePt": "Poderia pedir o conserto?",
+   "pron": "SHA-wâ no o-YU ga de-MA-sen — 'shā' é 'xa' longo",
+   "curiosity": "お湯 (oyu) é água quente; 水 (mizu) é água fria. Os dois têm palavras próprias."
+  },
+  "sp97-02": {
+   "word": "ベッドの近くに虫がいました",
+   "translit": "Beddo no chikaku ni mushi ga imashita",
+   "example": "すぐ退治してください。",
+   "examplePt": "Por favor, elimine logo.",
+   "pron": "BED-do no tchi-KA-ku ni MU-shi ga i-MASH-ta — 'dd' dobrado",
+   "curiosity": "虫 (mushi) cobre insetos e pequenos bichos, não só \"bugs\"."
+  },
+  "sp97-03": {
+   "word": "着いたとき、部屋が汚れていました",
+   "translit": "Tsuita toki, heya ga yogorete imashita",
+   "example": "写真を撮りました。",
+   "examplePt": "Tirei fotos.",
+   "pron": "TSUI-ta TO-ki, HE-ya ga yo-GO-re-te i-MASH-ta — 'tsuita' com 'ts'",
+   "curiosity": "汚れる (yogoreru) é \"ficar sujo\" e é intransitivo: ninguém \"suja\", fica sujo."
+  },
+  "sp97-04": {
+   "word": "大きな音楽のせいで眠れませんでした",
+   "translit": "Ōkina ongaku no sei de nemuremasen deshita",
+   "example": "夜中まで続きました。",
+   "examplePt": "Durou até a madrugada.",
+   "pron": "Ô-ki-na on-GA-ku no SÊ de ne-mu-re-MA-sen de-SHI-ta — 'nemure' com 'ne-mu-re'",
+   "curiosity": "眠れない (nemurenai) é \"não consigo dormir\"; 寝ない é \"não vou dormir\"."
+  },
+  "sp97-05": {
+   "word": "朝食は冷たくて、しかも遅れました",
+   "translit": "Chōshoku wa tsumetakute, shikamo okuremashita",
+   "example": "オーダーを確認してください。",
+   "examplePt": "Confira o pedido, por favor.",
+   "pron": "TCHÔ-sho-ku wa tsu-me-TA-ku-te, shi-KA-mo o-ku-re-MASH-ta — 'chō' é 'tchô' longo",
+   "curiosity": "朝食 é o café da manhã; 朝ごはん é a forma cotidiana."
+  },
+  "sp97-06": {
+   "word": "一泊分余分に請求されました",
+   "translit": "Ippaku bun yobun ni seikyū saremashita",
+   "example": "領収書を見せてください。",
+   "examplePt": "Mostre a nota, por favor.",
+   "pron": "IP-pa-ku bun yo-BUN ni sê-KYÛ sa-re-MASH-ta — 'ppa' tem pausa",
+   "curiosity": "泊 (haku) conta noites em hotéis: 一泊, 二泊, 三泊."
+  },
+  "sp97-07": {
+   "word": "別の部屋に替えていただけますか？",
+   "translit": "Betsu no heya ni kaete itadakemasu ka",
+   "example": "空いている部屋はありますか？",
+   "examplePt": "Há algum quarto livre?",
+   "pron": "BE-tsu no HE-ya ni ka-E-te i-ta-da-ke-MASS ka — 'betsu' com 'ts'",
+   "curiosity": "替える (kaeru) é \"trocar por outro\"; 変える é \"mudar\"."
+  },
+  "sp97-08": {
+   "word": "苦情を書面で提出します",
+   "translit": "Kujō o shomen de teishutsu shimasu",
+   "example": "返事をお待ちしています。",
+   "examplePt": "Aguardo a resposta.",
+   "pron": "ku-JÔ o sho-MEN de tê-SHUTSU shi-MASS — 'kujō' tem 'jô' longo",
+   "curiosity": "苦情 (kujō) é \"reclamação formal\"; クレーム é a versão usada em comércio."
+  },
+  "sp98-01": {
+   "word": "批判を受け入れて、これから改善します",
+   "translit": "Hihan o ukeirete, korekara kaizen shimasu",
+   "example": "ご指摘に感謝します。",
+   "examplePt": "Agradeço por apontar.",
+   "pron": "hi-HAN o u-kê-i-RE-te, ko-re-KA-ra KAI-zen shi-MASS — 'hihan' tem dois 'h' leves",
+   "curiosity": "批判 (hihan) é crítica; 指摘 (shiteki) é apontar um erro com precisão."
+  },
+  "sp98-02": {
+   "word": "落ち着いて、ゆっくり解決したいです",
+   "translit": "Ochitsuite, yukkuri kaiketsu shitai desu",
+   "example": "感情的にならないでください。",
+   "examplePt": "Por favor, não se emocione.",
+   "pron": "o-tchi-TSUI-te, yuk-KU-ri kai-KE-tsu shi-TAI dess — 'yukkuri' dobra o 'k'",
+   "curiosity": "ゆっくり vale para \"devagar\" e \"com calma, relaxado\"."
+  },
+  "sp98-03": {
+   "word": "具体的に何がいけなかったのですか？",
+   "translit": "Gutaiteki ni nani ga ikenakatta no desu ka",
+   "example": "改善点が知りたいです。",
+   "examplePt": "Quero saber os pontos a melhorar.",
+   "pron": "gu-TAI-te-ki ni NA-ni ga i-ke-NA-kat-ta no dess ka — 'gu' com 'g' duro",
+   "curiosity": "具体的 significa \"concreto\": 具体 (forma real) + 的 (como)."
+  },
+  "sp98-04": {
+   "word": "建設的なご意見をありがとうございます",
+   "translit": "Kensetsuteki na goiken o arigatō gozaimasu",
+   "example": "早速取り入れます。",
+   "examplePt": "Vou aplicar logo.",
+   "pron": "ken-SE-tsu-te-ki na go-Ï-ken o a-ri-ga-TÔ go-ZAI-mass — 'ts' de 'setsu'",
+   "curiosity": "建設的 vem de 建設 (construção): crítica \"que constrói\"."
+  },
+  "sp98-05": {
+   "word": "少し誤解があったと思います",
+   "translit": "Sukoshi gokai ga atta to omoimasu",
+   "example": "もう一度説明させてください。",
+   "examplePt": "Deixe-me explicar de novo.",
+   "pron": "sko-SHI GO-kai ga AT-ta to o-mo-i-MASS — 'go' com 'g' duro",
+   "curiosity": "誤解 (gokai) é \"mal-entendido\": 誤 (erro) + 解 (entender)."
+  },
+  "sp98-06": {
+   "word": "失敗することは学ぶ方法です",
+   "translit": "Shippai suru koto wa manabu hōhō desu",
+   "example": "何度でも挑戦できます。",
+   "examplePt": "Dá para tentar quantas vezes quiser.",
+   "pron": "ship-PAI su-ru ko-to wa ma-NA-bu HÔ-hô dess — 'ppai' dobrado",
+   "curiosity": "学ぶ (manabu) vem de \"imitar\" (真似ぶ), uma raiz que o japonês ainda sente."
+  },
+  "sp98-07": {
+   "word": "みんなにとっていい解決策を見つけましょう",
+   "translit": "Minna ni totte ii kaiketsusaku o mitsukemashō",
+   "example": "話し合えば見つかります。",
+   "examplePt": "Conversando, a gente encontra.",
+   "pron": "MIN-na ni TOT-te Î kai-KE-tsu-sa-ku o mi-tsu-ke-ma-SHÔ — 'ii' longo",
+   "curiosity": "〜にとって é \"para (a pessoa)\": mostra o ponto de vista de quem se beneficia."
+  },
+  "sp98-08": {
+   "word": "ご指摘の点をすべて書き留めました",
+   "translit": "Goshiteki no ten o subete kakitomemashita",
+   "example": "漏れがないか確認します。",
+   "examplePt": "Vou checar se nada ficou de fora.",
+   "pron": "go-shi-TE-ki no TEN o su-BE-te ka-ki-to-me-MASH-ta — 'kakitome' com 'k' duro",
+   "curiosity": "書き留める é \"anotar para guardar\": 書く + 留める (fixar)."
+  },
+  "sp99-01": {
+   "word": "皆さん一人一人が力になりました",
+   "translit": "Minasan hitori hitori ga chikara ni narimashita",
+   "example": "心から感謝しています。",
+   "examplePt": "Agradeço de coração.",
+   "pron": "mi-NA-san hi-TO-ri hi-TO-ri ga tchi-KA-ra ni na-ri-MASH-ta — 'hitori' tem 'hi' leve",
+   "curiosity": "一人一人 (hitori hitori) significa \"cada um\": a repetição dá ênfase."
+  },
+  "sp99-02": {
+   "word": "協力したから、ここまで来られました",
+   "translit": "Kyōryoku shita kara, koko made koraremashita",
+   "example": "チームの力ですね。",
+   "examplePt": "É a força da equipe, não é?",
+   "pron": "kyô-RYO-ku shi-ta KA-ra, KO-ko ma-DE ko-ra-re-MASH-ta — 'kyō' longo",
+   "curiosity": "協力 (kyōryoku) junta 協 (juntos) e 力 (força): \"somar forças\"."
+  },
+  "sp99-03": {
+   "word": "私たちの目標は明確で、手が届きます",
+   "translit": "Watashitachi no mokuhyō wa meikaku de, te ga todokimasu",
+   "example": "必ず達成できますよ。",
+   "examplePt": "Com certeza conseguiremos.",
+   "pron": "wa-ta-shi-TA-tchi no mo-KU-hyô wa mê-KA-ku de, TE ga to-do-ki-MASS — 'hyō' com 'hyô'",
+   "curiosity": "手が届く é \"a mão alcança\": expressão para algo ao alcance."
+  },
+  "sp99-04": {
+   "word": "遅くまで残った人を高く評価します",
+   "translit": "Osoku made nokotta hito o takaku hyōka shimasu",
+   "example": "努力は見ています。",
+   "examplePt": "Estou vendo o esforço.",
+   "pron": "o-SO-ku ma-DE no-KOT-ta hi-TO o ta-KA-ku hyô-KA shi-MASS — 'nokotta' dobra o 't'",
+   "curiosity": "高く評価する é \"valorizar muito\": 高い (alto) vira advérbio com く."
+  },
+  "sp99-05": {
+   "word": "この挑戦を乗り越えられると信じています",
+   "translit": "Kono chōsen o norikoerareru to shinjite imasu",
+   "example": "一緒なら大丈夫です。",
+   "examplePt": "Juntos, ficaremos bem.",
+   "pron": "KO-no tchô-SEN o no-ri-ko-e-RA-re-ru to shin-JI-te i-mass — 'chō' longo",
+   "curiosity": "乗り越える (norikoeru) é \"montar e atravessar\": superar um obstáculo."
+  },
+  "sp99-06": {
+   "word": "メンバー全員のアイデアを聞きたいです",
+   "translit": "Menbā zen'in no aidea o kikitai desu",
+   "example": "遠慮は要りません。",
+   "examplePt": "Sem cerimônia.",
+   "pron": "MEN-bâ ZEN-in no ai-DE-a o ki-ki-TAI dess — 'bā' é 'bâ' longo",
+   "curiosity": "メンバー vem do inglês \"member\" e é muito usado para equipes."
+  },
+  "sp99-07": {
+   "word": "目標まであと少しです",
+   "translit": "Mokuhyō made ato sukoshi desu",
+   "example": "最後まで頑張りましょう。",
+   "examplePt": "Vamos nos esforçar até o fim.",
+   "pron": "mo-KU-hyô ma-DE A-to sko-SHI dess — 'hyō' é 'hyô'",
+   "curiosity": "あと少し é \"só mais um pouco\": a expressão usada para animar quem está quase lá."
+  },
+  "sp99-08": {
+   "word": "今日は成功を祝うべきです",
+   "translit": "Kyō wa seikō o iwau beki desu",
+   "example": "乾杯しましょう。",
+   "examplePt": "Vamos brindar.",
+   "pron": "KYÔ wa sê-KÔ o i-WA-u BE-ki dess — 'seikō' tem dois 'ê' e 'ô' longos",
+   "curiosity": "祝う (iwau) é \"celebrar\"; 乾杯 (kanpai) é o brinde japonês."
   }
  }
 }

@@ -6,13 +6,16 @@
   "Mundo, Sabores & Objetos",
   "Esporte, Lar & Tecnologia",
   "Ciência, Viagem & Sabores",
-  "Floresta, Moda & Fantasia"
+  "Floresta, Moda & Fantasia",
+  "Tempo, Sabores & Esportes",
+  "Ofício, Escritório & Fantasia",
+  "Gente, Som & Curiosidades"
  ],
  "phases": [
   {
    "phase": 1,
-   "globalPhase": 201,
-   "chapter": 21,
+   "globalPhase": 401,
+   "chapter": 41,
    "level": "A1",
    "theme": "Animais da selva",
    "concepts": [
@@ -70,8 +73,8 @@
   },
   {
    "phase": 2,
-   "globalPhase": 202,
-   "chapter": 21,
+   "globalPhase": 402,
+   "chapter": 41,
    "level": "A1",
    "theme": "Animais da fazenda",
    "concepts": [
@@ -129,8 +132,8 @@
   },
   {
    "phase": 3,
-   "globalPhase": 203,
-   "chapter": 21,
+   "globalPhase": 403,
+   "chapter": 41,
    "level": "A1",
    "theme": "Bichos de estimação",
    "concepts": [
@@ -188,8 +191,8 @@
   },
   {
    "phase": 4,
-   "globalPhase": 204,
-   "chapter": 21,
+   "globalPhase": 404,
+   "chapter": 41,
    "level": "A1",
    "theme": "Frutas doces",
    "concepts": [
@@ -247,8 +250,8 @@
   },
   {
    "phase": 5,
-   "globalPhase": 205,
-   "chapter": 21,
+   "globalPhase": 405,
+   "chapter": 41,
    "level": "A1",
    "theme": "Comidas do dia a dia",
    "concepts": [
@@ -306,8 +309,8 @@
   },
   {
    "phase": 6,
-   "globalPhase": 206,
-   "chapter": 21,
+   "globalPhase": 406,
+   "chapter": 41,
    "level": "A1",
    "theme": "Cores",
    "concepts": [
@@ -365,8 +368,8 @@
   },
   {
    "phase": 7,
-   "globalPhase": 207,
-   "chapter": 21,
+   "globalPhase": 407,
+   "chapter": 41,
    "level": "A1",
    "theme": "Partes do corpo",
    "concepts": [
@@ -424,8 +427,8 @@
   },
   {
    "phase": 8,
-   "globalPhase": 208,
-   "chapter": 21,
+   "globalPhase": 408,
+   "chapter": 41,
    "level": "A1",
    "theme": "Roupas",
    "concepts": [
@@ -483,8 +486,8 @@
   },
   {
    "phase": 9,
-   "globalPhase": 209,
-   "chapter": 21,
+   "globalPhase": 409,
+   "chapter": 41,
    "level": "A1",
    "theme": "Coisas da casa",
    "concepts": [
@@ -542,8 +545,8 @@
   },
   {
    "phase": 10,
-   "globalPhase": 210,
-   "chapter": 21,
+   "globalPhase": 410,
+   "chapter": 41,
    "level": "A1",
    "theme": "Transportes",
    "concepts": [
@@ -601,8 +604,8 @@
   },
   {
    "phase": 11,
-   "globalPhase": 211,
-   "chapter": 22,
+   "globalPhase": 411,
+   "chapter": 42,
    "level": "A2",
    "theme": "Aves",
    "concepts": [
@@ -660,8 +663,8 @@
   },
   {
    "phase": 12,
-   "globalPhase": 212,
-   "chapter": 22,
+   "globalPhase": 412,
+   "chapter": 42,
    "level": "A2",
    "theme": "Natureza",
    "concepts": [
@@ -719,8 +722,8 @@
   },
   {
    "phase": 13,
-   "globalPhase": 213,
-   "chapter": 22,
+   "globalPhase": 413,
+   "chapter": 42,
    "level": "A2",
    "theme": "Clima e céu",
    "concepts": [
@@ -778,8 +781,8 @@
   },
   {
    "phase": 14,
-   "globalPhase": 214,
-   "chapter": 22,
+   "globalPhase": 414,
+   "chapter": 42,
    "level": "A2",
    "theme": "Insetos e bichinhos",
    "concepts": [
@@ -837,8 +840,8 @@
   },
   {
    "phase": 15,
-   "globalPhase": 215,
-   "chapter": 22,
+   "globalPhase": 415,
+   "chapter": 42,
    "level": "A2",
    "theme": "Animais marinhos",
    "concepts": [
@@ -896,8 +899,8 @@
   },
   {
    "phase": 16,
-   "globalPhase": 216,
-   "chapter": 22,
+   "globalPhase": 416,
+   "chapter": 42,
    "level": "A2",
    "theme": "Mais frutas e nozes",
    "concepts": [
@@ -955,8 +958,8 @@
   },
   {
    "phase": 17,
-   "globalPhase": 217,
-   "chapter": 22,
+   "globalPhase": 417,
+   "chapter": 42,
    "level": "A2",
    "theme": "Legumes e verduras",
    "concepts": [
@@ -1014,8 +1017,8 @@
   },
   {
    "phase": 18,
-   "globalPhase": 218,
-   "chapter": 22,
+   "globalPhase": 418,
+   "chapter": 42,
    "level": "A2",
    "theme": "Bebidas e doces",
    "concepts": [
@@ -1073,8 +1076,8 @@
   },
   {
    "phase": 19,
-   "globalPhase": 219,
-   "chapter": 22,
+   "globalPhase": 419,
+   "chapter": 42,
    "level": "A2",
    "theme": "Objetos do dia a dia",
    "concepts": [
@@ -1132,8 +1135,8 @@
   },
   {
    "phase": 20,
-   "globalPhase": 220,
-   "chapter": 22,
+   "globalPhase": 420,
+   "chapter": 42,
    "level": "A2",
    "theme": "Material escolar",
    "concepts": [
@@ -1191,8 +1194,8 @@
   },
   {
    "phase": 21,
-   "globalPhase": 221,
-   "chapter": 23,
+   "globalPhase": 421,
+   "chapter": 43,
    "level": "B1",
    "theme": "Esportes e bolas",
    "concepts": [
@@ -1250,8 +1253,8 @@
   },
   {
    "phase": 22,
-   "globalPhase": 222,
-   "chapter": 23,
+   "globalPhase": 422,
+   "chapter": 43,
    "level": "B1",
    "theme": "Cozinha e mesa",
    "concepts": [
@@ -1309,8 +1312,8 @@
   },
   {
    "phase": 23,
-   "globalPhase": 223,
-   "chapter": 23,
+   "globalPhase": 423,
+   "chapter": 43,
    "level": "B1",
    "theme": "Banheiro e limpeza",
    "concepts": [
@@ -1368,8 +1371,8 @@
   },
   {
    "phase": 24,
-   "globalPhase": 224,
-   "chapter": 23,
+   "globalPhase": 424,
+   "chapter": 43,
    "level": "B1",
    "theme": "Quarto e sala",
    "concepts": [
@@ -1427,8 +1430,8 @@
   },
   {
    "phase": 25,
-   "globalPhase": 225,
-   "chapter": 23,
+   "globalPhase": 425,
+   "chapter": 43,
    "level": "B1",
    "theme": "Ferramentas",
    "concepts": [
@@ -1486,8 +1489,8 @@
   },
   {
    "phase": 26,
-   "globalPhase": 226,
-   "chapter": 23,
+   "globalPhase": 426,
+   "chapter": 43,
    "level": "B1",
    "theme": "Cidade e lugares",
    "concepts": [
@@ -1545,8 +1548,8 @@
   },
   {
    "phase": 27,
-   "globalPhase": 227,
-   "chapter": 23,
+   "globalPhase": 427,
+   "chapter": 43,
    "level": "B1",
    "theme": "Tecnologia",
    "concepts": [
@@ -1604,8 +1607,8 @@
   },
   {
    "phase": 28,
-   "globalPhase": 228,
-   "chapter": 23,
+   "globalPhase": 428,
+   "chapter": 43,
    "level": "B1",
    "theme": "Instrumentos musicais",
    "concepts": [
@@ -1663,8 +1666,8 @@
   },
   {
    "phase": 29,
-   "globalPhase": 229,
-   "chapter": 23,
+   "globalPhase": 429,
+   "chapter": 43,
    "level": "B1",
    "theme": "Lazer e jogos",
    "concepts": [
@@ -1722,8 +1725,8 @@
   },
   {
    "phase": 30,
-   "globalPhase": 230,
-   "chapter": 23,
+   "globalPhase": 430,
+   "chapter": 43,
    "level": "B1",
    "theme": "Festas e presentes",
    "concepts": [
@@ -1781,8 +1784,8 @@
   },
   {
    "phase": 31,
-   "globalPhase": 231,
-   "chapter": 24,
+   "globalPhase": 431,
+   "chapter": 44,
    "level": "B1",
    "theme": "Saúde e remédios",
    "concepts": [
@@ -1840,8 +1843,8 @@
   },
   {
    "phase": 32,
-   "globalPhase": 232,
-   "chapter": 24,
+   "globalPhase": 432,
+   "chapter": 44,
    "level": "B1",
    "theme": "Ciência e laboratório",
    "concepts": [
@@ -1899,8 +1902,8 @@
   },
   {
    "phase": 33,
-   "globalPhase": 233,
-   "chapter": 24,
+   "globalPhase": 433,
+   "chapter": 44,
    "level": "B1",
    "theme": "Escritório e dinheiro",
    "concepts": [
@@ -1958,8 +1961,8 @@
   },
   {
    "phase": 34,
-   "globalPhase": 234,
-   "chapter": 24,
+   "globalPhase": 434,
+   "chapter": 44,
    "level": "B1",
    "theme": "Construções",
    "concepts": [
@@ -2017,8 +2020,8 @@
   },
   {
    "phase": 35,
-   "globalPhase": 235,
-   "chapter": 24,
+   "globalPhase": 435,
+   "chapter": 44,
    "level": "B1",
    "theme": "Espaço",
    "concepts": [
@@ -2076,8 +2079,8 @@
   },
   {
    "phase": 36,
-   "globalPhase": 236,
-   "chapter": 24,
+   "globalPhase": 436,
+   "chapter": 44,
    "level": "B1",
    "theme": "Mais transportes",
    "concepts": [
@@ -2135,8 +2138,8 @@
   },
   {
    "phase": 37,
-   "globalPhase": 237,
-   "chapter": 24,
+   "globalPhase": 437,
+   "chapter": 44,
    "level": "B1",
    "theme": "Comidas do mundo",
    "concepts": [
@@ -2194,8 +2197,8 @@
   },
   {
    "phase": 38,
-   "globalPhase": 238,
-   "chapter": 24,
+   "globalPhase": 438,
+   "chapter": 44,
    "level": "B1",
    "theme": "Lanches e padaria",
    "concepts": [
@@ -2253,8 +2256,8 @@
   },
   {
    "phase": 39,
-   "globalPhase": 239,
-   "chapter": 24,
+   "globalPhase": 439,
+   "chapter": 44,
    "level": "B1",
    "theme": "Doces e sobremesas",
    "concepts": [
@@ -2312,8 +2315,8 @@
   },
   {
    "phase": 40,
-   "globalPhase": 240,
-   "chapter": 24,
+   "globalPhase": 440,
+   "chapter": 44,
    "level": "B1",
    "theme": "Bebidas do mundo",
    "concepts": [
@@ -2371,8 +2374,8 @@
   },
   {
    "phase": 41,
-   "globalPhase": 241,
-   "chapter": 25,
+   "globalPhase": 441,
+   "chapter": 45,
    "level": "B2",
    "theme": "Animais da floresta",
    "concepts": [
@@ -2430,8 +2433,8 @@
   },
   {
    "phase": 42,
-   "globalPhase": 242,
-   "chapter": 25,
+   "globalPhase": 442,
+   "chapter": 45,
    "level": "B2",
    "theme": "Animais exóticos",
    "concepts": [
@@ -2489,8 +2492,8 @@
   },
   {
    "phase": 43,
-   "globalPhase": 243,
-   "chapter": 25,
+   "globalPhase": 443,
+   "chapter": 45,
    "level": "B2",
    "theme": "Mamíferos e dinossauros",
    "concepts": [
@@ -2548,8 +2551,8 @@
   },
   {
    "phase": 44,
-   "globalPhase": 244,
-   "chapter": 25,
+   "globalPhase": 444,
+   "chapter": 45,
    "level": "B2",
    "theme": "Plantas e flores",
    "concepts": [
@@ -2607,8 +2610,8 @@
   },
   {
    "phase": 45,
-   "globalPhase": 245,
-   "chapter": 25,
+   "globalPhase": 445,
+   "chapter": 45,
    "level": "B2",
    "theme": "Mais roupas",
    "concepts": [
@@ -2666,8 +2669,8 @@
   },
   {
    "phase": 46,
-   "globalPhase": 246,
-   "chapter": 25,
+   "globalPhase": 446,
+   "chapter": 45,
    "level": "B2",
    "theme": "Acessórios e joias",
    "concepts": [
@@ -2725,8 +2728,8 @@
   },
   {
    "phase": 47,
-   "globalPhase": 247,
-   "chapter": 25,
+   "globalPhase": 447,
+   "chapter": 45,
    "level": "B2",
    "theme": "Esportes e prêmios",
    "concepts": [
@@ -2784,8 +2787,8 @@
   },
   {
    "phase": 48,
-   "globalPhase": 248,
-   "chapter": 25,
+   "globalPhase": 448,
+   "chapter": 45,
    "level": "B2",
    "theme": "Cinema e artes",
    "concepts": [
@@ -2843,8 +2846,8 @@
   },
   {
    "phase": 49,
-   "globalPhase": 249,
-   "chapter": 25,
+   "globalPhase": 449,
+   "chapter": 45,
    "level": "B2",
    "theme": "Fantasia e Idade Média",
    "concepts": [
@@ -2902,8 +2905,8 @@
   },
   {
    "phase": 50,
-   "globalPhase": 250,
-   "chapter": 25,
+   "globalPhase": 450,
+   "chapter": 45,
    "level": "B2",
    "theme": "Objetos antigos e raros",
    "concepts": [
@@ -2956,6 +2959,1481 @@
      "id": "im50-10",
      "emoji": "🛢️",
      "pt": "barril de petróleo"
+    }
+   ]
+  },
+  {
+   "phase": 51,
+   "globalPhase": 451,
+   "chapter": 46,
+   "level": "B2",
+   "theme": "Tempo e céu",
+   "concepts": [
+    {
+     "id": "im51-01",
+     "emoji": "🌀",
+     "pt": "ciclone"
+    },
+    {
+     "id": "im51-02",
+     "emoji": "🌁",
+     "pt": "neblina"
+    },
+    {
+     "id": "im51-03",
+     "emoji": "⛄️",
+     "pt": "boneco de neve"
+    },
+    {
+     "id": "im51-04",
+     "emoji": "⛈️",
+     "pt": "tempestade"
+    },
+    {
+     "id": "im51-05",
+     "emoji": "🌨️",
+     "pt": "nevasca"
+    },
+    {
+     "id": "im51-06",
+     "emoji": "🌟",
+     "pt": "estrela brilhante"
+    },
+    {
+     "id": "im51-07",
+     "emoji": "🌃",
+     "pt": "noite estrelada"
+    },
+    {
+     "id": "im51-08",
+     "emoji": "🌇",
+     "pt": "pôr do sol"
+    },
+    {
+     "id": "im51-09",
+     "emoji": "🌅",
+     "pt": "amanhecer"
+    },
+    {
+     "id": "im51-10",
+     "emoji": "🌂",
+     "pt": "guarda-chuva fechado"
+    }
+   ]
+  },
+  {
+   "phase": 52,
+   "globalPhase": 452,
+   "chapter": 46,
+   "level": "B2",
+   "theme": "Petiscos e festa oriental",
+   "concepts": [
+    {
+     "id": "im52-01",
+     "emoji": "🍘",
+     "pt": "biscoito de arroz"
+    },
+    {
+     "id": "im52-02",
+     "emoji": "🍠",
+     "pt": "batata-doce"
+    },
+    {
+     "id": "im52-03",
+     "emoji": "🍢",
+     "pt": "oden"
+    },
+    {
+     "id": "im52-04",
+     "emoji": "🍤",
+     "pt": "camarão frito"
+    },
+    {
+     "id": "im52-05",
+     "emoji": "🍥",
+     "pt": "bolinho de peixe"
+    },
+    {
+     "id": "im52-06",
+     "emoji": "🥮",
+     "pt": "bolo lunar"
+    },
+    {
+     "id": "im52-07",
+     "emoji": "🎎",
+     "pt": "bonecas japonesas"
+    },
+    {
+     "id": "im52-08",
+     "emoji": "🎏",
+     "pt": "biruta de carpa"
+    },
+    {
+     "id": "im52-09",
+     "emoji": "🎐",
+     "pt": "sinos de vento"
+    },
+    {
+     "id": "im52-10",
+     "emoji": "🎋",
+     "pt": "árvore tanabata"
+    }
+   ]
+  },
+  {
+   "phase": 53,
+   "globalPhase": 453,
+   "chapter": 46,
+   "level": "B2",
+   "theme": "Sabores e mesa",
+   "concepts": [
+    {
+     "id": "im53-01",
+     "emoji": "🥡",
+     "pt": "comida para viagem"
+    },
+    {
+     "id": "im53-02",
+     "emoji": "🥙",
+     "pt": "pita recheada"
+    },
+    {
+     "id": "im53-03",
+     "emoji": "🥖",
+     "pt": "baguete"
+    },
+    {
+     "id": "im53-04",
+     "emoji": "🍖",
+     "pt": "carne com osso"
+    },
+    {
+     "id": "im53-05",
+     "emoji": "🥓",
+     "pt": "bacon"
+    },
+    {
+     "id": "im53-06",
+     "emoji": "🍏",
+     "pt": "maçã verde"
+    },
+    {
+     "id": "im53-07",
+     "emoji": "🍨",
+     "pt": "taça de sorvete"
+    },
+    {
+     "id": "im53-08",
+     "emoji": "🍴",
+     "pt": "talheres"
+    },
+    {
+     "id": "im53-09",
+     "emoji": "🍻",
+     "pt": "canecas de cerveja"
+    },
+    {
+     "id": "im53-10",
+     "emoji": "🧾",
+     "pt": "recibo"
+    }
+   ]
+  },
+  {
+   "phase": 54,
+   "globalPhase": 454,
+   "chapter": 46,
+   "level": "B2",
+   "theme": "Esportes de bola e taco",
+   "concepts": [
+    {
+     "id": "im54-01",
+     "emoji": "🏏",
+     "pt": "críquete"
+    },
+    {
+     "id": "im54-02",
+     "emoji": "🏑",
+     "pt": "hóquei de campo"
+    },
+    {
+     "id": "im54-03",
+     "emoji": "🏒",
+     "pt": "hóquei no gelo"
+    },
+    {
+     "id": "im54-04",
+     "emoji": "🏉",
+     "pt": "bola de rúgbi"
+    },
+    {
+     "id": "im54-05",
+     "emoji": "🏈",
+     "pt": "futebol americano"
+    },
+    {
+     "id": "im54-06",
+     "emoji": "⚾️",
+     "pt": "beisebol"
+    },
+    {
+     "id": "im54-07",
+     "emoji": "🥌",
+     "pt": "curling"
+    },
+    {
+     "id": "im54-08",
+     "emoji": "🥍",
+     "pt": "lacrosse"
+    },
+    {
+     "id": "im54-09",
+     "emoji": "🎱",
+     "pt": "sinuca"
+    },
+    {
+     "id": "im54-10",
+     "emoji": "🥏",
+     "pt": "frisbee"
+    }
+   ]
+  },
+  {
+   "phase": 55,
+   "globalPhase": 455,
+   "chapter": 46,
+   "level": "B2",
+   "theme": "Atletas e modalidades",
+   "concepts": [
+    {
+     "id": "im55-01",
+     "emoji": "🥋",
+     "pt": "quimono de judô"
+    },
+    {
+     "id": "im55-02",
+     "emoji": "🏄",
+     "pt": "surfista"
+    },
+    {
+     "id": "im55-03",
+     "emoji": "🏊",
+     "pt": "nadador"
+    },
+    {
+     "id": "im55-04",
+     "emoji": "🏌️",
+     "pt": "golfista"
+    },
+    {
+     "id": "im55-05",
+     "emoji": "🤺",
+     "pt": "esgrimista"
+    },
+    {
+     "id": "im55-06",
+     "emoji": "🤼",
+     "pt": "lutadores"
+    },
+    {
+     "id": "im55-07",
+     "emoji": "⛷️",
+     "pt": "esquiador"
+    },
+    {
+     "id": "im55-08",
+     "emoji": "🏇",
+     "pt": "jóquei"
+    },
+    {
+     "id": "im55-09",
+     "emoji": "🛼",
+     "pt": "patins de rodas"
+    },
+    {
+     "id": "im55-10",
+     "emoji": "🏁",
+     "pt": "bandeira quadriculada"
+    }
+   ]
+  },
+  {
+   "phase": 56,
+   "globalPhase": 456,
+   "chapter": 46,
+   "level": "B2",
+   "theme": "Prêmios e sorte",
+   "concepts": [
+    {
+     "id": "im56-01",
+     "emoji": "🎖️",
+     "pt": "medalha militar"
+    },
+    {
+     "id": "im56-02",
+     "emoji": "🏅",
+     "pt": "medalha esportiva"
+    },
+    {
+     "id": "im56-03",
+     "emoji": "🥈",
+     "pt": "medalha de prata"
+    },
+    {
+     "id": "im56-04",
+     "emoji": "🥉",
+     "pt": "medalha de bronze"
+    },
+    {
+     "id": "im56-05",
+     "emoji": "🏵️",
+     "pt": "roseta"
+    },
+    {
+     "id": "im56-06",
+     "emoji": "🎫",
+     "pt": "bilhete"
+    },
+    {
+     "id": "im56-07",
+     "emoji": "🎰",
+     "pt": "caça-níquel"
+    },
+    {
+     "id": "im56-08",
+     "emoji": "🎊",
+     "pt": "bola de confete"
+    },
+    {
+     "id": "im56-09",
+     "emoji": "🎇",
+     "pt": "estrelinha"
+    },
+    {
+     "id": "im56-10",
+     "emoji": "🎌",
+     "pt": "bandeiras cruzadas"
+    }
+   ]
+  },
+  {
+   "phase": 57,
+   "globalPhase": 457,
+   "chapter": 46,
+   "level": "B2",
+   "theme": "Templos e monumentos",
+   "concepts": [
+    {
+     "id": "im57-01",
+     "emoji": "🕌",
+     "pt": "mesquita"
+    },
+    {
+     "id": "im57-02",
+     "emoji": "🕋",
+     "pt": "caaba"
+    },
+    {
+     "id": "im57-03",
+     "emoji": "🛕",
+     "pt": "templo hindu"
+    },
+    {
+     "id": "im57-04",
+     "emoji": "🕍",
+     "pt": "sinagoga"
+    },
+    {
+     "id": "im57-05",
+     "emoji": "⛩️",
+     "pt": "santuário xintoísta"
+    },
+    {
+     "id": "im57-06",
+     "emoji": "🗼",
+     "pt": "torre de Tóquio"
+    },
+    {
+     "id": "im57-07",
+     "emoji": "🗽",
+     "pt": "Estátua da Liberdade"
+    },
+    {
+     "id": "im57-08",
+     "emoji": "🏯",
+     "pt": "castelo japonês"
+    },
+    {
+     "id": "im57-09",
+     "emoji": "🏛",
+     "pt": "prédio clássico"
+    },
+    {
+     "id": "im57-10",
+     "emoji": "🗻",
+     "pt": "monte Fuji"
+    }
+   ]
+  },
+  {
+   "phase": 58,
+   "globalPhase": 458,
+   "chapter": 46,
+   "level": "B2",
+   "theme": "Casas e lugares da cidade",
+   "concepts": [
+    {
+     "id": "im58-01",
+     "emoji": "🏚️",
+     "pt": "casa abandonada"
+    },
+    {
+     "id": "im58-02",
+     "emoji": "🏡",
+     "pt": "casa com jardim"
+    },
+    {
+     "id": "im58-03",
+     "emoji": "🏤",
+     "pt": "correio"
+    },
+    {
+     "id": "im58-04",
+     "emoji": "🏧",
+     "pt": "caixa eletrônico"
+    },
+    {
+     "id": "im58-05",
+     "emoji": "🏬",
+     "pt": "loja de departamentos"
+    },
+    {
+     "id": "im58-06",
+     "emoji": "🏙️",
+     "pt": "paisagem urbana"
+    },
+    {
+     "id": "im58-07",
+     "emoji": "🏞️",
+     "pt": "parque nacional"
+    },
+    {
+     "id": "im58-08",
+     "emoji": "🏕️",
+     "pt": "acampamento"
+    },
+    {
+     "id": "im58-09",
+     "emoji": "🏖️",
+     "pt": "praia"
+    },
+    {
+     "id": "im58-10",
+     "emoji": "💒",
+     "pt": "capela"
+    }
+   ]
+  },
+  {
+   "phase": 59,
+   "globalPhase": 459,
+   "chapter": 46,
+   "level": "B2",
+   "theme": "Transporte público",
+   "concepts": [
+    {
+     "id": "im59-01",
+     "emoji": "🚠",
+     "pt": "teleférico"
+    },
+    {
+     "id": "im59-02",
+     "emoji": "🚝",
+     "pt": "monotrilho"
+    },
+    {
+     "id": "im59-03",
+     "emoji": "🚄",
+     "pt": "trem-bala"
+    },
+    {
+     "id": "im59-04",
+     "emoji": "🚊",
+     "pt": "bonde"
+    },
+    {
+     "id": "im59-05",
+     "emoji": "🚎",
+     "pt": "ônibus elétrico"
+    },
+    {
+     "id": "im59-06",
+     "emoji": "🚉",
+     "pt": "estação"
+    },
+    {
+     "id": "im59-07",
+     "emoji": "🚏",
+     "pt": "ponto de ônibus"
+    },
+    {
+     "id": "im59-08",
+     "emoji": "🛤️",
+     "pt": "trilhos"
+    },
+    {
+     "id": "im59-09",
+     "emoji": "🛣️",
+     "pt": "rodovia"
+    },
+    {
+     "id": "im59-10",
+     "emoji": "🛗",
+     "pt": "elevador"
+    }
+   ]
+  },
+  {
+   "phase": 60,
+   "globalPhase": 460,
+   "chapter": 46,
+   "level": "B2",
+   "theme": "Veículos e embarcações",
+   "concepts": [
+    {
+     "id": "im60-01",
+     "emoji": "🛺",
+     "pt": "autorriquixá"
+    },
+    {
+     "id": "im60-02",
+     "emoji": "🛻",
+     "pt": "picape"
+    },
+    {
+     "id": "im60-03",
+     "emoji": "🚒",
+     "pt": "caminhão de bombeiros"
+    },
+    {
+     "id": "im60-04",
+     "emoji": "🚛",
+     "pt": "carreta"
+    },
+    {
+     "id": "im60-05",
+     "emoji": "🚙",
+     "pt": "utilitário"
+    },
+    {
+     "id": "im60-06",
+     "emoji": "🏎️",
+     "pt": "carro de corrida"
+    },
+    {
+     "id": "im60-07",
+     "emoji": "🚐",
+     "pt": "micro-ônibus"
+    },
+    {
+     "id": "im60-08",
+     "emoji": "🛩️",
+     "pt": "avião pequeno"
+    },
+    {
+     "id": "im60-09",
+     "emoji": "🛳️",
+     "pt": "navio de cruzeiro"
+    },
+    {
+     "id": "im60-10",
+     "emoji": "⛴️",
+     "pt": "balsa"
+    }
+   ]
+  },
+  {
+   "phase": 61,
+   "globalPhase": 461,
+   "chapter": 47,
+   "level": "B2",
+   "theme": "Linhas e artesanato",
+   "concepts": [
+    {
+     "id": "im61-01",
+     "emoji": "🧵",
+     "pt": "carretel de linha"
+    },
+    {
+     "id": "im61-02",
+     "emoji": "🧶",
+     "pt": "novelo de lã"
+    },
+    {
+     "id": "im61-03",
+     "emoji": "🧷",
+     "pt": "alfinete de segurança"
+    },
+    {
+     "id": "im61-04",
+     "emoji": "🪡",
+     "pt": "agulha"
+    },
+    {
+     "id": "im61-05",
+     "emoji": "🪢",
+     "pt": "nó"
+    },
+    {
+     "id": "im61-06",
+     "emoji": "🪝",
+     "pt": "gancho"
+    },
+    {
+     "id": "im61-07",
+     "emoji": "🪆",
+     "pt": "matrioska"
+    },
+    {
+     "id": "im61-08",
+     "emoji": "🪔",
+     "pt": "lamparina"
+    },
+    {
+     "id": "im61-09",
+     "emoji": "🪃",
+     "pt": "bumerangue"
+    },
+    {
+     "id": "im61-10",
+     "emoji": "🧿",
+     "pt": "olho grego"
+    }
+   ]
+  },
+  {
+   "phase": 62,
+   "globalPhase": 462,
+   "chapter": 47,
+   "level": "B2",
+   "theme": "Roupas e proteção especiais",
+   "concepts": [
+    {
+     "id": "im62-01",
+     "emoji": "🥻",
+     "pt": "sári"
+    },
+    {
+     "id": "im62-02",
+     "emoji": "🩰",
+     "pt": "sapatilha de balé"
+    },
+    {
+     "id": "im62-03",
+     "emoji": "🩱",
+     "pt": "maiô"
+    },
+    {
+     "id": "im62-04",
+     "emoji": "🩲",
+     "pt": "sunga"
+    },
+    {
+     "id": "im62-05",
+     "emoji": "🥽",
+     "pt": "óculos de natação"
+    },
+    {
+     "id": "im62-06",
+     "emoji": "🥾",
+     "pt": "bota de trilha"
+    },
+    {
+     "id": "im62-07",
+     "emoji": "🪖",
+     "pt": "capacete militar"
+    },
+    {
+     "id": "im62-08",
+     "emoji": "⛑️",
+     "pt": "capacete de socorrista"
+    },
+    {
+     "id": "im62-09",
+     "emoji": "👝",
+     "pt": "bolsinha"
+    },
+    {
+     "id": "im62-10",
+     "emoji": "👡",
+     "pt": "sandália"
+    }
+   ]
+  },
+  {
+   "phase": 63,
+   "globalPhase": 463,
+   "chapter": 47,
+   "level": "B2",
+   "theme": "Escritório clássico",
+   "concepts": [
+    {
+     "id": "im63-01",
+     "emoji": "🖥️",
+     "pt": "computador de mesa"
+    },
+    {
+     "id": "im63-02",
+     "emoji": "📟",
+     "pt": "pager"
+    },
+    {
+     "id": "im63-03",
+     "emoji": "📇",
+     "pt": "fichário"
+    },
+    {
+     "id": "im63-04",
+     "emoji": "📋",
+     "pt": "prancheta"
+    },
+    {
+     "id": "im63-05",
+     "emoji": "📌",
+     "pt": "tachinha"
+    },
+    {
+     "id": "im63-06",
+     "emoji": "🗄️",
+     "pt": "arquivo"
+    },
+    {
+     "id": "im63-07",
+     "emoji": "🗳️",
+     "pt": "urna"
+    },
+    {
+     "id": "im63-08",
+     "emoji": "🖋️",
+     "pt": "caneta-tinteiro"
+    },
+    {
+     "id": "im63-09",
+     "emoji": "🖍️",
+     "pt": "giz de cera"
+    },
+    {
+     "id": "im63-10",
+     "emoji": "💼",
+     "pt": "maleta"
+    }
+   ]
+  },
+  {
+   "phase": 64,
+   "globalPhase": 464,
+   "chapter": 47,
+   "level": "B2",
+   "theme": "Dados e mídia",
+   "concepts": [
+    {
+     "id": "im64-01",
+     "emoji": "📈",
+     "pt": "gráfico em alta"
+    },
+    {
+     "id": "im64-02",
+     "emoji": "📉",
+     "pt": "gráfico em queda"
+    },
+    {
+     "id": "im64-03",
+     "emoji": "📂",
+     "pt": "pasta aberta"
+    },
+    {
+     "id": "im64-04",
+     "emoji": "📚",
+     "pt": "pilha de livros"
+    },
+    {
+     "id": "im64-05",
+     "emoji": "📝",
+     "pt": "bloco de notas"
+    },
+    {
+     "id": "im64-06",
+     "emoji": "🔖",
+     "pt": "marcador"
+    },
+    {
+     "id": "im64-07",
+     "emoji": "💿",
+     "pt": "cd"
+    },
+    {
+     "id": "im64-08",
+     "emoji": "📸",
+     "pt": "câmera com flash"
+    },
+    {
+     "id": "im64-09",
+     "emoji": "📹",
+     "pt": "câmera de vídeo"
+    },
+    {
+     "id": "im64-10",
+     "emoji": "🔐",
+     "pt": "cadeado com chave"
+    }
+   ]
+  },
+  {
+   "phase": 65,
+   "globalPhase": 465,
+   "chapter": 47,
+   "level": "B2",
+   "theme": "Bichos curiosos",
+   "concepts": [
+    {
+     "id": "im65-01",
+     "emoji": "🪰",
+     "pt": "mosca"
+    },
+    {
+     "id": "im65-02",
+     "emoji": "🪱",
+     "pt": "minhoca"
+    },
+    {
+     "id": "im65-03",
+     "emoji": "🪲",
+     "pt": "besouro"
+    },
+    {
+     "id": "im65-04",
+     "emoji": "🪳",
+     "pt": "barata"
+    },
+    {
+     "id": "im65-05",
+     "emoji": "🕸️",
+     "pt": "teia de aranha"
+    },
+    {
+     "id": "im65-06",
+     "emoji": "🐫",
+     "pt": "camelo bactriano"
+    },
+    {
+     "id": "im65-07",
+     "emoji": "🐠",
+     "pt": "peixe tropical"
+    },
+    {
+     "id": "im65-08",
+     "emoji": "🦤",
+     "pt": "dodô"
+    },
+    {
+     "id": "im65-09",
+     "emoji": "🦪",
+     "pt": "ostra"
+    },
+    {
+     "id": "im65-10",
+     "emoji": "🐾",
+     "pt": "pegadas de patas"
+    }
+   ]
+  },
+  {
+   "phase": 66,
+   "globalPhase": 466,
+   "chapter": 47,
+   "level": "B2",
+   "theme": "Jardim e paisagens",
+   "concepts": [
+    {
+     "id": "im66-01",
+     "emoji": "🌹",
+     "pt": "rosa vermelha"
+    },
+    {
+     "id": "im66-02",
+     "emoji": "🌿",
+     "pt": "erva"
+    },
+    {
+     "id": "im66-03",
+     "emoji": "🍁",
+     "pt": "folha de bordo"
+    },
+    {
+     "id": "im66-04",
+     "emoji": "🍃",
+     "pt": "folhas ao vento"
+    },
+    {
+     "id": "im66-05",
+     "emoji": "☘️",
+     "pt": "trevo de três folhas"
+    },
+    {
+     "id": "im66-06",
+     "emoji": "🪴",
+     "pt": "vaso de planta"
+    },
+    {
+     "id": "im66-07",
+     "emoji": "🪶",
+     "pt": "pena"
+    },
+    {
+     "id": "im66-08",
+     "emoji": "⛱️",
+     "pt": "guarda-sol"
+    },
+    {
+     "id": "im66-09",
+     "emoji": "♨️",
+     "pt": "fonte termal"
+    },
+    {
+     "id": "im66-10",
+     "emoji": "🌄",
+     "pt": "sol entre montanhas"
+    }
+   ]
+  },
+  {
+   "phase": 67,
+   "globalPhase": 467,
+   "chapter": 47,
+   "level": "B2",
+   "theme": "Dinheiro e compras",
+   "concepts": [
+    {
+     "id": "im67-01",
+     "emoji": "💰",
+     "pt": "saco de dinheiro"
+    },
+    {
+     "id": "im67-02",
+     "emoji": "💴",
+     "pt": "iene"
+    },
+    {
+     "id": "im67-03",
+     "emoji": "💵",
+     "pt": "dólar"
+    },
+    {
+     "id": "im67-04",
+     "emoji": "💶",
+     "pt": "euro"
+    },
+    {
+     "id": "im67-05",
+     "emoji": "💷",
+     "pt": "libra"
+    },
+    {
+     "id": "im67-06",
+     "emoji": "💸",
+     "pt": "dinheiro voando"
+    },
+    {
+     "id": "im67-07",
+     "emoji": "🛍️",
+     "pt": "sacolas de compras"
+    },
+    {
+     "id": "im67-08",
+     "emoji": "🛒",
+     "pt": "carrinho de compras"
+    },
+    {
+     "id": "im67-09",
+     "emoji": "🏷️",
+     "pt": "etiqueta"
+    },
+    {
+     "id": "im67-10",
+     "emoji": "🧧",
+     "pt": "envelope vermelho"
+    }
+   ]
+  },
+  {
+   "phase": 68,
+   "globalPhase": 468,
+   "chapter": 47,
+   "level": "B2",
+   "theme": "Alertas e sinais",
+   "concepts": [
+    {
+     "id": "im68-01",
+     "emoji": "🚨",
+     "pt": "giroflex"
+    },
+    {
+     "id": "im68-02",
+     "emoji": "🛑",
+     "pt": "placa de pare"
+    },
+    {
+     "id": "im68-03",
+     "emoji": "⛔️",
+     "pt": "contramão"
+    },
+    {
+     "id": "im68-04",
+     "emoji": "🪧",
+     "pt": "cartaz"
+    },
+    {
+     "id": "im68-05",
+     "emoji": "🛎️",
+     "pt": "sineta"
+    },
+    {
+     "id": "im68-06",
+     "emoji": "🔥",
+     "pt": "fogo"
+    },
+    {
+     "id": "im68-07",
+     "emoji": "💣",
+     "pt": "bomba"
+    },
+    {
+     "id": "im68-08",
+     "emoji": "🧨",
+     "pt": "bombinha"
+    },
+    {
+     "id": "im68-09",
+     "emoji": "🪤",
+     "pt": "ratoeira"
+    },
+    {
+     "id": "im68-10",
+     "emoji": "🪠",
+     "pt": "desentupidor"
+    }
+   ]
+  },
+  {
+   "phase": 69,
+   "globalPhase": 469,
+   "chapter": 47,
+   "level": "B2",
+   "theme": "Corpo e saúde",
+   "concepts": [
+    {
+     "id": "im69-01",
+     "emoji": "🩸",
+     "pt": "gota de sangue"
+    },
+    {
+     "id": "im69-02",
+     "emoji": "🩼",
+     "pt": "muleta"
+    },
+    {
+     "id": "im69-03",
+     "emoji": "🦼",
+     "pt": "cadeira motorizada"
+    },
+    {
+     "id": "im69-04",
+     "emoji": "🦾",
+     "pt": "braço mecânico"
+    },
+    {
+     "id": "im69-05",
+     "emoji": "🦿",
+     "pt": "perna mecânica"
+    },
+    {
+     "id": "im69-06",
+     "emoji": "🦻",
+     "pt": "aparelho auditivo"
+    },
+    {
+     "id": "im69-07",
+     "emoji": "🫀",
+     "pt": "coração anatômico"
+    },
+    {
+     "id": "im69-08",
+     "emoji": "🫁",
+     "pt": "pulmões"
+    },
+    {
+     "id": "im69-09",
+     "emoji": "💪",
+     "pt": "bíceps"
+    },
+    {
+     "id": "im69-10",
+     "emoji": "👀",
+     "pt": "olhos"
+    }
+   ]
+  },
+  {
+   "phase": 70,
+   "globalPhase": 470,
+   "chapter": 47,
+   "level": "B2",
+   "theme": "Criaturas fantásticas",
+   "concepts": [
+    {
+     "id": "im70-01",
+     "emoji": "🧛",
+     "pt": "vampiro"
+    },
+    {
+     "id": "im70-02",
+     "emoji": "🧞",
+     "pt": "gênio"
+    },
+    {
+     "id": "im70-03",
+     "emoji": "🧜",
+     "pt": "sereia"
+    },
+    {
+     "id": "im70-04",
+     "emoji": "🧝",
+     "pt": "elfo"
+    },
+    {
+     "id": "im70-05",
+     "emoji": "🧟",
+     "pt": "zumbi"
+    },
+    {
+     "id": "im70-06",
+     "emoji": "👻",
+     "pt": "fantasma"
+    },
+    {
+     "id": "im70-07",
+     "emoji": "👹",
+     "pt": "ogro"
+    },
+    {
+     "id": "im70-08",
+     "emoji": "👺",
+     "pt": "goblin"
+    },
+    {
+     "id": "im70-09",
+     "emoji": "👼",
+     "pt": "anjo"
+    },
+    {
+     "id": "im70-10",
+     "emoji": "💀",
+     "pt": "caveira"
+    }
+   ]
+  },
+  {
+   "phase": 71,
+   "globalPhase": 471,
+   "chapter": 48,
+   "level": "C1",
+   "theme": "Personagens e ofícios",
+   "concepts": [
+    {
+     "id": "im71-01",
+     "emoji": "🦸",
+     "pt": "super-herói"
+    },
+    {
+     "id": "im71-02",
+     "emoji": "🦹",
+     "pt": "supervilão"
+    },
+    {
+     "id": "im71-03",
+     "emoji": "🥷",
+     "pt": "ninja"
+    },
+    {
+     "id": "im71-04",
+     "emoji": "🤡",
+     "pt": "palhaço"
+    },
+    {
+     "id": "im71-05",
+     "emoji": "🤖",
+     "pt": "robô"
+    },
+    {
+     "id": "im71-06",
+     "emoji": "💂",
+     "pt": "guarda real"
+    },
+    {
+     "id": "im71-07",
+     "emoji": "👷",
+     "pt": "operário"
+    },
+    {
+     "id": "im71-08",
+     "emoji": "👮",
+     "pt": "policial"
+    },
+    {
+     "id": "im71-09",
+     "emoji": "👾",
+     "pt": "invasor espacial"
+    },
+    {
+     "id": "im71-10",
+     "emoji": "🧴",
+     "pt": "frasco de loção"
+    }
+   ]
+  },
+  {
+   "phase": 72,
+   "globalPhase": 472,
+   "chapter": 48,
+   "level": "C1",
+   "theme": "Pessoas e momentos da vida",
+   "concepts": [
+    {
+     "id": "im72-01",
+     "emoji": "👶",
+     "pt": "bebê"
+    },
+    {
+     "id": "im72-02",
+     "emoji": "👴",
+     "pt": "idoso"
+    },
+    {
+     "id": "im72-03",
+     "emoji": "👵",
+     "pt": "idosa"
+    },
+    {
+     "id": "im72-04",
+     "emoji": "👰",
+     "pt": "noiva"
+    },
+    {
+     "id": "im72-05",
+     "emoji": "🤵",
+     "pt": "noivo"
+    },
+    {
+     "id": "im72-06",
+     "emoji": "🤰",
+     "pt": "grávida"
+    },
+    {
+     "id": "im72-07",
+     "emoji": "🤶",
+     "pt": "mamãe noel"
+    },
+    {
+     "id": "im72-08",
+     "emoji": "👸",
+     "pt": "princesa"
+    },
+    {
+     "id": "im72-09",
+     "emoji": "🤴",
+     "pt": "príncipe"
+    },
+    {
+     "id": "im72-10",
+     "emoji": "🧕",
+     "pt": "mulher de véu"
+    }
+   ]
+  },
+  {
+   "phase": 73,
+   "globalPhase": 473,
+   "chapter": 48,
+   "level": "C1",
+   "theme": "Som e conversa",
+   "concepts": [
+    {
+     "id": "im73-01",
+     "emoji": "🔈",
+     "pt": "alto-falante"
+    },
+    {
+     "id": "im73-02",
+     "emoji": "📞",
+     "pt": "fone de telefone"
+    },
+    {
+     "id": "im73-03",
+     "emoji": "🎛️",
+     "pt": "botões de controle"
+    },
+    {
+     "id": "im73-04",
+     "emoji": "🎚️",
+     "pt": "controle deslizante"
+    },
+    {
+     "id": "im73-05",
+     "emoji": "💬",
+     "pt": "balão de fala"
+    },
+    {
+     "id": "im73-06",
+     "emoji": "💭",
+     "pt": "balão de pensamento"
+    },
+    {
+     "id": "im73-07",
+     "emoji": "💌",
+     "pt": "carta de amor"
+    },
+    {
+     "id": "im73-08",
+     "emoji": "🗣️",
+     "pt": "cabeça falando"
+    },
+    {
+     "id": "im73-09",
+     "emoji": "🎶",
+     "pt": "notas musicais"
+    },
+    {
+     "id": "im73-10",
+     "emoji": "💋",
+     "pt": "marca de beijo"
+    }
+   ]
+  },
+  {
+   "phase": 74,
+   "globalPhase": 474,
+   "chapter": 48,
+   "level": "C1",
+   "theme": "Peças curiosas",
+   "concepts": [
+    {
+     "id": "im74-01",
+     "emoji": "🕰️",
+     "pt": "relógio de lareira"
+    },
+    {
+     "id": "im74-02",
+     "emoji": "⏱️",
+     "pt": "cronômetro"
+    },
+    {
+     "id": "im74-03",
+     "emoji": "⏲️",
+     "pt": "temporizador"
+    },
+    {
+     "id": "im74-04",
+     "emoji": "⚒️",
+     "pt": "martelo e picareta"
+    },
+    {
+     "id": "im74-05",
+     "emoji": "🔱",
+     "pt": "tridente"
+    },
+    {
+     "id": "im74-06",
+     "emoji": "⚜️",
+     "pt": "flor-de-lis"
+    },
+    {
+     "id": "im74-07",
+     "emoji": "🕳️",
+     "pt": "buraco"
+    },
+    {
+     "id": "im74-08",
+     "emoji": "🏳️",
+     "pt": "bandeira branca"
+    },
+    {
+     "id": "im74-09",
+     "emoji": "🏴",
+     "pt": "bandeira preta"
+    },
+    {
+     "id": "im74-10",
+     "emoji": "🪦",
+     "pt": "lápide"
+    }
+   ]
+  },
+  {
+   "phase": 75,
+   "globalPhase": 475,
+   "chapter": 48,
+   "level": "C1",
+   "theme": "Acrobatas e atividades",
+   "concepts": [
+    {
+     "id": "im75-01",
+     "emoji": "🤹",
+     "pt": "malabarista"
+    },
+    {
+     "id": "im75-02",
+     "emoji": "🤽",
+     "pt": "polo aquático"
+    },
+    {
+     "id": "im75-03",
+     "emoji": "🤾",
+     "pt": "handebol"
+    },
+    {
+     "id": "im75-04",
+     "emoji": "🏋️",
+     "pt": "halterofilista"
+    },
+    {
+     "id": "im75-05",
+     "emoji": "🧗",
+     "pt": "escalador"
+    },
+    {
+     "id": "im75-06",
+     "emoji": "🧖",
+     "pt": "sauna"
+    },
+    {
+     "id": "im75-07",
+     "emoji": "🧘",
+     "pt": "pessoa meditando"
+    },
+    {
+     "id": "im75-08",
+     "emoji": "🏂",
+     "pt": "snowboarder"
+    },
+    {
+     "id": "im75-09",
+     "emoji": "🤸",
+     "pt": "ginasta"
+    },
+    {
+     "id": "im75-10",
+     "emoji": "🛀",
+     "pt": "banho de banheira"
     }
    ]
   }

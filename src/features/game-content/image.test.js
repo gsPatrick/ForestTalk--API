@@ -18,8 +18,8 @@ let client;
 function writeFixtures() {
   const dir = path.join(tmp, 'image');
   fs.mkdirSync(dir, { recursive: true });
-  const phases = Array.from({ length: 50 }, (_, p) => ({
-    phase: p + 1, globalPhase: 201 + p, chapter: 21 + Math.floor(p / 10), level: 'A1', theme: `t${p + 1}`,
+  const phases = Array.from({ length: 100 }, (_, p) => ({
+    phase: p + 1, globalPhase: 401 + p, chapter: 41 + Math.floor(p / 10), level: 'A1', theme: `t${p + 1}`,
     concepts: Array.from({ length: 10 }, (_, i) => ({ id: `im${String(p + 1).padStart(2, '0')}-${String(i + 1).padStart(2, '0')}`, emoji: '🐶', pt: `pt${p}-${i}` })),
   }));
   fs.writeFileSync(path.join(dir, 'curriculum.json'), JSON.stringify({ version: 1, phases }));
@@ -49,19 +49,19 @@ after(async () => {
   fs.rmSync(tmp, { recursive: true, force: true });
 });
 
-test('constantes: 5 jogos, imagem no bloco 4 (201–250), 25 capítulos / 250 fases', () => {
-  assert.equal(constants.TOTAL_CHAPTERS, 25);
-  assert.equal(constants.TOTAL_PHASES, 250);
-  assert.equal(constants.PHASES_PER_GAME, 50);
+test('constantes: 5 jogos, imagem no bloco 4 (401–500), 50 capítulos / 500 fases', () => {
+  assert.equal(constants.TOTAL_CHAPTERS, 50);
+  assert.equal(constants.TOTAL_PHASES, 500);
+  assert.equal(constants.PHASES_PER_GAME, 100);
   assert.deepEqual(GAMES.image, { id: 'image', block: 4, items: 10 });
-  assert.deepEqual(blockRange(GAMES.image), [201, 250]);
+  assert.deepEqual(blockRange(GAMES.image), [401, 500]);
 });
 
 test('gerador: 10 itens, 3 opções únicas, correctIndex válido, translit só quando existe', () => {
   for (const code of constants.LANGUAGE_CODES) {
     const phases = content.getPhases('image', code);
-    for (let k = 1; k <= 50; k += 1) {
-      const items = generateImage({ languageCode: code, phaseNumber: 200 + k, phase: phases[k - 1] });
+    for (let k = 1; k <= 100; k += 1) {
+      const items = generateImage({ languageCode: code, phaseNumber: 400 + k, phase: phases[k - 1] });
       assert.equal(items.length, 10);
       assert.equal(new Set(items.map((i) => i.id)).size, 10);
       const hasTranslit = constants.TRANSLIT_LANGUAGE_CODES.includes(code);
@@ -79,35 +79,38 @@ test('gerador: 10 itens, 3 opções únicas, correctIndex válido, translit só 
 
 test('gerador: determinístico e distratoras vêm da mesma fase', () => {
   const phase = content.getPhases('image', 'ja')[4];
-  const a = generateImage({ languageCode: 'ja', phaseNumber: 205, phase });
-  const b = generateImage({ languageCode: 'ja', phaseNumber: 205, phase });
+  const a = generateImage({ languageCode: 'ja', phaseNumber: 405, phase });
+  const b = generateImage({ languageCode: 'ja', phaseNumber: 405, phase });
   assert.deepEqual(a, b);
   const words = new Set(phase.concepts.map((c) => c.word));
   for (const i of a) for (const o of i.options) assert.ok(words.has(o.text));
-  assert.notDeepEqual(a.map((i) => i.id), generateImage({ languageCode: 'en', phaseNumber: 205, phase: content.getPhases('image', 'en')[4] }).map((i) => i.id));
+  assert.notDeepEqual(a.map((i) => i.id), generateImage({ languageCode: 'en', phaseNumber: 405, phase: content.getPhases('image', 'en')[4] }).map((i) => i.id));
 });
 
-test('rota image: 200 com contrato, 400 fora de 201–250, 404 idioma, 401 sem token, ETag', async () => {
-  const res = await client.get('/v1/languages/es/phases/201/image');
+test('rota image: 200 com contrato, 400 fora de 401–500, 404 idioma, 401 sem token, ETag', async () => {
+  const res = await client.get('/v1/languages/es/phases/401/image');
   assert.equal(res.status, 200);
   assert.equal(res.body.data.length, 10);
   assert.ok(res.headers?.etag ?? true);
-  assert.equal((await client.get('/v1/languages/es/phases/250/image')).status, 200);
-  for (const n of [200, 251]) {
+  assert.equal((await client.get('/v1/languages/es/phases/500/image')).status, 200);
+  for (const n of [400, 501]) {
     const out = await client.get(`/v1/languages/en/phases/${n}/image`);
     assert.equal(out.status, 400);
     assert.equal(out.body.error.code, 'PHASE_OUT_OF_RANGE');
-    assert.deepEqual(out.body.error.details, { min: 201, max: 250 });
+    assert.deepEqual(out.body.error.details, { min: 401, max: 500 });
   }
   assert.equal((await client.get('/v1/languages/en/phases/1/image')).body.error.code, 'PHASE_OUT_OF_RANGE');
-  assert.equal((await client.get('/v1/languages/xx/phases/201/image')).status, 404);
-  assert.equal((await request('GET', '/v1/languages/en/phases/201/image')).status, 401);
-  const again = await client.get('/v1/languages/es/phases/201/image');
+  assert.equal((await client.get('/v1/languages/xx/phases/401/image')).status, 404);
+  assert.equal((await request('GET', '/v1/languages/en/phases/401/image')).status, 401);
+  const again = await client.get('/v1/languages/es/phases/401/image');
   assert.deepEqual(again.body, res.body);
 });
 
-test('provider: ausência do arquivo de idioma dá erro claro', () => {
+test('provider: idioma sem arquivo = fases "em breve" (404 PHASE_CONTENT_UNAVAILABLE), sem derrubar o servidor', async () => {
   fs.unlinkSync(path.join(tmp, 'image', 'zh.json'));
   content.clearCache();
-  assert.throws(() => content.getPhases('image', 'zh'), /Conteúdo ausente/);
+  assert.ok(content.getPhases('image', 'zh').every((p) => !p.available));
+  const out = await client.get('/v1/languages/zh/phases/401/image');
+  assert.equal(out.status, 404);
+  assert.equal(out.body.error.code, 'PHASE_CONTENT_UNAVAILABLE');
 });

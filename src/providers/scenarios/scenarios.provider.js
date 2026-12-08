@@ -27,8 +27,9 @@ async function loadSummaries() {
 
 /** Falas e opções de um cenário no idioma, ou `null` se não existir. */
 async function loadScenarioContent(languageCode, scenarioId) {
-  const all = await readJson(`${languageCode}.json`);
-  return all.scenarios?.[scenarioId] ?? null;
+  // Idioma novo sem simulações ainda: arquivo ausente = cenário "em breve" (404 do cenário).
+  const all = await readJson(`${languageCode}.json`).catch((err) => (err.code === 'ENOENT' ? null : Promise.reject(err)));
+  return all?.scenarios?.[scenarioId] ?? null;
 }
 
 function clearCache() {

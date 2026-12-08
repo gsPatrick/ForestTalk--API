@@ -2,6 +2,7 @@
 const fs = require('fs');
 const path = require('path');
 const env = require('../../config/env');
+const { PHASES_PER_GAME } = require('../../config/constants');
 const { validateCurriculum, validateEntries } = require('./content.validation');
 
 const GAMES = ['true_false', 'pairs', 'translation', 'pronunciation', 'image'];
@@ -35,32 +36,53 @@ function loadCurriculum(game) {
   });
 }
 
+/** Arquivo do idioma, ou `{ entries: {} }` se ainda não existe (idioma novo sem conteúdo: tudo "em breve"). */
+function readLanguageFile(game, languageCode) {
+  try {
+    return readJson(game, `${languageCode}.json`);
+  } catch (err) {
+    if (fs.existsSync(path.join(env.contentDir, game, `${languageCode}.json`))) throw err;
+    return { version: 0, entries: {} };
+  }
+}
+
 function loadLanguage(game, languageCode) {
   if (!GAMES.includes(game)) throw new Error(`Jogo desconhecido: ${game}`);
   return memo(`${game}/${languageCode}`, () => {
     const curriculum = loadCurriculum(game);
-    const lang = readJson(game, `${languageCode}.json`);
-    validateEntries(game, languageCode, lang, curriculum);
+    const lang = readLanguageFile(game, languageCode);
+    validateEntries(game, languageCode, lang);
     const phases = curriculum.phases.map((p) => ({
       phase: p.phase,
       globalPhase: p.globalPhase,
       chapter: p.chapter,
       level: p.level,
       theme: p.theme,
+      // Fase sem todas as palavras do idioma ainda não foi produzida: não é jogável ("em breve").
+      available: p.concepts.every((c) => lang.entries[c.id]),
       concepts: p.concepts.map((c) => ({ id: c.id, emoji: c.emoji, pt: c.pt, ...lang.entries[c.id] })),
     }));
     return { phases, version: `${curriculum.version}.${lang.version}` };
   });
 }
 
-/** Fases (30) do jogo já com as palavras do idioma: `{ phase, globalPhase, chapter, level, theme, concepts[] }`. */
+/** Fases do jogo já com as palavras do idioma: `{ phase, globalPhase, chapter, level, theme, available, concepts[] }`. */
 const getPhases = (game, languageCode) => loadLanguage(game, languageCode).phases;
 
 /** Versão do conteúdo (curriculum.language) para ETag. */
 const getVersion = (game, languageCode) => loadLanguage(game, languageCode).version;
 
+/** Números globais (1..500) das fases jogáveis do idioma, em todos os jogos. */
+function getAvailablePhaseNumbers(languageCode) {
+  return GAMES.flatMap((game, block) =>
+    getPhases(game, languageCode)
+      .filter((p) => p.available)
+      .map((p) => block * PHASES_PER_GAME + p.phase),
+  );
+}
+
 function clearCache() {
   cache.clear();
 }
 
-module.exports = { getPhases, getVersion, clearCache, GAMES };
+module.exports = { getPhases, getVersion, getAvailablePhaseNumbers, clearCache, GAMES };

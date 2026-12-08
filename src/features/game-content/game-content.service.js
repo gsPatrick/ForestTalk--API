@@ -16,7 +16,7 @@ const build = {
       languageCode,
       phaseNumber,
       phase,
-      chapterPhases: phases.filter((p) => p.chapter === phase.chapter),
+      chapterPhases: phases.filter((p) => p.chapter === phase.chapter && p.available),
     }),
   pronunciation: ({ phase }) => generatePronunciation({ phase }),
   image: ({ languageCode, phaseNumber, phase }) => generateImage({ languageCode, phaseNumber, phase }),
@@ -32,6 +32,9 @@ function getPhaseItems(kind, languageCode, phaseNumber) {
   }
   const phases = content.getPhases(game.id, languageCode);
   const phase = phases[gamePhaseOf(phaseNumber) - 1];
+  if (!phase || !phase.available) {
+    throw AppError.notFound('Esta fase ainda não tem conteúdo neste idioma (em breve)', 'PHASE_CONTENT_UNAVAILABLE');
+  }
   const items = build[kind]({ languageCode, phaseNumber, phases, phase });
   return { items, etag: `"${game.id}-${languageCode}-${content.getVersion(game.id, languageCode)}-${phaseNumber}"` };
 }

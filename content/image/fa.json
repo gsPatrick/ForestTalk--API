@@ -1,0 +1,3007 @@
+{
+ "game": "image",
+ "language": "fa",
+ "version": 2,
+ "entries": {
+  "im01-01": {
+   "word": "شیر",
+   "translit": "shir"
+  },
+  "im01-02": {
+   "word": "ببر",
+   "translit": "babr"
+  },
+  "im01-03": {
+   "word": "فیل",
+   "translit": "fil"
+  },
+  "im01-04": {
+   "word": "زرافه",
+   "translit": "zarafe"
+  },
+  "im01-05": {
+   "word": "میمون",
+   "translit": "meymun"
+  },
+  "im01-06": {
+   "word": "گورخر",
+   "translit": "gorkhar"
+  },
+  "im01-07": {
+   "word": "اسب‌آبی",
+   "translit": "asb-e abi"
+  },
+  "im01-08": {
+   "word": "کرگدن",
+   "translit": "kargadan"
+  },
+  "im01-09": {
+   "word": "تمساح",
+   "translit": "temsah"
+  },
+  "im01-10": {
+   "word": "خرس",
+   "translit": "khers"
+  },
+  "im02-01": {
+   "word": "گاو",
+   "translit": "gav"
+  },
+  "im02-02": {
+   "word": "خوک",
+   "translit": "khuk"
+  },
+  "im02-03": {
+   "word": "گوسفند",
+   "translit": "gusfand"
+  },
+  "im02-04": {
+   "word": "بز",
+   "translit": "boz"
+  },
+  "im02-05": {
+   "word": "مرغ",
+   "translit": "morgh"
+  },
+  "im02-06": {
+   "word": "خروس",
+   "translit": "khorus"
+  },
+  "im02-07": {
+   "word": "اسب",
+   "translit": "asb"
+  },
+  "im02-08": {
+   "word": "گاو نر",
+   "translit": "gav-e nar"
+  },
+  "im02-09": {
+   "word": "بوقلمون",
+   "translit": "buqalamun"
+  },
+  "im02-10": {
+   "word": "اردک",
+   "translit": "ordak"
+  },
+  "im03-01": {
+   "word": "سگ",
+   "translit": "sag"
+  },
+  "im03-02": {
+   "word": "گربه",
+   "translit": "gorbe"
+  },
+  "im03-03": {
+   "word": "همستر",
+   "translit": "hamster"
+  },
+  "im03-04": {
+   "word": "خرگوش",
+   "translit": "khargush"
+  },
+  "im03-05": {
+   "word": "لاک‌پشت",
+   "translit": "lakposht"
+  },
+  "im03-06": {
+   "word": "ماهی",
+   "translit": "mahi"
+  },
+  "im03-07": {
+   "word": "موش",
+   "translit": "mush"
+  },
+  "im03-08": {
+   "word": "مارمولک",
+   "translit": "marmulak"
+  },
+  "im03-09": {
+   "word": "مار",
+   "translit": "mar"
+  },
+  "im03-10": {
+   "word": "قورباغه",
+   "translit": "qurbaghe"
+  },
+  "im04-01": {
+   "word": "سیب",
+   "translit": "sib"
+  },
+  "im04-02": {
+   "word": "موز",
+   "translit": "moz"
+  },
+  "im04-03": {
+   "word": "نارنگی",
+   "translit": "narangi"
+  },
+  "im04-04": {
+   "word": "انگور",
+   "translit": "angur"
+  },
+  "im04-05": {
+   "word": "توت‌فرنگی",
+   "translit": "tutfarangi"
+  },
+  "im04-06": {
+   "word": "هندوانه",
+   "translit": "hendevane"
+  },
+  "im04-07": {
+   "word": "آناناس",
+   "translit": "ananas"
+  },
+  "im04-08": {
+   "word": "گیلاس",
+   "translit": "gilas"
+  },
+  "im04-09": {
+   "word": "هلو",
+   "translit": "holu"
+  },
+  "im04-10": {
+   "word": "گلابی",
+   "translit": "golabi"
+  },
+  "im05-01": {
+   "word": "نان",
+   "translit": "nan"
+  },
+  "im05-02": {
+   "word": "پنیر",
+   "translit": "panir"
+  },
+  "im05-03": {
+   "word": "تخم‌مرغ",
+   "translit": "tokhmmorgh"
+  },
+  "im05-04": {
+   "word": "برنج",
+   "translit": "berenj"
+  },
+  "im05-05": {
+   "word": "ماکارونی",
+   "translit": "makaroni"
+  },
+  "im05-06": {
+   "word": "پیتزا",
+   "translit": "pitza"
+  },
+  "im05-07": {
+   "word": "همبرگر",
+   "translit": "hamberger"
+  },
+  "im05-08": {
+   "word": "سیب‌زمینی سرخ‌کرده",
+   "translit": "sibzamini-ye sorkhkarde"
+  },
+  "im05-09": {
+   "word": "گوشت",
+   "translit": "gusht"
+  },
+  "im05-10": {
+   "word": "ران مرغ",
+   "translit": "ran-e morgh"
+  },
+  "im06-01": {
+   "word": "قرمز",
+   "translit": "ghermez"
+  },
+  "im06-02": {
+   "word": "نارنجی",
+   "translit": "narenji"
+  },
+  "im06-03": {
+   "word": "زرد",
+   "translit": "zard"
+  },
+  "im06-04": {
+   "word": "سبز",
+   "translit": "sabz"
+  },
+  "im06-05": {
+   "word": "آبی",
+   "translit": "abi"
+  },
+  "im06-06": {
+   "word": "بنفش",
+   "translit": "banafsh"
+  },
+  "im06-07": {
+   "word": "قهوه‌ای",
+   "translit": "ghahvei"
+  },
+  "im06-08": {
+   "word": "مشکی",
+   "translit": "meshki"
+  },
+  "im06-09": {
+   "word": "سفید",
+   "translit": "sefid"
+  },
+  "im06-10": {
+   "word": "صورتی",
+   "translit": "surati"
+  },
+  "im07-01": {
+   "word": "چشم",
+   "translit": "cheshm"
+  },
+  "im07-02": {
+   "word": "بینی",
+   "translit": "bini"
+  },
+  "im07-03": {
+   "word": "دهان",
+   "translit": "dahan"
+  },
+  "im07-04": {
+   "word": "گوش",
+   "translit": "gush"
+  },
+  "im07-05": {
+   "word": "دست",
+   "translit": "dast"
+  },
+  "im07-06": {
+   "word": "پا",
+   "translit": "pa"
+  },
+  "im07-07": {
+   "word": "ساق پا",
+   "translit": "saq-e pa"
+  },
+  "im07-08": {
+   "word": "دندان",
+   "translit": "dandan"
+  },
+  "im07-09": {
+   "word": "زبان",
+   "translit": "zaban"
+  },
+  "im07-10": {
+   "word": "مغز",
+   "translit": "maghz"
+  },
+  "im08-01": {
+   "word": "تی‌شرت",
+   "translit": "tishert"
+  },
+  "im08-02": {
+   "word": "شلوار",
+   "translit": "shalvar"
+  },
+  "im08-03": {
+   "word": "پیراهن",
+   "translit": "pirahan"
+  },
+  "im08-04": {
+   "word": "پالتو",
+   "translit": "palto"
+  },
+  "im08-05": {
+   "word": "جوراب",
+   "translit": "jurab"
+  },
+  "im08-06": {
+   "word": "کفش ورزشی",
+   "translit": "kafsh-e varzeshi"
+  },
+  "im08-07": {
+   "word": "کفش",
+   "translit": "kafsh"
+  },
+  "im08-08": {
+   "word": "کلاه کپ",
+   "translit": "kolah-e kap"
+  },
+  "im08-09": {
+   "word": "شال",
+   "translit": "shal"
+  },
+  "im08-10": {
+   "word": "دستکش",
+   "translit": "dastkesh"
+  },
+  "im09-01": {
+   "word": "تخت",
+   "translit": "takht"
+  },
+  "im09-02": {
+   "word": "در",
+   "translit": "dar"
+  },
+  "im09-03": {
+   "word": "پنجره",
+   "translit": "panjare"
+  },
+  "im09-04": {
+   "word": "مبل",
+   "translit": "mobl"
+  },
+  "im09-05": {
+   "word": "دوش",
+   "translit": "dush"
+  },
+  "im09-06": {
+   "word": "توالت",
+   "translit": "toalet"
+  },
+  "im09-07": {
+   "word": "کلید",
+   "translit": "kelid"
+  },
+  "im09-08": {
+   "word": "لامپ",
+   "translit": "lamp"
+  },
+  "im09-09": {
+   "word": "تلویزیون",
+   "translit": "televizion"
+  },
+  "im09-10": {
+   "word": "ساعت زنگ‌دار",
+   "translit": "saat-e zangdar"
+  },
+  "im10-01": {
+   "word": "ماشین",
+   "translit": "mashin"
+  },
+  "im10-02": {
+   "word": "اتوبوس",
+   "translit": "otobus"
+  },
+  "im10-03": {
+   "word": "دوچرخه",
+   "translit": "docharkhe"
+  },
+  "im10-04": {
+   "word": "هواپیما",
+   "translit": "havapeyma"
+  },
+  "im10-05": {
+   "word": "قطار",
+   "translit": "qatar"
+  },
+  "im10-06": {
+   "word": "کشتی",
+   "translit": "keshti"
+  },
+  "im10-07": {
+   "word": "هلیکوپتر",
+   "translit": "helikopter"
+  },
+  "im10-08": {
+   "word": "موتورسیکلت",
+   "translit": "motorsiklet"
+  },
+  "im10-09": {
+   "word": "آمبولانس",
+   "translit": "ambulans"
+  },
+  "im10-10": {
+   "word": "کامیون",
+   "translit": "kamyon"
+  },
+  "im11-01": {
+   "word": "عقاب",
+   "translit": "oqab"
+  },
+  "im11-02": {
+   "word": "پنگوئن",
+   "translit": "penguan"
+  },
+  "im11-03": {
+   "word": "جغد",
+   "translit": "joghd"
+  },
+  "im11-04": {
+   "word": "قو",
+   "translit": "qu"
+  },
+  "im11-05": {
+   "word": "فلامینگو",
+   "translit": "flamingo"
+  },
+  "im11-06": {
+   "word": "کبوتر",
+   "translit": "kabutar"
+  },
+  "im11-07": {
+   "word": "طاووس",
+   "translit": "tavus"
+  },
+  "im11-08": {
+   "word": "جوجه",
+   "translit": "juje"
+  },
+  "im11-09": {
+   "word": "طوطی",
+   "translit": "tuti"
+  },
+  "im11-10": {
+   "word": "پرنده",
+   "translit": "parande"
+  },
+  "im12-01": {
+   "word": "درخت",
+   "translit": "derakht"
+  },
+  "im12-02": {
+   "word": "آفتابگردان",
+   "translit": "aftabgardan"
+  },
+  "im12-03": {
+   "word": "کاکتوس",
+   "translit": "kaktus"
+  },
+  "im12-04": {
+   "word": "نخل",
+   "translit": "nakhl"
+  },
+  "im12-05": {
+   "word": "لاله",
+   "translit": "lale"
+  },
+  "im12-06": {
+   "word": "کوه",
+   "translit": "kuh"
+  },
+  "im12-07": {
+   "word": "موج",
+   "translit": "mowj"
+  },
+  "im12-08": {
+   "word": "آتشفشان",
+   "translit": "atashfeshan"
+  },
+  "im12-09": {
+   "word": "جزیره",
+   "translit": "jazire"
+  },
+  "im12-10": {
+   "word": "بیابان",
+   "translit": "biyaban"
+  },
+  "im13-01": {
+   "word": "خورشید",
+   "translit": "khorshid"
+  },
+  "im13-02": {
+   "word": "ماه",
+   "translit": "mah"
+  },
+  "im13-03": {
+   "word": "ستاره",
+   "translit": "setare"
+  },
+  "im13-04": {
+   "word": "ابر",
+   "translit": "abr"
+  },
+  "im13-05": {
+   "word": "باران",
+   "translit": "baran"
+  },
+  "im13-06": {
+   "word": "دانه برف",
+   "translit": "dane-ye barf"
+  },
+  "im13-07": {
+   "word": "رنگین‌کمان",
+   "translit": "ranginkaman"
+  },
+  "im13-08": {
+   "word": "صاعقه",
+   "translit": "saeqe"
+  },
+  "im13-09": {
+   "word": "گردباد",
+   "translit": "gerdbad"
+  },
+  "im13-10": {
+   "word": "چتر",
+   "translit": "chatr"
+  },
+  "im14-01": {
+   "word": "زنبور عسل",
+   "translit": "zanbur-e asal"
+  },
+  "im14-02": {
+   "word": "پروانه",
+   "translit": "parvane"
+  },
+  "im14-03": {
+   "word": "مورچه",
+   "translit": "murche"
+  },
+  "im14-04": {
+   "word": "کفشدوزک",
+   "translit": "kafshduzak"
+  },
+  "im14-05": {
+   "word": "کرم",
+   "translit": "kerm"
+  },
+  "im14-06": {
+   "word": "جیرجیرک",
+   "translit": "jirjirak"
+  },
+  "im14-07": {
+   "word": "عنکبوت",
+   "translit": "ankabut"
+  },
+  "im14-08": {
+   "word": "عقرب",
+   "translit": "aqrab"
+  },
+  "im14-09": {
+   "word": "پشه",
+   "translit": "pashe"
+  },
+  "im14-10": {
+   "word": "حلزون",
+   "translit": "halazun"
+  },
+  "im15-01": {
+   "word": "دلفین",
+   "translit": "dolfin"
+  },
+  "im15-02": {
+   "word": "نهنگ",
+   "translit": "nahang"
+  },
+  "im15-03": {
+   "word": "کوسه",
+   "translit": "kuse"
+  },
+  "im15-04": {
+   "word": "هشت‌پا",
+   "translit": "hashtpa"
+  },
+  "im15-05": {
+   "word": "خرچنگ",
+   "translit": "khorchang"
+  },
+  "im15-06": {
+   "word": "خرچنگ دراز",
+   "translit": "khorchang-e deraz"
+  },
+  "im15-07": {
+   "word": "میگو",
+   "translit": "migu"
+  },
+  "im15-08": {
+   "word": "ماهی بادکنکی",
+   "translit": "mahi-ye badkonaki"
+  },
+  "im15-09": {
+   "word": "مرکب",
+   "translit": "morakkab"
+  },
+  "im15-10": {
+   "word": "صدف",
+   "translit": "sadaf"
+  },
+  "im16-01": {
+   "word": "انبه",
+   "translit": "anbe"
+  },
+  "im16-02": {
+   "word": "نارگیل",
+   "translit": "nargil"
+  },
+  "im16-03": {
+   "word": "کیوی",
+   "translit": "kivi"
+  },
+  "im16-04": {
+   "word": "لیمو",
+   "translit": "limu"
+  },
+  "im16-05": {
+   "word": "خربزه",
+   "translit": "kharbuze"
+  },
+  "im16-06": {
+   "word": "آووکادو",
+   "translit": "avokado"
+  },
+  "im16-07": {
+   "word": "بادام زمینی",
+   "translit": "badam-e zamini"
+  },
+  "im16-08": {
+   "word": "شاه‌بلوط",
+   "translit": "shahbalut"
+  },
+  "im16-09": {
+   "word": "گوجه‌فرنگی",
+   "translit": "gojefarangi"
+  },
+  "im16-10": {
+   "word": "خیار",
+   "translit": "khiyar"
+  },
+  "im17-01": {
+   "word": "هویج",
+   "translit": "havij"
+  },
+  "im17-02": {
+   "word": "ذرت",
+   "translit": "zorrat"
+  },
+  "im17-03": {
+   "word": "سیب‌زمینی",
+   "translit": "sibzamini"
+  },
+  "im17-04": {
+   "word": "بادمجان",
+   "translit": "bademjan"
+  },
+  "im17-05": {
+   "word": "بروکلی",
+   "translit": "brokoli"
+  },
+  "im17-06": {
+   "word": "کاهو",
+   "translit": "kahu"
+  },
+  "im17-07": {
+   "word": "پیاز",
+   "translit": "piyaz"
+  },
+  "im17-08": {
+   "word": "سیر",
+   "translit": "sir"
+  },
+  "im17-09": {
+   "word": "فلفل",
+   "translit": "felfel"
+  },
+  "im17-10": {
+   "word": "قارچ",
+   "translit": "qarch"
+  },
+  "im18-01": {
+   "word": "قهوه",
+   "translit": "ghahve"
+  },
+  "im18-02": {
+   "word": "شیر گاو",
+   "translit": "shir-e gav"
+  },
+  "im18-03": {
+   "word": "آب‌میوه",
+   "translit": "abmive"
+  },
+  "im18-04": {
+   "word": "آبجو",
+   "translit": "abjo"
+  },
+  "im18-05": {
+   "word": "شراب",
+   "translit": "sharab"
+  },
+  "im18-06": {
+   "word": "شکلات",
+   "translit": "shokolat"
+  },
+  "im18-07": {
+   "word": "بستنی",
+   "translit": "bastani"
+  },
+  "im18-08": {
+   "word": "کیک",
+   "translit": "kik"
+  },
+  "im18-09": {
+   "word": "بیسکویت",
+   "translit": "biskuit"
+  },
+  "im18-10": {
+   "word": "دونات",
+   "translit": "donat"
+  },
+  "im19-01": {
+   "word": "تلفن همراه",
+   "translit": "telefon-e hamrah"
+  },
+  "im19-02": {
+   "word": "ساعت مچی",
+   "translit": "saat-e mochi"
+  },
+  "im19-03": {
+   "word": "عینک",
+   "translit": "eynak"
+  },
+  "im19-04": {
+   "word": "کوله‌پشتی",
+   "translit": "kuleposhti"
+  },
+  "im19-05": {
+   "word": "قیچی",
+   "translit": "qeychi"
+  },
+  "im19-06": {
+   "word": "چراغ‌قوه",
+   "translit": "cheraghqove"
+  },
+  "im19-07": {
+   "word": "دوربین",
+   "translit": "durbin"
+  },
+  "im19-08": {
+   "word": "باتری",
+   "translit": "bateri"
+  },
+  "im19-09": {
+   "word": "عروسک خرسی",
+   "translit": "arusak-e khersi"
+  },
+  "im19-10": {
+   "word": "آهنربا",
+   "translit": "ahanroba"
+  },
+  "im20-01": {
+   "word": "کتاب",
+   "translit": "ketab"
+  },
+  "im20-02": {
+   "word": "مداد",
+   "translit": "medad"
+  },
+  "im20-03": {
+   "word": "خودکار",
+   "translit": "khodkar"
+  },
+  "im20-04": {
+   "word": "دفتر",
+   "translit": "daftar"
+  },
+  "im20-05": {
+   "word": "خط‌کش",
+   "translit": "khatkesh"
+  },
+  "im20-06": {
+   "word": "گیره",
+   "translit": "gire"
+  },
+  "im20-07": {
+   "word": "گونیا",
+   "translit": "guniya"
+  },
+  "im20-08": {
+   "word": "چرتکه",
+   "translit": "chortke"
+  },
+  "im20-09": {
+   "word": "مدرسه",
+   "translit": "madrese"
+  },
+  "im20-10": {
+   "word": "پالت رنگ",
+   "translit": "palet-e rang"
+  },
+  "im21-01": {
+   "word": "توپ فوتبال",
+   "translit": "tup-e futbal"
+  },
+  "im21-02": {
+   "word": "توپ بسکتبال",
+   "translit": "tup-e basketbal"
+  },
+  "im21-03": {
+   "word": "توپ تنیس",
+   "translit": "tup-e tenis"
+  },
+  "im21-04": {
+   "word": "توپ والیبال",
+   "translit": "tup-e valibal"
+  },
+  "im21-05": {
+   "word": "پینگ‌پنگ",
+   "translit": "pingpong"
+  },
+  "im21-06": {
+   "word": "دستکش بوکس",
+   "translit": "dastkesh-e boks"
+  },
+  "im21-07": {
+   "word": "بولینگ",
+   "translit": "boling"
+  },
+  "im21-08": {
+   "word": "تیر و کمان",
+   "translit": "tir o kaman"
+  },
+  "im21-09": {
+   "word": "اسکیت‌بورد",
+   "translit": "sketbord"
+  },
+  "im21-10": {
+   "word": "اسکیت روی یخ",
+   "translit": "skeyt-e ruye yakh"
+  },
+  "im22-01": {
+   "word": "بشقاب",
+   "translit": "boshqab"
+  },
+  "im22-02": {
+   "word": "قاشق",
+   "translit": "qashoq"
+  },
+  "im22-03": {
+   "word": "چاقو",
+   "translit": "chaqu"
+  },
+  "im22-04": {
+   "word": "ماهیتابه",
+   "translit": "mahitabe"
+  },
+  "im22-05": {
+   "word": "کاسه",
+   "translit": "kase"
+  },
+  "im22-06": {
+   "word": "چاپ‌استیک",
+   "translit": "chapestik"
+  },
+  "im22-07": {
+   "word": "نمک",
+   "translit": "namak"
+  },
+  "im22-08": {
+   "word": "کنسرو",
+   "translit": "konserv"
+  },
+  "im22-09": {
+   "word": "لیوان",
+   "translit": "livan"
+  },
+  "im22-10": {
+   "word": "یخ",
+   "translit": "yakh"
+  },
+  "im23-01": {
+   "word": "مسواک",
+   "translit": "mesvak"
+  },
+  "im23-02": {
+   "word": "صابون",
+   "translit": "sabun"
+  },
+  "im23-03": {
+   "word": "دستمال توالت",
+   "translit": "dastmal-e toalet"
+  },
+  "im23-04": {
+   "word": "تیغ",
+   "translit": "tigh"
+  },
+  "im23-05": {
+   "word": "وان",
+   "translit": "van"
+  },
+  "im23-06": {
+   "word": "اسفنج",
+   "translit": "esfanj"
+  },
+  "im23-07": {
+   "word": "جارو",
+   "translit": "jaru"
+  },
+  "im23-08": {
+   "word": "سطل",
+   "translit": "satl"
+  },
+  "im23-09": {
+   "word": "آینه",
+   "translit": "ayene"
+  },
+  "im23-10": {
+   "word": "سبد",
+   "translit": "sabad"
+  },
+  "im24-01": {
+   "word": "صندلی",
+   "translit": "sandali"
+  },
+  "im24-02": {
+   "word": "تابلو",
+   "translit": "tablo"
+  },
+  "im24-03": {
+   "word": "شمع",
+   "translit": "sham"
+  },
+  "im24-04": {
+   "word": "چمدان",
+   "translit": "chamedan"
+  },
+  "im24-05": {
+   "word": "قفل",
+   "translit": "qofl"
+  },
+  "im24-06": {
+   "word": "سطل زباله",
+   "translit": "satl-e zobale"
+  },
+  "im24-07": {
+   "word": "نردبان",
+   "translit": "nardeban"
+  },
+  "im24-08": {
+   "word": "رادیو",
+   "translit": "radio"
+  },
+  "im24-09": {
+   "word": "زنگ",
+   "translit": "zang"
+  },
+  "im24-10": {
+   "word": "کپسول آتش‌نشانی",
+   "translit": "kapsul-e atashneshani"
+  },
+  "im25-01": {
+   "word": "چکش",
+   "translit": "chakosh"
+  },
+  "im25-02": {
+   "word": "تبر",
+   "translit": "tabar"
+  },
+  "im25-03": {
+   "word": "آچار",
+   "translit": "acher"
+  },
+  "im25-04": {
+   "word": "پیچ‌گوشتی",
+   "translit": "pichgoshti"
+  },
+  "im25-05": {
+   "word": "اره",
+   "translit": "are"
+  },
+  "im25-06": {
+   "word": "کلنگ",
+   "translit": "kolang"
+  },
+  "im25-07": {
+   "word": "جعبه‌ابزار",
+   "translit": "jabeabzar"
+  },
+  "im25-08": {
+   "word": "پیچ",
+   "translit": "pich"
+  },
+  "im25-09": {
+   "word": "چرخ‌دنده",
+   "translit": "charkhdande"
+  },
+  "im25-10": {
+   "word": "زنجیر",
+   "translit": "zanjir"
+  },
+  "im26-01": {
+   "word": "بیمارستان",
+   "translit": "bimarestan"
+  },
+  "im26-02": {
+   "word": "بانک",
+   "translit": "bank"
+  },
+  "im26-03": {
+   "word": "کلیسا",
+   "translit": "kelisa"
+  },
+  "im26-04": {
+   "word": "هتل",
+   "translit": "hotel"
+  },
+  "im26-05": {
+   "word": "کارخانه",
+   "translit": "karkhane"
+  },
+  "im26-06": {
+   "word": "پمپ بنزین",
+   "translit": "pomp-e benzin"
+  },
+  "im26-07": {
+   "word": "چراغ راهنمایی",
+   "translit": "cheragh-e rahnamaei"
+  },
+  "im26-08": {
+   "word": "پل",
+   "translit": "pol"
+  },
+  "im26-09": {
+   "word": "ورزشگاه",
+   "translit": "varzeshgah"
+  },
+  "im26-10": {
+   "word": "فروشگاه",
+   "translit": "foroshgah"
+  },
+  "im27-01": {
+   "word": "لپ‌تاپ",
+   "translit": "laptap"
+  },
+  "im27-02": {
+   "word": "صفحه‌کلید",
+   "translit": "safhekelid"
+  },
+  "im27-03": {
+   "word": "موس",
+   "translit": "mous"
+  },
+  "im27-04": {
+   "word": "چاپگر",
+   "translit": "chapgar"
+  },
+  "im27-05": {
+   "word": "فلاپی",
+   "translit": "flapi"
+  },
+  "im27-06": {
+   "word": "هدفون",
+   "translit": "hedfon"
+  },
+  "im27-07": {
+   "word": "میکروفون",
+   "translit": "mikrofon"
+  },
+  "im27-08": {
+   "word": "آنتن",
+   "translit": "anten"
+  },
+  "im27-09": {
+   "word": "دوشاخه",
+   "translit": "dushakhe"
+  },
+  "im27-10": {
+   "word": "دسته بازی",
+   "translit": "daste-ye bazi"
+  },
+  "im28-01": {
+   "word": "گیتار",
+   "translit": "gitar"
+  },
+  "im28-02": {
+   "word": "پیانو",
+   "translit": "piyano"
+  },
+  "im28-03": {
+   "word": "ترومپت",
+   "translit": "trompet"
+  },
+  "im28-04": {
+   "word": "ویولن",
+   "translit": "violon"
+  },
+  "im28-05": {
+   "word": "درامز",
+   "translit": "derams"
+  },
+  "im28-06": {
+   "word": "ساکسوفون",
+   "translit": "saksofon"
+  },
+  "im28-07": {
+   "word": "بانجو",
+   "translit": "banjo"
+  },
+  "im28-08": {
+   "word": "آکاردئون",
+   "translit": "akordeon"
+  },
+  "im28-09": {
+   "word": "پارتیتور",
+   "translit": "partitur"
+  },
+  "im28-10": {
+   "word": "نت",
+   "translit": "not"
+  },
+  "im29-01": {
+   "word": "تاس",
+   "translit": "tas"
+  },
+  "im29-02": {
+   "word": "پازل",
+   "translit": "pazl"
+  },
+  "im29-03": {
+   "word": "هدف",
+   "translit": "hadaf"
+  },
+  "im29-04": {
+   "word": "شطرنج",
+   "translit": "shatranj"
+  },
+  "im29-05": {
+   "word": "بازی ویدیویی",
+   "translit": "bazi-ye videoei"
+  },
+  "im29-06": {
+   "word": "چرخ و فلک",
+   "translit": "charkh o falak"
+  },
+  "im29-07": {
+   "word": "ترن هوایی",
+   "translit": "teran-e havaei"
+  },
+  "im29-08": {
+   "word": "بادکنک",
+   "translit": "badkonak"
+  },
+  "im29-09": {
+   "word": "بادبادک",
+   "translit": "badbadak"
+  },
+  "im29-10": {
+   "word": "اسب چرخان",
+   "translit": "asb-e charkhan"
+  },
+  "im30-01": {
+   "word": "هدیه",
+   "translit": "hediye"
+  },
+  "im30-02": {
+   "word": "کیک تولد",
+   "translit": "kik-e tavallod"
+  },
+  "im30-03": {
+   "word": "درخت کریسمس",
+   "translit": "derakht-e kerismes"
+  },
+  "im30-04": {
+   "word": "کدو حلوایی",
+   "translit": "kadu halvaei"
+  },
+  "im30-05": {
+   "word": "آتش‌بازی",
+   "translit": "atashbazi"
+  },
+  "im30-06": {
+   "word": "فانوس کاغذی",
+   "translit": "fanus-e kaghazi"
+  },
+  "im30-07": {
+   "word": "بابانوئل",
+   "translit": "babanoel"
+  },
+  "im30-08": {
+   "word": "پیناتا",
+   "translit": "pinata"
+  },
+  "im30-09": {
+   "word": "روبان",
+   "translit": "ruban"
+  },
+  "im30-10": {
+   "word": "شامپاین",
+   "translit": "shampayn"
+  },
+  "im31-01": {
+   "word": "گوشی پزشکی",
+   "translit": "gushi-ye pezeshki"
+  },
+  "im31-02": {
+   "word": "سرنگ",
+   "translit": "sorang"
+  },
+  "im31-03": {
+   "word": "قرص",
+   "translit": "qors"
+  },
+  "im31-04": {
+   "word": "چسب زخم",
+   "translit": "chasb-e zakhm"
+  },
+  "im31-05": {
+   "word": "دماسنج",
+   "translit": "damasanj"
+  },
+  "im31-06": {
+   "word": "ویلچر",
+   "translit": "vilcher"
+  },
+  "im31-07": {
+   "word": "عصا",
+   "translit": "asa"
+  },
+  "im31-08": {
+   "word": "میکروب",
+   "translit": "mikrob"
+  },
+  "im31-09": {
+   "word": "استخوان",
+   "translit": "ostokhan"
+  },
+  "im31-10": {
+   "word": "دی‌ان‌ای",
+   "translit": "di-en-ay"
+  },
+  "im32-01": {
+   "word": "میکروسکوپ",
+   "translit": "mikroskop"
+  },
+  "im32-02": {
+   "word": "تلسکوپ",
+   "translit": "teleskop"
+  },
+  "im32-03": {
+   "word": "لوله آزمایش",
+   "translit": "lule-ye azmayesh"
+  },
+  "im32-04": {
+   "word": "ظرف تقطیر",
+   "translit": "zarf-e taqtir"
+  },
+  "im32-05": {
+   "word": "ظرف پتری",
+   "translit": "zarf-e petri"
+  },
+  "im32-06": {
+   "word": "ترازو",
+   "translit": "tarazu"
+  },
+  "im32-07": {
+   "word": "قطب‌نما",
+   "translit": "qotbnoma"
+  },
+  "im32-08": {
+   "word": "ذره‌بین",
+   "translit": "zarrebin"
+  },
+  "im32-09": {
+   "word": "ساعت شنی",
+   "translit": "saat-e shani"
+  },
+  "im32-10": {
+   "word": "اتم",
+   "translit": "atom"
+  },
+  "im33-01": {
+   "word": "پوشه",
+   "translit": "push"
+  },
+  "im33-02": {
+   "word": "تقویم",
+   "translit": "taqvim"
+  },
+  "im33-03": {
+   "word": "نمودار",
+   "translit": "nemudar"
+  },
+  "im33-04": {
+   "word": "پاکت",
+   "translit": "paket"
+  },
+  "im33-05": {
+   "word": "صندوق پست",
+   "translit": "sanduq-e post"
+  },
+  "im33-06": {
+   "word": "بسته",
+   "translit": "baste"
+  },
+  "im33-07": {
+   "word": "روزنامه",
+   "translit": "ruzname"
+  },
+  "im33-08": {
+   "word": "کارت اعتباری",
+   "translit": "kart-e etebari"
+  },
+  "im33-09": {
+   "word": "سکه",
+   "translit": "sekke"
+  },
+  "im33-10": {
+   "word": "طومار",
+   "translit": "tumar"
+  },
+  "im34-01": {
+   "word": "خانه",
+   "translit": "khane"
+  },
+  "im34-02": {
+   "word": "ساختمان",
+   "translit": "sakhteman"
+  },
+  "im34-03": {
+   "word": "آجر",
+   "translit": "ajor"
+  },
+  "im34-04": {
+   "word": "جرثقیل",
+   "translit": "jarsaqil"
+  },
+  "im34-05": {
+   "word": "کلبه",
+   "translit": "kolbe"
+  },
+  "im34-06": {
+   "word": "چادر",
+   "translit": "chador"
+  },
+  "im34-07": {
+   "word": "کارگاه ساختمانی",
+   "translit": "kargah-e sakhtemani"
+  },
+  "im34-08": {
+   "word": "قلعه",
+   "translit": "qale"
+  },
+  "im34-09": {
+   "word": "فواره",
+   "translit": "favvare"
+  },
+  "im34-10": {
+   "word": "مجسمه موآی",
+   "translit": "mojassame-ye moai"
+  },
+  "im35-01": {
+   "word": "سیاره",
+   "translit": "sayyare"
+  },
+  "im35-02": {
+   "word": "زمین",
+   "translit": "zamin"
+  },
+  "im35-03": {
+   "word": "ماه کامل",
+   "translit": "mah-e kamel"
+  },
+  "im35-04": {
+   "word": "ستاره دنباله‌دار",
+   "translit": "setare-ye donbaledar"
+  },
+  "im35-05": {
+   "word": "موشک",
+   "translit": "mushak"
+  },
+  "im35-06": {
+   "word": "ماهواره",
+   "translit": "mahvare"
+  },
+  "im35-07": {
+   "word": "بشقاب پرنده",
+   "translit": "boshqab-e parande"
+  },
+  "im35-08": {
+   "word": "بیگانه",
+   "translit": "biganeh"
+  },
+  "im35-09": {
+   "word": "شهاب",
+   "translit": "shahab"
+  },
+  "im35-10": {
+   "word": "کهکشان",
+   "translit": "kahkeshan"
+  },
+  "im36-01": {
+   "word": "قایق بادبانی",
+   "translit": "qayeq-e badbani"
+  },
+  "im36-02": {
+   "word": "کانو",
+   "translit": "kano"
+  },
+  "im36-03": {
+   "word": "قایق موتوری",
+   "translit": "qayeq-e motori"
+  },
+  "im36-04": {
+   "word": "تاکسی",
+   "translit": "taksi"
+  },
+  "im36-05": {
+   "word": "اسکوتر موتوری",
+   "translit": "eskuter-e motori"
+  },
+  "im36-06": {
+   "word": "تراکتور",
+   "translit": "teraktor"
+  },
+  "im36-07": {
+   "word": "مترو",
+   "translit": "metro"
+  },
+  "im36-08": {
+   "word": "اسکوتر",
+   "translit": "eskuter"
+  },
+  "im36-09": {
+   "word": "چتر نجات",
+   "translit": "chatr-e nejat"
+  },
+  "im36-10": {
+   "word": "ماشین پلیس",
+   "translit": "mashin-e polis"
+  },
+  "im37-01": {
+   "word": "سوشی",
+   "translit": "sushi"
+  },
+  "im37-02": {
+   "word": "رامن",
+   "translit": "ramen"
+  },
+  "im37-03": {
+   "word": "پائیا",
+   "translit": "paeya"
+  },
+  "im37-04": {
+   "word": "کاری",
+   "translit": "kari"
+  },
+  "im37-05": {
+   "word": "دامپلینگ",
+   "translit": "dampeling"
+  },
+  "im37-06": {
+   "word": "بنتو",
+   "translit": "bento"
+  },
+  "im37-07": {
+   "word": "اونیگیری",
+   "translit": "onigiri"
+  },
+  "im37-08": {
+   "word": "فلافل",
+   "translit": "falafel"
+  },
+  "im37-09": {
+   "word": "سالاد",
+   "translit": "salad"
+  },
+  "im37-10": {
+   "word": "خورش",
+   "translit": "khoresh"
+  },
+  "im38-01": {
+   "word": "کروسان",
+   "translit": "kerusan"
+  },
+  "im38-02": {
+   "word": "پرتزل",
+   "translit": "pretzel"
+  },
+  "im38-03": {
+   "word": "بیگل",
+   "translit": "bigel"
+  },
+  "im38-04": {
+   "word": "پنکیک",
+   "translit": "pankik"
+  },
+  "im38-05": {
+   "word": "وافل",
+   "translit": "vafel"
+  },
+  "im38-06": {
+   "word": "تاکو",
+   "translit": "tako"
+  },
+  "im38-07": {
+   "word": "بوریتو",
+   "translit": "burito"
+  },
+  "im38-08": {
+   "word": "ساندویچ",
+   "translit": "sandevich"
+  },
+  "im38-09": {
+   "word": "ذرت بو داده",
+   "translit": "zorrat-e bu dade"
+  },
+  "im38-10": {
+   "word": "هات‌داگ",
+   "translit": "hatdag"
+  },
+  "im39-01": {
+   "word": "پودینگ",
+   "translit": "puding"
+  },
+  "im39-02": {
+   "word": "پای",
+   "translit": "pay"
+  },
+  "im39-03": {
+   "word": "کاپ‌کیک",
+   "translit": "kapkik"
+  },
+  "im39-04": {
+   "word": "آب‌نبات",
+   "translit": "abnabat"
+  },
+  "im39-05": {
+   "word": "آب‌نبات چوبی",
+   "translit": "abnabat-e chubi"
+  },
+  "im39-06": {
+   "word": "عسل",
+   "translit": "asal"
+  },
+  "im39-07": {
+   "word": "دسر یخی",
+   "translit": "deser-e yakhi"
+  },
+  "im39-08": {
+   "word": "کلوچه شانس",
+   "translit": "koluche-ye shans"
+  },
+  "im39-09": {
+   "word": "کره",
+   "translit": "kare"
+  },
+  "im39-10": {
+   "word": "دانگو",
+   "translit": "dango"
+  },
+  "im40-01": {
+   "word": "چای",
+   "translit": "chay"
+  },
+  "im40-02": {
+   "word": "کوکتل",
+   "translit": "kuktel"
+  },
+  "im40-03": {
+   "word": "ساکه",
+   "translit": "sake"
+  },
+  "im40-04": {
+   "word": "ویسکی",
+   "translit": "viski"
+  },
+  "im40-05": {
+   "word": "ماته",
+   "translit": "mate"
+  },
+  "im40-06": {
+   "word": "چای حبابی",
+   "translit": "chay-e habbabi"
+  },
+  "im40-07": {
+   "word": "نوشیدنی استوایی",
+   "translit": "nushidani-ye ostevaei"
+  },
+  "im40-08": {
+   "word": "شیشه شیر",
+   "translit": "shishe-ye shir"
+  },
+  "im40-09": {
+   "word": "قطره",
+   "translit": "qatre"
+  },
+  "im40-10": {
+   "word": "نوشیدن به سلامتی",
+   "translit": "nushidan be salamati"
+  },
+  "im41-01": {
+   "word": "گرگ",
+   "translit": "gorg"
+  },
+  "im41-02": {
+   "word": "روباه",
+   "translit": "rubah"
+  },
+  "im41-03": {
+   "word": "گوزن",
+   "translit": "gavazn"
+  },
+  "im41-04": {
+   "word": "سنجاب",
+   "translit": "sanjab"
+  },
+  "im41-05": {
+   "word": "گراز",
+   "translit": "gorraz"
+  },
+  "im41-06": {
+   "word": "گورکن",
+   "translit": "gurkan"
+  },
+  "im41-07": {
+   "word": "راکون",
+   "translit": "rakun"
+  },
+  "im41-08": {
+   "word": "خفاش",
+   "translit": "khoffash"
+  },
+  "im41-09": {
+   "word": "جوجه‌تیغی",
+   "translit": "jujetighi"
+  },
+  "im41-10": {
+   "word": "راسو",
+   "translit": "raso"
+  },
+  "im42-01": {
+   "word": "کانگورو",
+   "translit": "kangoru"
+  },
+  "im42-02": {
+   "word": "کوالا",
+   "translit": "koala"
+  },
+  "im42-03": {
+   "word": "پاندا",
+   "translit": "panda"
+  },
+  "im42-04": {
+   "word": "شتر",
+   "translit": "shotor"
+  },
+  "im42-05": {
+   "word": "لاما",
+   "translit": "lama"
+  },
+  "im42-06": {
+   "word": "تنبل",
+   "translit": "tanbal"
+  },
+  "im42-07": {
+   "word": "گوریل",
+   "translit": "guril"
+  },
+  "im42-08": {
+   "word": "اورانگوتان",
+   "translit": "orangutan"
+  },
+  "im42-09": {
+   "word": "پلنگ",
+   "translit": "palang"
+  },
+  "im42-10": {
+   "word": "گاومیش آمریکایی",
+   "translit": "gavmish-e amrikaei"
+  },
+  "im43-01": {
+   "word": "تیرانوزاروس",
+   "translit": "tiranozorus"
+  },
+  "im43-02": {
+   "word": "براکیوزاروس",
+   "translit": "brakiyozorus"
+  },
+  "im43-03": {
+   "word": "ماموت",
+   "translit": "mamut"
+  },
+  "im43-04": {
+   "word": "فوک",
+   "translit": "fuk"
+  },
+  "im43-05": {
+   "word": "سمور آبی",
+   "translit": "samur-e abi"
+  },
+  "im43-06": {
+   "word": "گاومیش",
+   "translit": "gavmish"
+  },
+  "im43-07": {
+   "word": "بیدستر",
+   "translit": "bidester"
+  },
+  "im43-08": {
+   "word": "قوچ",
+   "translit": "quch"
+  },
+  "im43-09": {
+   "word": "پودل",
+   "translit": "pudel"
+  },
+  "im43-10": {
+   "word": "سگ راهنما",
+   "translit": "sag-e rahnama"
+  },
+  "im44-01": {
+   "word": "کاج",
+   "translit": "kaj"
+  },
+  "im44-02": {
+   "word": "گندم",
+   "translit": "gandom"
+  },
+  "im44-03": {
+   "word": "شبدر",
+   "translit": "shabdar"
+  },
+  "im44-04": {
+   "word": "جوانه",
+   "translit": "javane"
+  },
+  "im44-05": {
+   "word": "دسته گل",
+   "translit": "daste gol"
+  },
+  "im44-06": {
+   "word": "شکوفه گیلاس",
+   "translit": "shekufe-ye gilas"
+  },
+  "im44-07": {
+   "word": "گل بابونه",
+   "translit": "gol-e babune"
+  },
+  "im44-08": {
+   "word": "گل ختمی",
+   "translit": "gol-e khatmi"
+  },
+  "im44-09": {
+   "word": "برگ خشک",
+   "translit": "barg-e khoshk"
+  },
+  "im44-10": {
+   "word": "گل پژمرده",
+   "translit": "gol-e pazhmorde"
+  },
+  "im45-01": {
+   "word": "کراوات",
+   "translit": "keravat"
+  },
+  "im45-02": {
+   "word": "بلوز",
+   "translit": "bluz"
+  },
+  "im45-03": {
+   "word": "کیمونو",
+   "translit": "kimono"
+  },
+  "im45-04": {
+   "word": "بیکینی",
+   "translit": "bikini"
+  },
+  "im45-05": {
+   "word": "شورت",
+   "translit": "short"
+  },
+  "im45-06": {
+   "word": "کفش پاشنه‌بلند",
+   "translit": "kafsh-e pashnebolad"
+  },
+  "im45-07": {
+   "word": "چکمه",
+   "translit": "chakme"
+  },
+  "im45-08": {
+   "word": "دمپایی",
+   "translit": "dampaei"
+  },
+  "im45-09": {
+   "word": "کلاه زنانه",
+   "translit": "kolah-e zanane"
+  },
+  "im45-10": {
+   "word": "روپوش سفید",
+   "translit": "rupush-e sefid"
+  },
+  "im46-01": {
+   "word": "انگشتر",
+   "translit": "angoshtar"
+  },
+  "im46-02": {
+   "word": "الماس",
+   "translit": "almas"
+  },
+  "im46-03": {
+   "word": "کیف زنانه",
+   "translit": "kif-e zanane"
+  },
+  "im46-04": {
+   "word": "کیف پول",
+   "translit": "kif-e pul"
+  },
+  "im46-05": {
+   "word": "کلاه سیلندر",
+   "translit": "kolah-e silindar"
+  },
+  "im46-06": {
+   "word": "عینک آفتابی",
+   "translit": "eynak-e aftabi"
+  },
+  "im46-07": {
+   "word": "کلاه فارغ‌التحصیلی",
+   "translit": "kolah-e fareghottahsili"
+  },
+  "im46-08": {
+   "word": "رژ لب",
+   "translit": "rozh-e lab"
+  },
+  "im46-09": {
+   "word": "تسبیح",
+   "translit": "tasbih"
+  },
+  "im46-10": {
+   "word": "جلیقه",
+   "translit": "jelighe"
+  },
+  "im47-01": {
+   "word": "جام قهرمانی",
+   "translit": "jam-e qahremani"
+  },
+  "im47-02": {
+   "word": "مدال",
+   "translit": "medal"
+  },
+  "im47-03": {
+   "word": "چوب ماهیگیری",
+   "translit": "chub-e mahigiri"
+  },
+  "im47-04": {
+   "word": "اسکی",
+   "translit": "eski"
+  },
+  "im47-05": {
+   "word": "سورتمه",
+   "translit": "surtme"
+  },
+  "im47-06": {
+   "word": "راکت بدمینتون",
+   "translit": "raket-e badminton"
+  },
+  "im47-07": {
+   "word": "دروازه",
+   "translit": "darvaze"
+  },
+  "im47-08": {
+   "word": "پرچم گلف",
+   "translit": "parcham-e golf"
+  },
+  "im47-09": {
+   "word": "یویو",
+   "translit": "yoyo"
+  },
+  "im47-10": {
+   "word": "ماسک غواصی",
+   "translit": "mask-e ghavvasi"
+  },
+  "im48-01": {
+   "word": "کلاکت",
+   "translit": "kelaket"
+  },
+  "im48-02": {
+   "word": "دوربین فیلم‌برداری",
+   "translit": "durbin-e filmbardari"
+  },
+  "im48-03": {
+   "word": "تئاتر",
+   "translit": "teatr"
+  },
+  "im48-04": {
+   "word": "سیرک",
+   "translit": "sirk"
+  },
+  "im48-05": {
+   "word": "حلقه فیلم",
+   "translit": "halqe-ye film"
+  },
+  "im48-06": {
+   "word": "پروژکتور",
+   "translit": "porozhektor"
+  },
+  "im48-07": {
+   "word": "کارائوکه",
+   "translit": "karaoke"
+  },
+  "im48-08": {
+   "word": "بلیت",
+   "translit": "belit"
+  },
+  "im48-09": {
+   "word": "قلم‌مو",
+   "translit": "qalammu"
+  },
+  "im48-10": {
+   "word": "شیپور",
+   "translit": "shipur"
+  },
+  "im49-01": {
+   "word": "سپر",
+   "translit": "separ"
+  },
+  "im49-02": {
+   "word": "شمشیر",
+   "translit": "shamshir"
+  },
+  "im49-03": {
+   "word": "خنجر",
+   "translit": "khanjar"
+  },
+  "im49-04": {
+   "word": "اژدها",
+   "translit": "azhdaha"
+  },
+  "im49-05": {
+   "word": "تک‌شاخ",
+   "translit": "takshakh"
+  },
+  "im49-06": {
+   "word": "عصای جادویی",
+   "translit": "asa-ye jaduei"
+  },
+  "im49-07": {
+   "word": "گوی بلورین",
+   "translit": "gui-ye bolurin"
+  },
+  "im49-08": {
+   "word": "تاج",
+   "translit": "taj"
+  },
+  "im49-09": {
+   "word": "جادوگر",
+   "translit": "jadugar"
+  },
+  "im49-10": {
+   "word": "پری",
+   "translit": "pari"
+  },
+  "im50-01": {
+   "word": "خمره",
+   "translit": "khomre"
+  },
+  "im50-02": {
+   "word": "لنگر",
+   "translit": "langar"
+  },
+  "im50-03": {
+   "word": "سنگ",
+   "translit": "sang"
+  },
+  "im50-04": {
+   "word": "تنه درخت",
+   "translit": "tane-ye derakht"
+  },
+  "im50-05": {
+   "word": "تلفن",
+   "translit": "telefon"
+  },
+  "im50-06": {
+   "word": "دستگاه فکس",
+   "translit": "dastgah-e faks"
+  },
+  "im50-07": {
+   "word": "نوار کاست",
+   "translit": "navar-e kaset"
+  },
+  "im50-08": {
+   "word": "بلندگو",
+   "translit": "bolandgu"
+  },
+  "im50-09": {
+   "word": "کلید قدیمی",
+   "translit": "kelid-e qadimi"
+  },
+  "im50-10": {
+   "word": "بشکه نفت",
+   "translit": "boshke-ye naft"
+  },
+  "im51-01": {
+   "word": "سیکلون",
+   "translit": "siklon"
+  },
+  "im51-02": {
+   "word": "مه",
+   "translit": "meh"
+  },
+  "im51-03": {
+   "word": "آدم‌برفی",
+   "translit": "aadam barfi"
+  },
+  "im51-04": {
+   "word": "توفان",
+   "translit": "tufaan"
+  },
+  "im51-05": {
+   "word": "کولاک",
+   "translit": "kulaak"
+  },
+  "im51-06": {
+   "word": "ستاره درخشان",
+   "translit": "setare derakhshaan"
+  },
+  "im51-07": {
+   "word": "شب پرستاره",
+   "translit": "shab-e porsetare"
+  },
+  "im51-08": {
+   "word": "غروب",
+   "translit": "ghorub"
+  },
+  "im51-09": {
+   "word": "سپیده‌دم",
+   "translit": "sepidedam"
+  },
+  "im51-10": {
+   "word": "چتر بسته",
+   "translit": "chatr-e baste"
+  },
+  "im52-01": {
+   "word": "کراکر برنجی",
+   "translit": "karaker-e berenji"
+  },
+  "im52-02": {
+   "word": "سیب‌زمینی شیرین",
+   "translit": "sibzamini-ye shirin"
+  },
+  "im52-03": {
+   "word": "اودن",
+   "translit": "odan"
+  },
+  "im52-04": {
+   "word": "میگوی سوخاری",
+   "translit": "migu-ye sukhari"
+  },
+  "im52-05": {
+   "word": "کوفته ماهی",
+   "translit": "kufte-ye maahi"
+  },
+  "im52-06": {
+   "word": "کیک ماه",
+   "translit": "keyk-e maah"
+  },
+  "im52-07": {
+   "word": "عروسک ژاپنی",
+   "translit": "arusak-e zhaponi"
+  },
+  "im52-08": {
+   "word": "پرچم ماهی",
+   "translit": "parcham-e maahi"
+  },
+  "im52-09": {
+   "word": "زنگ باد",
+   "translit": "zang-e baad"
+  },
+  "im52-10": {
+   "word": "درخت آرزو",
+   "translit": "derakht-e aarezu"
+  },
+  "im53-01": {
+   "word": "غذای بیرون‌بر",
+   "translit": "ghazaa-ye birunbar"
+  },
+  "im53-02": {
+   "word": "ساندویچ پیتا",
+   "translit": "saandevich-e pita"
+  },
+  "im53-03": {
+   "word": "نان باگت",
+   "translit": "naan-e baget"
+  },
+  "im53-04": {
+   "word": "گوشت استخوان‌دار",
+   "translit": "gusht-e ostokhaandaar"
+  },
+  "im53-05": {
+   "word": "بیکن",
+   "translit": "bikon"
+  },
+  "im53-06": {
+   "word": "سیب سبز",
+   "translit": "sib-e sabz"
+  },
+  "im53-07": {
+   "word": "بستنی فنجانی",
+   "translit": "bastani-ye fenjaani"
+  },
+  "im53-08": {
+   "word": "قاشق و چنگال",
+   "translit": "ghaashogh o changaal"
+  },
+  "im53-09": {
+   "word": "لیوان آبجو",
+   "translit": "livaan-e aabjo"
+  },
+  "im53-10": {
+   "word": "رسید",
+   "translit": "rasid"
+  },
+  "im54-01": {
+   "word": "کریکت",
+   "translit": "kriket"
+  },
+  "im54-02": {
+   "word": "هاکی روی چمن",
+   "translit": "haaki ru-ye chaman"
+  },
+  "im54-03": {
+   "word": "هاکی روی یخ",
+   "translit": "haaki ru-ye yakh"
+  },
+  "im54-04": {
+   "word": "توپ راگبی",
+   "translit": "tup-e ragbi"
+  },
+  "im54-05": {
+   "word": "فوتبال آمریکایی",
+   "translit": "futbaal-e aamrikaayi"
+  },
+  "im54-06": {
+   "word": "بیس‌بال",
+   "translit": "beysbaal"
+  },
+  "im54-07": {
+   "word": "کرلینگ",
+   "translit": "kerling"
+  },
+  "im54-08": {
+   "word": "لاکراس",
+   "translit": "lakros"
+  },
+  "im54-09": {
+   "word": "بیلیارد",
+   "translit": "biliyaard"
+  },
+  "im54-10": {
+   "word": "فریزبی",
+   "translit": "frizbi"
+  },
+  "im55-01": {
+   "word": "لباس جودو",
+   "translit": "lebaas-e judo"
+  },
+  "im55-02": {
+   "word": "موج‌سوار",
+   "translit": "mojsavaar"
+  },
+  "im55-03": {
+   "word": "شناگر",
+   "translit": "shenaagar"
+  },
+  "im55-04": {
+   "word": "گلف‌باز",
+   "translit": "golfbaaz"
+  },
+  "im55-05": {
+   "word": "شمشیرباز",
+   "translit": "shamshirbaaz"
+  },
+  "im55-06": {
+   "word": "کشتی‌گیران",
+   "translit": "keshtigiraan"
+  },
+  "im55-07": {
+   "word": "اسکی‌باز",
+   "translit": "eskibaaz"
+  },
+  "im55-08": {
+   "word": "جوکی",
+   "translit": "joki"
+  },
+  "im55-09": {
+   "word": "اسکیت چرخ‌دار",
+   "translit": "eskeyt-e charkhdaar"
+  },
+  "im55-10": {
+   "word": "پرچم شطرنجی",
+   "translit": "parcham-e shatranji"
+  },
+  "im56-01": {
+   "word": "مدال نظامی",
+   "translit": "medaal-e nezaami"
+  },
+  "im56-02": {
+   "word": "مدال ورزشی",
+   "translit": "medaal-e varzeshi"
+  },
+  "im56-03": {
+   "word": "مدال نقره",
+   "translit": "medaal-e noghre"
+  },
+  "im56-04": {
+   "word": "مدال برنز",
+   "translit": "medaal-e boronz"
+  },
+  "im56-05": {
+   "word": "گل نشان",
+   "translit": "gol neshaan"
+  },
+  "im56-06": {
+   "word": "بلیط بخت‌آزمایی",
+   "translit": "belit-e bakhtaazmaayi"
+  },
+  "im56-07": {
+   "word": "دستگاه شانس",
+   "translit": "dastgaah-e shaans"
+  },
+  "im56-08": {
+   "word": "کاغذ رنگی",
+   "translit": "kaaghaz-e rangi"
+  },
+  "im56-09": {
+   "word": "فشفشه",
+   "translit": "feshfeshe"
+  },
+  "im56-10": {
+   "word": "پرچم‌های ضربدری",
+   "translit": "parchamhaa-ye zarbdari"
+  },
+  "im57-01": {
+   "word": "مسجد",
+   "translit": "masjed"
+  },
+  "im57-02": {
+   "word": "کعبه",
+   "translit": "kabe"
+  },
+  "im57-03": {
+   "word": "معبد هندو",
+   "translit": "mabad-e hendu"
+  },
+  "im57-04": {
+   "word": "کنیسه",
+   "translit": "kanise"
+  },
+  "im57-05": {
+   "word": "زیارتگاه شینتو",
+   "translit": "ziyaratgaah-e shinto"
+  },
+  "im57-06": {
+   "word": "برج توکیو",
+   "translit": "borj-e tokiyo"
+  },
+  "im57-07": {
+   "word": "مجسمه آزادی",
+   "translit": "mojassame-ye aazaadi"
+  },
+  "im57-08": {
+   "word": "قلعه ژاپنی",
+   "translit": "ghale-ye zhaponi"
+  },
+  "im57-09": {
+   "word": "بنای کلاسیک",
+   "translit": "banaa-ye klaasik"
+  },
+  "im57-10": {
+   "word": "کوه فوجی",
+   "translit": "kuh-e fuji"
+  },
+  "im58-01": {
+   "word": "خانه متروکه",
+   "translit": "khaane-ye matruke"
+  },
+  "im58-02": {
+   "word": "خانه باغ‌دار",
+   "translit": "khaane-ye baghdaar"
+  },
+  "im58-03": {
+   "word": "اداره پست",
+   "translit": "edaare-ye post"
+  },
+  "im58-04": {
+   "word": "خودپرداز",
+   "translit": "khodpardaaz"
+  },
+  "im58-05": {
+   "word": "فروشگاه بزرگ",
+   "translit": "foroushgaah-e bozorg"
+  },
+  "im58-06": {
+   "word": "منظره شهر",
+   "translit": "manzare-ye shahr"
+  },
+  "im58-07": {
+   "word": "پارک ملی",
+   "translit": "paark-e melli"
+  },
+  "im58-08": {
+   "word": "اردوگاه",
+   "translit": "ordugaah"
+  },
+  "im58-09": {
+   "word": "ساحل",
+   "translit": "saahel"
+  },
+  "im58-10": {
+   "word": "نمازخانه",
+   "translit": "namaazkhaane"
+  },
+  "im59-01": {
+   "word": "تله‌کابین",
+   "translit": "telekabin"
+  },
+  "im59-02": {
+   "word": "مونوریل",
+   "translit": "monoril"
+  },
+  "im59-03": {
+   "word": "قطار سریع‌السیر",
+   "translit": "ghetaar-e sari-os-seyr"
+  },
+  "im59-04": {
+   "word": "تراموا",
+   "translit": "teraamvaa"
+  },
+  "im59-05": {
+   "word": "اتوبوس برقی",
+   "translit": "otobus-e barghi"
+  },
+  "im59-06": {
+   "word": "ایستگاه قطار",
+   "translit": "istgaah-e ghetaar"
+  },
+  "im59-07": {
+   "word": "ایستگاه اتوبوس",
+   "translit": "istgaah-e otobus"
+  },
+  "im59-08": {
+   "word": "ریل",
+   "translit": "ril"
+  },
+  "im59-09": {
+   "word": "بزرگراه",
+   "translit": "bozorgraah"
+  },
+  "im59-10": {
+   "word": "آسانسور",
+   "translit": "aasansor"
+  },
+  "im60-01": {
+   "word": "ریکشا",
+   "translit": "rikshaa"
+  },
+  "im60-02": {
+   "word": "وانت",
+   "translit": "vaanet"
+  },
+  "im60-03": {
+   "word": "ماشین آتش‌نشانی",
+   "translit": "maashin-e aatashneshaani"
+  },
+  "im60-04": {
+   "word": "تریلی",
+   "translit": "tereyli"
+  },
+  "im60-05": {
+   "word": "شاسی‌بلند",
+   "translit": "shaasibolad"
+  },
+  "im60-06": {
+   "word": "ماشین مسابقه",
+   "translit": "maashin-e mosaabeghe"
+  },
+  "im60-07": {
+   "word": "مینی‌بوس",
+   "translit": "minibus"
+  },
+  "im60-08": {
+   "word": "هواپیمای کوچک",
+   "translit": "havaapeymaa-ye kuchak"
+  },
+  "im60-09": {
+   "word": "کشتی تفریحی",
+   "translit": "keshti-ye tafrihi"
+  },
+  "im60-10": {
+   "word": "کشتی کوچک",
+   "translit": "keshti-ye kuchak"
+  },
+  "im61-01": {
+   "word": "قرقره نخ",
+   "translit": "gharghare-ye nakh"
+  },
+  "im61-02": {
+   "word": "کلاف پشم",
+   "translit": "kalaaf-e pashm"
+  },
+  "im61-03": {
+   "word": "سنجاق قفلی",
+   "translit": "senjaagh-e ghofli"
+  },
+  "im61-04": {
+   "word": "سوزن",
+   "translit": "suzan"
+  },
+  "im61-05": {
+   "word": "گره",
+   "translit": "gereh"
+  },
+  "im61-06": {
+   "word": "قلاب",
+   "translit": "ghollaab"
+  },
+  "im61-07": {
+   "word": "عروسک روسی",
+   "translit": "arusak-e rusi"
+  },
+  "im61-08": {
+   "word": "چراغ روغنی",
+   "translit": "cheraagh-e roghani"
+  },
+  "im61-09": {
+   "word": "بومرنگ",
+   "translit": "bumerang"
+  },
+  "im61-10": {
+   "word": "چشم نظر",
+   "translit": "cheshm-e nazar"
+  },
+  "im62-01": {
+   "word": "ساری",
+   "translit": "saari"
+  },
+  "im62-02": {
+   "word": "کفش باله",
+   "translit": "kafsh-e baaleh"
+  },
+  "im62-03": {
+   "word": "مایو",
+   "translit": "maayo"
+  },
+  "im62-04": {
+   "word": "مایو مردانه",
+   "translit": "maayo-ye mardaane"
+  },
+  "im62-05": {
+   "word": "عینک شنا",
+   "translit": "eynak-e shenaa"
+  },
+  "im62-06": {
+   "word": "پوتین کوهنوردی",
+   "translit": "putin-e kuhnavardi"
+  },
+  "im62-07": {
+   "word": "کلاه خود",
+   "translit": "kolaah khod"
+  },
+  "im62-08": {
+   "word": "کلاه ایمنی",
+   "translit": "kolaah-e imeni"
+  },
+  "im62-09": {
+   "word": "کیف کوچک",
+   "translit": "kif-e kuchak"
+  },
+  "im62-10": {
+   "word": "صندل",
+   "translit": "sandal"
+  },
+  "im63-01": {
+   "word": "کامپیوتر رومیزی",
+   "translit": "kaampiyuter-e rumizi"
+  },
+  "im63-02": {
+   "word": "پیجر",
+   "translit": "pijer"
+  },
+  "im63-03": {
+   "word": "کارت‌خوان",
+   "translit": "kaartkhaan"
+  },
+  "im63-04": {
+   "word": "تخته شاسی",
+   "translit": "takhte shaasi"
+  },
+  "im63-05": {
+   "word": "پونز",
+   "translit": "ponez"
+  },
+  "im63-06": {
+   "word": "کمد بایگانی",
+   "translit": "komod-e baayegaani"
+  },
+  "im63-07": {
+   "word": "صندوق رأی",
+   "translit": "sandugh-e raay"
+  },
+  "im63-08": {
+   "word": "خودنویس",
+   "translit": "khodnavis"
+  },
+  "im63-09": {
+   "word": "مداد شمعی",
+   "translit": "medaad-e shamei"
+  },
+  "im63-10": {
+   "word": "کیف اداری",
+   "translit": "kif-e edaari"
+  },
+  "im64-01": {
+   "word": "نمودار صعودی",
+   "translit": "nemudaar-e soudi"
+  },
+  "im64-02": {
+   "word": "نمودار نزولی",
+   "translit": "nemudaar-e nozuli"
+  },
+  "im64-03": {
+   "word": "پوشه باز",
+   "translit": "puushe-ye baaz"
+  },
+  "im64-04": {
+   "word": "دسته کتاب",
+   "translit": "daste-ye ketaab"
+  },
+  "im64-05": {
+   "word": "دفترچه یادداشت",
+   "translit": "daftarche-ye yaaddaasht"
+  },
+  "im64-06": {
+   "word": "نشانه کتاب",
+   "translit": "neshaane-ye ketaab"
+  },
+  "im64-07": {
+   "word": "سی‌دی",
+   "translit": "siidi"
+  },
+  "im64-08": {
+   "word": "دوربین فلاش‌دار",
+   "translit": "durbin-e flaashdaar"
+  },
+  "im64-09": {
+   "word": "دوربین فیلمبرداری",
+   "translit": "durbin-e filmbardaari"
+  },
+  "im64-10": {
+   "word": "قفل و کلید",
+   "translit": "ghofl o kelid"
+  },
+  "im65-01": {
+   "word": "مگس",
+   "translit": "magas"
+  },
+  "im65-02": {
+   "word": "کرم خاکی",
+   "translit": "kerm-e khaaki"
+  },
+  "im65-03": {
+   "word": "سوسک چوب",
+   "translit": "susk-e chub"
+  },
+  "im65-04": {
+   "word": "سوسک",
+   "translit": "susk"
+  },
+  "im65-05": {
+   "word": "تار عنکبوت",
+   "translit": "taar-e ankabut"
+  },
+  "im65-06": {
+   "word": "شتر دوکوهانه",
+   "translit": "shotor-e dokuhaane"
+  },
+  "im65-07": {
+   "word": "ماهی گرمسیری",
+   "translit": "maahi-ye garmsiri"
+  },
+  "im65-08": {
+   "word": "دودو",
+   "translit": "dudu"
+  },
+  "im65-09": {
+   "word": "صدف خوراکی",
+   "translit": "sadaf-e khorddaaki"
+  },
+  "im65-10": {
+   "word": "ردپا",
+   "translit": "radpaa"
+  },
+  "im66-01": {
+   "word": "گل سرخ",
+   "translit": "gol-e sorkh"
+  },
+  "im66-02": {
+   "word": "سبزه",
+   "translit": "sabze"
+  },
+  "im66-03": {
+   "word": "برگ افرا",
+   "translit": "barg-e afraa"
+  },
+  "im66-04": {
+   "word": "برگ‌های تاب‌خورده",
+   "translit": "bargha-ye taabkhorde"
+  },
+  "im66-05": {
+   "word": "شبدر سه‌برگ",
+   "translit": "shabdar-e seberg"
+  },
+  "im66-06": {
+   "word": "گلدان",
+   "translit": "goldaan"
+  },
+  "im66-07": {
+   "word": "پر",
+   "translit": "par"
+  },
+  "im66-08": {
+   "word": "چتر ساحلی",
+   "translit": "chatr-e saahel"
+  },
+  "im66-09": {
+   "word": "چشمه آب گرم",
+   "translit": "cheshme-ye aab-e garm"
+  },
+  "im66-10": {
+   "word": "طلوع کوهستان",
+   "translit": "tolu-e kuhestaan"
+  },
+  "im67-01": {
+   "word": "کیسه پول",
+   "translit": "kise-ye pul"
+  },
+  "im67-02": {
+   "word": "ین",
+   "translit": "yen"
+  },
+  "im67-03": {
+   "word": "دلار",
+   "translit": "dolaar"
+  },
+  "im67-04": {
+   "word": "یورو",
+   "translit": "yuro"
+  },
+  "im67-05": {
+   "word": "پوند",
+   "translit": "pond"
+  },
+  "im67-06": {
+   "word": "پول بر باد رفته",
+   "translit": "pul bar baad rafte"
+  },
+  "im67-07": {
+   "word": "کیسه خرید",
+   "translit": "kise-ye kharid"
+  },
+  "im67-08": {
+   "word": "چرخ خرید",
+   "translit": "charkh-e kharid"
+  },
+  "im67-09": {
+   "word": "برچسب قیمت",
+   "translit": "barchasb-e gheymat"
+  },
+  "im67-10": {
+   "word": "پاکت قرمز",
+   "translit": "paakat-e ghermez"
+  },
+  "im68-01": {
+   "word": "چراغ گردان",
+   "translit": "cheraagh-e gardaan"
+  },
+  "im68-02": {
+   "word": "علامت ایست",
+   "translit": "alaamat-e ist"
+  },
+  "im68-03": {
+   "word": "ورود ممنوع",
+   "translit": "vorud-e mamnu"
+  },
+  "im68-04": {
+   "word": "تابلوی اعلان",
+   "translit": "taablu-ye elaan"
+  },
+  "im68-05": {
+   "word": "زنگ احضار",
+   "translit": "zang-e ehzaar"
+  },
+  "im68-06": {
+   "word": "آتش",
+   "translit": "aatash"
+  },
+  "im68-07": {
+   "word": "بمب",
+   "translit": "bomb"
+  },
+  "im68-08": {
+   "word": "ترقه",
+   "translit": "taraghe"
+  },
+  "im68-09": {
+   "word": "تله موش",
+   "translit": "tale-ye mush"
+  },
+  "im68-10": {
+   "word": "پمپ توالت",
+   "translit": "pomp-e tuvaalet"
+  },
+  "im69-01": {
+   "word": "قطره خون",
+   "translit": "ghatre-ye khun"
+  },
+  "im69-02": {
+   "word": "عصای زیر بغل",
+   "translit": "asaa-ye zir-e baghal"
+  },
+  "im69-03": {
+   "word": "ویلچر برقی",
+   "translit": "vilcher-e barghi"
+  },
+  "im69-04": {
+   "word": "دست مصنوعی",
+   "translit": "dast-e masnui"
+  },
+  "im69-05": {
+   "word": "پای مصنوعی",
+   "translit": "paa-ye masnui"
+  },
+  "im69-06": {
+   "word": "سمعک",
+   "translit": "samak"
+  },
+  "im69-07": {
+   "word": "قلب",
+   "translit": "ghalb"
+  },
+  "im69-08": {
+   "word": "ریه‌ها",
+   "translit": "riyehaa"
+  },
+  "im69-09": {
+   "word": "بازو",
+   "translit": "baazu"
+  },
+  "im69-10": {
+   "word": "چشم‌ها",
+   "translit": "cheshmhaa"
+  },
+  "im70-01": {
+   "word": "خون‌آشام",
+   "translit": "khunaasham"
+  },
+  "im70-02": {
+   "word": "غول چراغ جادو",
+   "translit": "ghul-e cheraagh-e jaadu"
+  },
+  "im70-03": {
+   "word": "پری دریایی",
+   "translit": "pari-ye daryaayi"
+  },
+  "im70-04": {
+   "word": "الف",
+   "translit": "alf"
+  },
+  "im70-05": {
+   "word": "زامبی",
+   "translit": "zaambi"
+  },
+  "im70-06": {
+   "word": "روح",
+   "translit": "ruh"
+  },
+  "im70-07": {
+   "word": "دیو",
+   "translit": "div"
+  },
+  "im70-08": {
+   "word": "غول کوچک",
+   "translit": "ghul-e kuchak"
+  },
+  "im70-09": {
+   "word": "فرشته",
+   "translit": "fereshte"
+  },
+  "im70-10": {
+   "word": "جمجمه",
+   "translit": "jomjome"
+  },
+  "im71-01": {
+   "word": "ابرقهرمان",
+   "translit": "abarghahramaan"
+  },
+  "im71-02": {
+   "word": "ابرشرور",
+   "translit": "abarsharur"
+  },
+  "im71-03": {
+   "word": "نینجا",
+   "translit": "ninjaa"
+  },
+  "im71-04": {
+   "word": "دلقک",
+   "translit": "dolghak"
+  },
+  "im71-05": {
+   "word": "ربات",
+   "translit": "robaat"
+  },
+  "im71-06": {
+   "word": "نگهبان سلطنتی",
+   "translit": "negahbaan-e saltanati"
+  },
+  "im71-07": {
+   "word": "کارگر ساختمان",
+   "translit": "kaargar-e saakhtemaan"
+  },
+  "im71-08": {
+   "word": "پلیس",
+   "translit": "polis"
+  },
+  "im71-09": {
+   "word": "موجود فضایی",
+   "translit": "mojud-e fazaayi"
+  },
+  "im71-10": {
+   "word": "شیشه لوسیون",
+   "translit": "shishe-ye losiyon"
+  },
+  "im72-01": {
+   "word": "نوزاد",
+   "translit": "nozaad"
+  },
+  "im72-02": {
+   "word": "پیرمرد",
+   "translit": "pirmard"
+  },
+  "im72-03": {
+   "word": "پیرزن",
+   "translit": "pirzan"
+  },
+  "im72-04": {
+   "word": "عروس",
+   "translit": "arus"
+  },
+  "im72-05": {
+   "word": "داماد",
+   "translit": "daamaad"
+  },
+  "im72-06": {
+   "word": "زن باردار",
+   "translit": "zan-e baardaar"
+  },
+  "im72-07": {
+   "word": "بانوی نوئل",
+   "translit": "baanu-ye noel"
+  },
+  "im72-08": {
+   "word": "شاهزاده خانم",
+   "translit": "shaahzaade khaanom"
+  },
+  "im72-09": {
+   "word": "شاهزاده",
+   "translit": "shaahzaade"
+  },
+  "im72-10": {
+   "word": "زن محجبه",
+   "translit": "zan-e mohajabe"
+  },
+  "im73-01": {
+   "word": "بلندگوی کوچک",
+   "translit": "bolandgu-ye kuchak"
+  },
+  "im73-02": {
+   "word": "گوشی تلفن",
+   "translit": "gushi-ye telefon"
+  },
+  "im73-03": {
+   "word": "دکمه‌های کنترل",
+   "translit": "dokmehaa-ye kontorol"
+  },
+  "im73-04": {
+   "word": "لغزنده کنترل",
+   "translit": "laghzande-ye kontorol"
+  },
+  "im73-05": {
+   "word": "حباب گفتگو",
+   "translit": "hobaab-e goftogu"
+  },
+  "im73-06": {
+   "word": "حباب فکر",
+   "translit": "hobaab-e fekr"
+  },
+  "im73-07": {
+   "word": "نامه عاشقانه",
+   "translit": "naame-ye aasheghaane"
+  },
+  "im73-08": {
+   "word": "سر در حال حرف زدن",
+   "translit": "sar dar haal-e harf zadan"
+  },
+  "im73-09": {
+   "word": "نت‌های موسیقی",
+   "translit": "nothaa-ye musighi"
+  },
+  "im73-10": {
+   "word": "جای بوسه",
+   "translit": "jaa-ye buse"
+  },
+  "im74-01": {
+   "word": "ساعت شومینه",
+   "translit": "saat-e shomine"
+  },
+  "im74-02": {
+   "word": "کرنومتر",
+   "translit": "keronometr"
+  },
+  "im74-03": {
+   "word": "زمان‌سنج",
+   "translit": "zamaansanj"
+  },
+  "im74-04": {
+   "word": "چکش و کلنگ",
+   "translit": "chakosh o kolang"
+  },
+  "im74-05": {
+   "word": "نیزه سه‌شاخه",
+   "translit": "neyze-ye seshaakhe"
+  },
+  "im74-06": {
+   "word": "گل لیلیوم",
+   "translit": "gol-e lilyom"
+  },
+  "im74-07": {
+   "word": "حفره",
+   "translit": "hofre"
+  },
+  "im74-08": {
+   "word": "پرچم سفید",
+   "translit": "parcham-e sefid"
+  },
+  "im74-09": {
+   "word": "پرچم سیاه",
+   "translit": "parcham-e siyaah"
+  },
+  "im74-10": {
+   "word": "سنگ قبر",
+   "translit": "sang-e ghabr"
+  },
+  "im75-01": {
+   "word": "شعبده‌باز",
+   "translit": "shobadebaaz"
+  },
+  "im75-02": {
+   "word": "واترپلو",
+   "translit": "vaaterpolo"
+  },
+  "im75-03": {
+   "word": "هندبال",
+   "translit": "hendbaal"
+  },
+  "im75-04": {
+   "word": "وزنه‌بردار",
+   "translit": "vazneh bardaar"
+  },
+  "im75-05": {
+   "word": "صخره‌نورد",
+   "translit": "sakhrenavard"
+  },
+  "im75-06": {
+   "word": "سونا",
+   "translit": "sunaa"
+  },
+  "im75-07": {
+   "word": "مراقبه",
+   "translit": "moraaghebe"
+  },
+  "im75-08": {
+   "word": "اسنوبوردسوار",
+   "translit": "esnubordsavaar"
+  },
+  "im75-09": {
+   "word": "ژیمناست",
+   "translit": "zhimnaast"
+  },
+  "im75-10": {
+   "word": "حمام وان",
+   "translit": "hammaam-e vaan"
+  }
+ }
+}

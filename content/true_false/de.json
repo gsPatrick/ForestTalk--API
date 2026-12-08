@@ -803,6 +803,86 @@
    "pron": "FRÓINT — 'eu' soa 'ói' e o 'd' final soa 't'",
    "curiosity": "'Mein Freund' pode ser 'meu amigo' ou 'meu namorado': depende do contexto."
   },
+  "tf100-01": {
+   "word": "das Chamäleon",
+   "translit": null,
+   "example": "Das Chamäleon wechselt langsam seine Farbe.",
+   "examplePt": "O camaleão muda de cor lentamente.",
+   "pron": "ka-mé-LÉ-on — 'ch' soa 'k' e 'ä' soa 'é'",
+   "curiosity": "Chamäleon vem do grego: 'leão do chão'."
+  },
+  "tf100-02": {
+   "word": "der Kaiman",
+   "translit": null,
+   "example": "Der Kaiman döst am Ufer in der Sonne.",
+   "examplePt": "O jacaré cochila na margem ao sol.",
+   "pron": "KAI-man — 'ai' soa 'ai'",
+   "curiosity": "Kaiman vem de uma língua indígena americana e é sempre masculino."
+  },
+  "tf100-03": {
+   "word": "die Boa",
+   "translit": null,
+   "example": "Wie groß wird eine Boa im Urwald?",
+   "examplePt": "Que tamanho tem uma jiboia na floresta tropical?",
+   "pron": "BÔ-a — 'o' longo",
+   "curiosity": "Boa constrictor é o nome científico da jiboia."
+  },
+  "tf100-04": {
+   "word": "der Riesenotter",
+   "translit": null,
+   "example": "Der Riesenotter fischt in den Flüssen Südamerikas.",
+   "examplePt": "A ariranha pesca nos rios da América do Sul.",
+   "pron": "RI-zen-Ó-ta — 'ie' longo",
+   "curiosity": "Riese é 'gigante' e Otter é 'lontra': a lontra gigante."
+  },
+  "tf100-05": {
+   "word": "der Ameisenbär",
+   "translit": null,
+   "example": "Der Ameisenbär schleckt Ameisen mit der langen Zunge.",
+   "examplePt": "O tamanduá lambe formigas com a língua comprida.",
+   "pron": "A-mai-zen-BÉR — 'ei' soa 'ai'",
+   "curiosity": "Ameise é 'formiga' e Bär é 'urso': o 'urso de formigas'."
+  },
+  "tf100-06": {
+   "word": "das Gürteltier",
+   "translit": null,
+   "example": "Das Gürteltier rollt sich zu einer Kugel.",
+   "examplePt": "O tatu se enrola como uma bola.",
+   "pron": "GÜR-tel-TIR — 'ü' arredondado",
+   "curiosity": "Gürtel é 'cinto': o bicho parece usar cintas de couraça."
+  },
+  "tf100-07": {
+   "word": "der Jaguar",
+   "translit": null,
+   "example": "Der Jaguar schleicht leise durch den Dschungel.",
+   "examplePt": "A onça-pintada anda de mansinho pela selva.",
+   "pron": "JA-guar — 'j' soa 'i'",
+   "curiosity": "Jaguar vem do tupi-guarani e é também marca de carros."
+  },
+  "tf100-08": {
+   "word": "das Schnabeltier",
+   "translit": null,
+   "example": "Das Schnabeltier legt Eier und gibt Milch.",
+   "examplePt": "O ornitorrinco põe ovos e dá leite.",
+   "pron": "SHNA-bel-TIR — 'sch' soa 'x'",
+   "curiosity": "Schnabel é 'bico' e Tier é 'animal': o 'bicho de bico'."
+  },
+  "tf100-09": {
+   "word": "die Landschildkröte",
+   "translit": null,
+   "example": "Die Landschildkröte frisst gern frische Blätter.",
+   "examplePt": "O jabuti come com prazer folhas frescas.",
+   "pron": "LANT-shilt-KRÖ-te — 'ö' arredondado",
+   "curiosity": "Schildkröte é 'tartaruga'; Land indica que vive na terra."
+  },
+  "tf100-10": {
+   "word": "das Schuppentier",
+   "translit": null,
+   "example": "Das Schuppentier rollt sich bei Gefahr zusammen.",
+   "examplePt": "O pangolim se enrola em caso de perigo.",
+   "pron": "SHU-pen-TIR — 'sch' soa 'x'",
+   "curiosity": "Schuppe é 'escama': o pangolim é coberto de escamas de queratina."
+  },
   "tf11-01": {
    "word": "rot",
    "translit": null,
@@ -4002,6 +4082,3926 @@
    "examplePt": "Ela comprou uma raquete de tênis nova.",
    "pron": "TÉ-nis-xlê-ga — 'sch' soa 'x' e o 'er' final soa 'a'",
    "curiosity": "'Schläger' vem de 'schlagen' (bater): é o que bate na bola."
+  },
+  "tf51-01": {
+   "word": "der Basalt",
+   "translit": null,
+   "example": "Der schwarze Basalt entstand aus heißer Lava.",
+   "examplePt": "O basalto preto surgiu de lava quente.",
+   "pron": "ba-ZALT — 's' entre vogais soa 'z'; força no 'zalt'",
+   "curiosity": "Basalto é uma rocha vulcânica escura, muito comum no fundo dos oceanos."
+  },
+  "tf51-02": {
+   "word": "der Quarz",
+   "translit": null,
+   "example": "Ist dieser Quarz klar oder nur Glas?",
+   "examplePt": "Este quartzo é transparente ou só vidro?",
+   "pron": "KVARTS — 'qu' soa 'kv' e o 'z' final soa 'ts'",
+   "curiosity": "Relógios de quartzo (Quarzuhr) usam um cristal que vibra com eletricidade."
+  },
+  "tf51-03": {
+   "word": "der Obsidian",
+   "translit": null,
+   "example": "Der Obsidian bricht in sehr scharfe Kanten.",
+   "examplePt": "A obsidiana quebra em bordas muito afiadas.",
+   "pron": "op-si-di-AN — o 'b' final de sílaba soa 'p'",
+   "curiosity": "Obsidiana é vidro vulcânico; povos antigos faziam lâminas com ela."
+  },
+  "tf51-04": {
+   "word": "der Sandstein",
+   "translit": null,
+   "example": "Die alte Kirche besteht aus rotem Sandstein.",
+   "examplePt": "A igreja antiga é feita de arenito vermelho.",
+   "pron": "ZANT-chtain — 's' soa 'z', 'st' soa 'cht', 'ei' soa 'ai'",
+   "curiosity": "Sandstein junta Sand (areia) e Stein (pedra): o alemão cola palavras."
+  },
+  "tf51-05": {
+   "word": "der Schiefer",
+   "translit": null,
+   "example": "Das Dach ist mit grauem Schiefer gedeckt.",
+   "examplePt": "O telhado é coberto com xisto cinza.",
+   "pron": "XI-fa — 'sch' soa 'x', 'ie' é 'i' longo, 'er' final soa 'a'",
+   "curiosity": "Schiefer é um substantivo; já 'schief' é adjetivo e significa torto."
+  },
+  "tf51-06": {
+   "word": "der Schwefel",
+   "translit": null,
+   "example": "Vulkane riechen oft stark nach Schwefel.",
+   "examplePt": "Vulcões costumam cheirar forte a enxofre.",
+   "pron": "XVÊ-fel — 'schw' soa 'xv' e o 'e' é longo",
+   "curiosity": "O símbolo químico do enxofre é S, igual ao do alemão Schwefel."
+  },
+  "tf51-07": {
+   "word": "der Smaragd",
+   "translit": null,
+   "example": "Der Smaragd funkelt grün im Sonnenlicht.",
+   "examplePt": "A esmeralda brilha verde à luz do sol.",
+   "pron": "sma-RAKT — o 'g' final soa 'k'",
+   "curiosity": "'Smaragdgrün' descreve um verde intenso, cor de esmeralda."
+  },
+  "tf51-08": {
+   "word": "der Rubin",
+   "translit": null,
+   "example": "Trägt die Königin einen roten Rubin?",
+   "examplePt": "A rainha usa um rubi vermelho?",
+   "pron": "ru-BIN — 'r' gutural e força no 'bin'",
+   "curiosity": "'Rubinrot' é o adjetivo alemão para um vermelho bem profundo."
+  },
+  "tf51-09": {
+   "word": "der Saphir",
+   "translit": null,
+   "example": "Dieser Saphir ist blauer als das Meer.",
+   "examplePt": "Esta safira é mais azul que o mar.",
+   "pron": "ZA-fir — 's' soa 'z' e 'ph' soa 'f'",
+   "curiosity": "Em Saphir o 'ph' soa 'f', como em 'Telefon', hoje escrito com 'f'."
+  },
+  "tf51-10": {
+   "word": "der Amethyst",
+   "translit": null,
+   "example": "Ein violetter Amethyst lag auf dem Tisch.",
+   "examplePt": "Uma ametista violeta estava sobre a mesa.",
+   "pron": "a-me-TÜST — o 'y' soa como 'ü' (bico de 'i')",
+   "curiosity": "Amethyst é um quartzo roxo e é masculino: der Amethyst."
+  },
+  "tf52-01": {
+   "word": "die Steilküste",
+   "translit": null,
+   "example": "Weiße Kreide bildet die Steilküste auf Rügen.",
+   "examplePt": "Giz branco forma a falésia em Rügen.",
+   "pron": "XTAIL-kü-ste — 'st' soa 'cht', 'ei' soa 'ai', 'ü' bico de 'i'",
+   "curiosity": "As falésias de giz da ilha de Rügen são famosas no norte da Alemanha."
+  },
+  "tf52-02": {
+   "word": "die Landenge",
+   "translit": null,
+   "example": "Eine schmale Landenge verbindet beide Küsten.",
+   "examplePt": "Um istmo estreito liga as duas costas.",
+   "pron": "LAN-den-ge — 'g' final suave; 'en' quase mudo",
+   "curiosity": "O Isthmus von Panama é a Landenge mais famosa que liga dois continentes."
+  },
+  "tf52-03": {
+   "word": "die Bucht",
+   "translit": null,
+   "example": "Wir segeln heute in eine ruhige Bucht.",
+   "examplePt": "Hoje navegamos para uma enseada tranquila.",
+   "pron": "BURRT — 'u' curto e 'ch' como um 'h' forte, sem sílaba extra",
+   "curiosity": "'Bucht' vem de 'biegen' (curvar): é uma curva na costa."
+  },
+  "tf52-04": {
+   "word": "die Bai",
+   "translit": null,
+   "example": "Die Bai liegt zwischen zwei felsigen Kaps.",
+   "examplePt": "A baía fica entre dois cabos rochosos.",
+   "pron": "BAI — fale uma sílaba só, como 'bai' em 'baile'",
+   "curiosity": "'Bai' é um sinônimo mais raro de Bucht e vem do francês 'baie'."
+  },
+  "tf52-05": {
+   "word": "das Atoll",
+   "translit": null,
+   "example": "Das Atoll sieht von oben wie ein Ring aus.",
+   "examplePt": "O atol visto de cima parece um anel.",
+   "pron": "a-TÓL — força no 'tol' e 'll' é um 'l' só",
+   "curiosity": "Um Atoll é uma ilha de coral em forma de anel ao redor de uma lagoa."
+  },
+  "tf52-06": {
+   "word": "das Kap",
+   "translit": null,
+   "example": "Das Kap der Guten Hoffnung liegt in Afrika.",
+   "examplePt": "O Cabo da Boa Esperança fica na África.",
+   "pron": "KAP — curto, com 'p' firme no fim",
+   "curiosity": "'Kap der Guten Hoffnung' é o nome alemão do Cabo da Boa Esperança."
+  },
+  "tf52-07": {
+   "word": "das Ästuar",
+   "translit": null,
+   "example": "Wo wird die Elbe zum Ästuar?",
+   "examplePt": "Onde o Elba vira um estuário?",
+   "pron": "es-tu-AR — 'ä' soa como 'é' e o 'u' é curto",
+   "curiosity": "Ästuar é uma foz em forma de funil, onde o rio encontra o mar."
+  },
+  "tf52-08": {
+   "word": "die Nehrung",
+   "translit": null,
+   "example": "Kiefern und Dünen wachsen auf der Nehrung.",
+   "examplePt": "Pinheiros e dunas crescem na restinga.",
+   "pron": "NÊ-rung — 'eh' é 'ê' longo e o 'ng' soa nasal",
+   "curiosity": "A Kurische Nehrung é uma faixa de areia famosa no Mar Báltico."
+  },
+  "tf52-09": {
+   "word": "das Eiland",
+   "translit": null,
+   "example": "Nur ein Leuchtturmwärter wohnt auf dem Eiland.",
+   "examplePt": "Só um faroleiro mora na ilhota.",
+   "pron": "AI-lant — 'ei' soa 'ai' e o 'd' final soa 't'",
+   "curiosity": "'Eiland' é um sinônimo poético de 'Insel' e aparece em poemas."
+  },
+  "tf52-10": {
+   "word": "der Fjord",
+   "translit": null,
+   "example": "Der Fjord ist tief, eng und von Bergen umgeben.",
+   "examplePt": "O fiorde é fundo, estreito e cercado de montanhas.",
+   "pron": "FIORT — 'j' suave e 'd' final soa 't'",
+   "curiosity": "A palavra Fjord veio do norueguês, país conhecido por esses vales no mar."
+  },
+  "tf53-01": {
+   "word": "die Lava",
+   "translit": null,
+   "example": "Die glühende Lava fließt langsam den Hang hinunter.",
+   "examplePt": "A lava incandescente desce a encosta devagar.",
+   "pron": "LA-va — 'v' soa 'v' aqui; força no 'la'",
+   "curiosity": "Lava é a rocha derretida que escorre do vulcão e esfria virando basalto."
+  },
+  "tf53-02": {
+   "word": "das Magma",
+   "translit": null,
+   "example": "Das Magma liegt tief unter der Erde.",
+   "examplePt": "O magma fica bem fundo sob a terra.",
+   "pron": "MA-gma — 'g' bem marcado antes do 'm'",
+   "curiosity": "Magma é a rocha líquida no subsolo; ao sair do vulcão vira Lava."
+  },
+  "tf53-03": {
+   "word": "die Caldera",
+   "translit": null,
+   "example": "Hat dieser Vulkan eine große Caldera?",
+   "examplePt": "Este vulcão tem uma caldeira grande?",
+   "pron": "kal-DÊ-ra — 'c' soa 'k' e 'e' longo",
+   "curiosity": "Caldera vem do espanhol e significa 'caldeirão', que lembra o buraco enorme."
+  },
+  "tf53-04": {
+   "word": "der Seismograf",
+   "translit": null,
+   "example": "Der Seismograf zeichnet jedes kleine Beben auf.",
+   "examplePt": "O sismógrafo registra cada pequeno tremor.",
+   "pron": "sais-mo-GRAF — 'ei' soa 'ai' e 'f' no fim",
+   "curiosity": "Seismograph e Seismograf são aceitos na escrita, a segunda é mais nova."
+  },
+  "tf53-05": {
+   "word": "der Tsunami",
+   "translit": null,
+   "example": "Ein Tsunami kann ganze Küsten überfluten.",
+   "examplePt": "Um tsunami pode inundar costas inteiras.",
+   "pron": "tsu-NA-mi — 'ts' no começo e 'a' longo",
+   "curiosity": "Tsunami vem do japonês e significa 'onda do porto'."
+  },
+  "tf53-06": {
+   "word": "das Epizentrum",
+   "translit": null,
+   "example": "Wo genau liegt das Epizentrum des Bebens?",
+   "examplePt": "Onde fica exatamente o epicentro do tremor?",
+   "pron": "e-pi-TSÉN-trum — 'z' soa 'ts' e força no 'tsén'",
+   "curiosity": "Das Epizentrum fica na superfície, bem acima do foco do terremoto."
+  },
+  "tf53-07": {
+   "word": "die Fumarole",
+   "translit": null,
+   "example": "Aus der Fumarole steigt heißer Dampf auf.",
+   "examplePt": "Da fumarola sobe vapor quente.",
+   "pron": "fu-ma-RÔ-le — 'o' longo e 'e' final claro",
+   "curiosity": "Fumarolen são fendas no solo vulcânico por onde saem gases e vapor."
+  },
+  "tf53-08": {
+   "word": "die Kontinentalplatte",
+   "translit": null,
+   "example": "Jede Kontinentalplatte bewegt sich nur langsam.",
+   "examplePt": "Cada placa continental se move só devagar.",
+   "pron": "kon-ti-nen-TAL-plá-te — 'a' longo em 'tal'",
+   "curiosity": "Die Kontinentalplatten se movem uns poucos centímetros por ano."
+  },
+  "tf53-09": {
+   "word": "der Erdrutsch",
+   "translit": null,
+   "example": "Ein riesiger Erdrutsch kam nach dem Regen.",
+   "examplePt": "Um enorme deslizamento veio depois da chuva.",
+   "pron": "ÉRT-rutsch — 'd' soa 't', 'u' curto e 'tsch' como 'tch'",
+   "curiosity": "'Erdrutsch' junta Erde (terra) e rutschen (escorregar)."
+  },
+  "tf53-10": {
+   "word": "die Lawine",
+   "translit": null,
+   "example": "Die Lawine donnerte ins Tal hinab.",
+   "examplePt": "A avalanche trovejou vale abaixo.",
+   "pron": "la-VI-ne — 'w' soa 'v' e 'i' longo",
+   "curiosity": "Lawine é feminina: die Lawine; o plural é Lawinen."
+  },
+  "tf54-01": {
+   "word": "der Seetang",
+   "translit": null,
+   "example": "Der Seetang treibt in dicken Büscheln am Strand.",
+   "examplePt": "A alga marinha flutua em tufos grossos na praia.",
+   "pron": "ZÊ-tang — 's' soa 'z', 'ee' é 'ê' longo",
+   "curiosity": "Seetang é a alga usada no sushi, que no Japão se chama nori."
+  },
+  "tf54-02": {
+   "word": "das Plankton",
+   "translit": null,
+   "example": "Das Plankton ist die Nahrung vieler Wale.",
+   "examplePt": "O plâncton é o alimento de muitas baleias.",
+   "pron": "PLANK-ton — 'k' marcado antes do 'ton'",
+   "curiosity": "Plankton vem do grego e significa 'o que vagueia', pois flutua à deriva."
+  },
+  "tf54-03": {
+   "word": "die Seeanemone",
+   "translit": null,
+   "example": "Ein Clownfisch versteckt sich in der Seeanemone.",
+   "examplePt": "Um peixe-palhaço se esconde na anêmona-do-mar.",
+   "pron": "zê-a-ne-MÔ-ne — 'ee' é 'ê' e 'e' final soa",
+   "curiosity": "Die Seeanemone parece uma flor, mas é um animal."
+  },
+  "tf54-04": {
+   "word": "das Seepferdchen",
+   "translit": null,
+   "example": "Das Seepferdchen schwimmt fast aufrecht im Wasser.",
+   "examplePt": "O cavalo-marinho nada quase em pé na água.",
+   "pron": "ZÊ-pfér-tchen — 'pf' juntos; 'chen' suave",
+   "curiosity": "Das Seepferdchen é neutro por causa do sufixo -chen, que diminui."
+  },
+  "tf54-05": {
+   "word": "der Rochen",
+   "translit": null,
+   "example": "Wie gleitet der Rochen so leise durchs Wasser?",
+   "examplePt": "Como a arraia desliza tão quieta pela água?",
+   "pron": "RÔ-rren — 'ch' é um 'h' forte e 'o' longo",
+   "curiosity": "Rochen também é o plural: der Rochen, die Rochen, sem mudar."
+  },
+  "tf54-06": {
+   "word": "der Hammerhai",
+   "translit": null,
+   "example": "Der Hammerhai hat einen breiten, flachen Kopf.",
+   "examplePt": "O tubarão-martelo tem a cabeça larga e plana.",
+   "pron": "RRA-ma-rrai — 'h' aspirado e 'ai' ditongo",
+   "curiosity": "Hammerhai = Hammer (martelo) + Hai (tubarão), pela forma da cabeça."
+  },
+  "tf54-07": {
+   "word": "der Blauwal",
+   "translit": null,
+   "example": "Der Blauwal ist das größte Tier der Erde.",
+   "examplePt": "A baleia-azul é o maior animal da Terra.",
+   "pron": "BLAU-val — 'au' soa 'au' e 'w' soa 'v'",
+   "curiosity": "Der Blauwal é o maior animal que já se conheceu."
+  },
+  "tf54-08": {
+   "word": "die Qualle",
+   "translit": null,
+   "example": "Die Qualle trieb lautlos an den Strand.",
+   "examplePt": "A água-viva foi levada em silêncio até a praia.",
+   "pron": "KVA-le — 'qu' soa 'kv' e 'll' é um 'l'",
+   "curiosity": "Qualle é feminina: die Qualle; o plural é Quallen."
+  },
+  "tf54-09": {
+   "word": "der Seeigel",
+   "translit": null,
+   "example": "Pass auf den Seeigel zwischen den Felsen auf!",
+   "examplePt": "Cuidado com o ouriço-do-mar entre as rochas!",
+   "pron": "ZÊ-i-gel — 'ee' é 'ê'; 'g' final suave",
+   "curiosity": "Igel significa ouriço; Seeigel é o 'ouriço do mar'."
+  },
+  "tf54-10": {
+   "word": "der Seestern",
+   "translit": null,
+   "example": "Der Seestern hat fünf Arme und klebt am Felsen.",
+   "examplePt": "A estrela-do-mar tem cinco braços e gruda na rocha.",
+   "pron": "ZÊ-chtérn — 'st' soa 'cht' e 'ee' é 'ê'",
+   "curiosity": "Seestern = See (mar) + Stern (estrela)."
+  },
+  "tf55-01": {
+   "word": "der Monsun",
+   "translit": null,
+   "example": "Der Monsun bringt im Sommer viel Regen.",
+   "examplePt": "A monção traz muita chuva no verão.",
+   "pron": "mon-SUN — 'u' longo e força no 'sun'",
+   "curiosity": "Monsun vem do árabe 'mausim', que quer dizer 'estação'."
+  },
+  "tf55-02": {
+   "word": "die Trockenzeit",
+   "translit": null,
+   "example": "Die Trockenzeit dauert hier fast ein halbes Jahr.",
+   "examplePt": "A estiagem dura aqui quase meio ano.",
+   "pron": "TRO-ken-tsait — 'ck' soa 'k', 'z' soa 'ts' e 'ei' soa 'ai'",
+   "curiosity": "Trockenzeit = trocken (seco) + Zeit: a estação do ano sem chuva."
+  },
+  "tf55-03": {
+   "word": "das Polarlicht",
+   "translit": null,
+   "example": "Habt ihr schon einmal ein Polarlicht gesehen?",
+   "examplePt": "Vocês já viram uma aurora polar?",
+   "pron": "po-LAR-lirrt — 'ch' vira 'h' forte e o 'l' é claro",
+   "curiosity": "Polarlicht serve para aurora boreal (norte) e austral (sul)."
+  },
+  "tf55-04": {
+   "word": "die Fata Morgana",
+   "translit": null,
+   "example": "Die Fata Morgana zeigte einen See in der Wüste.",
+   "examplePt": "A miragem mostrou um lago no deserto.",
+   "pron": "FA-ta mor-GA-na — 'g' é duro como em 'gato'",
+   "curiosity": "Fata Morgana é um nome italiano, de uma fada das lendas da Sicília."
+  },
+  "tf55-05": {
+   "word": "der Schneesturm",
+   "translit": null,
+   "example": "Ein Schneesturm legte die ganze Stadt lahm.",
+   "examplePt": "Uma nevasca paralisou a cidade inteira.",
+   "pron": "XNÊ-chturm — 'sch' soa 'x' e 'st' soa 'cht'",
+   "curiosity": "Schneesturm = Schnee (neve) + Sturm (tempestade)."
+  },
+  "tf55-06": {
+   "word": "das Unwetter",
+   "translit": null,
+   "example": "Das Unwetter riss mehrere Bäume um.",
+   "examplePt": "A tempestade derrubou várias árvores.",
+   "pron": "UN-vé-ta — 'w' soa 'v' e 'er' final soa 'a'",
+   "curiosity": "Unwetter = un (não) + Wetter: um clima ruim e perigoso."
+  },
+  "tf55-07": {
+   "word": "die Gewitterwolke",
+   "translit": null,
+   "example": "Die dunkle Gewitterwolke wächst immer höher.",
+   "examplePt": "A nuvem de tempestade escura cresce cada vez mais.",
+   "pron": "ge-VI-ta-vol-ke — 'w' soa 'v' e 'er' soa 'a'",
+   "curiosity": "Gewitterwolke é o nome comum de uma nuvem cumulonimbus."
+  },
+  "tf55-08": {
+   "word": "die Brandung",
+   "translit": null,
+   "example": "Die Brandung schlägt laut gegen die Felsen.",
+   "examplePt": "A ressaca bate forte contra as rochas.",
+   "pron": "BRAN-dung — 'ng' nasal e 'u' curto",
+   "curiosity": "Brandung vem de 'branden': as ondas quebram e espumam na costa."
+  },
+  "tf55-09": {
+   "word": "die Böe",
+   "translit": null,
+   "example": "Eine Böe riss ihm den Hut vom Kopf.",
+   "examplePt": "Uma rajada arrancou o chapéu da cabeça dele.",
+   "pron": "BÖ-e — 'ö' soa como 'é' com os lábios em 'u'",
+   "curiosity": "Böe é feminina em alemão: die Böe; o plural é Böen."
+  },
+  "tf55-10": {
+   "word": "der Dunst",
+   "translit": null,
+   "example": "Morgens liegt Dunst über dem stillen See.",
+   "examplePt": "De manhã uma névoa paira sobre o lago calmo.",
+   "pron": "DUNST — 'u' curto e 'st' final é 'st', não 'cht'",
+   "curiosity": "Dunst também descreve a poluição visível sobre cidades grandes."
+  },
+  "tf56-01": {
+   "word": "die Milchstraße",
+   "translit": null,
+   "example": "Die Milchstraße leuchtet in klaren Nächten.",
+   "examplePt": "A Via Láctea brilha em noites claras.",
+   "pron": "MILCH-chtrá-sse — 'ch' é 'h' forte, 'st' soa 'cht', 'ß' soa 's'",
+   "curiosity": "Milchstraße = Milch (leite) + Straße (rua): uma 'rua de leite' no céu."
+  },
+  "tf56-02": {
+   "word": "der Quasar",
+   "translit": null,
+   "example": "Ein Quasar strahlt heller als eine ganze Galaxie.",
+   "examplePt": "Um quasar brilha mais que uma galáxia inteira.",
+   "pron": "KVA-zar — 'qu' soa 'kv' e 's' soa 'z'",
+   "curiosity": "Quasar nasce de um buraco negro que engole matéria no centro de uma galáxia."
+  },
+  "tf56-03": {
+   "word": "der Pulsar",
+   "translit": null,
+   "example": "Der Pulsar sendet regelmäßige Signale ins All.",
+   "examplePt": "O pulsar envia sinais regulares ao espaço.",
+   "pron": "PUL-zar — 's' soa 'z' e 'u' curto",
+   "curiosity": "Pulsar é uma estrela de nêutrons que gira e emite pulsos de rádio."
+  },
+  "tf56-04": {
+   "word": "der Weiße Zwerg",
+   "translit": null,
+   "example": "Der Weiße Zwerg ist klein, aber sehr heiß.",
+   "examplePt": "A anã branca é pequena, mas muito quente.",
+   "pron": "VAI-sse TSVÉRK — 'w' soa 'v', 'ß' soa 's', 'zw' soa 'tsv'",
+   "curiosity": "Weißer Zwerg: o adjetivo muda, por isso 'ein Weißer Zwerg'."
+  },
+  "tf56-05": {
+   "word": "der Rote Riese",
+   "translit": null,
+   "example": "Wird unsere Sonne einmal ein Roter Riese?",
+   "examplePt": "Nosso Sol vai virar um dia uma gigante vermelha?",
+   "pron": "RÔ-te RI-ze — 'ie' é 'i' longo e 's' soa 'z'",
+   "curiosity": "Em alemão, Riese também é a palavra de 'gigante' dos contos de fadas."
+  },
+  "tf56-06": {
+   "word": "der Sternhaufen",
+   "translit": null,
+   "example": "Im Fernrohr sieht man den Sternhaufen deutlich.",
+   "examplePt": "No telescópio vê-se o aglomerado estelar com nitidez.",
+   "pron": "CHTÉRN-hau-fen — 'st' soa 'cht' e 'h' aspirado",
+   "curiosity": "Haufen é 'monte'; Sternhaufen é literalmente um 'monte de estrelas'."
+  },
+  "tf56-07": {
+   "word": "der Asteroidengürtel",
+   "translit": null,
+   "example": "Der Asteroidengürtel liegt zwischen Mars und Jupiter.",
+   "examplePt": "O cinturão de asteroides fica entre Marte e Júpiter.",
+   "pron": "as-te-ro-I-den-gür-tel — 'ü' bico de 'i'; 'oi' em Asteroiden",
+   "curiosity": "Gürtel é cinto, por isso o cinturão de asteroides se chama assim."
+  },
+  "tf56-08": {
+   "word": "der Doppelstern",
+   "translit": null,
+   "example": "Der Doppelstern besteht aus zwei Sonnen.",
+   "examplePt": "A estrela binária é formada por dois sóis.",
+   "pron": "DO-pel-chtérn — 'pp' é um 'p' e 'st' soa 'cht'",
+   "curiosity": "Doppel significa duplo, como em Doppelbett (cama de casal)."
+  },
+  "tf56-09": {
+   "word": "die totale Sonnenfinsternis",
+   "translit": null,
+   "example": "Wann sehen wir die nächste totale Sonnenfinsternis?",
+   "examplePt": "Quando veremos o próximo eclipse solar total?",
+   "pron": "to-TÁ-le ZO-nen-FIN-ster-nis — 's' vira 'z' e 'nis' no fim",
+   "curiosity": "Finsternis quer dizer escuridão, por isso o termo tem sentido literal."
+  },
+  "tf56-10": {
+   "word": "die Mondfinsternis",
+   "translit": null,
+   "example": "Bei der Mondfinsternis wird der Mond rötlich.",
+   "examplePt": "No eclipse lunar a Lua fica avermelhada.",
+   "pron": "MONT-fin-ster-nis — 'd' soa 't' e 'ei' não aparece",
+   "curiosity": "Mondfinsternis: o Mond (lua) fica na sombra da Terra."
+  },
+  "tf57-01": {
+   "word": "der Merkur",
+   "translit": null,
+   "example": "Der Merkur ist der kleinste Planet im Sonnensystem.",
+   "examplePt": "Mercúrio é o menor planeta do Sistema Solar.",
+   "pron": "mér-KUR — força no 'kur' e 'r' gutural",
+   "curiosity": "Merkur é o planeta, mas o metal se diz Quecksilber ('prata viva')."
+  },
+  "tf57-02": {
+   "word": "die Venus",
+   "translit": null,
+   "example": "Die Venus leuchtet abends hell am Himmel.",
+   "examplePt": "Vênus brilha forte no céu à noite.",
+   "pron": "VÊ-nus — 'v' soa 'v' e 'e' longo",
+   "curiosity": "Die Venus é chamada 'Abendstern' quando brilha ao entardecer."
+  },
+  "tf57-03": {
+   "word": "der Mars",
+   "translit": null,
+   "example": "Auf dem Mars ist die Erde rostrot.",
+   "examplePt": "Em Marte o solo é vermelho como ferrugem.",
+   "pron": "MARS — 'r' gutural e 's' final fraco",
+   "curiosity": "Die Marsmenschen são os 'homenzinhos de Marte' das histórias de ficção."
+  },
+  "tf57-04": {
+   "word": "der Jupiter",
+   "translit": null,
+   "example": "Der Jupiter ist der größte Planet überhaupt.",
+   "examplePt": "Júpiter é o maior planeta de todos.",
+   "pron": "IU-pi-ter — 'j' soa 'i' e 'u' longo",
+   "curiosity": "Em alemão o 'j' soa 'i': Jupiter é 'IU-pi-ta'."
+  },
+  "tf57-05": {
+   "word": "der Saturn",
+   "translit": null,
+   "example": "Der Saturn trägt riesige Ringe aus Eis.",
+   "examplePt": "Saturno tem anéis enormes de gelo.",
+   "pron": "za-TURN — 's' soa 'z' e 'r' gutural",
+   "curiosity": "Saturn é masculino, assim como quase todos os planetas, mas Venus é feminino."
+  },
+  "tf57-06": {
+   "word": "der Uranus",
+   "translit": null,
+   "example": "Wie kalt ist es wohl auf dem Uranus?",
+   "examplePt": "Quão frio será em Urano?",
+   "pron": "U-ra-nus — 'u' longo no começo",
+   "curiosity": "Der Uranus gira deitado de lado, diferente dos outros planetas."
+  },
+  "tf57-07": {
+   "word": "der Neptun",
+   "translit": null,
+   "example": "Der Neptun ist von der Sonne am weitesten entfernt.",
+   "examplePt": "Netuno é o mais distante do Sol.",
+   "pron": "nép-TUN — 'p' é pronunciado no meio",
+   "curiosity": "Neptun é azul por causa do metano na atmosfera."
+  },
+  "tf57-08": {
+   "word": "der Pluto",
+   "translit": null,
+   "example": "Der Pluto gilt heute als Zwergplanet.",
+   "examplePt": "Plutão hoje é considerado um planeta anão.",
+   "pron": "PLU-to — 'u' longo",
+   "curiosity": "Zwergplanet quer dizer 'planeta anão'; Zwerg é o anão dos contos."
+  },
+  "tf57-09": {
+   "word": "der Phobos",
+   "translit": null,
+   "example": "Der Phobos kreist sehr nah um den Mars.",
+   "examplePt": "Fobos gira muito perto de Marte.",
+   "pron": "FÔ-bos — 'ph' soa 'f' e 'o' longo",
+   "curiosity": "Phobos é uma das duas luas de Marte; a outra é Deimos."
+  },
+  "tf57-10": {
+   "word": "der Titan",
+   "translit": null,
+   "example": "Es regnet flüssiges Methan auf dem Titan.",
+   "examplePt": "Chove metano líquido em Titã.",
+   "pron": "ti-TAN — 'i' curto e força no 'tan'",
+   "curiosity": "Titan é a maior lua de Saturno e tem atmosfera densa."
+  },
+  "tf58-01": {
+   "word": "die Raumfähre",
+   "translit": null,
+   "example": "Die Raumfähre landete wie ein großes Flugzeug.",
+   "examplePt": "O ônibus espacial pousou como um grande avião.",
+   "pron": "RAUM-fé-re — 'au' soa 'au' e 'ä' soa 'é'",
+   "curiosity": "Fähre também é a balsa; Raumfähre é uma 'balsa do espaço'."
+  },
+  "tf58-02": {
+   "word": "die Mondlandefähre",
+   "translit": null,
+   "example": "Die Mondlandefähre setzte sanft auf dem Boden auf.",
+   "examplePt": "O módulo lunar pousou suavemente no chão.",
+   "pron": "MONT-lan-de-fé-re — 'd' final soa 't'",
+   "curiosity": "Palavra longa, mas simples: Mond + Landung + Fähre."
+  },
+  "tf58-03": {
+   "word": "die Raumstation",
+   "translit": null,
+   "example": "Die Raumstation kreist um die Erde.",
+   "examplePt": "A estação espacial gira em torno da Terra.",
+   "pron": "RAUM-chta-tsion — 'st' soa 'cht' e 'ti' soa 'tsi'",
+   "curiosity": "Raum significa 'espaço' e também 'cômodo' de uma casa."
+  },
+  "tf58-04": {
+   "word": "die Raumsonde",
+   "translit": null,
+   "example": "Die Raumsonde fliegt seit Jahren zum Saturn.",
+   "examplePt": "A sonda espacial voa há anos até Saturno.",
+   "pron": "RAUM-zon-de — 's' soa 'z'",
+   "curiosity": "Sonde também é a sonda médica: o mesmo nome para duas coisas."
+  },
+  "tf58-05": {
+   "word": "der Marsrover",
+   "translit": null,
+   "example": "Der Marsrover sammelt Steine auf dem roten Planeten.",
+   "examplePt": "O rover marciano coleta pedras no planeta vermelho.",
+   "pron": "MARS-rôu-ver — 'r' gutural e 'ov' como 'ôu'",
+   "curiosity": "Marsrover vem do inglês, e é pronunciado quase como lá."
+  },
+  "tf58-06": {
+   "word": "die Startrampe",
+   "translit": null,
+   "example": "Die Rakete steht fertig auf der Startrampe.",
+   "examplePt": "O foguete está pronto na base de lançamento.",
+   "pron": "CHTART-ram-pe — 'st' soa 'cht'",
+   "curiosity": "Rampe é rampa; Startrampe é a plataforma de onde o foguete sai."
+  },
+  "tf58-07": {
+   "word": "die Raumkapsel",
+   "translit": null,
+   "example": "Die Raumkapsel fiel mit einem Fallschirm ins Meer.",
+   "examplePt": "A cápsula espacial caiu no mar com paraquedas.",
+   "pron": "RAUM-kap-sel — 'k' firme e 'p' marcado",
+   "curiosity": "Fallschirm quer dizer paraquedas: 'guarda-chuva de queda'."
+  },
+  "tf58-08": {
+   "word": "die Parabolantenne",
+   "translit": null,
+   "example": "Die Parabolantenne zeigt direkt zum Himmel.",
+   "examplePt": "A antena parabólica aponta direto para o céu.",
+   "pron": "pa-ra-BÔL-an-té-ne — 'ô' longo e 'e' final soa",
+   "curiosity": "Parabol vem do grego; a antena é um espelho curvo."
+  },
+  "tf58-09": {
+   "word": "die Mondflagge",
+   "translit": null,
+   "example": "Die Mondflagge steht noch immer im Staub.",
+   "examplePt": "A bandeira lunar ainda está de pé na poeira.",
+   "pron": "MONT-fla-ge — 'd' soa 't' e 'g' suave",
+   "curiosity": "Flagge é a bandeira de navio ou de mastro; Fahne também existe."
+  },
+  "tf58-10": {
+   "word": "das Kontrollzentrum",
+   "translit": null,
+   "example": "Im Kontrollzentrum blicken alle auf die Bildschirme.",
+   "examplePt": "No centro de controle todos olham as telas.",
+   "pron": "kon-TROL-tsén-trum — 'z' soa 'ts'",
+   "curiosity": "Kontrolle é 'controle', e a palavra veio do francês."
+  },
+  "tf59-01": {
+   "word": "das Kronendach",
+   "translit": null,
+   "example": "Das Kronendach schützt den Wald vor starkem Regen.",
+   "examplePt": "O dossel protege a floresta da chuva forte.",
+   "pron": "KRÔ-nen-dach — 'ch' é um 'h' forte",
+   "curiosity": "Kronendach quer dizer 'teto de copas' de árvores."
+  },
+  "tf59-02": {
+   "word": "das Unterholz",
+   "translit": null,
+   "example": "Im Unterholz wachsen Farne und junge Bäume.",
+   "examplePt": "No sub-bosque crescem samambaias e árvores jovens.",
+   "pron": "UN-ta-rrolts — 'h' aspirado e 'z' soa 'ts'",
+   "curiosity": "Unterholz = unter (embaixo) + Holz (madeira) no sentido de bosque."
+  },
+  "tf59-03": {
+   "word": "die Laubstreu",
+   "translit": null,
+   "example": "Pilze wachsen gern in der feuchten Laubstreu.",
+   "examplePt": "Cogumelos gostam de crescer na serapilheira úmida.",
+   "pron": "LAUP-chtroi — 'b' soa 'p', 'eu' soa 'oi'",
+   "curiosity": "Laub é a folhagem das árvores que perdem as folhas no outono."
+  },
+  "tf59-04": {
+   "word": "der Humus",
+   "translit": null,
+   "example": "Dunkler Humus macht die Erde besonders fruchtbar.",
+   "examplePt": "O húmus escuro torna a terra muito fértil.",
+   "pron": "RRU-mus — 'h' aspirado e 'u' longo",
+   "curiosity": "Humus vem do latim e quer dizer 'terra'."
+  },
+  "tf59-05": {
+   "word": "die Liane",
+   "translit": null,
+   "example": "Die Liane hängt von einem hohen Ast herab.",
+   "examplePt": "O cipó pende de um galho alto.",
+   "pron": "li-A-ne — 'ia' em duas sílabas",
+   "curiosity": "Liane aparece em histórias de selva, onde heróis se penduram nela."
+  },
+  "tf59-06": {
+   "word": "die Lichtung",
+   "translit": null,
+   "example": "Drei Rehe grasen auf der Lichtung.",
+   "examplePt": "Três cervos pastam na clareira.",
+   "pron": "LIR-tung — 'ch' é um 'h' forte e 'ng' nasal",
+   "curiosity": "Lichtung vem de 'licht' (claro): um lugar onde entra luz na mata."
+  },
+  "tf59-07": {
+   "word": "die Flechte",
+   "translit": null,
+   "example": "Die Flechte wächst auf Stein und alter Rinde.",
+   "examplePt": "O líquen cresce em pedra e casca velha.",
+   "pron": "FLÉR-te — 'ch' é um 'h' forte e 'e' curto",
+   "curiosity": "Die Flechte é um acordo entre um fungo e uma alga."
+  },
+  "tf59-08": {
+   "word": "der Epiphyt",
+   "translit": null,
+   "example": "Der Epiphyt wächst hoch oben auf einem Ast.",
+   "examplePt": "A epífita cresce no alto, sobre um galho.",
+   "pron": "e-pi-FÜT — 'y' soa 'ü', 'ph' soa 'f'",
+   "curiosity": "Epiphyten não são parasitas: usam a árvore só como apoio."
+  },
+  "tf59-09": {
+   "word": "die Brettwurzel",
+   "translit": null,
+   "example": "Eine Brettwurzel stützt den riesigen Urwaldbaum.",
+   "examplePt": "Uma raiz tabular apoia a árvore gigante da selva.",
+   "pron": "BRÉT-vur-tsel — 'w' soa 'v' e 'z' soa 'ts'",
+   "curiosity": "Brett é tábua e Wurzel é raiz: a raiz parece uma tábua."
+  },
+  "tf59-10": {
+   "word": "der Pflanzensaft",
+   "translit": null,
+   "example": "Der Pflanzensaft steigt langsam im Stamm nach oben.",
+   "examplePt": "A seiva sobe devagar pelo tronco.",
+   "pron": "PFLAN-tsen-zaft — 'pf' juntos e 'z' soa 'ts'",
+   "curiosity": "Pflanzensaft = Pflanze (planta) + Saft (suco)."
+  },
+  "tf60-01": {
+   "word": "die Taiga",
+   "translit": null,
+   "example": "In der Taiga wachsen endlose Nadelwälder.",
+   "examplePt": "Na taiga crescem florestas intermináveis de coníferas.",
+   "pron": "TAI-ga — 'ai' ditongo e 'g' duro",
+   "curiosity": "Taiga veio do russo e designa a floresta fria do Norte."
+  },
+  "tf60-02": {
+   "word": "die Steppe",
+   "translit": null,
+   "example": "Weit und breit sieht man nur die Steppe.",
+   "examplePt": "Por toda parte se vê só a estepe.",
+   "pron": "CHTÉ-pe — 'st' soa 'cht' e 'pp' é um 'p'",
+   "curiosity": "Steppe é feminina e quase sempre fica com plural 'Steppen'."
+  },
+  "tf60-03": {
+   "word": "die Caatinga",
+   "translit": null,
+   "example": "Die Caatinga liegt im Nordosten Brasiliens.",
+   "examplePt": "A caatinga fica no nordeste do Brasil.",
+   "pron": "ka-a-TIN-ga — pronuncie as duas vogais 'a' separadas",
+   "curiosity": "Caatinga vem do tupi e quer dizer 'mata branca'."
+  },
+  "tf60-04": {
+   "word": "der Cerrado",
+   "translit": null,
+   "example": "Im Cerrado leben viele seltene Tiere.",
+   "examplePt": "No cerrado vivem muitos animais raros.",
+   "pron": "ser-RA-do — 'c' soa 's' no alemão e 'rr' é gutural",
+   "curiosity": "Cerrado é palavra portuguesa e aparece no alemão sem tradução."
+  },
+  "tf60-05": {
+   "word": "die Pampa",
+   "translit": null,
+   "example": "Gauchos reiten durch die weite Pampa.",
+   "examplePt": "Gaúchos cavalgam pelo vasto pampa.",
+   "pron": "PAM-pa — 'p' firme duas vezes",
+   "curiosity": "Pampa vem do quíchua e quer dizer 'planície'."
+  },
+  "tf60-06": {
+   "word": "das Pantanal",
+   "translit": null,
+   "example": "Das Pantanal ist ein riesiges Feuchtgebiet.",
+   "examplePt": "O Pantanal é uma enorme área alagada.",
+   "pron": "pan-ta-NAL — força no 'nal'",
+   "curiosity": "O Pantanal é uma das maiores áreas alagadas do mundo."
+  },
+  "tf60-07": {
+   "word": "der Atlantische Regenwald",
+   "translit": null,
+   "example": "Der Atlantische Regenwald zieht sich an der Küste entlang.",
+   "examplePt": "A Mata Atlântica se estende ao longo da costa.",
+   "pron": "at-LAN-ti-she RÊ-gen-valt — 'sch' soa 'x' e 'w' soa 'v'",
+   "curiosity": "Regenwald = Regen (chuva) + Wald (floresta)."
+  },
+  "tf60-08": {
+   "word": "das Altiplano",
+   "translit": null,
+   "example": "Auf dem Altiplano ist die Luft sehr dünn.",
+   "examplePt": "No altiplano o ar é muito rarefeito.",
+   "pron": "al-ti-PLA-no — 'p' firme e 'a' longo",
+   "curiosity": "Altiplano é uma palavra espanhola para as altas planícies dos Andes."
+  },
+  "tf60-09": {
+   "word": "der Mangrovenwald",
+   "translit": null,
+   "example": "Im Mangrovenwald stehen die Wurzeln im Salzwasser.",
+   "examplePt": "No manguezal as raízes ficam na água salgada.",
+   "pron": "man-GRÔ-ven-valt — 'v' soa 'v' e 'd' final soa 't'",
+   "curiosity": "Mangrovenwald = Mangrove + Wald: floresta que cresce na água salgada."
+  },
+  "tf60-10": {
+   "word": "die Felsflur",
+   "translit": null,
+   "example": "Seltene Blumen blühen auf der Felsflur.",
+   "examplePt": "Flores raras florescem no campo rupestre.",
+   "pron": "FÉLS-flur — 's' fraco entre 'l' e 'f'",
+   "curiosity": "Flur é um campo aberto, mas também o corredor de uma casa."
+  },
+  "tf61-01": {
+   "word": "der Schädel",
+   "translit": null,
+   "example": "Der Schädel schützt das Gehirn wie ein Helm.",
+   "examplePt": "O crânio protege o cérebro como um capacete.",
+   "pron": "XÊ-del — 'sch' soa 'x' e 'ä' soa 'ê'",
+   "curiosity": "Schädel é o crânio; 'Totenkopf' é a caveira dos piratas."
+  },
+  "tf61-02": {
+   "word": "der Oberschenkelknochen",
+   "translit": null,
+   "example": "Der Oberschenkelknochen ist der längste Knochen.",
+   "examplePt": "O fêmur é o osso mais longo.",
+   "pron": "Ô-ba-chén-kel-kno-rren — 'ch' é 'h' forte e 'kn' tem 'k' audível",
+   "curiosity": "Em alemão, 'Femur' também existe, mas é termo médico."
+  },
+  "tf61-03": {
+   "word": "das Schlüsselbein",
+   "translit": null,
+   "example": "Er brach sich beim Sturz das Schlüsselbein.",
+   "examplePt": "Ele quebrou a clavícula na queda.",
+   "pron": "XLÜ-sel-bain — 'sch' soa 'x', 'ü' bico de 'i' e 'ei' soa 'ai'",
+   "curiosity": "Schlüsselbein = Schlüssel (chave) + Bein (osso/perna), pela forma de chave."
+  },
+  "tf61-04": {
+   "word": "der Oberarmknochen",
+   "translit": null,
+   "example": "Der Oberarmknochen verbindet Schulter und Ellbogen.",
+   "examplePt": "O úmero liga o ombro ao cotovelo.",
+   "pron": "Ô-ba-arm-kno-rren — 'ch' é 'h' forte",
+   "curiosity": "Oberarmknochen = Oberarm (braço) + Knochen (osso)."
+  },
+  "tf61-05": {
+   "word": "das Schienbein",
+   "translit": null,
+   "example": "Beim Fußball tut das Schienbein oft weh.",
+   "examplePt": "No futebol a tíbia costuma doer.",
+   "pron": "XIN-bain — 'sch' soa 'x', 'ie' é 'i' longo",
+   "curiosity": "Schiene é tala ou trilho: o osso é uma 'tala' reta da perna."
+  },
+  "tf61-06": {
+   "word": "der Unterkiefer",
+   "translit": null,
+   "example": "Der Unterkiefer bewegt sich beim Kauen.",
+   "examplePt": "A mandíbula se mexe ao mastigar.",
+   "pron": "UN-ta-ki-fa — 'ie' é 'i' longo e 'er' final soa 'a'",
+   "curiosity": "Kiefer também é o pinheiro; o contexto diz qual é."
+  },
+  "tf61-07": {
+   "word": "die Kniescheibe",
+   "translit": null,
+   "example": "Die Kniescheibe sitzt vorn am Knie.",
+   "examplePt": "A patela fica na frente do joelho.",
+   "pron": "KNI-chai-be — o 'k' de 'kn' é audível",
+   "curiosity": "Scheibe é disco ou fatia: a patela é uma 'fatia do joelho'."
+  },
+  "tf61-08": {
+   "word": "das Brustbein",
+   "translit": null,
+   "example": "Was liegt hinter dem Brustbein?",
+   "examplePt": "O que fica atrás do esterno?",
+   "pron": "BRUST-bain — 'u' curto e 'ei' soa 'ai'",
+   "curiosity": "Brustbein = Brust (peito) + Bein (osso)."
+  },
+  "tf61-09": {
+   "word": "der Wirbel",
+   "translit": null,
+   "example": "Jeder Wirbel der Wirbelsäule hat ein Loch.",
+   "examplePt": "Cada vértebra da coluna tem um buraco.",
+   "pron": "VIR-bel — 'w' soa 'v'",
+   "curiosity": "Wirbel também é redemoinho, como na água."
+  },
+  "tf61-10": {
+   "word": "das Becken",
+   "translit": null,
+   "example": "Das Becken trägt den Oberkörper beim Sitzen.",
+   "examplePt": "A pelve sustenta o tronco ao sentar.",
+   "pron": "BÉ-ken — 'e' curto e 'ck' soa 'k'",
+   "curiosity": "Becken é também a bacia de uma pia e o prato da bateria."
+  },
+  "tf62-01": {
+   "word": "die Gallenblase",
+   "translit": null,
+   "example": "Die Gallenblase speichert Flüssigkeit für die Verdauung.",
+   "examplePt": "A vesícula biliar guarda líquido para a digestão.",
+   "pron": "GA-len-bla-ze — 's' soa 'z' e 'll' é um 'l'",
+   "curiosity": "Galle também significa 'bile' e 'fel', como em 'bitter wie Galle'."
+  },
+  "tf62-02": {
+   "word": "der Kehlkopf",
+   "translit": null,
+   "example": "Im Kehlkopf entstehen die Töne der Stimme.",
+   "examplePt": "Na laringe nascem os sons da voz.",
+   "pron": "KÊL-kopf — 'eh' é 'ê' longo",
+   "curiosity": "Kehle é garganta e Kopf, cabeça: o termo é 'cabeça da garganta'."
+  },
+  "tf62-03": {
+   "word": "der Rachen",
+   "translit": null,
+   "example": "Der Arzt schaut in den Rachen des Kindes.",
+   "examplePt": "O médico olha a faringe da criança.",
+   "pron": "RA-rren — 'ch' é um 'h' forte e 'r' gutural",
+   "curiosity": "Rachen é a garganta vista ao abrir a boca; Kehle é a de dentro."
+  },
+  "tf62-04": {
+   "word": "die Schilddrüse",
+   "translit": null,
+   "example": "Die Schilddrüse sitzt vorn am Hals.",
+   "examplePt": "A tireoide fica na frente do pescoço.",
+   "pron": "XILT-drü-ze — 'sch' soa 'x' e 'ü' bico de 'i'",
+   "curiosity": "Schild é escudo: a glândula tem forma de escudo."
+  },
+  "tf62-05": {
+   "word": "die Mandel",
+   "translit": null,
+   "example": "Schmerzt die Mandel beim Schlucken?",
+   "examplePt": "A amígdala dói ao engolir?",
+   "pron": "MAN-del — 'a' curto",
+   "curiosity": "Mandel também é a amêndoa, pela forma parecida."
+  },
+  "tf62-06": {
+   "word": "der Blinddarm",
+   "translit": null,
+   "example": "Der Blinddarm musste im Krankenhaus entfernt werden.",
+   "examplePt": "O apêndice teve de ser removido no hospital.",
+   "pron": "BLINT-darm — 'd' final soa 't'",
+   "curiosity": "Blinddarm significa 'intestino cego', pois tem um fim fechado."
+  },
+  "tf62-07": {
+   "word": "das Zwerchfell",
+   "translit": null,
+   "example": "Das Zwerchfell hilft beim Atmen.",
+   "examplePt": "O diafragma ajuda na respiração.",
+   "pron": "TSVÉRR-fél — 'zw' soa 'tsv' e 'ch' é 'h' forte",
+   "curiosity": "Schluckauf vem quando o Zwerchfell se contrai de repente."
+  },
+  "tf62-08": {
+   "word": "die Aorta",
+   "translit": null,
+   "example": "Die Aorta bringt Blut vom Herzen in den Körper.",
+   "examplePt": "A aorta leva sangue do coração ao corpo.",
+   "pron": "a-OR-ta — 'ao' em duas sílabas",
+   "curiosity": "Aorta vem do grego e é a maior artéria do corpo."
+  },
+  "tf62-09": {
+   "word": "der Dickdarm",
+   "translit": null,
+   "example": "Der Dickdarm nimmt dem Essen das Wasser.",
+   "examplePt": "O cólon retira a água dos alimentos.",
+   "pron": "DIK-darm — 'ck' soa 'k' e 'a' longo",
+   "curiosity": "Dickdarm = dick (grosso) + Darm (intestino)."
+  },
+  "tf62-10": {
+   "word": "die Bronchie",
+   "translit": null,
+   "example": "Ein Husten reizt die Bronchie.",
+   "examplePt": "Uma tosse irrita o brônquio.",
+   "pron": "BRON-rri-e — 'ch' é 'h' forte",
+   "curiosity": "Bronchie tem plural em -n: die Bronchien, com 'i' e 'e' separados."
+  },
+  "tf63-01": {
+   "word": "der Bizeps",
+   "translit": null,
+   "example": "Sein Bizeps wird beim Heben dick.",
+   "examplePt": "O bíceps dele fica grosso ao levantar peso.",
+   "pron": "BI-tséps — 'z' soa 'ts'",
+   "curiosity": "Bizeps é a palavra de 'dois cabeças', do latim."
+  },
+  "tf63-02": {
+   "word": "der Trizeps",
+   "translit": null,
+   "example": "Der Trizeps streckt den Arm.",
+   "examplePt": "O tríceps estica o braço.",
+   "pron": "TRI-tséps — 'z' soa 'ts'",
+   "curiosity": "Trizeps tem três 'cabeças' de músculo."
+  },
+  "tf63-03": {
+   "word": "der Deltamuskel",
+   "translit": null,
+   "example": "Der Deltamuskel liegt über dem Schultergelenk.",
+   "examplePt": "O deltoide fica sobre a articulação do ombro.",
+   "pron": "DÉL-ta-mus-kel — 'u' curto",
+   "curiosity": "Deltamuskel tem a forma do delta grego, um triângulo."
+  },
+  "tf63-04": {
+   "word": "die Wade",
+   "translit": null,
+   "example": "Meine Wade tut nach dem Lauf weh.",
+   "examplePt": "Minha panturrilha dói depois da corrida.",
+   "pron": "VA-de — 'w' soa 'v'",
+   "curiosity": "Wadenkrampf é a câimbra na panturrilha."
+  },
+  "tf63-05": {
+   "word": "der Ellbogen",
+   "translit": null,
+   "example": "Er stützt den Ellbogen auf den Tisch.",
+   "examplePt": "Ele apoia o cotovelo na mesa.",
+   "pron": "ÉL-bô-guen — 'll' é 'l' e 'o' longo",
+   "curiosity": "Ellbogen vem de Elle (antebraço) + Bogen (arco)."
+  },
+  "tf63-06": {
+   "word": "der Knöchel",
+   "translit": null,
+   "example": "Ihr Knöchel schwoll nach dem Sturz an.",
+   "examplePt": "O tornozelo dela inchou depois da queda.",
+   "pron": "KNÖ-rrel — 'ö' soa como 'é' com lábios em 'u' e 'ch' é um 'h'",
+   "curiosity": "Knöchel também é a articulação dos dedos da mão."
+  },
+  "tf63-07": {
+   "word": "die Hüfte",
+   "translit": null,
+   "example": "Tanzen bewegt die Hüfte und die Knie.",
+   "examplePt": "Dançar mexe o quadril e os joelhos.",
+   "pron": "RRÜF-te — 'ü' bico de 'i' e 'h' aspirado",
+   "curiosity": "Hüfte aparece em 'Hüftgold', gorduras jocosas na cintura."
+  },
+  "tf63-08": {
+   "word": "das Handgelenk",
+   "translit": null,
+   "example": "Sie trägt eine Uhr am linken Handgelenk.",
+   "examplePt": "Ela usa um relógio no pulso esquerdo.",
+   "pron": "RRANT-ge-lénk — 'd' soa 't'",
+   "curiosity": "Gelenk é articulação; Handgelenk é a 'junta da mão'."
+  },
+  "tf63-09": {
+   "word": "die Ferse",
+   "translit": null,
+   "example": "Ein Stein drückte unter die Ferse im Schuh.",
+   "examplePt": "Uma pedra pressionou o calcanhar dentro do sapato.",
+   "pron": "FÉR-ze — 'rs' com 's' soando 'z'",
+   "curiosity": "Achillesferse, o 'calcanhar de Aquiles', também é usada em alemão."
+  },
+  "tf63-10": {
+   "word": "der Meniskus",
+   "translit": null,
+   "example": "Der Meniskus schützt das Knie beim Springen.",
+   "examplePt": "O menisco protege o joelho ao saltar.",
+   "pron": "me-NIS-kus — 'i' curto",
+   "curiosity": "Meniskus vem do grego e quer dizer 'lua pequena'."
+  },
+  "tf64-01": {
+   "word": "das Augenlid",
+   "translit": null,
+   "example": "Das Augenlid schließt sich von selbst.",
+   "examplePt": "A pálpebra se fecha sozinha.",
+   "pron": "AU-guen-lit — 'd' final soa 't'",
+   "curiosity": "Lid quer dizer 'pálpebra', Augenlid especifica que é do olho."
+  },
+  "tf64-02": {
+   "word": "die Iris",
+   "translit": null,
+   "example": "Die Iris färbt das Auge blau, grün oder braun.",
+   "examplePt": "A íris dá ao olho a cor azul, verde ou castanha.",
+   "pron": "I-ris — 'i' longo no começo",
+   "curiosity": "Iris também é o nome de uma flor, o lírio."
+  },
+  "tf64-03": {
+   "word": "die Hornhaut",
+   "translit": null,
+   "example": "Die Hornhaut ist die klare Haut vor der Pupille.",
+   "examplePt": "A córnea é a pele transparente na frente da pupila.",
+   "pron": "RRORN-raut — 'h' aspirado e 'au' soa 'au'",
+   "curiosity": "Hornhaut também é a pele dura que se forma nos pés."
+  },
+  "tf64-04": {
+   "word": "die Wimper",
+   "translit": null,
+   "example": "Mach die Augen zu, eine Wimper liegt auf deiner Wange!",
+   "examplePt": "Feche os olhos, um cílio está na sua bochecha!",
+   "pron": "VIM-pa — 'w' soa 'v' e 'er' final soa 'a'",
+   "curiosity": "Existe a tradição de fazer um desejo ao soprar um cílio."
+  },
+  "tf64-05": {
+   "word": "das Nasenloch",
+   "translit": null,
+   "example": "Ein kleiner Käfer flog ins Nasenloch.",
+   "examplePt": "Um besourinho voou para dentro da narina.",
+   "pron": "NA-zen-lorr — 's' soa 'z' e 'ch' é um 'h' forte",
+   "curiosity": "Nasenloch = Nase (nariz) + Loch (buraco)."
+  },
+  "tf64-06": {
+   "word": "das Zahnfleisch",
+   "translit": null,
+   "example": "Mein Zahnfleisch blutet beim Putzen manchmal.",
+   "examplePt": "Minha gengiva às vezes sangra ao escovar.",
+   "pron": "TSAN-flaich — 'z' soa 'ts' e 'ei' soa 'ai'",
+   "curiosity": "Zahnfleisch = Zahn (dente) + Fleisch (carne)."
+  },
+  "tf64-07": {
+   "word": "der Backenzahn",
+   "translit": null,
+   "example": "Der Backenzahn kaut harte Nüsse.",
+   "examplePt": "O molar mastiga nozes duras.",
+   "pron": "BA-ken-tsan — 'ck' soa 'k' e 'z' soa 'ts'",
+   "curiosity": "Backe é a bochecha, por isso Backenzahn é o 'dente da bochecha'."
+  },
+  "tf64-08": {
+   "word": "das Ohrläppchen",
+   "translit": null,
+   "example": "Sie hängt sich ein Ohrring ins Ohrläppchen.",
+   "examplePt": "Ela prende um brinco no lóbulo da orelha.",
+   "pron": "ÔR-lép-chen — 'ä' soa 'é' e 'chen' é suave",
+   "curiosity": "Ohrläppchen também usa o diminutivo -chen, que torna neutro."
+  },
+  "tf64-09": {
+   "word": "der Nacken",
+   "translit": null,
+   "example": "Der Nacken tut nach dem Sport weh.",
+   "examplePt": "A nuca dói depois do esporte.",
+   "pron": "NA-ken — 'ck' soa 'k'",
+   "curiosity": "'Die Angst sitzt mir im Nacken' quer dizer 'o medo me persegue'."
+  },
+  "tf64-10": {
+   "word": "die Augenbraue",
+   "translit": null,
+   "example": "Er hob die Augenbraue und lachte leise.",
+   "examplePt": "Ele levantou a sobrancelha e riu baixinho.",
+   "pron": "AU-guen-brau-e — 'au' ditongo e 'e' final claro",
+   "curiosity": "Augenbraue = Auge (olho) + Braue (sobrancelha)."
+  },
+  "tf65-01": {
+   "word": "die Patientenakte",
+   "translit": null,
+   "example": "Die Patientenakte liegt schon auf dem Schreibtisch.",
+   "examplePt": "O prontuário já está sobre a mesa.",
+   "pron": "pa-tsi-EN-ten-ák-te — 'ti' soa 'tsi'",
+   "curiosity": "Akte é pasta de documentos, inclusive 'Akte X' da série."
+  },
+  "tf65-02": {
+   "word": "das Rezept",
+   "translit": null,
+   "example": "Der Arzt schreibt ein Rezept für die Salbe.",
+   "examplePt": "O médico escreve uma receita para a pomada.",
+   "pron": "re-TSÉPT — 'z' soa 'ts'",
+   "curiosity": "Rezept também é a receita de cozinha: o mesmo termo."
+  },
+  "tf65-03": {
+   "word": "das Otoskop",
+   "translit": null,
+   "example": "Mit dem Otoskop sieht man ins Ohr.",
+   "examplePt": "Com o otoscópio se olha dentro do ouvido.",
+   "pron": "o-to-SKOP — 'sk' como em 'esquema'",
+   "curiosity": "Skop vem do grego e significa 'olhar', como em Mikroskop."
+  },
+  "tf65-04": {
+   "word": "das Blutdruckmessgerät",
+   "translit": null,
+   "example": "Das Blutdruckmessgerät zeigt zwei Werte an.",
+   "examplePt": "O esfigmomanômetro mostra dois valores.",
+   "pron": "BLUT-druk-més-ge-rét — 'ss' é 's' e 'ä' soa 'é'",
+   "curiosity": "Blutdruckmessgerät é um bom exemplo de composto alemão longo."
+  },
+  "tf65-05": {
+   "word": "der Reflexhammer",
+   "translit": null,
+   "example": "Er klopft mit dem Reflexhammer aufs Knie.",
+   "examplePt": "Com o martelo de reflexos ele bate no joelho.",
+   "pron": "re-FLÉKS-ha-ma — 'x' soa 'ks' e 'er' final soa 'a'",
+   "curiosity": "Im Knie löst der Reflex einen kleinen Tritt aus."
+  },
+  "tf65-06": {
+   "word": "der Zungenspatel",
+   "translit": null,
+   "example": "Sag Aaah, ich nehme den Zungenspatel!",
+   "examplePt": "Diga aaah, vou pegar o abaixador de língua!",
+   "pron": "TSUN-guen-chpa-tel — 'z' soa 'ts' e 'sp' soa 'chp'",
+   "curiosity": "Spatel é uma espátula; Zunge é a língua."
+  },
+  "tf65-07": {
+   "word": "das Attest",
+   "translit": null,
+   "example": "Für die Schule braucht sie ein Attest.",
+   "examplePt": "Para a escola ela precisa de um atestado.",
+   "pron": "a-TÉST — 'e' curto e o 'st' é pronunciado de fato",
+   "curiosity": "Attest vem do latim 'attestari', que quer dizer 'testemunhar'."
+  },
+  "tf65-08": {
+   "word": "der Impfpass",
+   "translit": null,
+   "example": "Hast du deinen Impfpass dabei?",
+   "examplePt": "Você trouxe seu cartão de vacina?",
+   "pron": "IMPF-pas — 'pf' juntos e 'ß' soa 's'",
+   "curiosity": "Impfen quer dizer vacinar; Pass é o documento."
+  },
+  "tf65-09": {
+   "word": "das Bandmaß",
+   "translit": null,
+   "example": "Das Bandmaß misst die Länge des Stoffs.",
+   "examplePt": "A fita métrica mede o comprimento do tecido.",
+   "pron": "BANT-mas — 'd' final soa 't' e 'ß' soa 's'",
+   "curiosity": "Band é fita; Maß é medida."
+  },
+  "tf65-10": {
+   "word": "die Sehtafel",
+   "translit": null,
+   "example": "Die Sehtafel hängt an der Wand des Raums.",
+   "examplePt": "A tabela de visão fica na parede da sala.",
+   "pron": "ZÊ-ta-fel — 'eh' é 'ê' longo",
+   "curiosity": "Sehen é ver: a Sehtafel é a 'tabela de visão'."
+  },
+  "tf66-01": {
+   "word": "das Skalpell",
+   "translit": null,
+   "example": "Das Skalpell ist scharf wie eine Rasierklinge.",
+   "examplePt": "O bisturi é afiado como uma lâmina de barbear.",
+   "pron": "ska-PÉL — 'sk' é como em 'esquerdo'",
+   "curiosity": "Skalpell vem do latim 'scalpellum', uma faca pequena."
+  },
+  "tf66-02": {
+   "word": "die chirurgische Pinzette",
+   "translit": null,
+   "example": "Die chirurgische Pinzette hält das Gewebe fest.",
+   "examplePt": "A pinça cirúrgica segura o tecido.",
+   "pron": "chi-RUR-gi-she pin-TSÉ-te — 'ch' inicial soa 'k'",
+   "curiosity": "Chirurgie vem do grego e quer dizer 'trabalho de mão'."
+  },
+  "tf66-03": {
+   "word": "die Operationsleuchte",
+   "translit": null,
+   "example": "Die Operationsleuchte macht den Tisch hell.",
+   "examplePt": "O foco cirúrgico ilumina a mesa.",
+   "pron": "o-pe-ra-TSIONS-loi-te — 'tion' soa 'tsion'",
+   "curiosity": "Leuchte é lâmpada, e o termo é bem longo."
+  },
+  "tf66-04": {
+   "word": "der Operationstisch",
+   "translit": null,
+   "example": "Der Operationstisch steht in der Mitte des Raums.",
+   "examplePt": "A mesa cirúrgica fica no meio da sala.",
+   "pron": "o-pe-ra-TSIONS-tix — 'tisch' soa 'tix'",
+   "curiosity": "Tisch é mesa; muitas mesas ganham nome assim: Esstisch, Schreibtisch."
+  },
+  "tf66-05": {
+   "word": "die Operationsmaske",
+   "translit": null,
+   "example": "Die Operationsmaske bedeckt Nase und Mund.",
+   "examplePt": "A máscara cirúrgica cobre nariz e boca.",
+   "pron": "o-pe-ra-TSIONS-más-ke — 'tion' soa 'tsion'",
+   "curiosity": "Maske é feminina em alemão: die Maske."
+  },
+  "tf66-06": {
+   "word": "die Operationshaube",
+   "translit": null,
+   "example": "Die Operationshaube hält die Haare zurück.",
+   "examplePt": "A touca cirúrgica prende o cabelo.",
+   "pron": "o-pe-ra-TSIONS-rrau-be — 'h' aspirado e 'au' ditongo",
+   "curiosity": "Haube é uma touca; também existe a de motor de carro."
+  },
+  "tf66-07": {
+   "word": "der Herzmonitor",
+   "translit": null,
+   "example": "Der Herzmonitor piept im gleichen Takt.",
+   "examplePt": "O monitor cardíaco apita no mesmo ritmo.",
+   "pron": "RÉRTS-mo-ni-tor — 'z' soa 'ts'",
+   "curiosity": "Herz é coração, e vai em muitas palavras compostas."
+  },
+  "tf66-08": {
+   "word": "das Beatmungsgerät",
+   "translit": null,
+   "example": "Das Beatmungsgerät hilft beim Atmen.",
+   "examplePt": "O respirador ajuda a respirar.",
+   "pron": "be-AT-mungs-ge-rét — 'ä' soa 'é'",
+   "curiosity": "Atmen é respirar; Beatmung é a ventilação."
+  },
+  "tf66-09": {
+   "word": "der Defibrillator",
+   "translit": null,
+   "example": "Der Defibrillator gibt dem Herzen einen Stromstoß.",
+   "examplePt": "O desfibrilador dá ao coração um choque.",
+   "pron": "de-fi-bri-LA-tor — 'i' curtos",
+   "curiosity": "Defibrillator é palavra internacional, quase igual em todos os idiomas."
+  },
+  "tf66-10": {
+   "word": "das Pulsoximeter",
+   "translit": null,
+   "example": "Das Pulsoximeter sitzt wie eine Klammer am Finger.",
+   "examplePt": "O oxímetro fica no dedo como uma presilha.",
+   "pron": "PUL-zo-ok-si-MÊ-ta — 'ks' no meio",
+   "curiosity": "Puls é pulso e Oxi é oxigênio no termo longo."
+  },
+  "tf67-01": {
+   "word": "der Messzylinder",
+   "translit": null,
+   "example": "Der Messzylinder zeigt genau fünfzig Milliliter an.",
+   "examplePt": "A proveta mostra exatos cinquenta mililitros.",
+   "pron": "MÉS-tsü-lin-da — 'ss' é 's' e 'y' soa 'ü'",
+   "curiosity": "Zylinder é um chapéu de cartola também."
+  },
+  "tf67-02": {
+   "word": "der Bunsenbrenner",
+   "translit": null,
+   "example": "Der Bunsenbrenner brennt mit blauer Flamme.",
+   "examplePt": "O bico de Bunsen queima com chama azul.",
+   "pron": "BUN-zen-brén-na — 's' soa 'z'",
+   "curiosity": "Der Bunsenbrenner tem o nome do químico alemão Robert Bunsen."
+  },
+  "tf67-03": {
+   "word": "die Präzisionswaage",
+   "translit": null,
+   "example": "Die Präzisionswaage misst auf ein Tausendstel genau.",
+   "examplePt": "A balança de precisão mede com exatidão de milésimos.",
+   "pron": "pré-tsi-ZIONS-va-ge — 'w' soa 'v'",
+   "curiosity": "Waage também é o signo de Libra."
+  },
+  "tf67-04": {
+   "word": "die Zentrifuge",
+   "translit": null,
+   "example": "Die Zentrifuge dreht die Probe sehr schnell.",
+   "examplePt": "A centrífuga gira a amostra bem rápido.",
+   "pron": "tsén-tri-FU-ge — 'z' soa 'ts' e 'g' suave",
+   "curiosity": "Zentrifuge vem do latim e quer dizer 'fugir do centro'."
+  },
+  "tf67-05": {
+   "word": "das Becherglas",
+   "translit": null,
+   "example": "Das Becherglas steht neben dem Brenner.",
+   "examplePt": "O becker fica ao lado do queimador.",
+   "pron": "BÉ-rra-glas — 'ch' é um 'h' forte",
+   "curiosity": "Becher é copo, e Glas é vidro: um 'copo de vidro'."
+  },
+  "tf67-06": {
+   "word": "der Erlenmeyerkolben",
+   "translit": null,
+   "example": "Der Erlenmeyerkolben hat einen runden Boden.",
+   "examplePt": "O erlenmeyer tem o fundo redondo.",
+   "pron": "ÉR-len-mai-a-kol-ben — 'ey' soa 'ai'",
+   "curiosity": "Der Erlenmeyerkolben leva o nome de Emil Erlenmeyer, químico alemão."
+  },
+  "tf67-07": {
+   "word": "die Bürette",
+   "translit": null,
+   "example": "Mit der Bürette tropft man Flüssigkeit genau ab.",
+   "examplePt": "Com a bureta se pingam líquidos com precisão.",
+   "pron": "bü-RÉ-te — 'ü' bico de 'i'",
+   "curiosity": "Bürette vem do francês burette, 'pequeno frasco'."
+  },
+  "tf67-08": {
+   "word": "das Stativ",
+   "translit": null,
+   "example": "Das Stativ hält den Kolben fest.",
+   "examplePt": "O suporte universal segura o frasco.",
+   "pron": "chta-TIF — 'st' soa 'cht' e 'v' soa 'f'",
+   "curiosity": "Stativ também é o tripé da câmera."
+  },
+  "tf67-09": {
+   "word": "der Abzug",
+   "translit": null,
+   "example": "Im Abzug arbeitet man mit gefährlichen Dämpfen.",
+   "examplePt": "Na capela de exaustão se trabalha com vapores perigosos.",
+   "pron": "AP-tsuk — 'b' soa 'p' e 'g' soa 'k'",
+   "curiosity": "Abzug também é o gatilho de uma arma ou a cópia de uma foto."
+  },
+  "tf67-10": {
+   "word": "der Mörser",
+   "translit": null,
+   "example": "Im Mörser zerreibt sie die Kräuter zu Pulver.",
+   "examplePt": "No almofariz ela tritura as ervas até virar pó.",
+   "pron": "MÖR-za — 'ö' é como 'é' com lábios em 'u'",
+   "curiosity": "Mörser significa também 'morteiro', arma antiga."
+  },
+  "tf68-01": {
+   "word": "das Bakterium",
+   "translit": null,
+   "example": "Ein Bakterium ist so klein, dass man es nicht sieht.",
+   "examplePt": "Uma bactéria é tão pequena que não se vê.",
+   "pron": "bak-TÊ-ri-um — 'k' marcado e 'ie' em duas sílabas",
+   "curiosity": "Bakterium (singular) vira Bakterien no plural."
+  },
+  "tf68-02": {
+   "word": "das Virus",
+   "translit": null,
+   "example": "Das Virus verbreitet sich über winzige Tröpfchen.",
+   "examplePt": "O vírus se espalha por gotículas minúsculas.",
+   "pron": "VI-rus — 'v' em alemão soa 'v' aqui, o 'i' é longo",
+   "curiosity": "Em alemão, Virus é neutro: das Virus (e no plural, die Viren)."
+  },
+  "tf68-03": {
+   "word": "die Spore",
+   "translit": null,
+   "example": "Aus jeder Spore kann ein neuer Pilz wachsen.",
+   "examplePt": "De cada esporo pode nascer um novo cogumelo.",
+   "pron": "CHPÔ-re — 'sp' no começo soa 'chp'",
+   "curiosity": "Sporen são bem leves e viajam longe pelo vento."
+  },
+  "tf68-04": {
+   "word": "der Parasit",
+   "translit": null,
+   "example": "Der Parasit lebt auf Kosten eines anderen Tieres.",
+   "examplePt": "O parasita vive à custa de outro animal.",
+   "pron": "pa-ra-ZIT — 's' soa 'z' e força no fim",
+   "curiosity": "Parasit vem do grego e quer dizer 'quem come à mesa de outro'."
+  },
+  "tf68-05": {
+   "word": "das Chromosom",
+   "translit": null,
+   "example": "Jede Zelle trägt Chromosomen im Zellkern.",
+   "examplePt": "Cada célula tem cromossomos no núcleo.",
+   "pron": "kro-mo-ZÔM — 'ch' soa 'k' e 's' soa 'z'",
+   "curiosity": "Chromosom vem do grego: 'corpo colorido', porque se tinge sob o microscópio."
+  },
+  "tf68-06": {
+   "word": "das Mitochondrium",
+   "translit": null,
+   "example": "Wozu dient das Mitochondrium in der Zelle?",
+   "examplePt": "Para que serve a mitocôndria na célula?",
+   "pron": "mi-to-KON-dri-um — 'ch' soa 'k' aqui",
+   "curiosity": "Das Mitochondrium produz a energia da célula."
+  },
+  "tf68-07": {
+   "word": "das Blutplättchen",
+   "translit": null,
+   "example": "Das Blutplättchen hilft, eine Wunde zu schließen.",
+   "examplePt": "A plaqueta ajuda a fechar uma ferida.",
+   "pron": "BLUT-plét-chen — 'ä' soa 'é' e 'chen' suave",
+   "curiosity": "Plättchen é uma 'plaquinha' fina: -chen deixa tudo pequeno."
+  },
+  "tf68-08": {
+   "word": "das rote Blutkörperchen",
+   "translit": null,
+   "example": "Das rote Blutkörperchen transportiert Sauerstoff.",
+   "examplePt": "O glóbulo vermelho transporta oxigênio.",
+   "pron": "RÔ-te BLUT-kör-per-rren — 'ö' é 'é' com lábios em 'u'",
+   "curiosity": "Körperchen = 'corpinho': o sangue tem milhões deles."
+  },
+  "tf68-09": {
+   "word": "der Antikörper",
+   "translit": null,
+   "example": "Der Antikörper erkennt fremde Stoffe im Blut.",
+   "examplePt": "O anticorpo reconhece substâncias estranhas no sangue.",
+   "pron": "AN-ti-kör-per — 'ö' é 'é' com lábios em 'u'",
+   "curiosity": "Antikörper é 'anti' + 'Körper' (corpo)."
+  },
+  "tf68-10": {
+   "word": "das Antibiotikum",
+   "translit": null,
+   "example": "Kann das Antibiotikum bei einer Erkältung helfen?",
+   "examplePt": "O antibiótico pode ajudar num resfriado?",
+   "pron": "an-ti-bi-Ô-ti-kum — força no 'ô'",
+   "curiosity": "Antibiotika não funcionam contra vírus, só contra bactérias."
+  },
+  "tf69-01": {
+   "word": "der Hustensaft",
+   "translit": null,
+   "example": "Der Hustensaft schmeckt süß und nach Kirschen.",
+   "examplePt": "O xarope tem gosto doce e de cerejas.",
+   "pron": "RRU-sten-zaft — 'h' aspirado e 's' soa 'z'",
+   "curiosity": "Husten = tosse e Saft = suco: um 'suco para tosse'."
+  },
+  "tf69-02": {
+   "word": "die Augentropfen",
+   "translit": null,
+   "example": "Die Augentropfen brennen kurz, helfen aber schnell.",
+   "examplePt": "O colírio arde um pouco, mas ajuda rápido.",
+   "pron": "AU-guen-tro-pfen — 'pf' juntos",
+   "curiosity": "Augentropfen se usa só no plural, como 'colírio'."
+  },
+  "tf69-03": {
+   "word": "das Heftpflaster",
+   "translit": null,
+   "example": "Das Heftpflaster klebt gut auf der Haut.",
+   "examplePt": "O esparadrapo gruda bem na pele.",
+   "pron": "RÉFT-pflas-ta — 'pfl' juntos",
+   "curiosity": "Heftpflaster é o rolo de fita; o curativo comum é só Pflaster."
+  },
+  "tf69-04": {
+   "word": "die Kapsel",
+   "translit": null,
+   "example": "Die Kapsel muss man mit Wasser schlucken.",
+   "examplePt": "A cápsula deve ser engolida com água.",
+   "pron": "KAP-sel — 'p' marcado",
+   "curiosity": "Kapsel é também uma cápsula do espaço ou um estojo."
+  },
+  "tf69-05": {
+   "word": "die Lutschtablette",
+   "translit": null,
+   "example": "Die Lutschtablette hilft bei Halsschmerzen.",
+   "examplePt": "A pastilha ajuda contra dor de garganta.",
+   "pron": "LUTCH-ta-blé-te — 'tsch' soa 'tch'",
+   "curiosity": "Lutschen é chupar devagar, como um pirulito."
+  },
+  "tf69-06": {
+   "word": "der Beipackzettel",
+   "translit": null,
+   "example": "Lies zuerst den Beipackzettel genau durch!",
+   "examplePt": "Leia primeiro a bula com atenção!",
+   "pron": "BAI-pak-tsé-tel — 'ei' soa 'ai' e 'z' soa 'ts'",
+   "curiosity": "Beipackzettel = 'papel que vai junto na embalagem'."
+  },
+  "tf69-07": {
+   "word": "der Inhalator",
+   "translit": null,
+   "example": "Der Inhalator macht heißen Dampf für die Nase.",
+   "examplePt": "O inalador faz vapor quente para o nariz.",
+   "pron": "in-ha-LA-tor — 'h' aspirado",
+   "curiosity": "Inhalieren = inalar; Inhalator é o aparelho."
+  },
+  "tf69-08": {
+   "word": "die Ampulle",
+   "translit": null,
+   "example": "Die Ampulle ist aus Glas und enthält Medizin.",
+   "examplePt": "A ampola é de vidro e contém remédio.",
+   "pron": "am-PU-le — 'pp' é um 'p'",
+   "curiosity": "Ampulle vem do latim e quer dizer 'garrafinha'."
+  },
+  "tf69-09": {
+   "word": "das Nasenspray",
+   "translit": null,
+   "example": "Das Nasenspray macht die Nase wieder frei.",
+   "examplePt": "O spray nasal desentope o nariz de novo.",
+   "pron": "NA-zen-chprê — 'sp' soa 'chp'",
+   "curiosity": "Em alemão, Spray é neutro: das Spray."
+  },
+  "tf69-10": {
+   "word": "das Insektenschutzmittel",
+   "translit": null,
+   "example": "Das Insektenschutzmittel hält Mücken fern.",
+   "examplePt": "O repelente mantém os mosquitos longe.",
+   "pron": "in-ZÉK-ten-xuts-mi-tel — 'sch' soa 'x'",
+   "curiosity": "Schutz = proteção e Mittel = meio, produto."
+  },
+  "tf70-01": {
+   "word": "der Bohrer",
+   "translit": null,
+   "example": "Der Bohrer des Zahnarztes summt ganz laut.",
+   "examplePt": "A broca do dentista zumbe bem alto.",
+   "pron": "BÔ-ra — 'oh' é 'ô' longo e 'er' soa 'a'",
+   "curiosity": "Bohrer serve também para madeira, e no alemão é um 'furador'."
+  },
+  "tf70-02": {
+   "word": "die Zahnspange",
+   "translit": null,
+   "example": "Mit der Zahnspange werden die Zähne gerade.",
+   "examplePt": "Com o aparelho dentário os dentes ficam retos.",
+   "pron": "TSAN-chpan-ge — 'z' soa 'ts' e 'sp' soa 'chp'",
+   "curiosity": "Spange é uma presilha, por isso o aparelho é uma 'presilha de dentes'."
+  },
+  "tf70-03": {
+   "word": "die Zahnseide",
+   "translit": null,
+   "example": "Benutzt du jeden Abend Zahnseide?",
+   "examplePt": "Você usa fio dental toda noite?",
+   "pron": "TSAN-zai-de — 'z' soa 'ts' e 'ei' soa 'ai'",
+   "curiosity": "Zahnseide é 'seda de dente': o fio era feito de seda."
+  },
+  "tf70-04": {
+   "word": "die Füllung",
+   "translit": null,
+   "example": "Die Füllung im Zahn hält schon zehn Jahre.",
+   "examplePt": "A obturação no dente já dura dez anos.",
+   "pron": "FÜ-lung — 'ü' bico de 'i' e 'll' é um 'l'",
+   "curiosity": "Füllung também é o recheio de um bolo."
+  },
+  "tf70-05": {
+   "word": "die Prothese",
+   "translit": null,
+   "example": "Die Prothese ersetzt das verlorene Bein.",
+   "examplePt": "A prótese substitui a perna perdida.",
+   "pron": "pro-TÊ-ze — 'th' soa 't' e 'e' longo",
+   "curiosity": "Prothese vem do grego e quer dizer 'acréscimo'."
+  },
+  "tf70-06": {
+   "word": "die Halskrause",
+   "translit": null,
+   "example": "Er trug nach dem Unfall eine Halskrause.",
+   "examplePt": "Ele usou um colar cervical depois do acidente.",
+   "pron": "RALS-krau-ze — 'h' aspirado e 's' soa 'z' no fim",
+   "curiosity": "Krause era a gola enrugada de roupas antigas, daí o nome."
+  },
+  "tf70-07": {
+   "word": "der Rollator",
+   "translit": null,
+   "example": "Mit dem Rollator geht Oma sicher spazieren.",
+   "examplePt": "Com o andador a vovó passeia com segurança.",
+   "pron": "ro-LA-tor — 'oll' curto",
+   "curiosity": "Rollator vem de 'rollen', pois tem rodinhas."
+  },
+  "tf70-08": {
+   "word": "die Elastikbinde",
+   "translit": null,
+   "example": "Die Elastikbinde stützt das verletzte Gelenk.",
+   "examplePt": "A bandagem elástica sustenta a articulação machucada.",
+   "pron": "e-LAS-tik-bin-de — 'e' curto",
+   "curiosity": "Binde significa faixa e também é a palavra para o absorvente."
+  },
+  "tf70-09": {
+   "word": "der Gymnastikball",
+   "translit": null,
+   "example": "Man trainiert die Balance auf dem Gymnastikball.",
+   "examplePt": "Treina-se o equilíbrio na bola de pilates.",
+   "pron": "güm-NAS-tik-bal — 'y' soa 'ü' e 'g' duro",
+   "curiosity": "Gymnastik vem do grego e quer dizer 'exercitar-se nu'."
+  },
+  "tf70-10": {
+   "word": "das Gymnastikband",
+   "translit": null,
+   "example": "Das Gymnastikband macht die Übung schwerer.",
+   "examplePt": "A faixa elástica deixa o exercício mais difícil.",
+   "pron": "güm-NAS-tik-bant — 'd' final soa 't'",
+   "curiosity": "Band também é a banda de música: o contexto diz qual."
+  },
+  "tf71-01": {
+   "word": "die Sphinx",
+   "translit": null,
+   "example": "Die Sphinx bewacht die Pyramiden von Gizeh.",
+   "examplePt": "A esfinge guarda as pirâmides de Gizé.",
+   "pron": "SFINKS — 'x' final soa 'ks'",
+   "curiosity": "Die Sphinx tem corpo de leão e, no Egito, cabeça humana."
+  },
+  "tf71-02": {
+   "word": "der Papyrus",
+   "translit": null,
+   "example": "Auf Papyrus schrieben die Ägypter ihre Briefe.",
+   "examplePt": "Em papiro os egípcios escreviam suas cartas.",
+   "pron": "pa-PÜ-rus — 'y' soa 'ü'",
+   "curiosity": "'Papier' (papel) vem da palavra Papyrus."
+  },
+  "tf71-03": {
+   "word": "der Sarkophag",
+   "translit": null,
+   "example": "Im Sarkophag lag eine alte Mumie.",
+   "examplePt": "No sarcófago estava uma múmia antiga.",
+   "pron": "zar-ko-FAK — 'g' final soa 'k' e 's' soa 'z'",
+   "curiosity": "Sarkophag vem do grego e quer dizer 'que come a carne'."
+  },
+  "tf71-04": {
+   "word": "das Kolosseum",
+   "translit": null,
+   "example": "Das Kolosseum steht mitten in Rom.",
+   "examplePt": "O Coliseu fica no meio de Roma.",
+   "pron": "ko-lo-ZÊ-um — 's' soa 'z' e 'eu' em duas sílabas",
+   "curiosity": "Das Kolosseum era a arena de lutas dos antigos romanos."
+  },
+  "tf71-05": {
+   "word": "der Gladiator",
+   "translit": null,
+   "example": "Der Gladiator betrat die Arena mit Schwert und Schild.",
+   "examplePt": "O gladiador entrou na arena com espada e escudo.",
+   "pron": "gla-di-A-tor — 'g' duro e 'a' longo",
+   "curiosity": "Gladiator vem do latim 'gladius', espada curta."
+  },
+  "tf71-06": {
+   "word": "die Hieroglyphe",
+   "translit": null,
+   "example": "Jede Hieroglyphe ist ein kleines Bild.",
+   "examplePt": "Cada hieróglifo é um desenho pequeno.",
+   "pron": "hi-ro-GLÜ-fe — 'ie' soa 'i' e 'y' soa 'ü'",
+   "curiosity": "Hieroglyphen é 'sinais sagrados esculpidos' em grego."
+  },
+  "tf71-07": {
+   "word": "der Obelisk",
+   "translit": null,
+   "example": "Der Obelisk ragt wie eine Nadel in den Himmel.",
+   "examplePt": "O obelisco sobe como uma agulha rumo ao céu.",
+   "pron": "o-be-LISK — 'sk' final",
+   "curiosity": "Obelisk vem do grego e quer dizer 'espeto'."
+  },
+  "tf71-08": {
+   "word": "die Toga",
+   "translit": null,
+   "example": "Römische Männer trugen eine weiße Toga.",
+   "examplePt": "Homens romanos usavam uma toga branca.",
+   "pron": "TÔ-ga — 'g' duro",
+   "curiosity": "Toga vem do latim e significa 'cobertura'."
+  },
+  "tf71-09": {
+   "word": "das Kapitell",
+   "translit": null,
+   "example": "Das Kapitell sitzt oben auf der Säule.",
+   "examplePt": "O capitel fica no alto da coluna.",
+   "pron": "ka-pi-TÉL — 'e' curto e 'll' é um 'l'",
+   "curiosity": "Kapitell vem de 'caput', 'cabeça' em latim."
+  },
+  "tf71-10": {
+   "word": "der Legionär",
+   "translit": null,
+   "example": "Der Legionär marschierte tagelang durch fremdes Land.",
+   "examplePt": "O legionário marchou dias por terra estrangeira.",
+   "pron": "le-gio-NÉR — 'g' duro e 'är' soa 'ér'",
+   "curiosity": "Legion vem do latim: a unidade tinha milhares de soldados."
+  },
+  "tf72-01": {
+   "word": "das Katapult",
+   "translit": null,
+   "example": "Mit dem Katapult wirft man große Steine.",
+   "examplePt": "Com a catapulta se lançam pedras grandes.",
+   "pron": "ka-ta-PULT — 'u' curto",
+   "curiosity": "Das Katapult também é o 'estilingue' de crianças."
+  },
+  "tf72-02": {
+   "word": "das Wappen",
+   "translit": null,
+   "example": "Welches Tier ist auf dem Wappen abgebildet?",
+   "examplePt": "Que animal aparece no brasão?",
+   "pron": "VA-pen — 'w' soa 'v'",
+   "curiosity": "Wappen vem da mesma raiz de 'Waffen' (armas)."
+  },
+  "tf72-03": {
+   "word": "die Zugbrücke",
+   "translit": null,
+   "example": "Die Zugbrücke wurde jede Nacht hochgezogen.",
+   "examplePt": "A ponte levadiça era erguida toda noite.",
+   "pron": "TSUK-brü-ke — 'z' soa 'ts' e 'ü' bico de 'i'",
+   "curiosity": "Zug é 'puxar'; Brücke é ponte: uma 'ponte de puxar'."
+  },
+  "tf72-04": {
+   "word": "der Ritterhelm",
+   "translit": null,
+   "example": "Der schwere Ritterhelm drückte auf seinen Kopf.",
+   "examplePt": "O pesado elmo apertava a cabeça dele.",
+   "pron": "RI-ta-rrélm — 'r' gutural, 'h' aspirado e 'er' soa 'a'",
+   "curiosity": "Ritterhelm = Ritter (cavaleiro) + Helm: o capacete do cavaleiro."
+  },
+  "tf72-05": {
+   "word": "die Lanze",
+   "translit": null,
+   "example": "Die Lanze ist länger als ein Schwert.",
+   "examplePt": "A lança é mais longa que uma espada.",
+   "pron": "LAN-tse — 'z' soa 'ts'",
+   "curiosity": "Lanze vem do francês e do latim 'lancea'."
+  },
+  "tf72-06": {
+   "word": "das Banner",
+   "translit": null,
+   "example": "Das Banner flatterte im Wind.",
+   "examplePt": "O estandarte tremulou ao vento.",
+   "pron": "BÉ-na — 'a' curto e 'er' soa 'a'",
+   "curiosity": "Banner é neutro (das Banner) e também é o banner de sites."
+  },
+  "tf72-07": {
+   "word": "das Kettenhemd",
+   "translit": null,
+   "example": "Das Kettenhemd besteht aus tausend kleinen Ringen.",
+   "examplePt": "A cota de malha é feita de mil anéis pequenos.",
+   "pron": "KÉ-ten-rémt — 'h' aspirado",
+   "curiosity": "Kette = corrente; Hemd = camisa: camisa de correntes."
+  },
+  "tf72-08": {
+   "word": "die Armbrust",
+   "translit": null,
+   "example": "Hat die Armbrust mehr Kraft als ein Bogen?",
+   "examplePt": "A besta tem mais força que um arco?",
+   "pron": "ARM-brust — 'u' curto",
+   "curiosity": "Armbrust vem do latim e não tem a ver com 'Brust' (peito)."
+  },
+  "tf72-09": {
+   "word": "der Burggraben",
+   "translit": null,
+   "example": "Im Burggraben schwimmen Enten, nicht Krokodile.",
+   "examplePt": "No fosso nadam patos, não crocodilos.",
+   "pron": "BURK-gra-ben — 'g' final soa 'k'",
+   "curiosity": "Burg = castelo; Graben = fosso."
+  },
+  "tf72-10": {
+   "word": "der Bergfried",
+   "translit": null,
+   "example": "Der Bergfried war der höchste Turm der Burg.",
+   "examplePt": "A torre de menagem era a mais alta do castelo.",
+   "pron": "BÉRK-fri-it — 'g' soa 'k' e 'ie' é 'i' longo",
+   "curiosity": "Bergfried é a torre principal e mais forte de um castelo."
+  },
+  "tf73-01": {
+   "word": "die Karavelle",
+   "translit": null,
+   "example": "Die Karavelle segelte über das unbekannte Meer.",
+   "examplePt": "A caravela navegou pelo mar desconhecido.",
+   "pron": "ka-ra-VÉ-le — 'v' soa 'v'",
+   "curiosity": "Karavelle foi o navio típico dos portugueses nas grandes viagens."
+  },
+  "tf73-02": {
+   "word": "das Astrolabium",
+   "translit": null,
+   "example": "Seeleute bestimmten mit dem Astrolabium den Stand der Sonne.",
+   "examplePt": "Com o astrolábio os marinheiros mediam a posição do sol.",
+   "pron": "as-tro-LA-bi-um — 'a' longo",
+   "curiosity": "Astrolabium vem do grego e quer dizer 'pegar as estrelas'."
+  },
+  "tf73-03": {
+   "word": "die Weltkarte",
+   "translit": null,
+   "example": "Die Weltkarte hängt neben der Tür.",
+   "examplePt": "O mapa-múndi fica ao lado da porta.",
+   "pron": "VÉLT-kar-te — 'w' soa 'v'",
+   "curiosity": "Welt é mundo e Karte é mapa ou cartão."
+  },
+  "tf73-04": {
+   "word": "das Steuerruder",
+   "translit": null,
+   "example": "Das Steuerruder dreht das Schiff nach links.",
+   "examplePt": "O leme vira o navio para a esquerda.",
+   "pron": "CHTOI-a-ru-da — 'st' soa 'cht' e 'eu' soa 'oi'",
+   "curiosity": "Steuer também é o imposto, mas Steuerruder é só o leme."
+  },
+  "tf73-05": {
+   "word": "der Mast",
+   "translit": null,
+   "example": "Der Mast trägt die großen Segel.",
+   "examplePt": "O mastro sustenta as velas grandes.",
+   "pron": "MAST — 'a' curto",
+   "curiosity": "Mast também é a engorda de animais, mas é outro significado."
+  },
+  "tf73-06": {
+   "word": "das Fernrohr",
+   "translit": null,
+   "example": "Durch das Fernrohr sah er die Küste.",
+   "examplePt": "Pela luneta ele viu a costa.",
+   "pron": "FÉRN-rôr — 'r' gutural",
+   "curiosity": "Fernrohr = 'tubo distante', o telescópio antigo."
+  },
+  "tf73-07": {
+   "word": "die Schatztruhe",
+   "translit": null,
+   "example": "In der Schatztruhe glänzen Gold und Perlen.",
+   "examplePt": "No baú de tesouro brilham ouro e pérolas.",
+   "pron": "XATS-tru-e — 'sch' soa 'x' e 'tz' soa 'ts'",
+   "curiosity": "Schatz também é um termo carinhoso: 'mein Schatz' (meu amor)."
+  },
+  "tf73-08": {
+   "word": "die Piratenflagge",
+   "translit": null,
+   "example": "Die Piratenflagge zeigt einen Totenkopf.",
+   "examplePt": "A bandeira pirata mostra uma caveira.",
+   "pron": "pi-RA-ten-fla-ge — 'a' longo",
+   "curiosity": "Piratenflagge é 'bandeira dos piratas'."
+  },
+  "tf73-09": {
+   "word": "die Schiffskanone",
+   "translit": null,
+   "example": "Die Schiffskanone feuerte über das Wasser.",
+   "examplePt": "O canhão de navio disparou sobre a água.",
+   "pron": "XIFS-ka-nô-ne — 'sch' soa 'x'",
+   "curiosity": "Schiff é navio e Kanone é canhão."
+  },
+  "tf73-10": {
+   "word": "der Bug",
+   "translit": null,
+   "example": "Am Bug des Schiffes spritzt das Wasser hoch.",
+   "examplePt": "Na proa do navio a água espirra alto.",
+   "pron": "BUK — 'g' final soa 'k'",
+   "curiosity": "Bug é a proa; a popa é Heck."
+  },
+  "tf74-01": {
+   "word": "die Kathedrale",
+   "translit": null,
+   "example": "Die Kathedrale ist über achthundert Jahre alt.",
+   "examplePt": "A catedral tem mais de oitocentos anos.",
+   "pron": "ka-te-DRA-le — 'th' soa 't'",
+   "curiosity": "Kathedrale é também o termo do 'Dom' de cidades como Köln."
+  },
+  "tf74-02": {
+   "word": "das Gewölbe",
+   "translit": null,
+   "example": "Das Gewölbe der Kirche ist spitz und hoch.",
+   "examplePt": "A abóbada da igreja é pontiaguda e alta.",
+   "pron": "ge-VÖL-be — 'ö' é 'é' com lábios em 'u'",
+   "curiosity": "Gewölbe também é o 'porão' ou a adega de pedra."
+  },
+  "tf74-03": {
+   "word": "der Spitzbogen",
+   "translit": null,
+   "example": "Der Spitzbogen ist ein Zeichen der Gotik.",
+   "examplePt": "O arco ogival é sinal do estilo gótico.",
+   "pron": "CHPITS-bô-guen — 'sp' soa 'chp' e 'tz' soa 'ts'",
+   "curiosity": "Spitz significa pontudo e Bogen, arco."
+  },
+  "tf74-04": {
+   "word": "die ionische Säule",
+   "translit": null,
+   "example": "Die ionische Säule hat zwei Schnecken oben.",
+   "examplePt": "A coluna jônica tem duas volutas no alto.",
+   "pron": "i-Ô-ni-xe ZOI-le — 'ä' soa 'oi'",
+   "curiosity": "Säule é a coluna, e 'ionisch' vem da região Jônia."
+  },
+  "tf74-05": {
+   "word": "das Buntglasfenster",
+   "translit": null,
+   "example": "Das Buntglasfenster malt farbige Flecken auf den Boden.",
+   "examplePt": "O vitral pinta manchas coloridas no chão.",
+   "pron": "BUNT-glas-fén-ster — 'u' curto",
+   "curiosity": "Bunt significa colorido, Glas vidro e Fenster janela."
+  },
+  "tf74-06": {
+   "word": "der Wasserspeier",
+   "translit": null,
+   "example": "Der Wasserspeier hat ein wildes Gesicht aus Stein.",
+   "examplePt": "A gárgula tem um rosto selvagem de pedra.",
+   "pron": "VA-sa-chpai-a — 'w' soa 'v'",
+   "curiosity": "Wasserspeier é o 'cuspidor de água' que desvia a chuva do telhado."
+  },
+  "tf74-07": {
+   "word": "die Kuppel",
+   "translit": null,
+   "example": "Eine goldene Kuppel krönt das Gebäude.",
+   "examplePt": "Uma cúpula dourada coroa o prédio.",
+   "pron": "KU-pel — 'pp' é um 'p'",
+   "curiosity": "Kuppel é feminina: a cúpula do Reichstag é de vidro."
+  },
+  "tf74-08": {
+   "word": "der Glockenturm",
+   "translit": null,
+   "example": "Der Glockenturm läutet jede Stunde.",
+   "examplePt": "A torre sineira toca a cada hora.",
+   "pron": "GLO-ken-turm — 'ck' soa 'k'",
+   "curiosity": "Glocke é sino e Turm é torre."
+  },
+  "tf74-09": {
+   "word": "die Fensterrose",
+   "translit": null,
+   "example": "Die Fensterrose ist rund wie ein Rad.",
+   "examplePt": "A rosácea é redonda como uma roda.",
+   "pron": "FÉN-ster-rô-ze — 'e' curto e 's' soa 'z'",
+   "curiosity": "Fensterrose = janela em forma de rosa."
+  },
+  "tf74-10": {
+   "word": "das Mosaik",
+   "translit": null,
+   "example": "Das Mosaik besteht aus tausend bunten Steinchen.",
+   "examplePt": "O mosaico é feito de mil pedrinhas coloridas.",
+   "pron": "mo-za-IK — 's' soa 'z' e 'i' longo",
+   "curiosity": "Mosaik vem do latim e liga ao trabalho das Musas."
+  },
+  "tf75-01": {
+   "word": "die Fassade",
+   "translit": null,
+   "example": "Die Fassade des Hauses ist frisch gestrichen.",
+   "examplePt": "A fachada da casa está recém-pintada.",
+   "pron": "fa-SA-de — 'ss' soa 's' e 'a' longo",
+   "curiosity": "Fassade vem do francês e do italiano, de 'faccia' (rosto)."
+  },
+  "tf75-02": {
+   "word": "der Balkon",
+   "translit": null,
+   "example": "Wir frühstücken heute auf dem Balkon.",
+   "examplePt": "Hoje tomamos café no balcão da varanda.",
+   "pron": "bal-KON — a sílaba final é nasalizada",
+   "curiosity": "Balkon vem do francês: balcon."
+  },
+  "tf75-03": {
+   "word": "die Veranda",
+   "translit": null,
+   "example": "Ein alter Schaukelstuhl steht auf der Veranda.",
+   "examplePt": "Uma velha cadeira de balanço está na varanda.",
+   "pron": "ve-RAN-da — 'v' soa 'v' e 'a' longo",
+   "curiosity": "Veranda é feminina: die Veranda; o plural é Veranden."
+  },
+  "tf75-04": {
+   "word": "das Oberlicht",
+   "translit": null,
+   "example": "Durch das Oberlicht fällt Sonne ins Treppenhaus.",
+   "examplePt": "Pela claraboia cai sol na escada.",
+   "pron": "Ô-ba-lirt — 'ch' soa como 'h' forte",
+   "curiosity": "Oberlicht é 'luz de cima', ideal para espaços escuros."
+  },
+  "tf75-05": {
+   "word": "das Fundament",
+   "translit": null,
+   "example": "Das Fundament trägt das ganze Haus.",
+   "examplePt": "O alicerce sustenta a casa inteira.",
+   "pron": "fun-da-MÉNT — 'u' curto",
+   "curiosity": "Fundament também é a base das ideias."
+  },
+  "tf75-06": {
+   "word": "der Dachvorsprung",
+   "translit": null,
+   "example": "Der Dachvorsprung hält den Regen von der Wand fern.",
+   "examplePt": "O beiral mantém a chuva longe da parede.",
+   "pron": "DAKH-for-chprung — 'ch' soa 'h' forte e 'sp' soa 'chp'",
+   "curiosity": "Vorsprung é um trecho que sai para a frente."
+  },
+  "tf75-07": {
+   "word": "die Freitreppe",
+   "translit": null,
+   "example": "Die Freitreppe führt vor die große Tür.",
+   "examplePt": "A escadaria leva até a porta grande.",
+   "pron": "FRAI-trép-pe — 'ei' soa 'ai'",
+   "curiosity": "Frei = livre; a escada fica livre do lado de fora."
+  },
+  "tf75-08": {
+   "word": "der Portikus",
+   "translit": null,
+   "example": "Ein Portikus mit Säulen schmückt den Eingang.",
+   "examplePt": "Um pórtico com colunas enfeita a entrada.",
+   "pron": "POR-ti-kus — 'o' curto",
+   "curiosity": "Portikus vem de 'porta', como o portal."
+  },
+  "tf75-09": {
+   "word": "das Zwischengeschoss",
+   "translit": null,
+   "example": "Im Zwischengeschoss liegt das kleine Büro.",
+   "examplePt": "No mezanino fica o pequeno escritório.",
+   "pron": "TSVI-chen-ge-chós — 'z' soa 'ts' e 'sch' soa 'x'",
+   "curiosity": "Zwischen significa 'entre', e Geschoss é o andar."
+  },
+  "tf75-10": {
+   "word": "die Attika",
+   "translit": null,
+   "example": "Die Attika schließt das Flachdach nach oben ab.",
+   "examplePt": "A platibanda fecha o teto plano em cima.",
+   "pron": "A-ti-ka — 'tt' soa 't'",
+   "curiosity": "Attika vem de 'attisch', da região de Atenas, a Ática."
+  },
+  "tf76-01": {
+   "word": "die Staffelei",
+   "translit": null,
+   "example": "Die Staffelei steht am Fenster im Licht.",
+   "examplePt": "A pintora deixou o cavalete na janela, na luz.",
+   "pron": "shta-fe-LAI — 'st' soa 'scht' e 'ei' soa 'ai'",
+   "curiosity": "Staffel vem de 'Stufe': a Staffelei tem degraus para a tela."
+  },
+  "tf76-02": {
+   "word": "die Farbpalette",
+   "translit": null,
+   "example": "Wo liegt die Farbpalette mit dem frischen Blau?",
+   "examplePt": "Onde está a paleta de tintas com o azul fresco?",
+   "pron": "FAR-be-pa-LÉ-te — 'r' suave e 'a' final mudo-curto",
+   "curiosity": "Palette também é uma 'bandeja' de carga; o alemão usa a mesma palavra."
+  },
+  "tf76-03": {
+   "word": "der Meißel",
+   "translit": null,
+   "example": "Der Bildhauer schlägt den Meißel in den Stein.",
+   "examplePt": "O escultor crava o cinzel na pedra.",
+   "pron": "MAI-ssel — 'ß' soa 'ss' e 'ei' soa 'ai'",
+   "curiosity": "O ß vem depois de ditongo: por isso Meißel, e não Meissel."
+  },
+  "tf76-04": {
+   "word": "der Modellierton",
+   "translit": null,
+   "example": "Der Modellierton wird in der Wärme weich.",
+   "examplePt": "A argila de modelar fica macia no calor.",
+   "pron": "mo-de-LIR-tôn — 'r' suave e 'o' fechado",
+   "curiosity": "Ton significa 'argila' e também 'som': o contexto decide."
+  },
+  "tf76-05": {
+   "word": "das Aquarell",
+   "translit": null,
+   "example": "Ein Aquarell zeigt den See im Morgennebel.",
+   "examplePt": "Uma aquarela mostra o lago na névoa da manhã.",
+   "pron": "a-kva-RÉL — 'qu' soa 'kv'",
+   "curiosity": "O 'qu' alemão soa 'kv': Aquarell lembra 'akvarél'."
+  },
+  "tf76-06": {
+   "word": "der Bilderrahmen",
+   "translit": null,
+   "example": "Hängt der Bilderrahmen noch schief an der Wand?",
+   "examplePt": "A moldura ainda está torta na parede?",
+   "pron": "BIL-der-ra-men — 'r' final vira quase 'a'",
+   "curiosity": "Bilder é o plural de Bild; Rahmen é a moldura que o cerca."
+  },
+  "tf76-07": {
+   "word": "die Tusche",
+   "translit": null,
+   "example": "Mit schwarzer Tusche zeichnet sie feine Linien.",
+   "examplePt": "Com nanquim preto ela desenha linhas finas.",
+   "pron": "TU-she — 'sch' soa 'x' de 'xícara'",
+   "curiosity": "Tusche é palavra feminina e também serve para tinta de caligrafia."
+  },
+  "tf76-08": {
+   "word": "die Pastellkreide",
+   "translit": null,
+   "example": "Die Pastellkreide färbt ihre Finger ganz bunt.",
+   "examplePt": "O pastel seco deixa os dedos dela bem coloridos.",
+   "pron": "pas-TÉL-krai-de — 'ei' soa 'ai'",
+   "curiosity": "Kreide significa 'giz' e também a época geológica Cretáceo."
+  },
+  "tf76-09": {
+   "word": "die Lithografie",
+   "translit": null,
+   "example": "Wie entsteht eine Lithografie auf dem Stein?",
+   "examplePt": "Como surge uma litografia na pedra?",
+   "pron": "li-to-gra-FI — 'g' duro e acento no 'fi'",
+   "curiosity": "Do grego: 'lithos' é pedra e 'graphein' é escrever."
+  },
+  "tf76-10": {
+   "word": "die Büste",
+   "translit": null,
+   "example": "Die Büste des Dichters glänzt im Museum.",
+   "examplePt": "O busto do poeta brilha no museu.",
+   "pron": "BÜ-ste — 'ü' como 'i' com lábios redondos",
+   "curiosity": "Büste também pode designar o busto feminino; no museu, é escultura."
+  },
+  "tf77-01": {
+   "word": "das Fresko",
+   "translit": null,
+   "example": "Das Fresko an der Decke leuchtet in Rot.",
+   "examplePt": "O afresco no teto brilha em vermelho.",
+   "pron": "FRÉS-ko — 'e' aberto",
+   "curiosity": "Fresko vem do italiano 'fresco': pinta-se sobre reboco úmido."
+  },
+  "tf77-02": {
+   "word": "die Vitrine",
+   "translit": null,
+   "example": "Die Vitrine schützt die alte Münze vor Staub.",
+   "examplePt": "O expositor protege a moeda antiga do pó.",
+   "pron": "vi-TRI-ne — 'v' soa 'v' nesta palavra",
+   "curiosity": "Vitrine também designa a vitrine de loja, igual ao português."
+  },
+  "tf77-03": {
+   "word": "der Katalog",
+   "translit": null,
+   "example": "Wer liest den Katalog der Ausstellung?",
+   "examplePt": "Quem lê o catálogo da exposição?",
+   "pron": "ka-ta-LÔK — 'g' final soa 'k'",
+   "curiosity": "Em alemão 'g' final soa 'k': Katalog termina em 'lok'."
+  },
+  "tf77-04": {
+   "word": "der Sockel",
+   "translit": null,
+   "example": "Der Sockel trägt eine schwere Bronzefigur.",
+   "examplePt": "O pedestal sustenta uma pesada figura de bronze.",
+   "pron": "ZO-kel — 'S' inicial soa 'z'",
+   "curiosity": "Sockel também é a base de uma lâmpada ou o 'soquete' de um chip."
+  },
+  "tf77-05": {
+   "word": "der Audioguide",
+   "translit": null,
+   "example": "Der Audioguide erklärt jedes Bild in Ruhe.",
+   "examplePt": "O audioguia explica cada quadro com calma.",
+   "pron": "AU-di-o-gaid — 'au' soa 'au' e 'ui' final soa 'ai'",
+   "curiosity": "A palavra vem do inglês, mas o alemão a pronuncia 'audio-gaid'."
+  },
+  "tf77-06": {
+   "word": "die Museumskasse",
+   "translit": null,
+   "example": "Hinter der Museumskasse wartet eine lange Schlange.",
+   "examplePt": "Atrás da bilheteria do museu espera uma longa fila.",
+   "pron": "mu-ZÊ-ums-ka-se — 'u' longo e 's' soa 'z'",
+   "curiosity": "Kasse serve para loja, banco e teatro: é sempre o lugar de pagar."
+  },
+  "tf77-07": {
+   "word": "das Fossil",
+   "translit": null,
+   "example": "Im Museum liegt ein Fossil aus Urzeiten.",
+   "examplePt": "No museu há um fóssil de tempos remotos.",
+   "pron": "fo-SIL — acento no final",
+   "curiosity": "Fossil vem do latim 'fossilis', ou seja, 'cavado, tirado da terra'."
+  },
+  "tf77-08": {
+   "word": "der Wandteppich",
+   "translit": null,
+   "example": "Ein Wandteppich erzählt die Jagd im Wald.",
+   "examplePt": "Uma tapeçaria conta a caçada na floresta.",
+   "pron": "VANT-te-pich — 'w' soa 'v' e 'ch' é um sopro suave",
+   "curiosity": "É um composto: Wand (parede) + Teppich (tapete)."
+  },
+  "tf77-09": {
+   "word": "das Selbstporträt",
+   "translit": null,
+   "example": "Malt sie gern ein Selbstporträt vor dem Spiegel?",
+   "examplePt": "Ela gosta de pintar um autorretrato diante do espelho?",
+   "pron": "ZÉLPST-por-TRÉ — 'tr' final soa 'trê'",
+   "curiosity": "Selbst significa 'si mesmo'; no uso comum o 'b' soa 'p'."
+  },
+  "tf77-10": {
+   "word": "das Stillleben",
+   "translit": null,
+   "example": "Ein Apfel liegt im Licht auf dem Stillleben.",
+   "examplePt": "Na natureza-morta há uma maçã na luz.",
+   "pron": "SHTIL-lê-ben — 'st' soa 'scht'",
+   "curiosity": "Em alemão a natureza-morta é 'vida calma': still + Leben."
+  },
+  "tf78-01": {
+   "word": "die Fiedel",
+   "translit": null,
+   "example": "Die Fiedel klingt hell beim Dorffest.",
+   "examplePt": "A rabeca soa clara na festa da aldeia.",
+   "pron": "FI-del — 'ie' soa 'i' longo",
+   "curiosity": "Fiedel é o nome antigo e popular do violino."
+  },
+  "tf78-02": {
+   "word": "die Viola caipira",
+   "translit": null,
+   "example": "Die Viola caipira begleitet ein altes Lied.",
+   "examplePt": "A viola caipira acompanha uma canção antiga.",
+   "pron": "VI-o-la cai-PI-ra — empréstimo do português",
+   "curiosity": "Sem tradução própria, o alemão mantém o nome brasileiro."
+  },
+  "tf78-03": {
+   "word": "die Mandoline",
+   "translit": null,
+   "example": "Spielt er die Mandoline auf der Terrasse?",
+   "examplePt": "Ele toca o bandolim no terraço?",
+   "pron": "man-do-LI-ne — acento no 'li'",
+   "curiosity": "A Mandoline tem oito cordas em quatro pares."
+  },
+  "tf78-04": {
+   "word": "das Cavaquinho",
+   "translit": null,
+   "example": "Das Cavaquinho klingt fröhlich im Samba.",
+   "examplePt": "O cavaquinho soa alegre no samba.",
+   "pron": "ca-va-KI-nho — empréstimo do português",
+   "curiosity": "Instrumento pequeno de quatro cordas, comum no samba e no choro."
+  },
+  "tf78-05": {
+   "word": "die E-Gitarre",
+   "translit": null,
+   "example": "Die E-Gitarre dröhnt laut durch den Saal.",
+   "examplePt": "A guitarra elétrica ressoa alto pelo salão.",
+   "pron": "É-gi-TA-re — 'E' soa como 'é' e 'r' suave",
+   "curiosity": "O 'E' vem de 'elektrische'; falado, é a letra E mesmo."
+  },
+  "tf78-06": {
+   "word": "der Kontrabass",
+   "translit": null,
+   "example": "Der Kontrabass brummt tief hinter dem Orchester.",
+   "examplePt": "O contrabaixo zumbe grave atrás da orquestra.",
+   "pron": "CON-tra-bass — 'ss' curto",
+   "curiosity": "Bass em alemão é 'grave' e se pronuncia com 'a' curto."
+  },
+  "tf78-07": {
+   "word": "die Laute",
+   "translit": null,
+   "example": "Eine Laute passt zu mittelalterlichen Liedern.",
+   "examplePt": "Um alaúde combina com canções medievais.",
+   "pron": "LAU-te — 'au' soa 'au'",
+   "curiosity": "Do árabe 'al-ud' vieram Laute e também o português 'alaúde'."
+  },
+  "tf78-08": {
+   "word": "das Berimbau",
+   "translit": null,
+   "example": "Das Berimbau hat einen Bogen und eine Saite.",
+   "examplePt": "O berimbau tem um arco e uma corda.",
+   "pron": "be-rim-BAU — empréstimo do português",
+   "curiosity": "Vem da capoeira brasileira e é conhecido em muitos países."
+  },
+  "tf78-09": {
+   "word": "die Zither",
+   "translit": null,
+   "example": "Wie klingt die Zither im Alpenland?",
+   "examplePt": "Como soa a cítara nos Alpes?",
+   "pron": "TSI-ter — 'z' soa 'ts'",
+   "curiosity": "Zither do grego 'kithara': mesma origem do português 'cítara'."
+  },
+  "tf78-10": {
+   "word": "die Harfe",
+   "translit": null,
+   "example": "Die Harfe hat viele gespannte Saiten.",
+   "examplePt": "A harpa tem muitas cordas esticadas.",
+   "pron": "HAR-fe — 'h' aspirado e 'r' suave",
+   "curiosity": "Harfe é feminina, mas Harfenist (harpista) é masculino."
+  },
+  "tf79-01": {
+   "word": "die Klarinette",
+   "translit": null,
+   "example": "Die Klarinette singt weich in den tiefen Tönen.",
+   "examplePt": "A clarinete canta suave nos tons graves.",
+   "pron": "kla-ri-NÉ-te — 'e' final curto",
+   "curiosity": "Klarinette é diminutivo de 'clarino', uma trombeta barroca."
+  },
+  "tf79-02": {
+   "word": "die Oboe",
+   "translit": null,
+   "example": "Die Oboe gibt dem Orchester den Ton.",
+   "examplePt": "O oboé dá à orquestra a nota de afinação.",
+   "pron": "o-BÔ-e — 'o' fechado",
+   "curiosity": "A orquestra afina pela nota lá da Oboe."
+  },
+  "tf79-03": {
+   "word": "das Fagott",
+   "translit": null,
+   "example": "Wer spielt das Fagott im Orchester?",
+   "examplePt": "Quem toca o fagote na orquestra?",
+   "pron": "fa-GÓT — 'g' duro e 'tt' curto",
+   "curiosity": "Fagott também é neutro, diferente de 'die Klarinette'."
+  },
+  "tf79-04": {
+   "word": "die Posaune",
+   "translit": null,
+   "example": "Die Posaune schmettert einen kräftigen Marsch.",
+   "examplePt": "O trombone toca uma marcha forte.",
+   "pron": "po-ZAU-ne — 's' soa 'z'",
+   "curiosity": "Posaune também aparece em 'die Posaune des Engels', imagem bíblica."
+  },
+  "tf79-05": {
+   "word": "die Tuba",
+   "translit": null,
+   "example": "Die Tuba brummt unter der Blaskapelle.",
+   "examplePt": "A tuba zumbe sob a banda de sopros.",
+   "pron": "TU-ba — 'u' longo",
+   "curiosity": "No plural, diz-se 'die Tuben'."
+  },
+  "tf79-06": {
+   "word": "der Dudelsack",
+   "translit": null,
+   "example": "Der Dudelsack heult über das Hochland.",
+   "examplePt": "A gaita de foles uiva sobre o planalto.",
+   "pron": "DU-del-zak — 'ck' soa 'k'",
+   "curiosity": "Dudeln é tocar com pouca graça; Sack é o saco de ar."
+  },
+  "tf79-07": {
+   "word": "die Querflöte",
+   "translit": null,
+   "example": "Hört ihr die Querflöte im Park?",
+   "examplePt": "Vocês ouvem a flauta transversal no parque?",
+   "pron": "KVÊR-flö-te — 'qu' soa 'kv' e 'ö' arredondado",
+   "curiosity": "Quer significa 'transversal': a flauta é tocada de lado."
+  },
+  "tf79-08": {
+   "word": "die Mundharmonika",
+   "translit": null,
+   "example": "Die Mundharmonika passt in jede Jackentasche.",
+   "examplePt": "A gaita de boca cabe em qualquer bolso de jaqueta.",
+   "pron": "MUNT-har-MO-ni-ka — 'd' final soa 't'",
+   "curiosity": "Mund (boca) mais Harmonika dá 'gaita de boca'."
+  },
+  "tf79-09": {
+   "word": "das Tenorsaxofon",
+   "translit": null,
+   "example": "Das Tenorsaxofon klingt warm und rauchig.",
+   "examplePt": "O saxofone tenor soa quente e rouco.",
+   "pron": "te-NOR-sa-xo-FÔN — 'x' soa 'ks'",
+   "curiosity": "Alemão aceita 'Saxofon' e 'Saxophon'; a grafia com 'f' é comum."
+  },
+  "tf79-10": {
+   "word": "das Englischhorn",
+   "translit": null,
+   "example": "Wann spielt das Englischhorn sein Solo?",
+   "examplePt": "Quando o corne inglês toca seu solo?",
+   "pron": "ÉNG-lish-horn — 'ng' nasal e 'isch' soa 'ix'",
+   "curiosity": "Apesar do nome, o Englischhorn não é inglês nem uma trompa."
+  },
+  "tf80-01": {
+   "word": "das Tamburin",
+   "translit": null,
+   "example": "Das Tamburin klingelt bei jedem Schlag.",
+   "examplePt": "O pandeiro tilinta a cada batida.",
+   "pron": "TAM-bu-rin — 'u' curto",
+   "curiosity": "Em alemão, o Tamburin tem pratinhos de metal em volta."
+  },
+  "tf80-02": {
+   "word": "der Gong",
+   "translit": null,
+   "example": "Der Gong dröhnt durch die ganze Halle.",
+   "examplePt": "O gongo ressoa pelo salão inteiro.",
+   "pron": "GÓNG — 'ng' nasal",
+   "curiosity": "Gong vem do malaio e tem o mesmo som em português."
+  },
+  "tf80-03": {
+   "word": "das Xylofon",
+   "translit": null,
+   "example": "Wie klingt das Xylofon bei schnellen Liedern?",
+   "examplePt": "Como soa o xilofone em músicas rápidas?",
+   "pron": "ksi-lo-FÔN — 'x' inicial soa 'ks'",
+   "curiosity": "Xylo vem do grego e quer dizer 'madeira'."
+  },
+  "tf80-04": {
+   "word": "die Röhrenglocke",
+   "translit": null,
+   "example": "Die Röhrenglocke läutet zum Ende des Konzerts.",
+   "examplePt": "O sino tubular toca no fim do concerto.",
+   "pron": "RÖ-ren-gló-ke — 'ö' arredondado",
+   "curiosity": "Röhre é 'tubo'; Glocke é 'sino', ambas femininas."
+  },
+  "tf80-05": {
+   "word": "die Kirchenorgel",
+   "translit": null,
+   "example": "Die Kirchenorgel füllt den Raum mit Klang.",
+   "examplePt": "O órgão de igreja enche a sala de som.",
+   "pron": "KIR-chen-OR-gel — 'ch' sopro suave",
+   "curiosity": "No plural de Orgel, diz-se 'Orgeln'."
+  },
+  "tf80-06": {
+   "word": "das Cembalo",
+   "translit": null,
+   "example": "Das Cembalo zupft seine Saiten mit Kielen.",
+   "examplePt": "O cravo belisca suas cordas com penas.",
+   "pron": "TSHÉM-ba-lo — 'c' soa 'tch'",
+   "curiosity": "A palavra vem do italiano e soa 'tchembalo'."
+  },
+  "tf80-07": {
+   "word": "die Kastagnetten",
+   "translit": null,
+   "example": "Die Kastagnetten klappern im Tanz.",
+   "examplePt": "As castanholas estalam na dança.",
+   "pron": "kas-ta-NHÉ-ten — 'gn' soa 'nh'",
+   "curiosity": "A palavra é quase sempre usada no plural."
+  },
+  "tf80-08": {
+   "word": "die Rassel",
+   "translit": null,
+   "example": "Das Baby schüttelt die Rassel vor Freude.",
+   "examplePt": "O bebê sacode o chocalho de alegria.",
+   "pron": "RA-ssel — 'ss' curto",
+   "curiosity": "Rasseln também é um verbo: 'chacoalhar'."
+  },
+  "tf80-09": {
+   "word": "das Tamborim",
+   "translit": null,
+   "example": "Das Tamborim klingt hell im Karneval.",
+   "examplePt": "O tamborim soa agudo no carnaval.",
+   "pron": "tam-bo-RIM — empréstimo do português",
+   "curiosity": "Pequeno tambor brasileiro, tocado com uma baqueta fina."
+  },
+  "tf80-10": {
+   "word": "die Atabaque",
+   "translit": null,
+   "example": "Die Atabaque steht neben den Musikern.",
+   "examplePt": "O atabaque fica ao lado dos músicos.",
+   "pron": "a-ta-BA-ke — empréstimo do português",
+   "curiosity": "Na capoeira, a Atabaque marca o ritmo da roda."
+  },
+  "tf81-01": {
+   "word": "der Baukran",
+   "translit": null,
+   "example": "Der Baukran hebt einen schweren Stahlträger.",
+   "examplePt": "O guindaste ergue uma pesada viga de aço.",
+   "pron": "BAU-kran — 'au' soa 'au'",
+   "curiosity": "Kran também é 'grou', a ave: o guindaste lembra o pescoço dela."
+  },
+  "tf81-02": {
+   "word": "der Betonmischer",
+   "translit": null,
+   "example": "Der Betonmischer dreht sich den ganzen Tag.",
+   "examplePt": "A betoneira gira o dia inteiro.",
+   "pron": "be-TÓNG-mi-sha — 'sch' soa 'x'",
+   "curiosity": "Beton vem do francês 'béton' e é masculino em alemão: der Beton."
+  },
+  "tf81-03": {
+   "word": "der Bagger",
+   "translit": null,
+   "example": "Wer fährt den Bagger auf der Baustelle?",
+   "examplePt": "Quem dirige a escavadeira no canteiro?",
+   "pron": "BA-ga — 'gg' soa 'g' e 'er' final soa 'a'",
+   "curiosity": "Bagger também é a draga que aprofunda rios e portos."
+  },
+  "tf81-04": {
+   "word": "das Gerüst",
+   "translit": null,
+   "example": "Das Gerüst umgibt das ganze Haus.",
+   "examplePt": "O andaime cerca a casa inteira.",
+   "pron": "ge-RÜST — 'ü' arredondado",
+   "curiosity": "Gerüst vem de 'rüsten' (preparar) e serve também para 'estrutura'."
+  },
+  "tf81-05": {
+   "word": "der Mörtel",
+   "translit": null,
+   "example": "Der Mörtel hält die Ziegel fest zusammen.",
+   "examplePt": "A argamassa mantém os tijolos bem unidos.",
+   "pron": "MÖR-tel — 'ö' arredondado",
+   "curiosity": "Mörtel é diferente de Zement: o cimento é só um ingrediente."
+  },
+  "tf81-06": {
+   "word": "das Lot",
+   "translit": null,
+   "example": "Wozu dient das Lot an der Schnur?",
+   "examplePt": "Para que serve o prumo na corda?",
+   "pron": "LÔT — 'o' longo e fechado",
+   "curiosity": "'Im Lot sein' significa 'estar em ordem', como um fio de prumo."
+  },
+  "tf81-07": {
+   "word": "die Walze",
+   "translit": null,
+   "example": "Die Walze macht den Asphalt schön glatt.",
+   "examplePt": "O rolo compactador deixa o asfalto bem liso.",
+   "pron": "VAL-tse — 'w' soa 'v' e 'z' soa 'ts'",
+   "curiosity": "Walze vem de 'walzen' (rolar), e daí vem a palavra 'Walzer' (valsa)."
+  },
+  "tf81-08": {
+   "word": "die Schubkarre",
+   "translit": null,
+   "example": "Die Schubkarre ist voll mit nassem Sand.",
+   "examplePt": "O carrinho de mão está cheio de areia molhada.",
+   "pron": "SHUP-ka-re — 'sch' soa 'x'",
+   "curiosity": "Schieben é 'empurrar': a Schubkarre é a 'carreta de empurrar'."
+  },
+  "tf81-09": {
+   "word": "der Bewehrungsstahl",
+   "translit": null,
+   "example": "Der Bewehrungsstahl steckt im Beton.",
+   "examplePt": "O vergalhão está dentro do concreto.",
+   "pron": "be-VÊ-rungs-shtal — 'st' soa 'scht'",
+   "curiosity": "Bewehren é 'armar': o concreto armado é 'Stahlbeton'."
+  },
+  "tf81-10": {
+   "word": "die Wasserwaage",
+   "translit": null,
+   "example": "Prüft die Wasserwaage, ob das Brett gerade liegt?",
+   "examplePt": "O nível de bolha mostra se a tábua está reta?",
+   "pron": "VA-ser-VÁ-ge — 'w' soa 'v'",
+   "curiosity": "Wasserwaage é, literalmente, 'balança de água'."
+  },
+  "tf82-01": {
+   "word": "das Aluminium",
+   "translit": null,
+   "example": "Das Aluminium ist leicht und glänzt silbern.",
+   "examplePt": "O alumínio é leve e brilha prateado.",
+   "pron": "a-lu-MI-ni-um — acento no 'mi'",
+   "curiosity": "O alemão escreve 'Aluminium', como o inglês britânico, e não 'aluminum'."
+  },
+  "tf82-02": {
+   "word": "die Bronze",
+   "translit": null,
+   "example": "Die Bronze entstand aus Kupfer und Zinn.",
+   "examplePt": "O bronze surgiu do cobre e do estanho.",
+   "pron": "BRÔN-se — 'on' nasal, como em 'bronze'",
+   "curiosity": "Em alemão, Bronze é feminino: 'die Bronze'."
+  },
+  "tf82-03": {
+   "word": "das Messing",
+   "translit": null,
+   "example": "Wie sieht Messing im Kerzenlicht aus?",
+   "examplePt": "Como é o latão à luz de velas?",
+   "pron": "MÉ-sing — 'ss' curto e 'g' final suave",
+   "curiosity": "Messing é feito de cobre e zinco."
+  },
+  "tf82-04": {
+   "word": "das Titan",
+   "translit": null,
+   "example": "Das Titan ist stark und trotzdem leicht.",
+   "examplePt": "O titânio é forte e ainda assim leve.",
+   "pron": "ti-TAN — acento no final",
+   "curiosity": "Titan lembra os Titãs da mitologia grega, de quem o metal herdou o nome."
+  },
+  "tf82-05": {
+   "word": "das Blei",
+   "translit": null,
+   "example": "Das Blei ist schwer und weich.",
+   "examplePt": "O chumbo é pesado e macio.",
+   "pron": "BLAI — 'ei' soa 'ai'",
+   "curiosity": "Bleistift (lápis) vem de Blei, embora hoje use grafite."
+  },
+  "tf82-06": {
+   "word": "das Zink",
+   "translit": null,
+   "example": "Eine Schicht Zink schützt das Eisen vor Rost.",
+   "examplePt": "Uma camada de zinco protege o ferro da ferrugem.",
+   "pron": "TSINK — 'z' soa 'ts'",
+   "curiosity": "Zink soa 'tsink': o 'z' alemão é sempre 'ts'."
+  },
+  "tf82-07": {
+   "word": "das Zinn",
+   "translit": null,
+   "example": "Zinn schmilzt schon bei niedriger Hitze.",
+   "examplePt": "O estanho derrete já em baixa temperatura.",
+   "pron": "TSIN — 'z' soa 'ts'",
+   "curiosity": "Zinn dá o nome ao Zinnsoldat, o soldadinho de estanho."
+  },
+  "tf82-08": {
+   "word": "der Edelstahl",
+   "translit": null,
+   "example": "Edelstahl rostet fast nie in der Küche.",
+   "examplePt": "O aço inox quase nunca enferruja na cozinha.",
+   "pron": "Ê-del-shtal — 'st' soa 'scht'",
+   "curiosity": "Edel quer dizer 'nobre': Edelstahl é o 'aço nobre'."
+  },
+  "tf82-09": {
+   "word": "das Chrom",
+   "translit": null,
+   "example": "Das Chrom am Fahrrad glänzt wie ein Spiegel.",
+   "examplePt": "O cromo da bicicleta brilha como um espelho.",
+   "pron": "KRÔM — 'ch' soa 'k' antes de 'r'",
+   "curiosity": "Chrom vem do grego 'chroma', 'cor', porque seus sais são coloridos."
+  },
+  "tf82-10": {
+   "word": "das Nickel",
+   "translit": null,
+   "example": "Wo steckt das Nickel in der Münze?",
+   "examplePt": "Onde está o níquel na moeda?",
+   "pron": "NI-kel — 'ck' soa 'k'",
+   "curiosity": "O nome vem de 'Kupfernickel', o 'duende do cobre' dos mineiros."
+  },
+  "tf83-01": {
+   "word": "das Nylon",
+   "translit": null,
+   "example": "Strümpfe aus Nylon sind fein und dehnbar.",
+   "examplePt": "Meias de náilon são finas e elásticas.",
+   "pron": "NAI-lon — 'y' soa 'ai' neste empréstimo",
+   "curiosity": "Nylon veio do inglês, por isso a pronúncia 'náilon'."
+  },
+  "tf83-02": {
+   "word": "das Styropor",
+   "translit": null,
+   "example": "Styropor schwimmt leicht auf dem Wasser.",
+   "examplePt": "O isopor flutua leve na água.",
+   "pron": "SHTÜ-ro-pôr — 'st' soa 'scht' e 'y' soa 'ü'",
+   "curiosity": "Styropor é marca registrada, mas todos usam a palavra no dia a dia."
+  },
+  "tf83-03": {
+   "word": "das Acryl",
+   "translit": null,
+   "example": "Hält Acryl auf der Leinwand lange?",
+   "examplePt": "O acrílico dura muito na tela?",
+   "pron": "a-KRÜL — 'y' soa 'ü'",
+   "curiosity": "Acrylfarbe é a tinta acrílica; Acryl sozinho é o material."
+  },
+  "tf83-04": {
+   "word": "das Silikon",
+   "translit": null,
+   "example": "Silikon dichtet die Fuge im Bad ab.",
+   "examplePt": "O silicone veda a junta do banheiro.",
+   "pron": "zi-li-KÔN — 's' inicial soa 'z'",
+   "curiosity": "Silikon é diferente de Silizium, o elemento químico."
+  },
+  "tf83-05": {
+   "word": "das Harz",
+   "translit": null,
+   "example": "Das Harz tropft langsam vom Baum.",
+   "examplePt": "A resina escorre devagar da árvore.",
+   "pron": "HARTS — 'z' soa 'ts'",
+   "curiosity": "Harz também é o nome de uma serra no norte da Alemanha."
+  },
+  "tf83-06": {
+   "word": "das Porzellan",
+   "translit": null,
+   "example": "Das Porzellan zerbricht bei einem Sturz.",
+   "examplePt": "A porcelana quebra numa queda.",
+   "pron": "por-tse-LAN — 'z' soa 'ts'",
+   "curiosity": "Porzellan vem do italiano 'porcellana', a concha-porcelana."
+  },
+  "tf83-07": {
+   "word": "die Glasfaser",
+   "translit": null,
+   "example": "Die Glasfaser transportiert Licht und Daten.",
+   "examplePt": "A fibra de vidro transporta luz e dados.",
+   "pron": "GLAS-fa-za — 'er' final soa 'a'",
+   "curiosity": "Glasfaser também significa a fibra óptica da internet."
+  },
+  "tf83-08": {
+   "word": "die Kohlefaser",
+   "translit": null,
+   "example": "Wie stark ist die Kohlefaser am Rad?",
+   "examplePt": "Quão forte é a fibra de carbono na bicicleta?",
+   "pron": "KÔ-le-FA-za — 'er' final soa 'a'",
+   "curiosity": "Kohle é 'carvão' ou 'carbono': Kohlefaser é fibra de carbono."
+  },
+  "tf83-09": {
+   "word": "der Schaumstoff",
+   "translit": null,
+   "example": "Der Schaumstoff federt weich unter dem Kissen.",
+   "examplePt": "A espuma amortece macia sob a almofada.",
+   "pron": "SHAUM-shtof — 'sch' soa 'x'",
+   "curiosity": "Schaum significa 'espuma' e Stoff, 'material'."
+  },
+  "tf83-10": {
+   "word": "das Polyethylen",
+   "translit": null,
+   "example": "Eine Tüte aus Polyethylen reißt nicht schnell.",
+   "examplePt": "Uma sacola de polietileno não rasga fácil.",
+   "pron": "po-lü-e-tü-LÊN — 'y' soa 'ü'",
+   "curiosity": "Poly é 'muito': o plástico tem cadeias de moléculas muito longas."
+  },
+  "tf84-01": {
+   "word": "die Schraubenmutter",
+   "translit": null,
+   "example": "Auf die Schraube passt die Schraubenmutter genau.",
+   "examplePt": "A porca encaixa exatamente no parafuso.",
+   "pron": "SHRAU-ben-MU-ta — 'sch' soa 'x'",
+   "curiosity": "Mutter também é 'mãe': a porca é a 'mãe do parafuso'."
+  },
+  "tf84-02": {
+   "word": "das Kugellager",
+   "translit": null,
+   "example": "Das Kugellager dreht sich fast ohne Reibung.",
+   "examplePt": "O rolamento gira quase sem atrito.",
+   "pron": "KU-gel-LA-ga — 'u' longo",
+   "curiosity": "Kugel é 'bola' e Lager é 'apoio': um apoio de bolinhas."
+  },
+  "tf84-03": {
+   "word": "die Feder",
+   "translit": null,
+   "example": "Springt die Feder zurück, wenn man loslässt?",
+   "examplePt": "A mola volta quando se solta?",
+   "pron": "FÊ-da — 'er' final soa 'a'",
+   "curiosity": "Feder significa 'mola' e também 'pena de ave'."
+  },
+  "tf84-04": {
+   "word": "die Riemenscheibe",
+   "translit": null,
+   "example": "Die Riemenscheibe treibt den Riemen an.",
+   "examplePt": "A polia move a correia.",
+   "pron": "RI-men-SHAI-be — 'ie' longo e 'sch' soa 'x'",
+   "curiosity": "Scheibe é 'disco' ou 'fatia': Riemenscheibe é o 'disco da correia'."
+  },
+  "tf84-05": {
+   "word": "der Hebel",
+   "translit": null,
+   "example": "Mit einem langen Hebel hebt man viel Gewicht.",
+   "examplePt": "Com uma alavanca longa levanta-se muito peso.",
+   "pron": "HÊ-bel — 'e' longo",
+   "curiosity": "Heben é 'levantar': o Hebel é o que levanta."
+  },
+  "tf84-06": {
+   "word": "der Kolben",
+   "translit": null,
+   "example": "Der Kolben bewegt sich im Zylinder auf und ab.",
+   "examplePt": "O pistão se move para cima e para baixo no cilindro.",
+   "pron": "KOL-ben — 'o' curto",
+   "curiosity": "Kolben também é 'espiga de milho': Maiskolben."
+  },
+  "tf84-07": {
+   "word": "der Riemen",
+   "translit": null,
+   "example": "Der Riemen läuft über zwei Räder.",
+   "examplePt": "A correia passa por duas rodas.",
+   "pron": "RI-men — 'ie' soa 'i' longo",
+   "curiosity": "Riemen também é a tira de couro, como a de uma mochila."
+  },
+  "tf84-08": {
+   "word": "die Achse",
+   "translit": null,
+   "example": "Die Achse trägt das ganze Gewicht des Wagens.",
+   "examplePt": "O eixo carrega todo o peso da carroça.",
+   "pron": "A-kse — 'chs' soa 'ks'",
+   "curiosity": "Achse também é 'eixo' em geografia: Erdachse, o eixo da Terra."
+  },
+  "tf84-09": {
+   "word": "die Unterlegscheibe",
+   "translit": null,
+   "example": "Wozu dient die Unterlegscheibe unter der Mutter?",
+   "examplePt": "Para que serve a arruela sob a porca?",
+   "pron": "UN-ta-LÊK-shai-be — 'sch' soa 'x'",
+   "curiosity": "Unterlegen é 'colocar embaixo': por isso o nome da peça."
+  },
+  "tf84-10": {
+   "word": "der Niet",
+   "translit": null,
+   "example": "Ein Niet verbindet zwei Bleche fest.",
+   "examplePt": "Um rebite une duas chapas com firmeza.",
+   "pron": "NIT — 'ie' soa 'i' longo",
+   "curiosity": "Existe também 'die Niete', que é o rebite e o bilhete em branco da rifa."
+  },
+  "tf85-01": {
+   "word": "die Dampfturbine",
+   "translit": null,
+   "example": "Die Dampfturbine dreht sich im heißen Dampf.",
+   "examplePt": "A turbina a vapor gira no vapor quente.",
+   "pron": "DAMPF-tur-BI-ne — 'pf' soa 'p' mais 'f'",
+   "curiosity": "Dampf é 'vapor': 'Dampfschiff' é o navio a vapor."
+  },
+  "tf85-02": {
+   "word": "der Propeller",
+   "translit": null,
+   "example": "Der Propeller schiebt das Schiff durch die Wellen.",
+   "examplePt": "A hélice empurra o navio pelas ondas.",
+   "pron": "pro-PÉ-la — 'er' final soa 'a'",
+   "curiosity": "Propeller vem do latim 'propellere', 'empurrar para frente'."
+  },
+  "tf85-03": {
+   "word": "der Kühler",
+   "translit": null,
+   "example": "Ist der Kühler im Sommer zu heiß geworden?",
+   "examplePt": "O radiador ficou quente demais no verão?",
+   "pron": "KÜ-la — 'ü' arredondado e 'er' final soa 'a'",
+   "curiosity": "Kühl significa 'fresco': der Kühler esfria o motor."
+  },
+  "tf85-04": {
+   "word": "der Auspuff",
+   "translit": null,
+   "example": "Der Auspuff pustet dunklen Rauch in die Luft.",
+   "examplePt": "O escapamento solta fumaça escura no ar.",
+   "pron": "AUS-puf — 'au' soa 'au'",
+   "curiosity": "Auspuff vem de 'puffen', o som do escape."
+  },
+  "tf85-05": {
+   "word": "die Kupplung",
+   "translit": null,
+   "example": "Die Kupplung verbindet Motor und Getriebe.",
+   "examplePt": "A embreagem liga motor e câmbio.",
+   "pron": "KUP-lung — 'u' curto",
+   "curiosity": "Kuppeln é 'acoplar'; o verbo vem do francês 'coupler'."
+  },
+  "tf85-06": {
+   "word": "die Kippmulde",
+   "translit": null,
+   "example": "Die Kippmulde kippt den Kies auf den Haufen.",
+   "examplePt": "A caçamba basculante despeja o cascalho na pilha.",
+   "pron": "KIP-mul-de — 'pp' curto",
+   "curiosity": "Kippen é 'virar': a caçamba vira para despejar."
+  },
+  "tf85-07": {
+   "word": "der Gabelstapler",
+   "translit": null,
+   "example": "Der Gabelstapler trägt Paletten durch das Lager.",
+   "examplePt": "A empilhadeira leva paletes pelo armazém.",
+   "pron": "GA-bel-SHTA-pla — 'st' soa 'scht'",
+   "curiosity": "Gabel é 'garfo' e Stapler 'empilhador': um garfo que empilha."
+  },
+  "tf85-08": {
+   "word": "die Seilwinde",
+   "translit": null,
+   "example": "Die Seilwinde zieht das Auto aus dem Schlamm.",
+   "examplePt": "O guincho tira o carro da lama.",
+   "pron": "ZAIL-vin-de — 's' soa 'z' e 'w' soa 'v'",
+   "curiosity": "Seil é 'corda' e Winde é 'guincho' ou 'trepadeira'."
+  },
+  "tf85-09": {
+   "word": "der Raupentraktor",
+   "translit": null,
+   "example": "Der Raupentraktor gräbt sich durch den Acker.",
+   "examplePt": "O trator de esteira cava seu caminho pelo campo.",
+   "pron": "RAU-pen-TRAK-tor — 'au' soa 'au'",
+   "curiosity": "Raupe é 'lagarta': as esteiras lembram o movimento do bicho."
+  },
+  "tf85-10": {
+   "word": "der Tankwagen",
+   "translit": null,
+   "example": "Der Tankwagen füllt den Tank an der Tankstelle.",
+   "examplePt": "O caminhão-tanque enche o tanque no posto.",
+   "pron": "TÉNK-VA-guen — 'w' soa 'v'",
+   "curiosity": "Wagen é 'veículo': Tankwagen é o 'veículo de tanque'."
+  },
+  "tf86-01": {
+   "word": "das Wasserkraftwerk",
+   "translit": null,
+   "example": "Das Wasserkraftwerk liefert Strom für die Stadt.",
+   "examplePt": "A usina hidrelétrica fornece energia para a cidade.",
+   "pron": "VA-ser-KRAFT-vérk — 'w' soa 'v'",
+   "curiosity": "Palavra composta típica do alemão: água + força + usina."
+  },
+  "tf86-02": {
+   "word": "der Strommast",
+   "translit": null,
+   "example": "Der Strommast steht hoch über dem Feld.",
+   "examplePt": "A torre de transmissão se ergue alta sobre o campo.",
+   "pron": "SHTRÔM-mast — 'st' soa 'scht'",
+   "curiosity": "Strom é 'corrente' e também 'rio grande'."
+  },
+  "tf86-03": {
+   "word": "die Solarzelle",
+   "translit": null,
+   "example": "Wie viel Strom macht eine Solarzelle?",
+   "examplePt": "Quanta energia faz uma célula fotovoltaica?",
+   "pron": "zo-LAR-tsé-le — 's' soa 'z'",
+   "curiosity": "Zelle tem o mesmo radical de 'célula' e de 'cela'."
+  },
+  "tf86-04": {
+   "word": "die Windkraftanlage",
+   "translit": null,
+   "example": "Die Windkraftanlage dreht sich im Küstenwind.",
+   "examplePt": "O aerogerador gira no vento do litoral.",
+   "pron": "VINT-kraft-AN-la-ge — 'w' soa 'v'",
+   "curiosity": "Anlage é um termo versátil: 'instalação', 'anexo', 'investimento'."
+  },
+  "tf86-05": {
+   "word": "der Batteriespeicher",
+   "translit": null,
+   "example": "Der Batteriespeicher hält die Energie für die Nacht.",
+   "examplePt": "O banco de baterias guarda a energia para a noite.",
+   "pron": "ba-te-RI-e-SHPAI-sha — 'sp' soa 'shp'",
+   "curiosity": "Speicher também é 'armazenamento' e 'sótão' em alemão."
+  },
+  "tf86-06": {
+   "word": "der Dieselgenerator",
+   "translit": null,
+   "example": "Der Dieselgenerator springt bei Stromausfall an.",
+   "examplePt": "O gerador a diesel liga quando falta luz.",
+   "pron": "DI-zel-ge-ne-RA-tor — 'ie' longo",
+   "curiosity": "Diesel homenageia Rudolf Diesel, inventor do motor."
+  },
+  "tf86-07": {
+   "word": "die Schmelzsicherung",
+   "translit": null,
+   "example": "Brennt die Schmelzsicherung bei Überlast durch?",
+   "examplePt": "O fusível queima numa sobrecarga?",
+   "pron": "SHMÉLTS-zi-che-rung — 'sch' soa 'x'",
+   "curiosity": "Schmelzen é derreter: o fio do fusível derrete e corta a corrente."
+  },
+  "tf86-08": {
+   "word": "der Schutzschalter",
+   "translit": null,
+   "example": "Der Schutzschalter schaltet bei Gefahr den Strom ab.",
+   "examplePt": "O disjuntor corta a corrente em caso de perigo.",
+   "pron": "SHUTS-shal-ta — 'tz' soa 'ts'",
+   "curiosity": "Schutz é 'proteção'; Schalter é 'interruptor'."
+  },
+  "tf86-09": {
+   "word": "das Stromkabel",
+   "translit": null,
+   "example": "Das Stromkabel liegt unter dem Teppich.",
+   "examplePt": "O cabo de força está sob o tapete.",
+   "pron": "SHTRÔM-ka-bel — 'st' soa 'scht'",
+   "curiosity": "Kabel vem do francês 'câble', mesma origem do português 'cabo'."
+  },
+  "tf86-10": {
+   "word": "der Laternenmast",
+   "translit": null,
+   "example": "Der Laternenmast leuchtet abends gelb.",
+   "examplePt": "O poste de luz brilha amarelo à noite.",
+   "pron": "la-TÉR-nen-mast — 'r' suave",
+   "curiosity": "Laterne também é a lanterna de papel dos desfiles infantis."
+  },
+  "tf87-01": {
+   "word": "das Rohöl",
+   "translit": null,
+   "example": "Das Rohöl kommt dunkel aus dem Boden.",
+   "examplePt": "O petróleo bruto sai escuro do solo.",
+   "pron": "RÔ-öl — 'ö' arredondado",
+   "curiosity": "Roh é 'cru' e Öl é 'óleo': o petróleo é 'óleo cru'."
+  },
+  "tf87-02": {
+   "word": "das Erdgas",
+   "translit": null,
+   "example": "Mit Erdgas heizen viele Familien im Winter.",
+   "examplePt": "Muitas famílias aquecem a casa com gás natural.",
+   "pron": "ÉRT-gás — 'd' soa 't' no fim da sílaba",
+   "curiosity": "Erde é 'terra'; Erdgas é 'gás da terra'."
+  },
+  "tf87-03": {
+   "word": "die Steinkohle",
+   "translit": null,
+   "example": "Die Steinkohle brennt heiß und lange.",
+   "examplePt": "O carvão mineral queima quente e por muito tempo.",
+   "pron": "SHTAIN-kô-le — 'st' soa 'scht'",
+   "curiosity": "Stein é 'pedra': o carvão mineral é 'carvão de pedra'."
+  },
+  "tf87-04": {
+   "word": "die Raffinerie",
+   "translit": null,
+   "example": "Wo steht die Raffinerie am Hafen?",
+   "examplePt": "Onde fica a refinaria no porto?",
+   "pron": "ra-fi-ne-RI — acento final",
+   "curiosity": "Raffinieren é 'refinar' e vem do francês."
+  },
+  "tf87-05": {
+   "word": "die Bohrinsel",
+   "translit": null,
+   "example": "Die Bohrinsel steht weit draußen im Meer.",
+   "examplePt": "A plataforma petrolífera fica longe, no mar.",
+   "pron": "BÔR-in-zel — 's' soa 'z'",
+   "curiosity": "Bohren é 'perfurar' e Insel é 'ilha': ilha de perfuração."
+  },
+  "tf87-06": {
+   "word": "das Ethanol",
+   "translit": null,
+   "example": "Ethanol wird oft aus Zuckerrohr gewonnen.",
+   "examplePt": "O etanol costuma ser feito de cana-de-açúcar.",
+   "pron": "e-ta-NÔL — acento no final",
+   "curiosity": "Em Ethanol o 'th' soa como um 't' simples, sem som de 'ts'."
+  },
+  "tf87-07": {
+   "word": "der Kernreaktor",
+   "translit": null,
+   "example": "Der Kernreaktor erzeugt Wärme für den Dampf.",
+   "examplePt": "O reator nuclear gera calor para o vapor.",
+   "pron": "KÉRN-re-AK-tor — 'k' forte",
+   "curiosity": "Kern é 'núcleo' e também 'caroço' de fruta."
+  },
+  "tf87-08": {
+   "word": "die Biomasse",
+   "translit": null,
+   "example": "Biomasse stammt von Pflanzen und Holz.",
+   "examplePt": "A biomassa vem de plantas e madeira.",
+   "pron": "BI-o-MA-se — 'ss' soa 's' curto",
+   "curiosity": "Bio é 'vida' e Masse é 'matéria', do grego e do latim."
+  },
+  "tf87-09": {
+   "word": "die Pipeline",
+   "translit": null,
+   "example": "Die Pipeline führt quer durch das Land.",
+   "examplePt": "O oleoduto atravessa o país de ponta a ponta.",
+   "pron": "PAIP-lain — empréstimo do inglês",
+   "curiosity": "O alemão técnico também diz 'Rohrleitung' para a mesma ideia."
+  },
+  "tf87-10": {
+   "word": "die Zapfsäule",
+   "translit": null,
+   "example": "Wer steht an der Zapfsäule an der Tankstelle?",
+   "examplePt": "Quem está na bomba de combustível do posto?",
+   "pron": "TSAPF-zoi-le — 'z' soa 'ts' e 'äu' soa 'ói'",
+   "curiosity": "Zapfen é 'tirar de torneira': a Zapfsäule 'tira' combustível."
+  },
+  "tf88-01": {
+   "word": "der Widerstand",
+   "translit": null,
+   "example": "Der Widerstand begrenzt den Strom im Kabel.",
+   "examplePt": "O resistor limita a corrente no cabo.",
+   "pron": "VI-da-SHTANT — 'w' soa 'v'",
+   "curiosity": "Widerstand também é a resistência política, igual ao português."
+  },
+  "tf88-02": {
+   "word": "der Kondensator",
+   "translit": null,
+   "example": "Ein Kondensator speichert kurz elektrische Ladung.",
+   "examplePt": "Um capacitor guarda carga elétrica por pouco tempo.",
+   "pron": "kon-den-ZA-tor — 's' soa 'z'",
+   "curiosity": "Kondensieren é 'condensar': o mesmo radical da gota na janela."
+  },
+  "tf88-03": {
+   "word": "der Transistor",
+   "translit": null,
+   "example": "Wer hat den Transistor im Radio erfunden?",
+   "examplePt": "Quem inventou o transistor no rádio?",
+   "pron": "tran-ZIS-tor — acento no 'sis'",
+   "curiosity": "Transistor mistura 'transfer' e 'resistor' (transferência de resistência)."
+  },
+  "tf88-04": {
+   "word": "die Leiterplatte",
+   "translit": null,
+   "example": "Die Leiterplatte trägt viele kleine Bauteile.",
+   "examplePt": "A placa de circuito carrega muitos componentes pequenos.",
+   "pron": "LAI-ta-PLA-te — 'ei' soa 'ai'",
+   "curiosity": "Leiter é 'condutor' e Platte é 'placa'."
+  },
+  "tf88-05": {
+   "word": "der Mikrochip",
+   "translit": null,
+   "example": "Der Mikrochip passt auf einen Fingernagel.",
+   "examplePt": "O microchip cabe numa unha.",
+   "pron": "MI-kro-tship — 'chip' vem do inglês",
+   "curiosity": "Mikro vem do grego 'mikros', 'pequeno'."
+  },
+  "tf88-06": {
+   "word": "die Funkantenne",
+   "translit": null,
+   "example": "Die Funkantenne empfängt Signale aus der Ferne.",
+   "examplePt": "A antena de rádio recebe sinais de longe.",
+   "pron": "FUNK-an-TÉ-ne — 'u' curto",
+   "curiosity": "Funk é 'rádio' em alemão; Funkgerät é o rádio comunicador."
+  },
+  "tf88-07": {
+   "word": "der Sensor",
+   "translit": null,
+   "example": "Meldet der Sensor die Temperatur genau?",
+   "examplePt": "O sensor informa a temperatura com exatidão?",
+   "pron": "ZÉN-zor — 's' soa 'z'",
+   "curiosity": "Sensor vem do latim 'sentire', 'sentir'."
+  },
+  "tf88-08": {
+   "word": "die Spule",
+   "translit": null,
+   "example": "Die Spule umgibt den Eisenkern.",
+   "examplePt": "A bobina envolve o núcleo de ferro.",
+   "pron": "SHPU-le — 'sp' soa 'shp'",
+   "curiosity": "Spule também é a bobina de linha de costura."
+  },
+  "tf88-09": {
+   "word": "der Elektromagnet",
+   "translit": null,
+   "example": "Der Elektromagnet hebt Schrott aus dem Container.",
+   "examplePt": "O eletroímã levanta sucata do contêiner.",
+   "pron": "e-LÉK-tro-mag-NÊT — 'g' duro",
+   "curiosity": "Elektro vem do grego 'elektron', 'âmbar'."
+  },
+  "tf88-10": {
+   "word": "die Leuchtdiode",
+   "translit": null,
+   "example": "Die Leuchtdiode blinkt rot im Dunkeln.",
+   "examplePt": "O diodo emissor de luz pisca vermelho no escuro.",
+   "pron": "LÓICHT-di-Ô-de — 'eu' soa 'ói'",
+   "curiosity": "Leuchten é 'brilhar': a Leuchtdiode é o diodo que brilha."
+  },
+  "tf89-01": {
+   "word": "die Schieblehre",
+   "translit": null,
+   "example": "Die Schieblehre misst die Dicke ganz genau.",
+   "examplePt": "O paquímetro mede a espessura com exatidão.",
+   "pron": "SHIB-lê-re — 'ie' longo e 'sch' soa 'x'",
+   "curiosity": "Schieben é 'deslizar' e Lehre é 'calibre': o 'calibre deslizante'."
+  },
+  "tf89-02": {
+   "word": "das Multimeter",
+   "translit": null,
+   "example": "Das Multimeter zeigt die Spannung an.",
+   "examplePt": "O multímetro mostra a tensão.",
+   "pron": "MUL-ti-MÊ-ta — 'u' curto",
+   "curiosity": "Multi vem do latim 'multus', 'muitos': mede muitas grandezas."
+  },
+  "tf89-03": {
+   "word": "das Barometer",
+   "translit": null,
+   "example": "Fällt das Barometer vor einem Gewitter?",
+   "examplePt": "O barômetro cai antes de uma tempestade?",
+   "pron": "ba-ro-MÊ-ta — 'er' final soa 'a'",
+   "curiosity": "Baros é 'peso' em grego: o barômetro mede a pressão do ar."
+  },
+  "tf89-04": {
+   "word": "das Hygrometer",
+   "translit": null,
+   "example": "Das Hygrometer misst die Feuchte im Raum.",
+   "examplePt": "O higrômetro mede a umidade do ambiente.",
+   "pron": "hü-gro-MÊ-ta — 'y' soa 'ü'",
+   "curiosity": "Hygros é 'úmido' em grego."
+  },
+  "tf89-05": {
+   "word": "das Anemometer",
+   "translit": null,
+   "example": "Das Anemometer dreht sich im starken Wind.",
+   "examplePt": "O anemômetro gira com o vento forte.",
+   "pron": "a-ne-mo-MÊ-ta — 'er' final soa 'a'",
+   "curiosity": "Anemos é 'vento' em grego: um medidor de vento."
+  },
+  "tf89-06": {
+   "word": "der Regenmesser",
+   "translit": null,
+   "example": "Der Regenmesser sammelt Wasser im Glas.",
+   "examplePt": "O pluviômetro junta água no vidro.",
+   "pron": "RÊ-guen-MÉ-sa — 'g' duro",
+   "curiosity": "Regen é 'chuva' e messen é 'medir'."
+  },
+  "tf89-07": {
+   "word": "der Winkelmesser",
+   "translit": null,
+   "example": "Mit dem Winkelmesser misst man neunzig Grad.",
+   "examplePt": "Com o transferidor mede-se noventa graus.",
+   "pron": "VIN-kel-MÉ-sa — 'w' soa 'v'",
+   "curiosity": "Winkel é 'ângulo' e também 'cantinho'."
+  },
+  "tf89-08": {
+   "word": "der Rechenschieber",
+   "translit": null,
+   "example": "Der Rechenschieber ersetzt den Taschenrechner nicht mehr.",
+   "examplePt": "A régua de cálculo não substitui mais a calculadora.",
+   "pron": "RÉ-chen-SHI-ba — 'ch' suave",
+   "curiosity": "Antes das calculadoras, engenheiros usavam o Rechenschieber."
+  },
+  "tf89-09": {
+   "word": "der Kraftmesser",
+   "translit": null,
+   "example": "Der Kraftmesser zeigt das Gewicht des Steins.",
+   "examplePt": "O dinamômetro mostra o peso da pedra.",
+   "pron": "KRAFT-mé-sa — 'er' final soa 'a'",
+   "curiosity": "Kraft é 'força': o Kraftmesser mede força, não massa."
+  },
+  "tf89-10": {
+   "word": "der Chronograf",
+   "translit": null,
+   "example": "Ein Chronograf kann die Zeit stoppen.",
+   "examplePt": "Um cronógrafo consegue cronometrar o tempo.",
+   "pron": "kro-no-GRAF — 'ch' soa 'k'",
+   "curiosity": "Chronos é 'tempo' em grego, e 'graphein' é 'escrever'."
+  },
+  "tf90-01": {
+   "word": "die Talsperre",
+   "translit": null,
+   "example": "Die Talsperre staut den Fluss zum See.",
+   "examplePt": "A represa barra o rio até formar um lago.",
+   "pron": "TAL-shpé-re — 'sp' soa 'shp'",
+   "curiosity": "Tal é 'vale' e Sperre é 'barragem': a barragem do vale."
+  },
+  "tf90-02": {
+   "word": "das Wehr",
+   "translit": null,
+   "example": "Das Wehr hebt den Wasserstand im Fluss.",
+   "examplePt": "O vertedouro eleva o nível da água no rio.",
+   "pron": "VÊR — 'w' soa 'v'",
+   "curiosity": "Wehren é 'defender': o Wehr 'defende' contra a correnteza."
+  },
+  "tf90-03": {
+   "word": "die Schleuse",
+   "translit": null,
+   "example": "Wie funktioniert eine Schleuse am Kanal?",
+   "examplePt": "Como funciona uma eclusa no canal?",
+   "pron": "SHLÓI-ze — 'eu' soa 'ói'",
+   "curiosity": "Schleuse também é o 'portão' de segurança entre dois ambientes."
+  },
+  "tf90-04": {
+   "word": "die Wasserpumpe",
+   "translit": null,
+   "example": "Die Wasserpumpe drückt das Wasser durch das Rohr.",
+   "examplePt": "A bomba d'água empurra a água pelo cano.",
+   "pron": "VA-ser-PUM-pe — 'w' soa 'v'",
+   "curiosity": "Pumpe é a mesma palavra para bomba de água, de ar ou de coração."
+  },
+  "tf90-05": {
+   "word": "der Wasserzähler",
+   "translit": null,
+   "example": "Wer liest den Wasserzähler im Keller ab?",
+   "examplePt": "Quem lê o hidrômetro no porão?",
+   "pron": "VA-ser-TSÊ-la — 'z' soa 'ts'",
+   "curiosity": "Zähler vem de 'zählen', contar: o contador de água."
+  },
+  "tf90-06": {
+   "word": "das Kunststoffrohr",
+   "translit": null,
+   "example": "Das Kunststoffrohr rostet im Boden nie.",
+   "examplePt": "O cano de plástico nunca enferruja no solo.",
+   "pron": "KUNST-shtof-RÔR — 'st' soa 'scht'",
+   "curiosity": "Kunststoff é 'plástico': literalmente 'material artificial'."
+  },
+  "tf90-07": {
+   "word": "die Kläranlage",
+   "translit": null,
+   "example": "Die Kläranlage reinigt das Abwasser der Stadt.",
+   "examplePt": "A estação de tratamento limpa o esgoto da cidade.",
+   "pron": "KLÉ-ran-LA-ge — 'ä' soa 'é' aberto",
+   "curiosity": "Klären é 'clarear': a água fica clara depois do tratamento."
+  },
+  "tf90-08": {
+   "word": "der Wassertank",
+   "translit": null,
+   "example": "Der Wassertank steht oben auf dem Dach.",
+   "examplePt": "A caixa d'água está em cima do telhado.",
+   "pron": "VA-ser-TÉNK — 'w' soa 'v'",
+   "curiosity": "Tank é um empréstimo do inglês, mas já é alemão."
+  },
+  "tf90-09": {
+   "word": "die Dachrinne",
+   "translit": null,
+   "example": "Läuft die Dachrinne bei Regen über?",
+   "examplePt": "A calha transborda quando chove?",
+   "pron": "DA-chrí-ne — 'ch' é um sopro",
+   "curiosity": "Dach é 'telhado' e Rinne, 'canal'."
+  },
+  "tf90-10": {
+   "word": "die Sickergrube",
+   "translit": null,
+   "example": "Die Sickergrube sammelt Wasser auf dem Hof.",
+   "examplePt": "A fossa junta água no pátio.",
+   "pron": "ZI-ka-GRU-be — 'ck' soa 'k'",
+   "curiosity": "Sickern é 'infiltrar-se': a água escorre devagar para o solo."
+  },
+  "tf91-01": {
+   "word": "der Sprinter",
+   "translit": null,
+   "example": "Der Sprinter startet explosiv aus dem Block.",
+   "examplePt": "O velocista larga explosivo do bloco.",
+   "pron": "SHPRIN-ta — 'sp' soa 'shp'",
+   "curiosity": "Sprinter vem do verbo inglês 'to sprint', mas em alemão é der Sprinter."
+  },
+  "tf91-02": {
+   "word": "die Ziellinie",
+   "translit": null,
+   "example": "Wer überquert zuerst die Ziellinie im Stadion?",
+   "examplePt": "Quem cruza primeiro a linha de chegada no estádio?",
+   "pron": "TSIL-li-ni-e — 'z' soa 'ts'",
+   "curiosity": "Ziel é 'meta' ou 'alvo': Ziellinie é a 'linha da meta'."
+  },
+  "tf91-03": {
+   "word": "das Hindernis",
+   "translit": null,
+   "example": "Das Hindernis steht mitten auf der Bahn.",
+   "examplePt": "O obstáculo está no meio da pista.",
+   "pron": "HIN-da-nis — 'ni' final curto",
+   "curiosity": "Hindernis é neutro: das Hindernis, apesar do final -nis."
+  },
+  "tf91-04": {
+   "word": "der Diskus",
+   "translit": null,
+   "example": "Der Diskus fliegt weit über das Grün.",
+   "examplePt": "O disco voa longe sobre a grama.",
+   "pron": "DIS-kus — 'u' curto",
+   "curiosity": "Diskus é a mesma palavra do latim, e do grego 'diskos'."
+  },
+  "tf91-05": {
+   "word": "der Speer",
+   "translit": null,
+   "example": "Wie weit fliegt der Speer des Werfers?",
+   "examplePt": "Até onde voa o dardo do lançador?",
+   "pron": "SHPÊR — 'sp' soa 'shp'",
+   "curiosity": "Speer também é a lança de caçadores antigos."
+  },
+  "tf91-06": {
+   "word": "die Hantelstange",
+   "translit": null,
+   "example": "Die Hantelstange biegt sich unter den Gewichten.",
+   "examplePt": "A barra de peso se curva sob os pesos.",
+   "pron": "HAN-tel-SHTAN-ge — 'ng' nasal",
+   "curiosity": "Hantel é 'halter' e Stange é 'barra'."
+  },
+  "tf91-07": {
+   "word": "der Staffelstab",
+   "translit": null,
+   "example": "Der Staffelstab wandert von Hand zu Hand.",
+   "examplePt": "O bastão de revezamento passa de mão em mão.",
+   "pron": "SHTA-fel-shtap — 'st' soa 'scht'",
+   "curiosity": "Staffel é 'revezamento', mesma raiz de Staffelei (cavalete)."
+  },
+  "tf91-08": {
+   "word": "der Start",
+   "translit": null,
+   "example": "Der Start fällt beim Pfiff des Schiedsrichters.",
+   "examplePt": "A largada acontece no apito do árbitro.",
+   "pron": "SHTART — 'st' soa 'scht'",
+   "curiosity": "Start é emprestado do inglês, mas já é palavra alemã comum."
+  },
+  "tf91-09": {
+   "word": "die Laufbahn",
+   "translit": null,
+   "example": "Ist die Laufbahn nach dem Regen noch nass?",
+   "examplePt": "A pista de corrida ainda está molhada depois da chuva?",
+   "pron": "LAUF-ban — 'au' soa 'au'",
+   "curiosity": "Laufen é 'correr' e Bahn é 'pista' ou 'trilha'."
+  },
+  "tf91-10": {
+   "word": "das Kugelstoßen",
+   "translit": null,
+   "example": "Beim Kugelstoßen zählt vor allem die Kraft.",
+   "examplePt": "No arremesso de peso conta sobretudo a força.",
+   "pron": "KU-gel-SHTÔ-sen — 'ß' soa 'ss'",
+   "curiosity": "Kugel é 'bola': no esporte, a bola é de metal pesado."
+  },
+  "tf92-01": {
+   "word": "die Badekappe",
+   "translit": null,
+   "example": "Die Badekappe schützt die Haare vor Chlor.",
+   "examplePt": "A touca de natação protege o cabelo do cloro.",
+   "pron": "BA-de-KA-pe — 'a' longo",
+   "curiosity": "Baden é 'banhar-se' e Kappe é 'touca'."
+  },
+  "tf92-02": {
+   "word": "die Schwimmbrille",
+   "translit": null,
+   "example": "Beschlägt die Schwimmbrille im warmen Becken?",
+   "examplePt": "Os óculos de natação embaçam na piscina morna?",
+   "pron": "SHVIM-bri-le — 'schw' soa 'shv'",
+   "curiosity": "Brille é 'óculos' e Schwimm vem de 'schwimmen', nadar."
+  },
+  "tf92-03": {
+   "word": "die Bahn",
+   "translit": null,
+   "example": "Jede Bahn im Becken hat eine Nummer.",
+   "examplePt": "Cada raia da piscina tem um número.",
+   "pron": "BAN — 'a' longo",
+   "curiosity": "Bahn também é 'trem': die Deutsche Bahn."
+  },
+  "tf92-04": {
+   "word": "der Wasserball",
+   "translit": null,
+   "example": "Beim Wasserball tritt man im Wasser auf der Stelle.",
+   "examplePt": "No polo aquático pedala-se na água, parado.",
+   "pron": "VA-ser-BAL — 'w' soa 'v'",
+   "curiosity": "Wasserball é o esporte; o brinquedo de praia é 'Wasserball' também."
+  },
+  "tf92-05": {
+   "word": "das Surfbrett",
+   "translit": null,
+   "example": "Das Surfbrett gleitet über die große Welle.",
+   "examplePt": "A prancha de surfe desliza pela onda grande.",
+   "pron": "SÖRF-brét — 'ur' soa 'ér'",
+   "curiosity": "Brett significa 'tábua': Surfbrett é a 'tábua de surfe'."
+  },
+  "tf92-06": {
+   "word": "das Kajak",
+   "translit": null,
+   "example": "Wer paddelt im Kajak über den ruhigen See?",
+   "examplePt": "Quem rema de caiaque pelo lago calmo?",
+   "pron": "KA-jak — 'j' soa 'i'",
+   "curiosity": "Kajak vem do inuit 'qajaq' e é neutro em alemão."
+  },
+  "tf92-07": {
+   "word": "das Auslegerkanu",
+   "translit": null,
+   "example": "Das Auslegerkanu bleibt dank der Seitenstütze stabil.",
+   "examplePt": "A canoa havaiana fica estável graças ao flutuador lateral.",
+   "pron": "AUS-lê-ga-ka-NU — 'au' soa 'au'",
+   "curiosity": "Ausleger é o braço que sai do barco para dar equilíbrio."
+  },
+  "tf92-08": {
+   "word": "das Sprungbrett",
+   "translit": null,
+   "example": "Das Sprungbrett federt kräftig unter den Füßen.",
+   "examplePt": "O trampolim aquático quica forte sob os pés.",
+   "pron": "SHPRUNG-brét — 'sp' soa 'shp'",
+   "curiosity": "Springen é 'saltar': o Sprungbrett é a 'tábua de salto'."
+  },
+  "tf92-09": {
+   "word": "die Rettungsboje",
+   "translit": null,
+   "example": "Die Rettungsboje treibt neben dem Schwimmer.",
+   "examplePt": "A boia salva-vidas flutua ao lado do nadador.",
+   "pron": "RÉ-tungs-BÔ-je — 'j' soa 'i'",
+   "curiosity": "Retten é 'salvar': a Rettungsboje 'salva' quem nada."
+  },
+  "tf92-10": {
+   "word": "die Schwimmflosse",
+   "translit": null,
+   "example": "Eine Schwimmflosse macht jeden Tritt kräftiger.",
+   "examplePt": "Um pé de pato torna cada pernada mais forte.",
+   "pron": "SHVIM-flô-se — 'schw' soa 'shv'",
+   "curiosity": "Flosse é 'nadadeira': a peça imita a nadadeira de peixe."
+  },
+  "tf93-01": {
+   "word": "das Snowboard",
+   "translit": null,
+   "example": "Das Snowboard gleitet leise durch den Neuschnee.",
+   "examplePt": "O snowboard desliza em silêncio pela neve fresca.",
+   "pron": "SNÔU-bord — empréstimo do inglês",
+   "curiosity": "Em alemão fala-se 'Snowboard' e o verbo 'snowboarden'."
+  },
+  "tf93-02": {
+   "word": "der Skistock",
+   "translit": null,
+   "example": "Der Skistock hilft beim Gleichgewicht.",
+   "examplePt": "O bastão de esqui ajuda no equilíbrio.",
+   "pron": "SHI-shtók — 'ski' soa 'shi'",
+   "curiosity": "Em alemão, 'Ski' lê-se 'shi', não 'ski'."
+  },
+  "tf93-03": {
+   "word": "der Karabiner",
+   "translit": null,
+   "example": "Hakt ihr den Karabiner am Seil ein?",
+   "examplePt": "Vocês prendem o mosquetão na corda?",
+   "pron": "ka-ra-BI-na — 'er' final soa 'a'",
+   "curiosity": "Karabiner também é o fuzil curto, do francês 'carabine'."
+  },
+  "tf93-04": {
+   "word": "das Kletterseil",
+   "translit": null,
+   "example": "Das Kletterseil hält mehrere Tonnen Gewicht.",
+   "examplePt": "A corda de escalada aguenta várias toneladas.",
+   "pron": "KLÉ-ta-zail — 'ei' soa 'ai'",
+   "curiosity": "Klettern é 'escalar' e Seil é 'corda'."
+  },
+  "tf93-05": {
+   "word": "die Gondelbahn",
+   "translit": null,
+   "example": "Die Gondelbahn fährt hoch zum Gipfel.",
+   "examplePt": "O bondinho sobe até o cume.",
+   "pron": "GON-del-ban — 'g' duro",
+   "curiosity": "Gondel vem do italiano e também designa o barco de Veneza."
+  },
+  "tf93-06": {
+   "word": "die Skipiste",
+   "translit": null,
+   "example": "Die Skipiste glänzt in der Morgensonne.",
+   "examplePt": "A pista de esqui brilha ao sol da manhã.",
+   "pron": "SHI-pis-te — 'ski' soa 'shi'",
+   "curiosity": "Piste vem do francês e é a trilha preparada para esquiar."
+  },
+  "tf93-07": {
+   "word": "der Rodelschlitten",
+   "translit": null,
+   "example": "Der Rodelschlitten saust den Hang hinunter.",
+   "examplePt": "O tobogã desce a encosta a toda velocidade.",
+   "pron": "RÔ-del-SHLI-ten — 'sch' soa 'x'",
+   "curiosity": "Rodeln é descer de trenó: um esporte popular na Alemanha."
+  },
+  "tf93-08": {
+   "word": "das Eishockey",
+   "translit": null,
+   "example": "Eishockey wird auf Schlittschuhen gespielt.",
+   "examplePt": "O hóquei no gelo é jogado de patins.",
+   "pron": "AIS-hó-ki — 'ei' soa 'ai'",
+   "curiosity": "Eis é 'gelo' e também 'sorvete', conforme o contexto."
+  },
+  "tf93-09": {
+   "word": "das Iglu",
+   "translit": null,
+   "example": "Das Iglu aus Schnee hält erstaunlich warm.",
+   "examplePt": "O iglu de neve mantém um calor surpreendente.",
+   "pron": "I-glu — 'g' duro",
+   "curiosity": "Iglu vem da língua inuit; a palavra tem o mesmo som em português."
+  },
+  "tf93-10": {
+   "word": "die Steigeisen",
+   "translit": null,
+   "example": "Die Steigeisen beißen sich ins Eis.",
+   "examplePt": "Os crampons se cravam no gelo.",
+   "pron": "SHTAIG-ai-zen — 'st' soa 'scht'",
+   "curiosity": "Steigeisen é plural: 'der Steigeisen' não existe."
+  },
+  "tf94-01": {
+   "word": "der Judoanzug",
+   "translit": null,
+   "example": "Der Judoanzug ist aus dickem Baumwollstoff.",
+   "examplePt": "O kimono de judô é de algodão grosso.",
+   "pron": "JU-do-AN-tsug — 'j' soa 'i'",
+   "curiosity": "Judo é japonês: 'ju' é 'suave' e 'do', 'caminho'."
+  },
+  "tf94-02": {
+   "word": "der Boxsack",
+   "translit": null,
+   "example": "Der Boxsack schwingt nach jedem Schlag.",
+   "examplePt": "O saco de pancada balança a cada soco.",
+   "pron": "BÓKS-zak — 'x' soa 'ks'",
+   "curiosity": "Sack é 'saco'; o Boxsack é 'saco para boxe'."
+  },
+  "tf94-03": {
+   "word": "die Reckstange",
+   "translit": null,
+   "example": "Wie hoch hängt die Reckstange in der Halle?",
+   "examplePt": "A que altura está a barra fixa no ginásio?",
+   "pron": "RÉK-shtan-ge — 'ng' nasal",
+   "curiosity": "Recken é 'esticar': o corpo estica na barra."
+  },
+  "tf94-04": {
+   "word": "die Ringe",
+   "translit": null,
+   "example": "Turner schwingen an den Ringen hoch über dem Boden.",
+   "examplePt": "Ginastas balançam nas argolas bem acima do chão.",
+   "pron": "RIN-ge — 'ng' nasal",
+   "curiosity": "Ring é 'anel' e também 'ringue' de boxe."
+  },
+  "tf94-05": {
+   "word": "das Pauschenpferd",
+   "translit": null,
+   "example": "Am Pauschenpferd kreisen die Beine schnell.",
+   "examplePt": "No cavalo com alças as pernas giram rápido.",
+   "pron": "PAU-shen-PFÉRT — 'pf' soa 'p' e 'f' juntos",
+   "curiosity": "Pferd é 'cavalo' e Pausche é 'alça' do aparelho."
+  },
+  "tf94-06": {
+   "word": "die Tatami",
+   "translit": null,
+   "example": "Man kämpft barfuß auf der Tatami.",
+   "examplePt": "Luta-se descalço no tatame.",
+   "pron": "ta-TA-mi — 'a' longo",
+   "curiosity": "Tatami é japonês e o artigo em alemão é 'die'."
+  },
+  "tf94-07": {
+   "word": "der Schwarzgurt",
+   "translit": null,
+   "example": "Wann bekommt er den Schwarzgurt im Karate?",
+   "examplePt": "Quando ele recebe a faixa preta no caratê?",
+   "pron": "SHVARTS-gurt — 'sch' soa 'sh' e 'z' soa 'ts'",
+   "curiosity": "Gurt é 'cinto' e Schwarz é 'preto': a faixa mais alta."
+  },
+  "tf94-08": {
+   "word": "das Nunchaku",
+   "translit": null,
+   "example": "Das Nunchaku besteht aus zwei Stäben und einer Kette.",
+   "examplePt": "O nunchaku é feito de dois bastões e uma corrente.",
+   "pron": "nun-TCHA-ku — 'ch' soa 'tch'",
+   "curiosity": "Nunchaku é japonês: duas varas ligadas."
+  },
+  "tf94-09": {
+   "word": "die Turnmatte",
+   "translit": null,
+   "example": "Die Turnmatte federt den Aufprall weich ab.",
+   "examplePt": "O colchonete amortece o impacto de leve.",
+   "pron": "TURN-ma-te — 'u' curto",
+   "curiosity": "Turnen é 'fazer ginástica': a palavra vem do século XIX."
+  },
+  "tf94-10": {
+   "word": "das Florett",
+   "translit": null,
+   "example": "Das Florett ist eine leichte Fechtwaffe.",
+   "examplePt": "O florete é uma arma leve de esgrima.",
+   "pron": "flo-RÉT — 'tt' curto",
+   "curiosity": "Florett vem do francês 'fleuret', de 'fleur', flor."
+  },
+  "tf95-01": {
+   "word": "der Schmied",
+   "translit": null,
+   "example": "Der Schmied formt das glühende Eisen.",
+   "examplePt": "O ferreiro molda o ferro incandescente.",
+   "pron": "SHMIT — 'sch' soa 'x' e 'd' final soa 't'",
+   "curiosity": "Schmidt, Schmitz e Schmied vêm do mesmo ofício; Schmidt é sobrenome comum."
+  },
+  "tf95-02": {
+   "word": "der Bäcker",
+   "translit": null,
+   "example": "Wann öffnet der Bäcker seine Backstube?",
+   "examplePt": "Quando o padeiro abre sua padaria?",
+   "pron": "BÉ-ka — 'ä' soa 'é' aberto",
+   "curiosity": "Bäcker vem de 'backen', 'assar'."
+  },
+  "tf95-03": {
+   "word": "der Schneider",
+   "translit": null,
+   "example": "Der Schneider näht den Anzug nach Maß.",
+   "examplePt": "O alfaiate costura o terno sob medida.",
+   "pron": "SHNAI-da — 'sch' soa 'x'",
+   "curiosity": "Schneiden é 'cortar': o alfaiate começa cortando o tecido."
+  },
+  "tf95-04": {
+   "word": "der Tischler",
+   "translit": null,
+   "example": "Der Tischler baut einen Schrank aus Eiche.",
+   "examplePt": "O marceneiro faz um armário de carvalho.",
+   "pron": "TISH-la — 'sch' soa 'x'",
+   "curiosity": "No sul da Alemanha e na Áustria diz-se 'Schreiner'."
+  },
+  "tf95-05": {
+   "word": "der Maurer",
+   "translit": null,
+   "example": "Der Maurer legt Ziegel für Ziegel auf.",
+   "examplePt": "O pedreiro assenta tijolo por tijolo.",
+   "pron": "MAU-ra — 'au' soa 'au'",
+   "curiosity": "Mauer é o muro; o Maurer é quem constrói muros."
+  },
+  "tf95-06": {
+   "word": "der Friseur",
+   "translit": null,
+   "example": "Geht ihr zum Friseur vor dem Fest?",
+   "examplePt": "Vocês vão ao barbeiro antes da festa?",
+   "pron": "fri-ZÖR — 'ö' arredondado",
+   "curiosity": "Friseur vem do francês 'friser', 'frisar'."
+  },
+  "tf95-07": {
+   "word": "der Klempner",
+   "translit": null,
+   "example": "Der Klempner repariert das tropfende Rohr.",
+   "examplePt": "O encanador conserta o cano que pinga.",
+   "pron": "KLÉMP-na — 'p' sem som de ar",
+   "curiosity": "No sul se diz 'Spengler' e no oeste 'Installateur'."
+  },
+  "tf95-08": {
+   "word": "der Elektriker",
+   "translit": null,
+   "example": "Der Elektriker prüft den Sicherungskasten.",
+   "examplePt": "O eletricista confere a caixa de fusíveis.",
+   "pron": "e-LÉK-tri-ka — acento no 'lék'",
+   "curiosity": "Para uma mulher, diz-se 'die Elektrikerin'."
+  },
+  "tf95-09": {
+   "word": "der Töpfer",
+   "translit": null,
+   "example": "Der Töpfer dreht den nassen Ton auf der Scheibe.",
+   "examplePt": "O ceramista gira a argila molhada no torno.",
+   "pron": "TÖP-fa — 'ö' arredondado",
+   "curiosity": "Topf é 'panela': o Töpfer faz panelas e vasos de barro."
+  },
+  "tf95-10": {
+   "word": "der Fischer",
+   "translit": null,
+   "example": "Der Fischer wirft sein Netz bei Sonnenaufgang aus.",
+   "examplePt": "O pescador lança a rede ao nascer do sol.",
+   "pron": "FI-sha — 'sch' soa 'x'",
+   "curiosity": "Fischer também é sobrenome muito comum na Alemanha."
+  },
+  "tf96-01": {
+   "word": "der Springbrunnen",
+   "translit": null,
+   "example": "Der Springbrunnen sprüht Wasser in die Luft.",
+   "examplePt": "O chafariz borrifa água no ar.",
+   "pron": "SHPRING-brunen — 'sp' soa 'shp'",
+   "curiosity": "Springen é 'saltar': a água 'salta' do bico."
+  },
+  "tf96-02": {
+   "word": "der Musikpavillon",
+   "translit": null,
+   "example": "Im Musikpavillon spielt am Sonntag die Kapelle.",
+   "examplePt": "No coreto toca a banda no domingo.",
+   "pron": "mu-ZIK-pa-vi-LION — 'v' soa 'v' e 'on' nasal",
+   "curiosity": "Pavillon é um prédio leve: palavra francesa, pronunciada à moda alemã."
+  },
+  "tf96-03": {
+   "word": "das Rathaus",
+   "translit": null,
+   "example": "Das Rathaus steht am Marktplatz der Stadt.",
+   "examplePt": "A prefeitura fica na praça do mercado da cidade.",
+   "pron": "RAT-haus — 'th' soa 't'",
+   "curiosity": "Rat é 'conselho': o Rathaus é a 'casa do conselho'."
+  },
+  "tf96-04": {
+   "word": "der Busbahnhof",
+   "translit": null,
+   "example": "Fährt der Bus vom Busbahnhof gleich los?",
+   "examplePt": "O ônibus sai logo da rodoviária?",
+   "pron": "BUS-ban-hôf — 'h' aspirado",
+   "curiosity": "Bahnhof é 'estação': ônibus e trem têm a sua."
+  },
+  "tf96-05": {
+   "word": "die Markthalle",
+   "translit": null,
+   "example": "Es duftet nach Käse in der Markthalle.",
+   "examplePt": "Cheira a queijo na feira coberta.",
+   "pron": "MARKT-ha-le — 'kt' pronuncia as duas letras",
+   "curiosity": "Markt é 'mercado' e Halle é 'galpão'."
+  },
+  "tf96-06": {
+   "word": "das Denkmal",
+   "translit": null,
+   "example": "Das Denkmal erinnert an einen berühmten Dichter.",
+   "examplePt": "O monumento lembra um poeta famoso.",
+   "pron": "DÉNK-mal — 'ng' nasal",
+   "curiosity": "Denken é 'pensar' e Mal é 'sinal': um sinal para pensar."
+  },
+  "tf96-07": {
+   "word": "die Promenade",
+   "translit": null,
+   "example": "Wer geht abends auf der Promenade am Meer?",
+   "examplePt": "Quem passeia à noite pelo calçadão à beira-mar?",
+   "pron": "pro-me-NA-de — 'a' longo",
+   "curiosity": "Promenade vem do francês: 'se promener' é passear."
+  },
+  "tf96-08": {
+   "word": "die Bushaltestelle",
+   "translit": null,
+   "example": "An der Bushaltestelle wartet eine Frau mit Schirm.",
+   "examplePt": "No ponto de ônibus uma mulher espera com guarda-chuva.",
+   "pron": "BUS-hal-te-SHTÉ-le — 'st' soa 'scht'",
+   "curiosity": "Haltestelle é 'ponto de parada' e halten é 'parar'."
+  },
+  "tf96-09": {
+   "word": "das Notariat",
+   "translit": null,
+   "example": "Im Notariat unterschreiben alle den Vertrag.",
+   "examplePt": "No cartório todos assinam o contrato.",
+   "pron": "no-ta-ri-AT — acento no final",
+   "curiosity": "Notar é a pessoa que autentica documentos no Notariat."
+  },
+  "tf96-10": {
+   "word": "der Parkplatz",
+   "translit": null,
+   "example": "Noch ein einziges Auto steht am Parkplatz.",
+   "examplePt": "Ainda há um único carro no estacionamento.",
+   "pron": "PARK-plats — 'z' soa 'ts'",
+   "curiosity": "Park é 'parque' e Platz é 'lugar': o 'lugar de estacionar'."
+  },
+  "tf97-01": {
+   "word": "der Lotus",
+   "translit": null,
+   "example": "Der Lotus öffnet seine Blüte im Teich.",
+   "examplePt": "O lótus abre a flor no lago.",
+   "pron": "LÔ-tus — 'o' longo",
+   "curiosity": "Lotus é masculino em alemão: der Lotus."
+  },
+  "tf97-02": {
+   "word": "die Geranie",
+   "translit": null,
+   "example": "Die Geranie blüht rot am Fensterbrett.",
+   "examplePt": "O gerânio floresce vermelho no parapeito.",
+   "pron": "ge-RA-ni-e — 'ie' final soa 'i-e'",
+   "curiosity": "Em alemão, 'Geranie' é feminino, 'die Geranie'."
+  },
+  "tf97-03": {
+   "word": "die Narzisse",
+   "translit": null,
+   "example": "Welche Narzisse blüht im Frühling zuerst?",
+   "examplePt": "Qual narciso floresce primeiro na primavera?",
+   "pron": "nar-TSI-se — 'z' soa 'ts'",
+   "curiosity": "Narzisse vem do mito de Narciso, apaixonado pelo próprio reflexo."
+  },
+  "tf97-04": {
+   "word": "der Jasmin",
+   "translit": null,
+   "example": "Der Jasmin duftet süß am Abend.",
+   "examplePt": "O jasmim tem um aroma doce à noite.",
+   "pron": "ia-SMIN — 'j' soa 'i'",
+   "curiosity": "Jasmin vem do persa 'yasmin', via árabe."
+  },
+  "tf97-05": {
+   "word": "der Lavendel",
+   "translit": null,
+   "example": "Der Lavendel duftet nach Sommer und Ruhe.",
+   "examplePt": "A lavanda cheira a verão e calma.",
+   "pron": "la-VÉN-del — 'v' soa 'v'",
+   "curiosity": "Lavendel vem do latim 'lavare', 'lavar', pelo uso em banhos."
+  },
+  "tf97-06": {
+   "word": "die Chrysantheme",
+   "translit": null,
+   "example": "Wie lange blüht die Chrysantheme im Herbst?",
+   "examplePt": "Por quanto tempo floresce o crisântemo no outono?",
+   "pron": "krü-zan-TÊ-me — 'chr' soa 'kr' e 'y' soa 'ü'",
+   "curiosity": "Chrysantheme vem do grego: 'flor dourada'."
+  },
+  "tf97-07": {
+   "word": "die Minze",
+   "translit": null,
+   "example": "Die Minze schmeckt frisch im Tee.",
+   "examplePt": "A hortelã tem sabor fresco no chá.",
+   "pron": "MIN-tse — 'z' soa 'ts'",
+   "curiosity": "Pfefferminze é a hortelã-pimenta, a mais usada em chás."
+  },
+  "tf97-08": {
+   "word": "die Agave",
+   "translit": null,
+   "example": "Die Agave speichert Wasser in dicken Blättern.",
+   "examplePt": "O agave guarda água nas folhas grossas.",
+   "pron": "a-GA-ve — 'v' soa 'v'",
+   "curiosity": "Agave vem do grego 'agaue', 'nobre', e é feminino em alemão."
+  },
+  "tf97-09": {
+   "word": "der Zimmerfarn",
+   "translit": null,
+   "example": "Der Zimmerfarn rollt seine jungen Blätter ein.",
+   "examplePt": "A samambaia enrola suas folhas novas.",
+   "pron": "FARN — 'a' curto",
+   "curiosity": "Farn não dá flores: ele se reproduz por esporos."
+  },
+  "tf97-10": {
+   "word": "der Hibiskus",
+   "translit": null,
+   "example": "Der Hibiskus blüht nur wenige Tage.",
+   "examplePt": "O hibisco floresce apenas poucos dias.",
+   "pron": "hi-BIS-kus — 'h' aspirado",
+   "curiosity": "Hibiskus é um tipo de planta que dá tisanas, como o chá de hibisco."
+  },
+  "tf98-01": {
+   "word": "der Affenbrotbaum",
+   "translit": null,
+   "example": "Der Affenbrotbaum speichert Wasser im dicken Stamm.",
+   "examplePt": "O baobá guarda água no tronco grosso.",
+   "pron": "A-fen-BRÔT-baum — 'au' soa 'au'",
+   "curiosity": "Em alemão o baobá é 'árvore do pão de macaco'."
+  },
+  "tf98-02": {
+   "word": "der Mammutbaum",
+   "translit": null,
+   "example": "Der Mammutbaum wächst höher als ein Haus.",
+   "examplePt": "A sequoia cresce mais alto que uma casa.",
+   "pron": "MA-mut-baum — 'au' soa 'au'",
+   "curiosity": "Mammut também é o animal pré-histórico."
+  },
+  "tf98-03": {
+   "word": "die Jabuticaba",
+   "translit": null,
+   "example": "Wächst die Jabuticaba direkt am Stamm?",
+   "examplePt": "A jabuticaba cresce diretamente no tronco?",
+   "pron": "ja-bu-ti-KA-ba — empréstimo do português",
+   "curiosity": "Palavra tupi usada no alemão para a fruta brasileira."
+  },
+  "tf98-04": {
+   "word": "die Sternfrucht",
+   "translit": null,
+   "example": "Die Sternfrucht zeigt im Schnitt einen Stern.",
+   "examplePt": "A carambola mostra uma estrela no corte.",
+   "pron": "SHTÉRN-frucht — 'st' soa 'scht' e 'ch' sopro",
+   "curiosity": "Stern é 'estrela' e Frucht é 'fruta'."
+  },
+  "tf98-05": {
+   "word": "die Kokosfrucht",
+   "translit": null,
+   "example": "Die Kokosfrucht fällt mit lautem Plumps zu Boden.",
+   "examplePt": "O coco cai no chão com um baque forte.",
+   "pron": "KÔ-kos-frucht — 'ch' é um sopro suave",
+   "curiosity": "Kokos vem do português 'coco', 'careta' ou 'bicho-papão'."
+  },
+  "tf98-06": {
+   "word": "die Pekannuss",
+   "translit": null,
+   "example": "Die Pekannuss ist fester als eine Walnuss.",
+   "examplePt": "A noz-pecã é mais firme que uma noz comum.",
+   "pron": "pe-KAN-nus — 'k' forte",
+   "curiosity": "Pekannuss vem do nome indígena norte-americano da noz."
+  },
+  "tf98-07": {
+   "word": "die Kaki",
+   "translit": null,
+   "example": "Die Kaki leuchtet orange im Herbst.",
+   "examplePt": "O caqui brilha laranja no outono.",
+   "pron": "KA-ki — 'k' forte",
+   "curiosity": "Kaki vem do japonês, e tem artigo feminino em alemão."
+  },
+  "tf98-08": {
+   "word": "die Süßmandel",
+   "translit": null,
+   "example": "Eine Süßmandel steckt im Kuchen als Überraschung.",
+   "examplePt": "Uma amêndoa está no bolo como surpresa.",
+   "pron": "MAN-del — 'a' curto",
+   "curiosity": "Süß é 'doce': a Süßmandel difere da amêndoa amarga, tóxica crua."
+  },
+  "tf98-09": {
+   "word": "die Litschi",
+   "translit": null,
+   "example": "Wie schmeckt eine frische Litschi?",
+   "examplePt": "Qual é o gosto de uma lichia fresca?",
+   "pron": "LI-tshi — 'tsch' soa 'tch'",
+   "curiosity": "Litschi vem do chinês; a casca é áspera e rosada."
+  },
+  "tf98-10": {
+   "word": "die Heidelbeere",
+   "translit": null,
+   "example": "Die Heidelbeere färbt die Zunge blau.",
+   "examplePt": "O mirtilo tinge a língua de azul.",
+   "pron": "HAI-del-BÊ-re — 'ei' soa 'ai'",
+   "curiosity": "Heide é 'charneca' e Beere é 'baga': a baga da charneca."
+  },
+  "tf99-01": {
+   "word": "der Fasan",
+   "translit": null,
+   "example": "Der Fasan läuft laut durch das Gras.",
+   "examplePt": "O faisão corre barulhento pela grama.",
+   "pron": "fa-ZAN — acento no final",
+   "curiosity": "Fasan vem do grego 'phasianos', a ave do rio Fasis."
+  },
+  "tf99-02": {
+   "word": "der Reiher",
+   "translit": null,
+   "example": "Der Reiher steht still im flachen Wasser.",
+   "examplePt": "A garça fica parada na água rasa.",
+   "pron": "RAI-a — 'ei' soa 'ai'",
+   "curiosity": "Graureiher é a garça-real cinzenta, comum na Europa."
+  },
+  "tf99-03": {
+   "word": "der Habicht",
+   "translit": null,
+   "example": "Wo jagt der Habicht über dem Wald?",
+   "examplePt": "Onde caça o gavião sobre a floresta?",
+   "pron": "HA-bicht — 'ch' sopro suave",
+   "curiosity": "Habicht vem do alemão antigo e existe há mil anos."
+  },
+  "tf99-04": {
+   "word": "der Falke",
+   "translit": null,
+   "example": "Der Falke stürzt pfeilschnell nach unten.",
+   "examplePt": "O falcão mergulha veloz como uma flecha.",
+   "pron": "FAL-ke — 'a' curto",
+   "curiosity": "Die Falknerei é a arte de caçar com falcões."
+  },
+  "tf99-05": {
+   "word": "der Kolibri",
+   "translit": null,
+   "example": "Der Kolibri schwebt vor der roten Blüte.",
+   "examplePt": "O beija-flor paira diante da flor vermelha.",
+   "pron": "KÔ-li-bri — 'o' longo",
+   "curiosity": "Kolibri vem do francês, e todas as espécies são do continente americano."
+  },
+  "tf99-06": {
+   "word": "der Pelikan",
+   "translit": null,
+   "example": "Fängt der Pelikan Fische mit dem Schnabel?",
+   "examplePt": "O pelicano pega peixes com o bico?",
+   "pron": "PÊ-li-kan — 'e' longo",
+   "curiosity": "Pelikan também é uma marca de canetas alemã, mas aqui é a ave."
+  },
+  "tf99-07": {
+   "word": "der Käfer",
+   "translit": null,
+   "example": "Ein Käfer krabbelt über das Blatt.",
+   "examplePt": "Um besouro rasteja sobre a folha.",
+   "pron": "KÊ-fa — 'ä' soa 'ê' longo",
+   "curiosity": "Käfer também é o apelido do Fusca na Alemanha: o 'Käfer'."
+  },
+  "tf99-08": {
+   "word": "die Libelle",
+   "translit": null,
+   "example": "Die Libelle summt über den stillen Teich.",
+   "examplePt": "A libélula zumbe sobre o lago calmo.",
+   "pron": "li-BÉ-le — 'e' aberto",
+   "curiosity": "Libelle também é o nível de bolha em alemão, por causa do ar."
+  },
+  "tf99-09": {
+   "word": "die Gottesanbeterin",
+   "translit": null,
+   "example": "Wo sitzt die Gottesanbeterin im grünen Gras?",
+   "examplePt": "Onde está o louva-a-deus na grama verde?",
+   "pron": "GÓ-tes-AN-be-TÊ-rin — 'e' longo",
+   "curiosity": "O nome vem da pose das patas, como em oração."
+  },
+  "tf99-10": {
+   "word": "der Nachtfalter",
+   "translit": null,
+   "example": "Der Nachtfalter fliegt um die helle Lampe.",
+   "examplePt": "A mariposa voa em volta da lâmpada acesa.",
+   "pron": "NACHT-fal-ta — 'ch' sopro e 'er' final soa 'a'",
+   "curiosity": "Falter é 'borboleta ou mariposa': Nachtfalter é 'de noite'."
   }
  }
 }

@@ -1,0 +1,1015 @@
+{
+ "language": "ar",
+ "scenarios": {
+  "sc01": {
+   "npcName": "سامي",
+   "turns": [
+    {
+     "npc": "مرحبا! جواز السفر من فضلك.",
+     "npcPt": "Olá! Passaporte, por favor.",
+     "translit": "Marhaban! Jawaz al-safar min fadlik.",
+     "options": [
+      {
+       "text": "تفضل.",
+       "textPt": "Aqui está.",
+       "translit": "Tafaddal."
+      },
+      {
+       "text": "أنا جواز سفر.",
+       "textPt": "Eu sou um passaporte.",
+       "translit": "Ana jawaz safar.",
+       "hint": "Soa como se você fosse o documento. Ao entregar, diga apenas 'تفضل' (tafaddal)."
+      },
+      {
+       "text": "شكرا، مع السلامة.",
+       "textPt": "Obrigado, tchau.",
+       "translit": "Shukran, ma'a al-salama.",
+       "hint": "Ainda não é hora de se despedir: 'مع السلامة' é para o fim; primeiro entregue o passaporte."
+      }
+     ]
+    },
+    {
+     "npc": "هل معك حقيبة؟",
+     "npcPt": "Você tem uma mala?",
+     "translit": "Hal ma'ak haqiba?",
+     "options": [
+      {
+       "text": "نعم، أنا سعيد.",
+       "textPt": "Sim, estou feliz.",
+       "translit": "Na'am, ana sa'id.",
+       "hint": "Não responde ao que foi perguntado: diga se tem mala ('حقيبة'), não como se sente."
+      },
+      {
+       "text": "نعم، حقيبة واحدة.",
+       "textPt": "Sim, uma mala.",
+       "translit": "Na'am, haqiba wahida."
+      },
+      {
+       "text": "أحب الحقائب.",
+       "textPt": "Eu gosto de malas.",
+       "translit": "Uhibb al-haqa'ib.",
+       "hint": "Frase possível, mas não responde: diga 'نعم' ou 'لا' e quantas malas tem."
+      }
+     ]
+    },
+    {
+     "npc": "نافذة أم ممر؟",
+     "npcPt": "Janela ou corredor?",
+     "translit": "Nafidha am mamarr?",
+     "options": [
+      {
+       "text": "نعم، من فضلك.",
+       "textPt": "Sim, por favor.",
+       "translit": "Na'am, min fadlik.",
+       "hint": "A pergunta com 'أم' (ou) oferece duas opções; 'نعم' não escolhe nenhuma."
+      },
+      {
+       "text": "المقعد جيد.",
+       "textPt": "Assento é bom.",
+       "translit": "Al-maq'ad jayyid.",
+       "hint": "Frase estranha e sem escolha. Diga qual lugar você quer: 'نافذة' ou 'ممر'."
+      },
+      {
+       "text": "نافذة، من فضلك.",
+       "textPt": "Janela, por favor.",
+       "translit": "Nafidha, min fadlik."
+      }
+     ]
+    },
+    {
+     "npc": "هذه بطاقة الصعود.",
+     "npcPt": "Aqui está seu cartão de embarque.",
+     "translit": "Hadhihi bitaqat al-su'ud.",
+     "options": [
+      {
+       "text": "شكرا! أين البوابة؟",
+       "textPt": "Obrigado! Qual é o portão?",
+       "translit": "Shukran! Ayna al-bawwaba?"
+      },
+      {
+       "text": "عفوا.",
+       "textPt": "De nada.",
+       "translit": "'Afwan.",
+       "hint": "'عفوا' é a resposta a quem agradece (de nada); aqui é você quem deve agradecer."
+      },
+      {
+       "text": "مساء الخير يا سيدي.",
+       "textPt": "Boa noite, senhor.",
+       "translit": "Masa' al-khayr ya sayyidi.",
+       "hint": "Fora de contexto: você ainda precisa saber o portão."
+      }
+     ]
+    }
+   ]
+  },
+  "sc02": {
+   "npcName": "ليلى",
+   "turns": [
+    {
+     "npc": "أهلا بك! كم شخصا؟",
+     "npcPt": "Bem-vindo! Quantas pessoas?",
+     "translit": "Ahlan bik! Kam shakhsan?",
+     "options": [
+      {
+       "text": "أنا بخير.",
+       "textPt": "Estou bem.",
+       "translit": "Ana bikhayr.",
+       "hint": "Responde a 'كيف حالك؟' (como vai?), não à quantidade de pessoas."
+      },
+      {
+       "text": "اثنان، من فضلك.",
+       "textPt": "Duas, por favor.",
+       "translit": "Ithnan, min fadlik."
+      },
+      {
+       "text": "الطاولة كبيرة.",
+       "textPt": "Uma mesa é grande.",
+       "translit": "Al-tawila kabira.",
+       "hint": "Não responde à pergunta. Diga o número de pessoas: 'اثنان'."
+      }
+     ]
+    },
+    {
+     "npc": "ماذا تريد أن تطلب؟",
+     "npcPt": "O que você gostaria?",
+     "translit": "Madha turid an tatlub?",
+     "options": [
+      {
+       "text": "أحب البيتزا.",
+       "textPt": "Eu gosto de pizza.",
+       "translit": "Uhibb al-bitza.",
+       "hint": "'أحب' fala de gosto geral. Para pedir, use 'أريد' ou diga o prato com 'من فضلك'."
+      },
+      {
+       "text": "أعطني بيتزا!",
+       "textPt": "Me dá pizza!",
+       "translit": "A'tini bitza!",
+       "hint": "O imperativo 'أعطني' soa seco e mandão. Prefira 'بيتزا، من فضلك'."
+      },
+      {
+       "text": "بيتزا واحدة، من فضلك.",
+       "textPt": "Uma pizza, por favor.",
+       "translit": "Bitza wahida, min fadlik."
+      }
+     ]
+    },
+    {
+     "npc": "هل تريد شيئا للشرب؟",
+     "npcPt": "Algo para beber?",
+     "translit": "Hal turid shay'an lil-shurb?",
+     "options": [
+      {
+       "text": "ماء، من فضلك.",
+       "textPt": "Água, por favor.",
+       "translit": "Ma', min fadlik."
+      },
+      {
+       "text": "أشرب نعم.",
+       "textPt": "Eu bebo, sim.",
+       "translit": "Ashrab na'am.",
+       "hint": "Estranho: diga o que você quer beber, por exemplo 'ماء'."
+      },
+      {
+       "text": "لا آكل، شكرا.",
+       "textPt": "Não comer, obrigado.",
+       "translit": "La akul, shukran.",
+       "hint": "'آكل' é comer, e a pergunta é sobre bebida. Diga 'لا، شكرا' ou peça uma bebida."
+      }
+     ]
+    },
+    {
+     "npc": "تفضل طعامك. بالهناء والشفاء!",
+     "npcPt": "Aqui está sua comida. Aproveite!",
+     "translit": "Tafaddal ta'amak. Bil-hana' wal-shifa'!",
+     "options": [
+      {
+       "text": "آسف جدا.",
+       "textPt": "Sinto muito.",
+       "translit": "Asif jiddan.",
+       "hint": "Não há motivo para pedir desculpas aqui."
+      },
+      {
+       "text": "شكرا! يبدو لذيذا.",
+       "textPt": "Obrigado! Parece bom.",
+       "translit": "Shukran! Yabdu ladhidhan."
+      },
+      {
+       "text": "مع السلامة!",
+       "textPt": "Tchau!",
+       "translit": "Ma'a al-salama!",
+       "hint": "Você acabou de receber a comida; ainda não vai embora."
+      }
+     ]
+    }
+   ]
+  },
+  "sc03": {
+   "npcName": "سامر",
+   "turns": [
+    {
+     "npc": "مرحبا! أنا سامر. ما اسمك؟",
+     "npcPt": "Oi! Eu sou o Sam. Qual é o seu nome?",
+     "translit": "Marhaban! Ana Samer. Ma ismuk?",
+     "options": [
+      {
+       "text": "أسمي نفسي أحمد.",
+       "textPt": "Eu me chamo Alex.",
+       "translit": "Usammi nafsi Ahmad.",
+       "hint": "Calque de 'eu me chamo'. Em árabe diga 'اسمي أحمد' ou 'أنا أحمد'."
+      },
+      {
+       "text": "تشرفنا! أنا أحمد.",
+       "textPt": "Prazer! Eu sou o Alex.",
+       "translit": "Tasharrafna! Ana Ahmad."
+      },
+      {
+       "text": "بخير، شكرا.",
+       "textPt": "Bem, obrigado.",
+       "translit": "Bikhayr, shukran.",
+       "hint": "Responde a 'كيف حالك؟', não ao nome."
+      }
+     ]
+    },
+    {
+     "npc": "تشرفنا! من أي بلد أنت؟",
+     "npcPt": "Prazer! De onde você é?",
+     "translit": "Tasharrafna! Min ayyi balad anta?",
+     "options": [
+      {
+       "text": "أنا البرازيل.",
+       "textPt": "Eu sou Brasil.",
+       "translit": "Ana al-Brazil.",
+       "hint": "Diz que você É o país. Use 'أنا من البرازيل' ou 'أنا برازيلي'."
+      },
+      {
+       "text": "أنا من برازيلي.",
+       "textPt": "Eu sou de brasileiro.",
+       "translit": "Ana min brazili.",
+       "hint": "'برازيلي' é a nacionalidade; depois de 'من' (de) vem o país: 'من البرازيل'."
+      },
+      {
+       "text": "أنا من البرازيل.",
+       "textPt": "Sou do Brasil.",
+       "translit": "Ana min al-Brazil."
+      }
+     ]
+    },
+    {
+     "npc": "ماذا تحب أن تفعل؟",
+     "npcPt": "O que você gosta de fazer?",
+     "translit": "Madha tuhibb an taf'al?",
+     "options": [
+      {
+       "text": "أحب الموسيقى وكرة القدم.",
+       "textPt": "Eu gosto de música e futebol.",
+       "translit": "Uhibb al-musiqa wa kurat al-qadam."
+      },
+      {
+       "text": "أنا الآن أحب كرة القدم.",
+       "textPt": "Eu estou gostando de futebol.",
+       "translit": "Ana al-an uhibb kurat al-qadam.",
+       "hint": "'الآن' (agora) sugere algo passageiro; gosto é geral: 'أحب كرة القدم'."
+      },
+      {
+       "text": "عندي هواية كرة القدم.",
+       "textPt": "Eu tenho hobby futebol.",
+       "translit": "'Indi hiwaya kurat al-qadam.",
+       "hint": "Calque de 'tenho hobby'. Diga 'هوايتي كرة القدم' ou 'أحب كرة القدم'."
+      }
+     ]
+    },
+    {
+     "npc": "لنبق على اتصال. ما رقمك؟",
+     "npcPt": "Vamos manter contato. Qual é o seu número?",
+     "translit": "Linabqa 'ala ittisal. Ma raqmuk?",
+     "options": [
+      {
+       "text": "نعم، أبقى على اتصال.",
+       "textPt": "Sim, eu fico em contato.",
+       "translit": "Na'am, abqa 'ala ittisal.",
+       "hint": "Não responde à pergunta: diga o seu número."
+      },
+      {
+       "text": "رقمي خمسة خمسة خمسة. وأنت؟",
+       "textPt": "É 555-0123. E o seu?",
+       "translit": "Raqmi khamsa khamsa khamsa. Wa anta?"
+      },
+      {
+       "text": "رقمي خمسة خمسة خمسة. وأنتم؟",
+       "textPt": "É 555-0123. E você?",
+       "translit": "Raqmi khamsa khamsa khamsa. Wa antum?",
+       "hint": "'أنتم' é plural; para uma só pessoa use 'وأنت'."
+      }
+     ]
+    }
+   ]
+  },
+  "sc04": {
+   "npcName": "هدى",
+   "turns": [
+    {
+     "npc": "مساء الخير. اسمك من فضلك؟",
+     "npcPt": "Boa noite. Seu nome, por favor?",
+     "translit": "Masa' al-khayr. Ismuk min fadlik?",
+     "options": [
+      {
+       "text": "أنا متعب.",
+       "textPt": "Estou cansado.",
+       "translit": "Ana mut'ab.",
+       "hint": "Pode ser verdade, mas pediram seu nome."
+      },
+      {
+       "text": "اسمي أحمد.",
+       "textPt": "Meu nome é Alex.",
+       "translit": "Ismi Ahmad."
+      },
+      {
+       "text": "مساء الخير، مع السلامة.",
+       "textPt": "Boa noite, tchau.",
+       "translit": "Masa' al-khayr, ma'a al-salama.",
+       "hint": "Você acabou de chegar; 'مع السلامة' é para se despedir."
+      }
+     ]
+    },
+    {
+     "npc": "هل لديك حجز؟",
+     "npcPt": "Você tem uma reserva?",
+     "translit": "Hal ladayka hajz?",
+     "options": [
+      {
+       "text": "نعم، لليلتين.",
+       "textPt": "Sim, para duas noites.",
+       "translit": "Na'am, li-laylatayn."
+      },
+      {
+       "text": "نعم، عندي غرفة.",
+       "textPt": "Sim, eu tenho um quarto.",
+       "translit": "Na'am, 'indi ghurfa.",
+       "hint": "Soa como se você já tivesse o quarto. Diga que tem uma reserva: 'عندي حجز'."
+      },
+      {
+       "text": "لا، شكرا.",
+       "textPt": "Não, obrigado.",
+       "translit": "La, shukran.",
+       "hint": "'لا، شكرا' recusa uma oferta; aqui a pergunta é sobre reserva."
+      }
+     ]
+    },
+    {
+     "npc": "تفضل مفتاحك. الغرفة مئتان وأربعة.",
+     "npcPt": "Aqui está sua chave. Quarto 204.",
+     "translit": "Tafaddal miftahak. Al-ghurfa mi'atan wa arba'a.",
+     "options": [
+      {
+       "text": "أين المفتاح؟",
+       "textPt": "Onde está a chave?",
+       "translit": "Ayna al-miftah?",
+       "hint": "Ela acabou de entregar a chave."
+      },
+      {
+       "text": "أنا مئتان وأربعة.",
+       "textPt": "Eu sou 204.",
+       "translit": "Ana mi'atan wa arba'a.",
+       "hint": "Você não é o número do quarto; o quarto é que tem o número."
+      },
+      {
+       "text": "شكرا. أين المصعد؟",
+       "textPt": "Obrigado. Onde fica o elevador?",
+       "translit": "Shukran. Ayna al-mis'ad?"
+      }
+     ]
+    },
+    {
+     "npc": "هناك، على اليسار.",
+     "npcPt": "Ali, à esquerda.",
+     "translit": "Hunak, 'ala al-yasar.",
+     "options": [
+      {
+       "text": "عفوا، ماذا؟",
+       "textPt": "Desculpe, o quê?",
+       "translit": "'Afwan, madha?",
+       "hint": "Pedir para repetir é válido, mas a explicação foi simples; agradecer é mais natural."
+      },
+      {
+       "text": "رائع، شكرا!",
+       "textPt": "Ótimo, obrigado!",
+       "translit": "Ra'i', shukran!"
+      },
+      {
+       "text": "نعم، أحب اليسار.",
+       "textPt": "Sim, eu gosto de esquerda.",
+       "translit": "Na'am, uhibb al-yasar.",
+       "hint": "Não responde nem agradece. Fora de contexto."
+      }
+     ]
+    }
+   ]
+  },
+  "sc05": {
+   "npcName": "خالد",
+   "turns": [
+    {
+     "npc": "صباح الخير. ما آخر أخبار المشروع؟",
+     "npcPt": "Bom dia. Pode nos atualizar sobre o projeto?",
+     "translit": "Sabah al-khayr. Ma akhir akhbar al-mashru'?",
+     "options": [
+      {
+       "text": "بالتأكيد. المشروع يسير بشكل جيد.",
+       "textPt": "Claro. O projeto está indo bem.",
+       "translit": "Bi-al-ta'kid. Al-mashru' yasir bishakl jayyid."
+      },
+      {
+       "text": "المشروع في طريق جيد.",
+       "textPt": "O projeto está em bom caminho.",
+       "translit": "Al-mashru' fi tariq jayyid.",
+       "hint": "Calque de 'em bom caminho'. Em árabe diga 'يسير على ما يرام' ou 'يسير بشكل جيد'."
+      },
+      {
+       "text": "لا، لا أريد.",
+       "textPt": "Não, eu não quero.",
+       "translit": "La, la urid.",
+       "hint": "Seco demais para uma reunião. Comece com 'بالتأكيد' (claro)."
+      }
+     ]
+    },
+    {
+     "npc": "ماذا يجب أن نفعل بعد؟",
+     "npcPt": "O que ainda precisamos fazer?",
+     "translit": "Madha yajib an naf'al ba'd?",
+     "options": [
+      {
+       "text": "نحتاج نختبر التطبيق.",
+       "textPt": "Precisamos testar o app.",
+       "translit": "Nahtaj nakhtabir al-tatbiq.",
+       "hint": "Em árabe padrão faltam 'إلى أن' ou 'إلى' após 'نحتاج'; seria 'نحتاج إلى اختبار التطبيق'."
+      },
+      {
+       "text": "علينا اختبار التطبيق أمس.",
+       "textPt": "Temos que testar o app ontem.",
+       "translit": "'Alayna ikhtibar al-tatbiq ams.",
+       "hint": "'أمس' é ontem (passado); aqui você fala do que falta fazer."
+      },
+      {
+       "text": "ما زلنا بحاجة إلى اختبار التطبيق.",
+       "textPt": "Ainda precisamos testar o aplicativo.",
+       "translit": "Ma zilna bi-haja ila ikhtibar al-tatbiq."
+      }
+     ]
+    },
+    {
+     "npc": "ما رأيك في التصميم الجديد؟",
+     "npcPt": "O que você acha do novo design?",
+     "translit": "Ma ra'yuk fi al-tasmim al-jadid?",
+     "options": [
+      {
+       "text": "أنا متفق، هو لطيف.",
+       "textPt": "Eu sou de acordo, é legal.",
+       "translit": "Ana muttafiq, huwa latif.",
+       "hint": "Falta a preposição 'مع': 'أتفق معك'. Numa reunião, prefira dar sua opinião."
+      },
+      {
+       "text": "أرى أنه واضح وعصري.",
+       "textPt": "Acho que está claro e moderno.",
+       "translit": "Ara annahu wadih wa 'asri."
+      },
+      {
+       "text": "لا أعرف، لا يهمني.",
+       "textPt": "Não sei, tanto faz.",
+       "translit": "La a'rif, la yuhimmuni.",
+       "hint": "Soa desinteressado numa reunião; dê uma opinião, como 'أرى أن...'."
+      }
+     ]
+    },
+    {
+     "npc": "متى تستطيع أن تنتهي؟",
+     "npcPt": "Quando você consegue terminar?",
+     "translit": "Mata tastati' an tantahi?",
+     "options": [
+      {
+       "text": "أنتهي حتى الجمعة.",
+       "textPt": "Eu termino até sexta.",
+       "translit": "Antahi hatta al-jum'a.",
+       "hint": "'حتى' indica até quando algo continua; para prazo use 'بحلول يوم الجمعة'."
+      },
+      {
+       "text": "أستطيع الانتهاء في الجمعة.",
+       "textPt": "Consigo terminar em sexta.",
+       "translit": "Astati' al-intiha' fi al-jum'a.",
+       "hint": "Com dia da semana diga 'يوم الجمعة'; para prazo, 'بحلول يوم الجمعة'."
+      },
+      {
+       "text": "أستطيع أن أنتهي بحلول يوم الجمعة.",
+       "textPt": "Consigo terminar até sexta.",
+       "translit": "Astati' an antahi bi-hulul yawm al-jum'a."
+      }
+     ]
+    }
+   ]
+  },
+  "sc06": {
+   "npcName": "مريم",
+   "turns": [
+    {
+     "npc": "أهلا! هل تحتاج إلى مساعدة؟",
+     "npcPt": "Oi! Você precisa de ajuda?",
+     "translit": "Ahlan! Hal tahtaj ila musa'ada?",
+     "options": [
+      {
+       "text": "نعم. ما ساعة الحصة؟",
+       "textPt": "Sim. Qual hora é a aula?",
+       "translit": "Na'am. Ma sa'at al-hissa?",
+       "hint": "Calque de 'qual hora'. Para horário diga 'متى الحصة؟' ou 'في أي ساعة الحصة؟'."
+      },
+      {
+       "text": "نعم. كم ثمن الحصة؟",
+       "textPt": "Sim. Quanto custa a aula?",
+       "translit": "Na'am. Kam thaman al-hissa?",
+       "hint": "'كم ثمن' pergunta o preço, não o horário."
+      },
+      {
+       "text": "نعم. متى الحصة؟",
+       "textPt": "Sim. Que horas é a aula?",
+       "translit": "Na'am. Mata al-hissa?"
+      }
+     ]
+    },
+    {
+     "npc": "الحصة في العاشرة. أي أسئلة أخرى؟",
+     "npcPt": "A aula é às dez. Mais alguma dúvida?",
+     "translit": "Al-hissa fi al-'ashira. Ayyu as'ila ukhra?",
+     "options": [
+      {
+       "text": "نعم. متى موعد تسليم الواجب؟",
+       "textPt": "Sim. Quando é a entrega do trabalho?",
+       "translit": "Na'am. Mata maw'id taslim al-wajib?"
+      },
+      {
+       "text": "نعم. متى الواجب للتسليم؟",
+       "textPt": "Sim. Quando é o trabalho para entregar?",
+       "translit": "Na'am. Mata al-wajib lil-taslim?",
+       "hint": "Calque de 'para entregar'. O prazo de entrega é 'موعد التسليم'."
+      },
+      {
+       "text": "نعم. عندي شك.",
+       "textPt": "Sim. Eu tenho uma dúvida.",
+       "translit": "Na'am. 'Indi shakk.",
+       "hint": "Falso cognato: 'شك' é incerteza ou suspeita. Para dúvida diga 'عندي سؤال'."
+      }
+     ]
+    },
+    {
+     "npc": "للاثنين. أي شيء آخر؟",
+     "npcPt": "É para segunda. Mais alguma coisa?",
+     "translit": "Lil-ithnayn. Ayyu shay' akhar?",
+     "options": [
+      {
+       "text": "نعم. أين مكتبة بيع الكتب؟",
+       "textPt": "Sim. Onde fica a livraria?",
+       "translit": "Na'am. Ayna maktabat bay' al-kutub?",
+       "hint": "Isso é uma livraria (onde se compra). Para biblioteca diga 'مكتبة الجامعة'."
+      },
+      {
+       "text": "نعم. أين مكتبة الجامعة؟",
+       "textPt": "Sim. Onde fica a biblioteca?",
+       "translit": "Na'am. Ayna maktabat al-jami'a?"
+      },
+      {
+       "text": "نعم. المكتبة أين؟",
+       "textPt": "Sim. Biblioteca onde fica?",
+       "translit": "Na'am. Al-maktaba ayna?",
+       "hint": "Ordem errada, de calque: em árabe padrão a pergunta começa com 'أين'."
+      }
+     ]
+    },
+    {
+     "npc": "في آخر الممر، على اليسار.",
+     "npcPt": "No fim do corredor, à esquerda.",
+     "translit": "Fi akhir al-mamarr, 'ala al-yasar.",
+     "options": [
+      {
+       "text": "رائع، شكرا! هل هي مفتوحة الآن؟",
+       "textPt": "Ótimo, obrigado! Está aberta agora?",
+       "translit": "Ra'i', shukran! Hal hiya maftuha al-an?"
+      },
+      {
+       "text": "شكرا. هي مفتوحة الآن؟",
+       "textPt": "Obrigado. Está aberta agora?",
+       "translit": "Shukran. Hiya maftuha al-an?",
+       "hint": "Em árabe padrão a pergunta de sim ou não leva 'هل': 'هل هي مفتوحة؟'."
+      },
+      {
+       "text": "على الرحب والسعة.",
+       "textPt": "De nada.",
+       "translit": "'Ala al-rahb wa al-sa'a.",
+       "hint": "É a resposta a quem agradece (de nada); aqui é você quem agradece."
+      }
+     ]
+    }
+   ]
+  },
+  "sc07": {
+   "npcName": "نور",
+   "turns": [
+    {
+     "npc": "أهلا! هل تبحث عن شيء؟",
+     "npcPt": "Oi! Você procura algo?",
+     "translit": "Ahlan! Hal tabhath 'an shay'?",
+     "options": [
+      {
+       "text": "نعم، أحتاج إلى سترة.",
+       "textPt": "Sim, preciso de uma jaqueta.",
+       "translit": "Na'am, ahtaj ila sutra."
+      },
+      {
+       "text": "أنظر إليك.",
+       "textPt": "Eu olho para você.",
+       "translit": "Anzur ilayk.",
+       "hint": "'نظر إلى' é olhar para algo; a pergunta é sobre procurar ('تبحث عن')."
+      },
+      {
+       "text": "نعم، أنظر سترة.",
+       "textPt": "Sim, eu olho jaqueta.",
+       "translit": "Na'am, anzur sutra.",
+       "hint": "Faltam a preposição e o verbo certo: 'أبحث عن سترة'."
+      }
+     ]
+    },
+    {
+     "npc": "ما مقاسك؟",
+     "npcPt": "Qual é o seu tamanho?",
+     "translit": "Ma maqasuk?",
+     "options": [
+      {
+       "text": "عمري عشرون سنة.",
+       "textPt": "Tenho vinte anos.",
+       "translit": "'Umri 'ishrun sana.",
+       "hint": "Tamanho ('مقاس') não é idade."
+      },
+      {
+       "text": "مقاسي أزرق.",
+       "textPt": "Meu tamanho é azul.",
+       "translit": "Maqasi azraq.",
+       "hint": "Azul é cor; diga o tamanho (صغير، متوسط، كبير)."
+      },
+      {
+       "text": "متوسط، على ما أظن.",
+       "textPt": "Médio, acho.",
+       "translit": "Mutawassit, 'ala ma azunn."
+      }
+     ]
+    },
+    {
+     "npc": "غرفة القياس هناك.",
+     "npcPt": "O provador é ali.",
+     "translit": "Ghurfat al-qiyas hunak.",
+     "options": [
+      {
+       "text": "أريد أن أنام هناك.",
+       "textPt": "Quero dormir lá.",
+       "translit": "Urid an anam hunak.",
+       "hint": "Estranho: 'غرفة القياس' é só para experimentar roupas."
+      },
+      {
+       "text": "شكرا. سأجرب السترة.",
+       "textPt": "Obrigado. Vou experimentar.",
+       "translit": "Shukran. Sajarrib al-sutra."
+      },
+      {
+       "text": "الغرفة جميلة.",
+       "textPt": "O quarto é bonito.",
+       "translit": "Al-ghurfa jamila.",
+       "hint": "Não é um quarto; agradeça e vá experimentar."
+      }
+     ]
+    },
+    {
+     "npc": "كيف كانت؟",
+     "npcPt": "Como ficou?",
+     "translit": "Kayfa kanat?",
+     "options": [
+      {
+       "text": "صغيرة. هل لديكم مقاس أكبر؟",
+       "textPt": "Está pequeno. Tem um maior?",
+       "translit": "Saghira. Hal ladaykum maqas akbar?"
+      },
+      {
+       "text": "إنها غالية جدا.",
+       "textPt": "É muito caro.",
+       "translit": "Innaha ghaliya jiddan.",
+       "hint": "Ela perguntou do caimento, não do preço."
+      },
+      {
+       "text": "أنا مناسب، شكرا.",
+       "textPt": "Eu caibo, obrigado.",
+       "translit": "Ana munasib, shukran.",
+       "hint": "Não diga que você é adequado; descreva a roupa: 'مناسبة' ou 'صغيرة'."
+      }
+     ]
+    }
+   ]
+  },
+  "sc08": {
+   "npcName": "يوسف",
+   "turns": [
+    {
+     "npc": "تبدو تائها. هل أساعدك؟",
+     "npcPt": "Você parece perdido. Posso ajudar?",
+     "translit": "Tabdu ta'ihan. Hal usa'iduk?",
+     "options": [
+      {
+       "text": "لا، أنا سائح.",
+       "textPt": "Não, sou turista.",
+       "translit": "La, ana sa'ih.",
+       "hint": "Não é errado, mas você perde a chance de pedir ajuda."
+      },
+      {
+       "text": "نعم، أين محطة المترو؟",
+       "textPt": "Sim, onde fica a estação de metrô?",
+       "translit": "Na'am, ayna mahattat al-mitru?"
+      },
+      {
+       "text": "نعم، أنا ضائع الشارع.",
+       "textPt": "Sim, estou perdido a rua.",
+       "translit": "Na'am, ana da'i' al-shari'.",
+       "hint": "Gramática errada. Diga 'أنا تائه' ou pergunte direto onde fica o lugar."
+      }
+     ]
+    },
+    {
+     "npc": "سر إلى الأمام لمسافة شارعين.",
+     "npcPt": "Siga reto por duas quadras.",
+     "translit": "Sir ila al-amam li-masafat shari'ayn.",
+     "options": [
+      {
+       "text": "إلى الأمام شارعين. وبعد ذلك؟",
+       "textPt": "Reto duas quadras. E depois?",
+       "translit": "Ila al-amam shari'ayn. Wa ba'da dhalik?"
+      },
+      {
+       "text": "ذهبت إلى الأمام أمس.",
+       "textPt": "Eu fui reto ontem.",
+       "translit": "Dhahabtu ila al-amam ams.",
+       "hint": "Ela deu uma instrução, não falou do passado."
+      },
+      {
+       "text": "الشارعان بعيدان.",
+       "textPt": "Duas quadras é longe.",
+       "translit": "Al-shari'an ba'idan.",
+       "hint": "É um comentário; confirme e pergunte o próximo passo."
+      }
+     ]
+    },
+    {
+     "npc": "ثم انعطف يسارا عند البنك.",
+     "npcPt": "Depois vire à esquerda no banco.",
+     "translit": "Thumma in'atif yasaran 'inda al-bank.",
+     "options": [
+      {
+       "text": "انعطاف يسار هو بنك؟",
+       "textPt": "Vire esquerda é banco?",
+       "translit": "In'itaf yasar huwa bank?",
+       "hint": "Pergunta confusa. Confirme: 'يسارا عند البنك، صحيح؟'."
+      },
+      {
+       "text": "أنا أنعطف يمينا.",
+       "textPt": "Eu viro à direita.",
+       "translit": "Ana an'atif yaminan.",
+       "hint": "Ela disse esquerda ('يسارا'), não direita ('يمينا')."
+      },
+      {
+       "text": "يسارا عند البنك. فهمت.",
+       "textPt": "Esquerda no banco. Entendi.",
+       "translit": "Yasaran 'inda al-bank. Fahimt."
+      }
+     ]
+    },
+    {
+     "npc": "إنه بجانب الحديقة.",
+     "npcPt": "Fica ao lado do parque.",
+     "translit": "Innahu bijanib al-hadiqa.",
+     "options": [
+      {
+       "text": "بجانب هو حديقة.",
+       "textPt": "Ao lado é um parque.",
+       "translit": "Bijanib huwa hadiqa.",
+       "hint": "Frase invertida e sem verbo; não é preciso repetir."
+      },
+      {
+       "text": "رائع! شكرا على مساعدتك.",
+       "textPt": "Ótimo! Obrigado pela ajuda.",
+       "translit": "Ra'i'! Shukran 'ala musa'adatik."
+      },
+      {
+       "text": "لا أحب الحدائق.",
+       "textPt": "Não gosto de parques.",
+       "translit": "La uhibb al-hada'iq.",
+       "hint": "Fora de contexto: agradeça pela ajuda."
+      }
+     ]
+    }
+   ]
+  },
+  "sc09": {
+   "npcName": "سلمى",
+   "turns": [
+    {
+     "npc": "صباح الخير. ما الذي يؤلمك؟",
+     "npcPt": "Bom dia. O que traz você aqui?",
+     "translit": "Sabah al-khayr. Ma alladhi yu'limuk?",
+     "options": [
+      {
+       "text": "عندي حمى من يوم الاثنين.",
+       "textPt": "Estou com febre desde segunda.",
+       "translit": "'Indi humma min yawm al-ithnayn.",
+       "hint": "Para 'desde' um ponto no tempo use 'منذ': 'منذ يوم الاثنين'."
+      },
+      {
+       "text": "أنا شبعان من حلقي.",
+       "textPt": "Estou farto da minha garganta.",
+       "translit": "Ana shab'an min halqi.",
+       "hint": "'شبعان' é saciado (de comida). Diga 'عندي ألم في الحلق'."
+      },
+      {
+       "text": "عندي ألم في الحلق منذ أيام.",
+       "textPt": "Estou com dor de garganta há dias.",
+       "translit": "'Indi alam fi al-halq mundhu ayyam."
+      }
+     ]
+    },
+    {
+     "npc": "هل عندك حساسية من شيء؟",
+     "npcPt": "Você tem alguma alergia?",
+     "translit": "Hal 'indak hasasiya min shay'?",
+     "options": [
+      {
+       "text": "لا، أنا لست حساسية.",
+       "textPt": "Não, eu não sou alergia.",
+       "translit": "La, lastu hasasiya.",
+       "hint": "'حساسية' é substantivo (alergia): diga 'ليس عندي حساسية'."
+      },
+      {
+       "text": "لا، لا شيء على حد علمي.",
+       "textPt": "Não, nenhuma que eu saiba.",
+       "translit": "La, la shay' 'ala hadd 'ilmi."
+      },
+      {
+       "text": "نعم، حساسية على المكسرات.",
+       "textPt": "Sim, tenho alergia de nozes.",
+       "translit": "Na'am, hasasiya 'ala al-mukassarat.",
+       "hint": "A preposição certa é 'من': 'حساسية من المكسرات'."
+      }
+     ]
+    },
+    {
+     "npc": "افتح فمك وقل آه.",
+     "npcPt": "Abra a boca e diga aah.",
+     "translit": "Iftah famak wa qul ah.",
+     "options": [
+      {
+       "text": "آه... هل الأمر خطير يا دكتورة؟",
+       "textPt": "Aah... É sério, doutor?",
+       "translit": "Ah... Hal al-amr khatir ya duktura?"
+      },
+      {
+       "text": "آه... هل خطير؟",
+       "textPt": "Aah... É sério?",
+       "translit": "Ah... Hal khatir?",
+       "hint": "Falta o sujeito: 'هل الأمر خطير؟' (é sério?)."
+      },
+      {
+       "text": "لا أريد، آسف.",
+       "textPt": "Não quero, desculpe.",
+       "translit": "La urid, asif.",
+       "hint": "Seco e incompleto; o exame é importante, então faça o que ela pede."
+      }
+     ]
+    },
+    {
+     "npc": "التهاب خفيف. ارتح واشرب ماء.",
+     "npcPt": "É uma infecção leve. Descanse e beba água.",
+     "translit": "Iltihab khafif. Irtah wa ishrab ma'.",
+     "options": [
+      {
+       "text": "يجب أرتاح، شكرا.",
+       "textPt": "Eu devo descansar, obrigado.",
+       "translit": "Yajib artah, shukran.",
+       "hint": "Depois de 'يجب' é preciso 'أن' + verbo: 'يجب أن أرتاح'."
+      },
+      {
+       "text": "هل أذهب إلى العمل؟",
+       "textPt": "Eu tenho que ir ao trabalho?",
+       "translit": "Hal adhhab ila al-'amal?",
+       "hint": "Possível, mas não reage ao conselho; agradeça e pergunte sobre o remédio."
+      },
+      {
+       "text": "شكرا يا دكتورة. هل آخذ دواء؟",
+       "textPt": "Obrigado, doutor. Devo tomar remédio?",
+       "translit": "Shukran ya duktura. Hal akhudh dawa'?"
+      }
+     ]
+    }
+   ]
+  },
+  "sc10": {
+   "npcName": "رنا",
+   "turns": [
+    {
+     "npc": "شكرا لحضورك. حدثني عن نفسك.",
+     "npcPt": "Obrigada por vir. Fale sobre você.",
+     "translit": "Shukran li-hudurik. Haddithni 'an nafsik.",
+     "options": [
+      {
+       "text": "عمري خمس وعشرون سنة وأحب البيتزا.",
+       "textPt": "Tenho 25 anos e gosto de pizza.",
+       "translit": "'Umri khams wa 'ishrun sana wa uhibb al-bitza.",
+       "hint": "A entrevista pede foco profissional, não idade e comida."
+      },
+      {
+       "text": "أنا مصمم ولدي ثلاث سنوات خبرة.",
+       "textPt": "Sou designer com três anos de experiência.",
+       "translit": "Ana musammim wa ladayya thalath sanawat khibra."
+      },
+      {
+       "text": "اسمي موجود في الورقة.",
+       "textPt": "Meu nome está no papel.",
+       "translit": "Ismi mawjud fi al-waraqa.",
+       "hint": "Fora de contexto: ela quer saber da sua experiência."
+      }
+     ]
+    },
+    {
+     "npc": "لماذا تريد هذه الوظيفة؟",
+     "npcPt": "Por que você quer este emprego?",
+     "translit": "Limadha turid hadhihi al-wazifa?",
+     "options": [
+      {
+       "text": "أحب العمل ضمن فريق وأريد التطور.",
+       "textPt": "Gosto de trabalho em equipe e quero crescer.",
+       "translit": "Uhibb al-'amal dimn fariq wa urid al-tatawwur."
+      },
+      {
+       "text": "لأنني أحتاج المال فقط.",
+       "textPt": "Porque preciso de dinheiro, só isso.",
+       "translit": "Li-annani ahtaj al-mal faqat.",
+       "hint": "Honesto, mas mostra pouco interesse pela vaga."
+      },
+      {
+       "text": "أريدها لأنها جميلة.",
+       "textPt": "Quero porque é legal.",
+       "translit": "Uridiha li-annaha jamila.",
+       "hint": "Resposta vaga: 'جميلة' não explica o motivo profissional."
+      }
+     ]
+    },
+    {
+     "npc": "ما أكبر نقطة قوة لديك؟",
+     "npcPt": "Qual é o seu maior ponto forte?",
+     "translit": "Ma akbar nuqtat quwwa ladayk?",
+     "options": [
+      {
+       "text": "أنا الأفضل في العالم.",
+       "textPt": "Sou o melhor do mundo.",
+       "translit": "Ana al-afdal fi al-'alam.",
+       "hint": "Exagerado; prefira algo concreto e humilde."
+      },
+      {
+       "text": "نقطة قوتي رفع الأثقال.",
+       "textPt": "Meu ponto forte é levantar peso.",
+       "translit": "Nuqtat quwwati raf' al-athqal.",
+       "hint": "Possível, mas não é relevante para a vaga."
+      },
+      {
+       "text": "أنا منظم وأتعلم بسرعة.",
+       "textPt": "Sou organizado e aprendo rápido.",
+       "translit": "Ana munazzam wa ata'allam bi-sur'a."
+      }
+     ]
+    },
+    {
+     "npc": "هل لديك أي أسئلة لنا؟",
+     "npcPt": "Você tem alguma pergunta para nós?",
+     "translit": "Hal ladayka ayyu as'ila lana?",
+     "options": [
+      {
+       "text": "لا أسئلة. مع السلامة.",
+       "textPt": "Sem perguntas. Tchau.",
+       "translit": "La as'ila. Ma'a al-salama.",
+       "hint": "Seco demais; mostre interesse."
+      },
+      {
+       "text": "نعم. كيف يبدو يوم عمل عادي؟",
+       "textPt": "Sim. Como é um dia típico?",
+       "translit": "Na'am. Kayfa yabdu yawm 'amal 'adi?"
+      },
+      {
+       "text": "نعم، كم سأربح غدا؟",
+       "textPt": "Sim, quanto vou ganhar amanhã?",
+       "translit": "Na'am, kam sa'arbah ghadan?",
+       "hint": "'أربح' é lucrar/ganhar um jogo; salário se diz 'أتقاضى', e perguntar assim, logo de cara, soa pouco natural."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

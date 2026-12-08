@@ -1,5 +1,7 @@
 const { test, before, after } = require('node:test');
 const assert = require('node:assert/strict');
+const content = require('../../providers/content/content.provider');
+const { CHAPTER_SEEDS } = require('./progress.constants');
 const { startServer, stopServer, request, newClient } = require('../../test/helpers');
 
 before(startServer);
@@ -21,7 +23,7 @@ test('exige autenticação', async () => {
 test('valida idioma, fase, estrelas e baú (400)', async () => {
   const c = await newClient();
   assert.equal((await c.get('/v1/languages/xx/chapters')).status, 400);
-  assert.equal((await done(c, 251)).status, 400);
+  assert.equal((await done(c, 501)).status, 400);
   assert.equal((await done(c, 0)).status, 400);
   assert.equal((await done(c, 1, 4)).status, 400);
   assert.equal((await c.post('/v1/languages/en/chests/7/open', { coins: 30 })).status, 400);
@@ -30,26 +32,35 @@ test('valida idioma, fase, estrelas e baú (400)', async () => {
   assert.equal((await c.post('/v1/languages/en/phases/1/complete', { stars: 3 })).status, 400);
 });
 
-test('capítulos novos: 25 capítulos, a 1ª fase de cada jogo liberada, tipos de jogo por bloco', async () => {
+test('capítulos: só fases com conteúdo no idioma, a 1ª de cada jogo liberada, tipos de jogo por bloco', async () => {
   const c = await newClient();
   const { status, body } = await c.get('/v1/languages/en/chapters');
   assert.equal(status, 200);
-  assert.equal(body.data.length, 25);
   const phases = body.data.flatMap((ch) => ch.phases);
-  assert.equal(phases.length, 250);
-  assert.deepEqual(phases.filter((p) => p.status === 'available').map((p) => p.number), [1, 51, 101, 151, 201]);
+  const playable = new Set(content.getAvailablePhaseNumbers('en'));
+  assert.deepEqual(phases.map((p) => p.number), [...playable].sort((a, b) => a - b));
+  assert.ok(body.data.every((ch) => ch.phases.length > 0 && ch.number <= 50));
+  assert.deepEqual(phases.filter((p) => p.status === 'available').map((p) => p.number), [1, 101, 201, 301, 401]);
   assert.deepEqual(phases[0], { id: 'p001', number: 1, chapterNumber: 1, gameType: 'true_false', status: 'available', stars: 0 });
-  assert.equal(phases[50].gameType, 'pairs');
-  assert.equal(phases[100].gameType, 'translation');
-  assert.equal(phases[150].gameType, 'pronunciation');
-  assert.equal(phases[200].gameType, 'image');
-  assert.equal(phases[249].chapterNumber, 25);
-  assert.equal(body.data[19].theme, 'cat');
+  assert.equal(phases.find((p) => p.number === 101).gameType, 'pairs');
+  assert.equal(phases.find((p) => p.number === 201).gameType, 'translation');
+  assert.equal(phases.find((p) => p.number === 301).gameType, 'pronunciation');
+  assert.equal(phases.find((p) => p.number === 401).gameType, 'image');
+  assert.equal(body.data.find((ch) => ch.number === 11).theme, CHAPTER_SEEDS[10].theme);
   assert.deepEqual(body.data[0].chests, [
     { afterPhaseNumber: 5, tier: 'small', opened: false },
     { afterPhaseNumber: 10, tier: 'big', opened: false },
   ]);
   assert.equal(body.data[0].theme, 'fox');
+});
+
+test('capítulos: idiomas novos (ar, ko, fa, pl) já têm trilha com conteúdo', async () => {
+  const c = await newClient();
+  for (const lang of ['ar', 'ko', 'fa', 'pl']) {
+    const { status, body } = await c.get(`/v1/languages/${lang}/chapters`);
+    assert.equal(status, 200);
+    assert.ok(body.data.length > 0, `${lang} sem capítulos`);
+  }
 });
 
 test('progresso inicial e conclusão: soma o coinsEarned do app, estrelas só sobem', async () => {

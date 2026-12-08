@@ -1,0 +1,155 @@
+{
+ "id": "river_after_rain",
+ "title": "The River After the Rain",
+ "language": "en",
+ "level": "B1",
+ "theme": "Natureza",
+ "icon": "water",
+ "colors": [
+  "#2193B0",
+  "#6DD5ED"
+ ],
+ "style": {
+  "positive": [
+   "sung in English",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "calm folk pop",
+   "fingerpicked acoustic guitar, cello and soft piano",
+   "gentle female vocal",
+   "relaxed 84 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 19000,
+   "lines": [
+    {
+     "t": "It has been raining since the morning",
+     "pt": "Está chovendo desde de manhã",
+     "gap": {
+      "word": "raining",
+      "options": [
+       "working",
+       "raining",
+       "snowing"
+      ]
+     }
+    },
+    {
+     "t": "The river is higher than before",
+     "pt": "O rio está mais alto do que antes",
+     "gap": {
+      "word": "higher",
+      "options": [
+       "higher",
+       "lower",
+       "smaller"
+      ]
+     }
+    },
+    {
+     "t": "The animals are hiding under the trees",
+     "pt": "Os animais estão se escondendo debaixo das árvores"
+    },
+    {
+     "t": "Waiting for the storm to be over",
+     "pt": "Esperando a tempestade passar"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "After the rain the forest sings",
+     "pt": "Depois da chuva a floresta canta",
+     "gap": {
+      "word": "forest",
+      "options": [
+       "river",
+       "city",
+       "forest"
+      ]
+     }
+    },
+    {
+     "t": "The air is fresh and clean",
+     "pt": "O ar está fresco e limpo",
+     "gap": {
+      "word": "fresh",
+      "options": [
+       "warm",
+       "fresh",
+       "heavy"
+      ]
+     }
+    },
+    {
+     "t": "Every leaf is shining bright",
+     "pt": "Cada folha está brilhando",
+     "gap": {
+      "word": "leaf",
+      "options": [
+       "leaf",
+       "stone",
+       "wave"
+      ]
+     }
+    },
+    {
+     "t": "The most beautiful I have ever seen",
+     "pt": "A mais bonita que já vi"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 18000,
+   "lines": [
+    {
+     "t": "The sun has finally come out",
+     "pt": "O sol finalmente apareceu",
+     "gap": {
+      "word": "finally",
+      "options": [
+       "never",
+       "almost",
+       "finally"
+      ]
+     }
+    },
+    {
+     "t": "A rainbow stretches across the hill",
+     "pt": "Um arco-íris se estende pelo morro"
+    },
+    {
+     "t": "The birds have started singing again",
+     "pt": "Os pássaros voltaram a cantar",
+     "gap": {
+      "word": "birds",
+      "options": [
+       "children",
+       "birds",
+       "frogs"
+      ]
+     }
+    },
+    {
+     "t": "And the whole world is calm and still",
+     "pt": "E o mundo inteiro está calmo e quieto"
+    }
+   ]
+  }
+ ]
+}

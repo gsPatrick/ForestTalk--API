@@ -1,0 +1,1015 @@
+{
+ "language": "ko",
+ "scenarios": {
+  "sc01": {
+   "npcName": "김민준",
+   "turns": [
+    {
+     "npc": "안녕하세요! 여권 주세요.",
+     "npcPt": "Olá! Passaporte, por favor.",
+     "translit": "annyeonghaseyo! yeogwon juseyo.",
+     "options": [
+      {
+       "text": "여기 있어요.",
+       "textPt": "Aqui está.",
+       "translit": "yeogi isseoyo."
+      },
+      {
+       "text": "제가 여권이에요.",
+       "textPt": "Eu sou um passaporte.",
+       "translit": "jega yeogwonieyo.",
+       "hint": "Diz que você é o passaporte; ao entregar algo, diga '여기 있어요'."
+      },
+      {
+       "text": "감사합니다, 안녕히 가세요.",
+       "textPt": "Obrigado, tchau.",
+       "translit": "gamsahamnida, annyeonghi gaseyo.",
+       "hint": "Ainda não é hora de se despedir: primeiro entregue o documento."
+      }
+     ]
+    },
+    {
+     "npc": "짐이 있어요?",
+     "npcPt": "Você tem uma mala?",
+     "translit": "jimi isseoyo?",
+     "options": [
+      {
+       "text": "네, 행복해요.",
+       "textPt": "Sim, estou feliz.",
+       "translit": "ne, haengbokaeyo.",
+       "hint": "Não responde ao que foi perguntado."
+      },
+      {
+       "text": "네, 가방 하나예요.",
+       "textPt": "Sim, uma mala.",
+       "translit": "ne, gabang hanayeyo."
+      },
+      {
+       "text": "저는 가방을 좋아해요.",
+       "textPt": "Eu gosto de malas.",
+       "translit": "jeoneun gabangeul joahaeyo.",
+       "hint": "Frase possível, mas não responde: diga se tem ou não bagagem."
+      }
+     ]
+    },
+    {
+     "npc": "창가와 복도, 어느 쪽이 좋아요?",
+     "npcPt": "Janela ou corredor?",
+     "translit": "changgawa bokdo, eoneu jjogi joayo?",
+     "options": [
+      {
+       "text": "네, 부탁해요.",
+       "textPt": "Sim, por favor.",
+       "translit": "ne, butakaeyo.",
+       "hint": "A pergunta oferece duas opções; '네' não escolhe nenhuma."
+      },
+      {
+       "text": "좋은 자리예요.",
+       "textPt": "Assento é bom.",
+       "translit": "joeun jariyeyo.",
+       "hint": "Frase estranha e sem escolha. Diga o lugar: '창가 부탁해요'."
+      },
+      {
+       "text": "창가 부탁해요.",
+       "textPt": "Janela, por favor.",
+       "translit": "changga butakaeyo."
+      }
+     ]
+    },
+    {
+     "npc": "탑승권 여기 있어요.",
+     "npcPt": "Aqui está seu cartão de embarque.",
+     "translit": "tapseunggwon yeogi isseoyo.",
+     "options": [
+      {
+       "text": "감사합니다! 게이트가 어디예요?",
+       "textPt": "Obrigado! Qual é o portão?",
+       "translit": "gamsahamnida! geiteuga eodiyeyo?"
+      },
+      {
+       "text": "천만에요.",
+       "textPt": "De nada.",
+       "translit": "cheonmaneyo.",
+       "hint": "'천만에요' é resposta a um agradecimento; quem agradece aqui é você."
+      },
+      {
+       "text": "안녕히 주무세요.",
+       "textPt": "Boa noite, senhor.",
+       "translit": "annyeonghi jumuseyo.",
+       "hint": "Fora de contexto: é um 'boa noite' de despedida, e você precisa saber o portão."
+      }
+     ]
+    }
+   ]
+  },
+  "sc02": {
+   "npcName": "박서연",
+   "turns": [
+    {
+     "npc": "어서 오세요! 몇 분이세요?",
+     "npcPt": "Bem-vindo! Quantas pessoas?",
+     "translit": "eoseo oseyo! myeot buniseyo?",
+     "options": [
+      {
+       "text": "잘 지내요.",
+       "textPt": "Estou bem.",
+       "translit": "jal jinaeyo.",
+       "hint": "Responde a 'como vai?', não à quantidade de pessoas."
+      },
+      {
+       "text": "두 명이에요.",
+       "textPt": "Duas, por favor.",
+       "translit": "du myeongieyo."
+      },
+      {
+       "text": "테이블이 커요.",
+       "textPt": "Uma mesa é grande.",
+       "translit": "teibeuri keoyo.",
+       "hint": "Não responde à pergunta. Diga o número de pessoas."
+      }
+     ]
+    },
+    {
+     "npc": "뭘 드릴까요?",
+     "npcPt": "O que você gostaria?",
+     "translit": "mwol deurilkkayo?",
+     "options": [
+      {
+       "text": "피자를 좋아해요.",
+       "textPt": "Eu gosto de pizza.",
+       "translit": "pijareul joahaeyo.",
+       "hint": "'좋아해요' fala de gosto geral. Para pedir, diga '피자 주세요'."
+      },
+      {
+       "text": "피자 줘!",
+       "textPt": "Me dá pizza!",
+       "translit": "pija jwo!",
+       "hint": "Meia-fala (반말) com o atendente soa seco e mandão; use '주세요'."
+      },
+      {
+       "text": "피자 하나 주세요.",
+       "textPt": "Uma pizza, por favor.",
+       "translit": "pija hana juseyo."
+      }
+     ]
+    },
+    {
+     "npc": "음료는요?",
+     "npcPt": "Algo para beber?",
+     "translit": "eumnyoneunyo?",
+     "options": [
+      {
+       "text": "물 주세요.",
+       "textPt": "Água, por favor.",
+       "translit": "mul juseyo."
+      },
+      {
+       "text": "네, 마셔요.",
+       "textPt": "Eu bebo, sim.",
+       "translit": "ne, masyeoyo.",
+       "hint": "Estranho: diga o que você quer beber."
+      },
+      {
+       "text": "먹지 마세요, 감사합니다.",
+       "textPt": "Não comer, obrigado.",
+       "translit": "meokji maseyo, gamsahamnida.",
+       "hint": "'먹다' é comer, e a pergunta é sobre bebida; '먹지 마세요' ainda quer dizer 'não coma'."
+      }
+     ]
+    },
+    {
+     "npc": "음식 나왔어요. 맛있게 드세요!",
+     "npcPt": "Aqui está sua comida. Aproveite!",
+     "translit": "eumsik nawasseoyo. masitge deuseyo!",
+     "options": [
+      {
+       "text": "죄송합니다.",
+       "textPt": "Sinto muito.",
+       "translit": "joesonghamnida.",
+       "hint": "Não há motivo para pedir desculpas aqui."
+      },
+      {
+       "text": "감사합니다! 맛있어 보여요.",
+       "textPt": "Obrigado! Parece bom.",
+       "translit": "gamsahamnida! masisseo boyeoyo."
+      },
+      {
+       "text": "안녕히 계세요!",
+       "textPt": "Tchau!",
+       "translit": "annyeonghi gyeseyo!",
+       "hint": "Você acabou de receber a comida; ainda não vai embora."
+      }
+     ]
+    }
+   ]
+  },
+  "sc03": {
+   "npcName": "이민수",
+   "turns": [
+    {
+     "npc": "안녕하세요! 저는 민수예요. 이름이 뭐예요?",
+     "npcPt": "Oi! Eu sou o Sam. Qual é o seu nome?",
+     "translit": "annyeonghaseyo! jeoneun minsuyeyo. ireumi mwoyeyo?",
+     "options": [
+      {
+       "text": "나는 알렉스야.",
+       "textPt": "Eu me chamo Alex.",
+       "translit": "naneun alleokseuya.",
+       "hint": "Meia-fala (반말) com quem acabou de conhecer soa rude; use '저는 ...예요'."
+      },
+      {
+       "text": "반가워요! 저는 알렉스예요.",
+       "textPt": "Prazer! Eu sou o Alex.",
+       "translit": "bangawoyo! jeoneun alleokseuyeyo."
+      },
+      {
+       "text": "잘 지내요, 감사합니다.",
+       "textPt": "Bem, obrigado.",
+       "translit": "jal jinaeyo, gamsahamnida.",
+       "hint": "Responde a 'como vai?', não ao nome."
+      }
+     ]
+    },
+    {
+     "npc": "반가워요! 어디에서 오셨어요?",
+     "npcPt": "Prazer! De onde você é?",
+     "translit": "bangawoyo! eodieseo osyeosseoyo?",
+     "options": [
+      {
+       "text": "저는 브라질이에요.",
+       "textPt": "Eu sou Brasil.",
+       "translit": "jeoneun beurajirieyo.",
+       "hint": "Diz que você é o país. Use '브라질에서 왔어요' ou '브라질 사람이에요'."
+      },
+      {
+       "text": "저는 브라질 사람에서 왔어요.",
+       "textPt": "Eu sou de brasileiro.",
+       "translit": "jeoneun beurajil sarameseo wasseoyo.",
+       "hint": "'사람' (pessoa) não combina com '에서'. Diga '브라질에서 왔어요' ou '브라질 사람이에요'."
+      },
+      {
+       "text": "브라질에서 왔어요.",
+       "textPt": "Sou do Brasil.",
+       "translit": "beurajileseo wasseoyo."
+      }
+     ]
+    },
+    {
+     "npc": "취미가 뭐예요?",
+     "npcPt": "O que você gosta de fazer?",
+     "translit": "chwimiga mwoyeyo?",
+     "options": [
+      {
+       "text": "음악과 축구를 좋아해요.",
+       "textPt": "Eu gosto de música e futebol.",
+       "translit": "eumakgwa chukgureul joahaeyo."
+      },
+      {
+       "text": "저는 축구를 좋아하고 있어요.",
+       "textPt": "Eu estou gostando de futebol.",
+       "translit": "jeoneun chukgureul joahago isseoyo.",
+       "hint": "'좋아하고 있어요' soa estranho; gostar é estado: '축구를 좋아해요'."
+      },
+      {
+       "text": "저는 취미 축구가 있어요.",
+       "textPt": "Eu tenho hobby futebol.",
+       "translit": "jeoneun chwimi chukguga isseoyo.",
+       "hint": "Calque do português. Diga '취미는 축구예요' ou '축구를 좋아해요'."
+      }
+     ]
+    },
+    {
+     "npc": "연락처 교환해요. 번호가 뭐예요?",
+     "npcPt": "Vamos manter contato. Qual é o seu número?",
+     "translit": "yeollakcheo gyohwanhaeyo. beonhoga mwoyeyo?",
+     "options": [
+      {
+       "text": "네, 연락할게요.",
+       "textPt": "Sim, eu fico em contato.",
+       "translit": "ne, yeollakalgeyo.",
+       "hint": "Não responde à pergunta: diga o seu número."
+      },
+      {
+       "text": "010-1234예요. 민수 씨는요?",
+       "textPt": "É 555-0123. E o seu?",
+       "translit": "gongilgong ilisamsayeyo. minsu ssineunyo?"
+      },
+      {
+       "text": "010-1234예요. 당신은요?",
+       "textPt": "É 555-0123. E você?",
+       "translit": "gongilgong ilisamsayeyo. dangsineunyo?",
+       "hint": "'당신' soa direto, até ríspido, com quem você mal conhece; use o nome + '씨'."
+      }
+     ]
+    }
+   ]
+  },
+  "sc04": {
+   "npcName": "최지은",
+   "turns": [
+    {
+     "npc": "안녕하세요. 성함이 어떻게 되세요?",
+     "npcPt": "Boa noite. Seu nome, por favor?",
+     "translit": "annyeonghaseyo. seonghami eotteoke doeseyo?",
+     "options": [
+      {
+       "text": "피곤해요.",
+       "textPt": "Estou cansado.",
+       "translit": "pigonhaeyo.",
+       "hint": "Pode ser verdade, mas pediram seu nome."
+      },
+      {
+       "text": "제 이름은 알렉스예요.",
+       "textPt": "Meu nome é Alex.",
+       "translit": "je ireumeun alleokseuyeyo."
+      },
+      {
+       "text": "안녕히 가세요.",
+       "textPt": "Boa noite, tchau.",
+       "translit": "annyeonghi gaseyo.",
+       "hint": "Você acabou de chegar; essa é a despedida de quem fica."
+      }
+     ]
+    },
+    {
+     "npc": "예약하셨어요?",
+     "npcPt": "Você tem uma reserva?",
+     "translit": "yeyakasyeosseoyo?",
+     "options": [
+      {
+       "text": "네, 이 박 예약했어요.",
+       "textPt": "Sim, para duas noites.",
+       "translit": "ne, i bak yeyakaesseoyo."
+      },
+      {
+       "text": "네, 방이 있어요.",
+       "textPt": "Sim, eu tenho um quarto.",
+       "translit": "ne, bangi isseoyo.",
+       "hint": "Soa como se você já tivesse o quarto. Diga que fez reserva."
+      },
+      {
+       "text": "아니요, 괜찮아요.",
+       "textPt": "Não, obrigado.",
+       "translit": "aniyo, gwaenchanayo.",
+       "hint": "'괜찮아요' recusa uma oferta; aqui a pergunta é sobre reserva."
+      }
+     ]
+    },
+    {
+     "npc": "열쇠 여기 있어요. 이백사 호예요.",
+     "npcPt": "Aqui está sua chave. Quarto 204.",
+     "translit": "yeolsoe yeogi isseoyo. ibaeksa hoyeyo.",
+     "options": [
+      {
+       "text": "열쇠가 어디 있어요?",
+       "textPt": "Onde está a chave?",
+       "translit": "yeolsoega eodi isseoyo?",
+       "hint": "Ela acabou de entregar a chave."
+      },
+      {
+       "text": "제가 이백사 호예요.",
+       "textPt": "Eu sou 204.",
+       "translit": "jega ibaeksa hoyeyo.",
+       "hint": "Você não é o número do quarto."
+      },
+      {
+       "text": "감사합니다. 엘리베이터는 어디예요?",
+       "textPt": "Obrigado. Onde fica o elevador?",
+       "translit": "gamsahamnida. ellibeiteoneun eodiyeyo?"
+      }
+     ]
+    },
+    {
+     "npc": "저쪽 왼쪽이에요.",
+     "npcPt": "Ali, à esquerda.",
+     "translit": "jeojjok oenjjogieyo.",
+     "options": [
+      {
+       "text": "죄송해요, 뭐라고요?",
+       "textPt": "Desculpe, o quê?",
+       "translit": "joesonghaeyo, mworagoyo?",
+       "hint": "Pedir para repetir é válido, mas a explicação foi simples; agradecer é mais natural."
+      },
+      {
+       "text": "좋아요, 감사합니다!",
+       "textPt": "Ótimo, obrigado!",
+       "translit": "joayo, gamsahamnida!"
+      },
+      {
+       "text": "네, 저는 왼쪽을 좋아해요.",
+       "textPt": "Sim, eu gosto de esquerda.",
+       "translit": "ne, jeoneun oenjjogeul joahaeyo.",
+       "hint": "Não responde nem agradece. Fora de contexto."
+      }
+     ]
+    }
+   ]
+  },
+  "sc05": {
+   "npcName": "정우진",
+   "turns": [
+    {
+     "npc": "좋은 아침이에요. 프로젝트 상황을 알려 주세요.",
+     "npcPt": "Bom dia. Pode nos atualizar sobre o projeto?",
+     "translit": "joeun achimieyo. peurojekteu sanghwangeul allyeo juseyo.",
+     "options": [
+      {
+       "text": "네. 프로젝트는 잘 되고 있어요.",
+       "textPt": "Claro. O projeto está indo bem.",
+       "translit": "ne. peurojekteuneun jal doego isseoyo."
+      },
+      {
+       "text": "프로젝트가 좋은 길에 있어요.",
+       "textPt": "O projeto está em bom caminho.",
+       "translit": "peurojekteuga joeun gire isseoyo.",
+       "hint": "Calque de 'em bom caminho'. Diga '잘 되고 있어요' ou '순조로워요'."
+      },
+      {
+       "text": "아니요, 안 하고 싶어요.",
+       "textPt": "Não, eu não quero.",
+       "translit": "aniyo, an hago sipeoyo.",
+       "hint": "Seco demais para uma reunião. Diga '네' ou '물론이죠'."
+      }
+     ]
+    },
+    {
+     "npc": "아직 뭘 해야 해요?",
+     "npcPt": "O que ainda precisamos fazer?",
+     "translit": "ajik mwol haeya haeyo?",
+     "options": [
+      {
+       "text": "앱을 테스트 필요해요.",
+       "textPt": "Precisamos testar o app.",
+       "translit": "aebeul teseuteu piryohaeyo.",
+       "hint": "'필요하다' pede substantivo; com verbo use '-아/어야 해요': '테스트해야 해요'."
+      },
+      {
+       "text": "어제 앱을 테스트해야 해요.",
+       "textPt": "Temos que testar o app ontem.",
+       "translit": "eoje aebeul teseuteuhaeya haeyo.",
+       "hint": "'어제' é passado; aqui você fala do que ainda falta fazer."
+      },
+      {
+       "text": "아직 앱을 테스트해야 해요.",
+       "textPt": "Ainda precisamos testar o aplicativo.",
+       "translit": "ajik aebeul teseuteuhaeya haeyo."
+      }
+     ]
+    },
+    {
+     "npc": "새 디자인은 어때요?",
+     "npcPt": "O que você acha do novo design?",
+     "translit": "sae dijaineun eottaeyo?",
+     "options": [
+      {
+       "text": "저는 동의예요, 멋져요.",
+       "textPt": "Eu sou de acordo, é legal.",
+       "translit": "jeoneun donguiyeyo, meotjyeoyo.",
+       "hint": "'동의' é substantivo; para concordar use o verbo: '동의해요'."
+      },
+      {
+       "text": "깔끔하고 현대적이라고 생각해요.",
+       "textPt": "Acho que está claro e moderno.",
+       "translit": "kkalkkeumhago hyeondaejeogirago saenggakaeyo."
+      },
+      {
+       "text": "몰라요, 아무거나요.",
+       "textPt": "Não sei, tanto faz.",
+       "translit": "mollayo, amugeonayo.",
+       "hint": "Soa desinteressado numa reunião; dê uma opinião, como '...라고 생각해요'."
+      }
+     ]
+    },
+    {
+     "npc": "언제까지 끝낼 수 있어요?",
+     "npcPt": "Quando você consegue terminar?",
+     "translit": "eonjekkaji kkeunnael su isseoyo?",
+     "options": [
+      {
+       "text": "금요일에 끝낼 수 있어요.",
+       "textPt": "Eu termino até sexta.",
+       "translit": "geumyoire kkeunnael su isseoyo.",
+       "hint": "'에' marca o dia em que algo acontece; para prazo use '까지'."
+      },
+      {
+       "text": "금요일부터 끝낼 수 있어요.",
+       "textPt": "Consigo terminar em sexta.",
+       "translit": "geumyoilbuteo kkeunnael su isseoyo.",
+       "hint": "'부터' é o início ('a partir de'), não o prazo; use '까지'."
+      },
+      {
+       "text": "금요일까지 끝낼 수 있어요.",
+       "textPt": "Consigo terminar até sexta.",
+       "translit": "geumyoilkkaji kkeunnael su isseoyo."
+      }
+     ]
+    }
+   ]
+  },
+  "sc06": {
+   "npcName": "한하은",
+   "turns": [
+    {
+     "npc": "안녕하세요! 도움이 필요해요?",
+     "npcPt": "Oi! Você precisa de ajuda?",
+     "translit": "annyeonghaseyo! doumi piryohaeyo?",
+     "options": [
+      {
+       "text": "네. 수업이 어느 시간이에요?",
+       "textPt": "Sim. Qual hora é a aula?",
+       "translit": "ne. sueobi eoneu siganiyeyo?",
+       "hint": "Calque de 'qual hora'. Para horário diga '몇 시예요?'."
+      },
+      {
+       "text": "네. 수업이 얼마예요?",
+       "textPt": "Sim. Quanto custa a aula?",
+       "translit": "ne. sueobi eolmayeyo?",
+       "hint": "'얼마예요' pergunta preço, não horário."
+      },
+      {
+       "text": "네. 수업이 몇 시예요?",
+       "textPt": "Sim. Que horas é a aula?",
+       "translit": "ne. sueobi myeot siyeyo?"
+      }
+     ]
+    },
+    {
+     "npc": "수업은 열 시예요. 질문 더 있어요?",
+     "npcPt": "A aula é às dez. Mais alguma dúvida?",
+     "translit": "sueobeun yeol siyeyo. jilmun deo isseoyo?",
+     "options": [
+      {
+       "text": "네. 과제 마감이 언제예요?",
+       "textPt": "Sim. Quando é a entrega do trabalho?",
+       "translit": "ne. gwaje magami eonjeyeyo?"
+      },
+      {
+       "text": "네. 제출할 과제가 언제예요?",
+       "textPt": "Sim. Quando é o trabalho para entregar?",
+       "translit": "ne. jechulhal gwajega eonjeyeyo?",
+       "hint": "Calque de 'o trabalho para entregar'. Pergunte pelo prazo: '마감이 언제예요?'."
+      },
+      {
+       "text": "네. 의심이 있어요.",
+       "textPt": "Sim. Eu tenho uma dúvida.",
+       "translit": "ne. uisimi isseoyo.",
+       "hint": "Falso cognato: '의심' é desconfiança. Para dúvida diga '질문이 있어요'."
+      }
+     ]
+    },
+    {
+     "npc": "월요일까지예요. 더 있어요?",
+     "npcPt": "É para segunda. Mais alguma coisa?",
+     "translit": "woryoilkkajiyeyo. deo isseoyo?",
+     "options": [
+      {
+       "text": "네. 서점이 어디예요?",
+       "textPt": "Sim. Onde fica a livraria?",
+       "translit": "ne. seojeomi eodiyeyo?",
+       "hint": "'서점' é livraria. Biblioteca é '도서관'."
+      },
+      {
+       "text": "네. 도서관이 어디예요?",
+       "textPt": "Sim. Onde fica a biblioteca?",
+       "translit": "ne. doseogwani eodiyeyo?"
+      },
+      {
+       "text": "네. 도서관을 어디예요?",
+       "textPt": "Sim. Biblioteca onde fica?",
+       "translit": "ne. doseogwaneul eodiyeyo?",
+       "hint": "Partícula errada: com '어디예요' use '이/은' ('도서관이 어디예요?'), não '을'."
+      }
+     ]
+    },
+    {
+     "npc": "복도 끝, 왼쪽이에요.",
+     "npcPt": "No fim do corredor, à esquerda.",
+     "translit": "bokdo kkeut, oenjjogieyo.",
+     "options": [
+      {
+       "text": "좋아요, 감사합니다! 지금 열려 있어요?",
+       "textPt": "Ótimo, obrigado! Está aberta agora?",
+       "translit": "joayo, gamsahamnida! jigeum yeollyeo isseoyo?"
+      },
+      {
+       "text": "감사합니다. 지금 열어요?",
+       "textPt": "Obrigado. Está aberta agora?",
+       "translit": "gamsahamnida. jigeum yeoreoyo?",
+       "hint": "'열어요' é 'abre (algo)'; para 'está aberta' use '열려 있어요'."
+      },
+      {
+       "text": "천만에요.",
+       "textPt": "De nada.",
+       "translit": "cheonmaneyo.",
+       "hint": "'천만에요' responde a um agradecimento; aqui quem agradece é você."
+      }
+     ]
+    }
+   ]
+  },
+  "sc07": {
+   "npcName": "오수진",
+   "turns": [
+    {
+     "npc": "어서 오세요! 찾는 거 있으세요?",
+     "npcPt": "Oi! Você procura algo?",
+     "translit": "eoseo oseyo! channeun geo isseuseyo?",
+     "options": [
+      {
+       "text": "네, 재킷을 찾고 있어요.",
+       "textPt": "Sim, preciso de uma jaqueta.",
+       "translit": "ne, jaekiseul chatgo isseoyo."
+      },
+      {
+       "text": "저는 당신을 봐요.",
+       "textPt": "Eu olho para você.",
+       "translit": "jeoneun dangsineul bwayo.",
+       "hint": "'보다' é olhar/ver; para procurar use '찾다'."
+      },
+      {
+       "text": "네, 재킷 봐요.",
+       "textPt": "Sim, eu olho jaqueta.",
+       "translit": "ne, jaekit bwayo.",
+       "hint": "'보다' é ver; para procurar algo diga '재킷을 찾고 있어요'."
+      }
+     ]
+    },
+    {
+     "npc": "사이즈가 어떻게 되세요?",
+     "npcPt": "Qual é o seu tamanho?",
+     "translit": "saijeuga eotteoke doeseyo?",
+     "options": [
+      {
+       "text": "스무 살이에요.",
+       "textPt": "Tenho vinte anos.",
+       "translit": "seumu sarieyo.",
+       "hint": "Tamanho não é idade."
+      },
+      {
+       "text": "제 사이즈는 파란색이에요.",
+       "textPt": "Meu tamanho é azul.",
+       "translit": "je saijeuneun paransaegieyo.",
+       "hint": "Azul é cor; diga o tamanho (S, M, L)."
+      },
+      {
+       "text": "중간인 것 같아요.",
+       "textPt": "Médio, acho.",
+       "translit": "junganin geot gatayo."
+      }
+     ]
+    },
+    {
+     "npc": "탈의실은 저기예요.",
+     "npcPt": "O provador é ali.",
+     "translit": "taruisireun jeogiyeyo.",
+     "options": [
+      {
+       "text": "저기서 자고 싶어요.",
+       "textPt": "Quero dormir lá.",
+       "translit": "jeogiseo jago sipeoyo.",
+       "hint": "Estranho: o provador é só para experimentar roupas."
+      },
+      {
+       "text": "감사합니다. 입어 볼게요.",
+       "textPt": "Obrigado. Vou experimentar.",
+       "translit": "gamsahamnida. ibeo bolgeyo."
+      },
+      {
+       "text": "방이 예뻐요.",
+       "textPt": "O quarto é bonito.",
+       "translit": "bangi yeppeoyo.",
+       "hint": "Não é um quarto; agradeça e vá experimentar."
+      }
+     ]
+    },
+    {
+     "npc": "어때요?",
+     "npcPt": "Como ficou?",
+     "translit": "eottaeyo?",
+     "options": [
+      {
+       "text": "작아요. 더 큰 거 있어요?",
+       "textPt": "Está pequeno. Tem um maior?",
+       "translit": "jagayo. deo keun geo isseoyo?"
+      },
+      {
+       "text": "너무 비싸요.",
+       "textPt": "É muito caro.",
+       "translit": "neomu bissayo.",
+       "hint": "Ela perguntou do caimento, não do preço."
+      },
+      {
+       "text": "저는 맞아요, 감사합니다.",
+       "textPt": "Eu caibo, obrigado.",
+       "translit": "jeoneun majayo, gamsahamnida.",
+       "hint": "Não diga que 'você' serve; descreva a roupa: '잘 맞아요'."
+      }
+     ]
+    }
+   ]
+  },
+  "sc08": {
+   "npcName": "강현우",
+   "turns": [
+    {
+     "npc": "길을 찾으세요? 도와 드릴까요?",
+     "npcPt": "Você parece perdido. Posso ajudar?",
+     "translit": "gireul chajeuseyo? dowa deurilkkayo?",
+     "options": [
+      {
+       "text": "아니요, 저는 관광객이에요.",
+       "textPt": "Não, sou turista.",
+       "translit": "aniyo, jeoneun gwangwanggaegieyo.",
+       "hint": "Não é errado, mas você perde a chance de pedir ajuda."
+      },
+      {
+       "text": "네, 지하철역이 어디예요?",
+       "textPt": "Sim, onde fica a estação de metrô?",
+       "translit": "ne, jihacheollyeogi eodiyeyo?"
+      },
+      {
+       "text": "네, 저는 길이 잃었어요.",
+       "textPt": "Sim, estou perdido a rua.",
+       "translit": "ne, jeoneun giri ireosseoyo.",
+       "hint": "Partícula errada: o objeto de '잃다' leva '을': '길을 잃었어요'."
+      }
+     ]
+    },
+    {
+     "npc": "두 블록 직진하세요.",
+     "npcPt": "Siga reto por duas quadras.",
+     "translit": "du beullok jikjinhaseyo.",
+     "options": [
+      {
+       "text": "두 블록 직진이요. 그다음은요?",
+       "textPt": "Reto duas quadras. E depois?",
+       "translit": "du beullok jikjiniyo. geudaeumeunyo?"
+      },
+      {
+       "text": "저는 어제 직진했어요.",
+       "textPt": "Eu fui reto ontem.",
+       "translit": "jeoneun eoje jikjinhaesseoyo.",
+       "hint": "Ela deu uma instrução, não falou do passado."
+      },
+      {
+       "text": "두 블록은 멀어요.",
+       "textPt": "Duas quadras é longe.",
+       "translit": "du beullogeun meoreoyo.",
+       "hint": "É um comentário; confirme e pergunte o próximo passo."
+      }
+     ]
+    },
+    {
+     "npc": "은행에서 왼쪽으로 가세요.",
+     "npcPt": "Depois vire à esquerda no banco.",
+     "translit": "eunhaengeseo oenjjogeuro gaseyo.",
+     "options": [
+      {
+       "text": "왼쪽이 은행이에요?",
+       "textPt": "Vire esquerda é banco?",
+       "translit": "oenjjogi eunhaengieyo?",
+       "hint": "Pergunta confusa: o banco é a referência. Confirme: '은행에서 왼쪽이죠?'"
+      },
+      {
+       "text": "저는 오른쪽으로 가요.",
+       "textPt": "Eu viro à direita.",
+       "translit": "jeoneun oreunjjogeuro gayo.",
+       "hint": "Ela disse esquerda (왼쪽), não direita (오른쪽)."
+      },
+      {
+       "text": "은행에서 왼쪽이죠? 알겠어요.",
+       "textPt": "Esquerda no banco. Entendi.",
+       "translit": "eunhaengeseo oenjjogijyo? algesseoyo."
+      }
+     ]
+    },
+    {
+     "npc": "공원 옆에 있어요.",
+     "npcPt": "Fica ao lado do parque.",
+     "translit": "gongwon yeope isseoyo.",
+     "options": [
+      {
+       "text": "옆이 공원이에요.",
+       "textPt": "Ao lado é um parque.",
+       "translit": "yeopi gongwonieyo.",
+       "hint": "Frase invertida; não é preciso repetir."
+      },
+      {
+       "text": "좋아요! 도와주셔서 감사합니다.",
+       "textPt": "Ótimo! Obrigado pela ajuda.",
+       "translit": "joayo! dowajusyeoseo gamsahamnida."
+      },
+      {
+       "text": "저는 공원이 싫어요.",
+       "textPt": "Não gosto de parques.",
+       "translit": "jeoneun gongwoni sireoyo.",
+       "hint": "Fora de contexto: agradeça pela ajuda."
+      }
+     ]
+    }
+   ]
+  },
+  "sc09": {
+   "npcName": "서연",
+   "turns": [
+    {
+     "npc": "안녕하세요. 어디가 불편하세요?",
+     "npcPt": "Bom dia. O que traz você aqui?",
+     "translit": "annyeonghaseyo. eodiga bulpyeonhaseyo?",
+     "options": [
+      {
+       "text": "월요일에서 열이 있어요.",
+       "textPt": "Estou com febre desde segunda.",
+       "translit": "woryoireseo yeori isseoyo.",
+       "hint": "'에서' indica lugar/origem; para 'desde segunda' use '월요일부터'."
+      },
+      {
+       "text": "제 목이 지겨워요.",
+       "textPt": "Estou farto da minha garganta.",
+       "translit": "je mogi jigyeowoyo.",
+       "hint": "'지겹다' é estar farto/entediado; para dor use '아프다': '목이 아파요'."
+      },
+      {
+       "text": "며칠째 목이 아파요.",
+       "textPt": "Estou com dor de garganta há dias.",
+       "translit": "myeochiljjae mogi apayo."
+      }
+     ]
+    },
+    {
+     "npc": "알레르기 있어요?",
+     "npcPt": "Você tem alguma alergia?",
+     "translit": "allereugi isseoyo?",
+     "options": [
+      {
+       "text": "아니요, 저는 알레르기가 아니에요.",
+       "textPt": "Não, eu não sou alergia.",
+       "translit": "aniyo, jeoneun allereugiga anieyo.",
+       "hint": "Você não 'é' alergia; diga '알레르기가 없어요'."
+      },
+      {
+       "text": "아니요, 없는 것 같아요.",
+       "textPt": "Não, nenhuma que eu saiba.",
+       "translit": "aniyo, eomneun geot gatayo."
+      },
+      {
+       "text": "네, 견과류를 알레르기가 있어요.",
+       "textPt": "Sim, tenho alergia de nozes.",
+       "translit": "ne, gyeongwaryureul allereugiga isseoyo.",
+       "hint": "Partícula errada: diga '견과류 알레르기가 있어요' ou '견과류에 알레르기가 있어요'."
+      }
+     ]
+    },
+    {
+     "npc": "입을 벌리고 아 하세요.",
+     "npcPt": "Abra a boca e diga aah.",
+     "translit": "ibeul beolligo a haseyo.",
+     "options": [
+      {
+       "text": "아... 심각해요, 선생님?",
+       "textPt": "Aah... É sério, doutor?",
+       "translit": "a... simgakaeyo, seonsaengnim?"
+      },
+      {
+       "text": "아... 이거 심각해?",
+       "textPt": "Aah... É sério?",
+       "translit": "a... igeo simgakae?",
+       "hint": "Meia-fala (반말) com o médico é desrespeitoso; use '-요' e '선생님'."
+      },
+      {
+       "text": "싫어요, 죄송합니다.",
+       "textPt": "Não quero, desculpe.",
+       "translit": "sireoyo, joesonghamnida.",
+       "hint": "Seco e incompleto; o exame é importante."
+      }
+     ]
+    },
+    {
+     "npc": "가벼운 감염이에요. 쉬고 물 드세요.",
+     "npcPt": "É uma infecção leve. Descanse e beba água.",
+     "translit": "gabyeoun gamyeomieyo. swigo mul deuseyo.",
+     "options": [
+      {
+       "text": "쉬어야 한다, 감사합니다.",
+       "textPt": "Eu devo descansar, obrigado.",
+       "translit": "swieoya handa, gamsahamnida.",
+       "hint": "'-한다' é estilo escrito/seco; com o médico diga '쉬어야 해요'."
+      },
+      {
+       "text": "저는 일을 가야 해요?",
+       "textPt": "Eu tenho que ir ao trabalho?",
+       "translit": "jeoneun ireul gaya haeyo?",
+       "hint": "'일을 가다' está errado; diga '출근해야 해요?' ou '일하러 가야 해요?'."
+      },
+      {
+       "text": "감사합니다, 선생님. 약 먹어야 해요?",
+       "textPt": "Obrigado, doutor. Devo tomar remédio?",
+       "translit": "gamsahamnida, seonsaengnim. yak meogeoya haeyo?"
+      }
+     ]
+    }
+   ]
+  },
+  "sc10": {
+   "npcName": "오지훈",
+   "turns": [
+    {
+     "npc": "와 주셔서 감사합니다. 자기소개 부탁드려요.",
+     "npcPt": "Obrigada por vir. Fale sobre você.",
+     "translit": "wa jusyeoseo gamsahamnida. jagisogae butakdeuryeoyo.",
+     "options": [
+      {
+       "text": "스물다섯 살이고 피자를 좋아해요.",
+       "textPt": "Tenho 25 anos e gosto de pizza.",
+       "translit": "seumuldaseot sarigo pijareul joahaeyo.",
+       "hint": "Numa entrevista o foco é profissional, não idade e comida."
+      },
+      {
+       "text": "삼 년 경력의 디자이너예요.",
+       "textPt": "Sou designer com três anos de experiência.",
+       "translit": "sam nyeon gyeongnyeogui dijaineoyeyo."
+      },
+      {
+       "text": "제 이름은 종이에 있어요.",
+       "textPt": "Meu nome está no papel.",
+       "translit": "je ireumeun jongie isseoyo.",
+       "hint": "Fora de contexto: ele quer saber da sua experiência."
+      }
+     ]
+    },
+    {
+     "npc": "이 일을 왜 하고 싶어요?",
+     "npcPt": "Por que você quer este emprego?",
+     "translit": "i ireul wae hago sipeoyo?",
+     "options": [
+      {
+       "text": "팀워크가 좋고 성장하고 싶어요.",
+       "textPt": "Gosto de trabalho em equipe e quero crescer.",
+       "translit": "timwokeuga joko seongjanghago sipeoyo."
+      },
+      {
+       "text": "돈이 필요해서요, 그것뿐이에요.",
+       "textPt": "Porque preciso de dinheiro, só isso.",
+       "translit": "doni piryohaeseoyo, geugeotppuniyeyo.",
+       "hint": "Honesto, mas mostra pouco interesse pela vaga."
+      },
+      {
+       "text": "그냥 재밌어서 하고 싶어.",
+       "textPt": "Quero porque é legal.",
+       "translit": "geunyang jaemisseoseo hago sipeo.",
+       "hint": "Meia-fala (반말) e motivo vago; use '-요' e uma razão concreta."
+      }
+     ]
+    },
+    {
+     "npc": "가장 큰 강점이 뭐예요?",
+     "npcPt": "Qual é o seu maior ponto forte?",
+     "translit": "gajang keun gangjeomi mwoyeyo?",
+     "options": [
+      {
+       "text": "제가 세계에서 제일 잘해요.",
+       "textPt": "Sou o melhor do mundo.",
+       "translit": "jega segyeeseo jeil jalhaeyo.",
+       "hint": "Exagerado; prefira algo concreto e humilde."
+      },
+      {
+       "text": "제 강점은 역기를 드는 거예요.",
+       "textPt": "Meu ponto forte é levantar peso.",
+       "translit": "je gangjeomeun yeokgireul deuneun geoyeyo.",
+       "hint": "Possível, mas não é relevante para a vaga."
+      },
+      {
+       "text": "꼼꼼하고 빨리 배워요.",
+       "textPt": "Sou organizado e aprendo rápido.",
+       "translit": "kkomkkomhago ppalli baewoyo."
+      }
+     ]
+    },
+    {
+     "npc": "저희에게 질문 있으세요?",
+     "npcPt": "Você tem alguma pergunta para nós?",
+     "translit": "jeohuege jilmun isseuseyo?",
+     "options": [
+      {
+       "text": "질문 없어요. 안녕.",
+       "textPt": "Sem perguntas. Tchau.",
+       "translit": "jilmun eopseoyo. annyeong.",
+       "hint": "Seco demais, e '안녕' é informal; mostre interesse."
+      },
+      {
+       "text": "네. 하루 일과가 어떻게 돼요?",
+       "textPt": "Sim. Como é um dia típico?",
+       "translit": "ne. haru ilgwaga eotteoke dwaeyo?"
+      },
+      {
+       "text": "네, 내일 월급이 얼마예요?",
+       "textPt": "Sim, quanto vou ganhar amanhã?",
+       "translit": "ne, naeil wolgeubi eolmayeyo?",
+       "hint": "Salário logo de cara e 'amanhã' soam pouco naturais."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

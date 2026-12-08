@@ -1,0 +1,855 @@
+{
+ "language": "pl",
+ "scenarios": {
+  "sc01": {
+   "npcName": "Piotr",
+   "turns": [
+    {
+     "npc": "Dzień dobry! Paszport, proszę.",
+     "npcPt": "Olá! Passaporte, por favor.",
+     "options": [
+      {
+       "text": "Proszę bardzo.",
+       "textPt": "Aqui está."
+      },
+      {
+       "text": "Ja jestem paszport.",
+       "textPt": "Eu sou um passaporte.",
+       "hint": "Soa como se você fosse o documento; ao entregar, diga 'Proszę bardzo'."
+      },
+      {
+       "text": "Dziękuję, do widzenia.",
+       "textPt": "Obrigado, tchau.",
+       "hint": "Ainda não é hora de se despedir: primeiro entregue o documento."
+      }
+     ]
+    },
+    {
+     "npc": "Ma pan walizkę?",
+     "npcPt": "Você tem uma mala?",
+     "options": [
+      {
+       "text": "Tak, jestem szczęśliwy.",
+       "textPt": "Sim, estou feliz.",
+       "hint": "Não responde ao que foi perguntado."
+      },
+      {
+       "text": "Tak, jedną walizkę.",
+       "textPt": "Sim, uma mala."
+      },
+      {
+       "text": "Lubię walizki.",
+       "textPt": "Eu gosto de malas.",
+       "hint": "Frase possível, mas não responde: diga se tem ou não bagagem."
+      }
+     ]
+    },
+    {
+     "npc": "Okno czy korytarz?",
+     "npcPt": "Janela ou corredor?",
+     "options": [
+      {
+       "text": "Tak, proszę.",
+       "textPt": "Sim, por favor.",
+       "hint": "A pergunta oferece duas opções; 'tak' (sim) não escolhe nenhuma."
+      },
+      {
+       "text": "Siedzenie jest dobre.",
+       "textPt": "Assento é bom.",
+       "hint": "Frase estranha e sem escolha: diga qual lugar quer, por exemplo 'okno'."
+      },
+      {
+       "text": "Okno, proszę.",
+       "textPt": "Janela, por favor."
+      }
+     ]
+    },
+    {
+     "npc": "Oto pana karta pokładowa.",
+     "npcPt": "Aqui está seu cartão de embarque.",
+     "options": [
+      {
+       "text": "Dziękuję! Która to bramka?",
+       "textPt": "Obrigado! Qual é o portão?"
+      },
+      {
+       "text": "Nie ma za co.",
+       "textPt": "De nada.",
+       "hint": "'Nie ma za co' é o que quem atende diz; o passageiro agradece."
+      },
+      {
+       "text": "Dobry wieczór, panie.",
+       "textPt": "Boa noite, senhor.",
+       "hint": "Fora de contexto: você ainda precisa saber o portão."
+      }
+     ]
+    }
+   ]
+  },
+  "sc02": {
+   "npcName": "Kasia",
+   "turns": [
+    {
+     "npc": "Witamy! Dla ilu osób?",
+     "npcPt": "Bem-vindo! Quantas pessoas?",
+     "options": [
+      {
+       "text": "Mam się dobrze.",
+       "textPt": "Estou bem.",
+       "hint": "Responde a 'Jak się masz?', não à quantidade de pessoas."
+      },
+      {
+       "text": "Dla dwóch osób, proszę.",
+       "textPt": "Duas, por favor."
+      },
+      {
+       "text": "Stolik jest duży.",
+       "textPt": "Uma mesa é grande.",
+       "hint": "Não responde à pergunta: diga o número de pessoas."
+      }
+     ]
+    },
+    {
+     "npc": "Co podać?",
+     "npcPt": "O que você gostaria?",
+     "options": [
+      {
+       "text": "Lubię pizzę.",
+       "textPt": "Eu gosto de pizza.",
+       "hint": "'Lubię' fala de gosto geral; para pedir use 'Poproszę ...'."
+      },
+      {
+       "text": "Daj mi pizzę!",
+       "textPt": "Me dá pizza!",
+       "hint": "Imperativo seco e mandão; o natural é 'Poproszę pizzę'."
+      },
+      {
+       "text": "Poproszę pizzę.",
+       "textPt": "Uma pizza, por favor."
+      }
+     ]
+    },
+    {
+     "npc": "Coś do picia?",
+     "npcPt": "Algo para beber?",
+     "options": [
+      {
+       "text": "Wodę, poproszę.",
+       "textPt": "Água, por favor."
+      },
+      {
+       "text": "Ja piję, tak.",
+       "textPt": "Eu bebo, sim.",
+       "hint": "Estranho: diga o que você quer beber."
+      },
+      {
+       "text": "Nie jeść, dziękuję.",
+       "textPt": "Não comer, obrigado.",
+       "hint": "'Jeść' é comer, e a pergunta é sobre bebida; o infinitivo solto também soa errado."
+      }
+     ]
+    },
+    {
+     "npc": "Oto pana jedzenie. Smacznego!",
+     "npcPt": "Aqui está sua comida. Aproveite!",
+     "options": [
+      {
+       "text": "Przepraszam.",
+       "textPt": "Sinto muito.",
+       "hint": "Não há motivo para pedir desculpas aqui."
+      },
+      {
+       "text": "Dziękuję! Wygląda świetnie.",
+       "textPt": "Obrigado! Parece bom."
+      },
+      {
+       "text": "Do widzenia!",
+       "textPt": "Tchau!",
+       "hint": "Você acabou de receber a comida; ainda não vai embora."
+      }
+     ]
+    }
+   ]
+  },
+  "sc03": {
+   "npcName": "Adam",
+   "turns": [
+    {
+     "npc": "Cześć! Jestem Adam. Jak masz na imię?",
+     "npcPt": "Oi! Eu sou o Sam. Qual é o seu nome?",
+     "options": [
+      {
+       "text": "Ja nazywam siebie Alex.",
+       "textPt": "Eu me chamo Alex.",
+       "hint": "Calque de 'eu me chamo'; em polonês diga 'Mam na imię Alex' ou 'Jestem Alex'."
+      },
+      {
+       "text": "Miło mi! Jestem Alex.",
+       "textPt": "Prazer! Eu sou o Alex."
+      },
+      {
+       "text": "Dobrze, dziękuję.",
+       "textPt": "Bem, obrigado.",
+       "hint": "Responde a 'Jak się masz?', não ao nome."
+      }
+     ]
+    },
+    {
+     "npc": "Miło mi! Skąd jesteś?",
+     "npcPt": "Prazer! De onde você é?",
+     "options": [
+      {
+       "text": "Jestem Brazylia.",
+       "textPt": "Eu sou Brasil.",
+       "hint": "Diz que você É o país; use 'Jestem z Brazylii' ou 'Jestem Brazylijczykiem'."
+      },
+      {
+       "text": "Jestem z brazylijski.",
+       "textPt": "Eu sou de brasileiro.",
+       "hint": "Depois de 'z' vem o país no genitivo (Brazylii); 'brazylijski' é adjetivo."
+      },
+      {
+       "text": "Jestem z Brazylii.",
+       "textPt": "Sou do Brasil."
+      }
+     ]
+    },
+    {
+     "npc": "Co lubisz robić?",
+     "npcPt": "O que você gosta de fazer?",
+     "options": [
+      {
+       "text": "Lubię muzykę i piłkę nożną.",
+       "textPt": "Eu gosto de música e futebol."
+      },
+      {
+       "text": "Teraz lubię piłkę nożną.",
+       "textPt": "Eu estou gostando de futebol.",
+       "hint": "'Teraz' soa estranho: o verbo 'lubić' já expressa gosto geral, sem marcar o momento."
+      },
+      {
+       "text": "Mam hobby piłka nożna.",
+       "textPt": "Eu tenho hobby futebol.",
+       "hint": "Calque do português; diga 'Moje hobby to piłka nożna' ou 'Lubię piłkę nożną'."
+      }
+     ]
+    },
+    {
+     "npc": "Zostańmy w kontakcie. Jaki masz numer?",
+     "npcPt": "Vamos manter contato. Qual é o seu número?",
+     "options": [
+      {
+       "text": "Tak, ja zostaję w kontakcie.",
+       "textPt": "Sim, eu fico em contato.",
+       "hint": "Não responde à pergunta: diga o seu número."
+      },
+      {
+       "text": "To 555-0123. A twój?",
+       "textPt": "É 555-0123. E o seu?"
+      },
+      {
+       "text": "To 555-0123. I ty?",
+       "textPt": "É 555-0123. E você?",
+       "hint": "Para devolver a pergunta use 'A ty?' ou 'A twój?'; 'i' soa como continuação de lista."
+      }
+     ]
+    }
+   ]
+  },
+  "sc04": {
+   "npcName": "Marta",
+   "turns": [
+    {
+     "npc": "Dobry wieczór. Jak się pan nazywa?",
+     "npcPt": "Boa noite. Seu nome, por favor?",
+     "options": [
+      {
+       "text": "Jestem zmęczony.",
+       "textPt": "Estou cansado.",
+       "hint": "Pode ser verdade, mas pediram seu nome."
+      },
+      {
+       "text": "Nazywam się Alex.",
+       "textPt": "Meu nome é Alex."
+      },
+      {
+       "text": "Dobry wieczór, do widzenia.",
+       "textPt": "Boa noite, tchau.",
+       "hint": "Você acabou de chegar; não é hora de se despedir."
+      }
+     ]
+    },
+    {
+     "npc": "Czy ma pan rezerwację?",
+     "npcPt": "Você tem uma reserva?",
+     "options": [
+      {
+       "text": "Tak, na dwie noce.",
+       "textPt": "Sim, para duas noites."
+      },
+      {
+       "text": "Tak, ja mam pokój.",
+       "textPt": "Sim, eu tenho um quarto.",
+       "hint": "Soa como se você já tivesse o quarto; diga que tem uma rezerwację."
+      },
+      {
+       "text": "Nie, dziękuję.",
+       "textPt": "Não, obrigado.",
+       "hint": "'Nie, dziękuję' recusa uma oferta; aqui a pergunta é sobre reserva."
+      }
+     ]
+    },
+    {
+     "npc": "Oto klucz. Pokój dwieście cztery.",
+     "npcPt": "Aqui está sua chave. Quarto 204.",
+     "options": [
+      {
+       "text": "Gdzie jest klucz?",
+       "textPt": "Onde está a chave?",
+       "hint": "Ela acabou de entregar a chave."
+      },
+      {
+       "text": "Ja jestem dwieście cztery.",
+       "textPt": "Eu sou 204.",
+       "hint": "Você não é o número do quarto; em polonês o número fica em 'pokój numer ...'."
+      },
+      {
+       "text": "Dziękuję. Gdzie jest winda?",
+       "textPt": "Obrigado. Onde fica o elevador?"
+      }
+     ]
+    },
+    {
+     "npc": "Tam, po lewej.",
+     "npcPt": "Ali, à esquerda.",
+     "options": [
+      {
+       "text": "Przepraszam, co?",
+       "textPt": "Desculpe, o quê?",
+       "hint": "Pedir para repetir é válido, mas a explicação foi simples; agradecer é mais natural."
+      },
+      {
+       "text": "Świetnie, dziękuję!",
+       "textPt": "Ótimo, obrigado!"
+      },
+      {
+       "text": "Tak, lubię lewą.",
+       "textPt": "Sim, eu gosto de esquerda.",
+       "hint": "Não responde nem agradece; fora de contexto."
+      }
+     ]
+    }
+   ]
+  },
+  "sc05": {
+   "npcName": "Tomasz",
+   "turns": [
+    {
+     "npc": "Dzień dobry. Jak idzie projekt?",
+     "npcPt": "Bom dia. Pode nos atualizar sobre o projeto?",
+     "options": [
+      {
+       "text": "Oczywiście. Projekt idzie dobrze.",
+       "textPt": "Claro. O projeto está indo bem."
+      },
+      {
+       "text": "Projekt jest w dobrej ścieżce.",
+       "textPt": "O projeto está em bom caminho.",
+       "hint": "Calque de 'em bom caminho'; em polonês diga 'jest na dobrej drodze' ou 'idzie dobrze'."
+      },
+      {
+       "text": "Nie, nie chcę.",
+       "textPt": "Não, eu não quero.",
+       "hint": "Seco demais para uma reunião; diga 'Oczywiście' ou 'Jasne'."
+      }
+     ]
+    },
+    {
+     "npc": "Co jeszcze musimy zrobić?",
+     "npcPt": "O que ainda precisamos fazer?",
+     "options": [
+      {
+       "text": "Potrzebujemy testować aplikację.",
+       "textPt": "Precisamos testar o app.",
+       "hint": "Em polonês o natural é 'musimy przetestować'; 'potrzebować' + infinitivo soa calque."
+      },
+      {
+       "text": "Musimy przetestować aplikację wczoraj.",
+       "textPt": "Temos que testar o app ontem.",
+       "hint": "'Wczoraj' é passado; aqui você fala do que falta fazer."
+      },
+      {
+       "text": "Jeszcze musimy przetestować aplikację.",
+       "textPt": "Ainda precisamos testar o aplicativo."
+      }
+     ]
+    },
+    {
+     "npc": "Co sądzisz o nowym wyglądzie?",
+     "npcPt": "O que você acha do novo design?",
+     "options": [
+      {
+       "text": "Jestem zgodny, jest fajnie.",
+       "textPt": "Eu sou de acordo, é legal.",
+       "hint": "Em polonês é verbo: 'zgadzam się'; 'jestem zgodny' é calque."
+      },
+      {
+       "text": "Myślę, że wygląda świeżo i nowocześnie.",
+       "textPt": "Acho que está claro e moderno."
+      },
+      {
+       "text": "Nie wiem, wszystko jedno.",
+       "textPt": "Não sei, tanto faz.",
+       "hint": "Soa desinteressado numa reunião; dê uma opinião com 'Myślę, że...'."
+      }
+     ]
+    },
+    {
+     "npc": "Kiedy możesz skończyć?",
+     "npcPt": "Quando você consegue terminar?",
+     "options": [
+      {
+       "text": "Skończę przez piątek.",
+       "textPt": "Eu termino até sexta.",
+       "hint": "'Przez' é 'através de'; para prazo use 'do piątku'."
+      },
+      {
+       "text": "Mogę skończyć od piątku.",
+       "textPt": "Consigo terminar em sexta.",
+       "hint": "'Od' marca o início ('desde'); para prazo use 'do piątku'."
+      },
+      {
+       "text": "Mogę skończyć do piątku.",
+       "textPt": "Consigo terminar até sexta."
+      }
+     ]
+    }
+   ]
+  },
+  "sc06": {
+   "npcName": "Ewa",
+   "turns": [
+    {
+     "npc": "Cześć! Potrzebujesz pomocy?",
+     "npcPt": "Oi! Você precisa de ajuda?",
+     "options": [
+      {
+       "text": "Tak. Która godzina jest zajęcia?",
+       "textPt": "Sim. Qual hora é a aula?",
+       "hint": "Calque de 'qual hora'; para horário diga 'O której są zajęcia?'."
+      },
+      {
+       "text": "Tak. Ile kosztują zajęcia?",
+       "textPt": "Sim. Quanto custa a aula?",
+       "hint": "'Ile kosztuje' pergunta preço, não horário."
+      },
+      {
+       "text": "Tak. O której są zajęcia?",
+       "textPt": "Sim. Que horas é a aula?"
+      }
+     ]
+    },
+    {
+     "npc": "Zajęcia są o dziesiątej. Masz pytania?",
+     "npcPt": "A aula é às dez. Mais alguma dúvida?",
+     "options": [
+      {
+       "text": "Tak. Kiedy jest termin oddania pracy?",
+       "textPt": "Sim. Quando é a entrega do trabalho?"
+      },
+      {
+       "text": "Tak. Kiedy jest praca do oddawania?",
+       "textPt": "Sim. Quando é o trabalho para entregar?",
+       "hint": "Calque de 'para entregar'; o prazo é 'termin oddania'."
+      },
+      {
+       "text": "Tak. Mam wątpliwość.",
+       "textPt": "Sim. Eu tenho uma dúvida.",
+       "hint": "'Wątpliwość' é dúvida/incerteza e soa pesado; para perguntar diga 'Mam pytanie'."
+      }
+     ]
+    },
+    {
+     "npc": "Na poniedziałek. Coś jeszcze?",
+     "npcPt": "É para segunda. Mais alguma coisa?",
+     "options": [
+      {
+       "text": "Tak. Gdzie jest księgarnia?",
+       "textPt": "Sim. Onde fica a livraria?",
+       "hint": "Falso amigo: 'księgarnia' é livraria; biblioteca é 'biblioteka'."
+      },
+      {
+       "text": "Tak. Gdzie jest biblioteka?",
+       "textPt": "Sim. Onde fica a biblioteca?"
+      },
+      {
+       "text": "Tak. Biblioteka gdzie jest?",
+       "textPt": "Sim. Biblioteca onde fica?",
+       "hint": "Ordem pouco natural para perguntar; o normal é 'Gdzie jest ...?'."
+      }
+     ]
+    },
+    {
+     "npc": "Na końcu korytarza, po lewej.",
+     "npcPt": "No fim do corredor, à esquerda.",
+     "options": [
+      {
+       "text": "Świetnie, dziękuję! Jest teraz otwarta?",
+       "textPt": "Ótimo, obrigado! Está aberta agora?"
+      },
+      {
+       "text": "Dziękuję. Ona jest otwarta teraz?",
+       "textPt": "Obrigado. Está aberta agora?",
+       "hint": "Faltou 'czy' e o pronome 'ona' é desnecessário; diga 'Czy jest teraz otwarta?'."
+      },
+      {
+       "text": "Nie ma za co.",
+       "textPt": "De nada.",
+       "hint": "'Nie ma za co' responde a um agradecimento; aqui é você quem agradece."
+      }
+     ]
+    }
+   ]
+  },
+  "sc07": {
+   "npcName": "Magda",
+   "turns": [
+    {
+     "npc": "Cześć! Czegoś szukasz?",
+     "npcPt": "Oi! Você procura algo?",
+     "options": [
+      {
+       "text": "Tak, potrzebuję kurtki.",
+       "textPt": "Sim, preciso de uma jaqueta."
+      },
+      {
+       "text": "Patrzę na ciebie.",
+       "textPt": "Eu olho para você.",
+       "hint": "'Patrzeć na' é olhar para algo; a pergunta é sobre procurar ('szukać')."
+      },
+      {
+       "text": "Tak, ja patrzę kurtka.",
+       "textPt": "Sim, eu olho jaqueta.",
+       "hint": "Faltam o verbo certo e o caso: 'szukam kurtki'."
+      }
+     ]
+    },
+    {
+     "npc": "Jaki masz rozmiar?",
+     "npcPt": "Qual é o seu tamanho?",
+     "options": [
+      {
+       "text": "Mam dwadzieścia lat.",
+       "textPt": "Tenho vinte anos.",
+       "hint": "Tamanho não é idade."
+      },
+      {
+       "text": "Mój rozmiar jest niebieski.",
+       "textPt": "Meu tamanho é azul.",
+       "hint": "Azul é cor; diga o tamanho (S, M, L)."
+      },
+      {
+       "text": "Chyba średni.",
+       "textPt": "Médio, acho."
+      }
+     ]
+    },
+    {
+     "npc": "Przymierzalnia jest tam.",
+     "npcPt": "O provador é ali.",
+     "options": [
+      {
+       "text": "Chcę tam spać.",
+       "textPt": "Quero dormir lá.",
+       "hint": "Estranho: provador é só para experimentar roupas."
+      },
+      {
+       "text": "Dziękuję. Idę przymierzyć.",
+       "textPt": "Obrigado. Vou experimentar."
+      },
+      {
+       "text": "Pokój jest ładny.",
+       "textPt": "O quarto é bonito.",
+       "hint": "Não é um quarto; agradeça e vá experimentar."
+      }
+     ]
+    },
+    {
+     "npc": "Jak leży?",
+     "npcPt": "Como ficou?",
+     "options": [
+      {
+       "text": "Jest za mała. Macie większą?",
+       "textPt": "Está pequeno. Tem um maior?"
+      },
+      {
+       "text": "Jest bardzo droga.",
+       "textPt": "É muito caro.",
+       "hint": "Ela perguntou do caimento, não do preço."
+      },
+      {
+       "text": "Ja pasuję, dziękuję.",
+       "textPt": "Eu caibo, obrigado.",
+       "hint": "Não diga 'eu caibo'; descreva a roupa: 'Dobrze leży'."
+      }
+     ]
+    }
+   ]
+  },
+  "sc08": {
+   "npcName": "Paweł",
+   "turns": [
+    {
+     "npc": "Wyglądasz na zagubionego. Pomóc?",
+     "npcPt": "Você parece perdido. Posso ajudar?",
+     "options": [
+      {
+       "text": "Nie, jestem turystą.",
+       "textPt": "Não, sou turista.",
+       "hint": "Não é errado, mas você perde a chance de pedir ajuda."
+      },
+      {
+       "text": "Tak, gdzie jest stacja metra?",
+       "textPt": "Sim, onde fica a estação de metrô?"
+      },
+      {
+       "text": "Tak, zgubiony ulicę.",
+       "textPt": "Sim, estou perdido a rua.",
+       "hint": "Gramática errada; diga 'Jestem zagubiony' ou pergunte onde fica o lugar."
+      }
+     ]
+    },
+    {
+     "npc": "Idź prosto dwie przecznice.",
+     "npcPt": "Siga reto por duas quadras.",
+     "options": [
+      {
+       "text": "Prosto, dwie przecznice. A potem?",
+       "textPt": "Reto duas quadras. E depois?"
+      },
+      {
+       "text": "Wczoraj szedłem prosto.",
+       "textPt": "Eu fui reto ontem.",
+       "hint": "Ela deu uma instrução, não falou do passado."
+      },
+      {
+       "text": "Dwie przecznice to daleko.",
+       "textPt": "Duas quadras é longe.",
+       "hint": "É um comentário; confirme e pergunte o próximo passo."
+      }
+     ]
+    },
+    {
+     "npc": "Potem skręć w lewo przy banku.",
+     "npcPt": "Depois vire à esquerda no banco.",
+     "options": [
+      {
+       "text": "Skręć lewo to bank?",
+       "textPt": "Vire esquerda é banco?",
+       "hint": "Pergunta confusa; confirme com 'W lewo przy banku, tak?'."
+      },
+      {
+       "text": "Skręcam w prawo.",
+       "textPt": "Eu viro à direita.",
+       "hint": "Ela disse 'w lewo' (esquerda), não 'w prawo' (direita)."
+      },
+      {
+       "text": "W lewo przy banku. Rozumiem.",
+       "textPt": "Esquerda no banco. Entendi."
+      }
+     ]
+    },
+    {
+     "npc": "To obok parku.",
+     "npcPt": "Fica ao lado do parque.",
+     "options": [
+      {
+       "text": "Obok to jest park.",
+       "textPt": "Ao lado é um parque.",
+       "hint": "Frase invertida e sem sentido; não é preciso repetir."
+      },
+      {
+       "text": "Świetnie! Dziękuję za pomoc.",
+       "textPt": "Ótimo! Obrigado pela ajuda."
+      },
+      {
+       "text": "Nie lubię parków.",
+       "textPt": "Não gosto de parques.",
+       "hint": "Fora de contexto: agradeça pela ajuda."
+      }
+     ]
+    }
+   ]
+  },
+  "sc09": {
+   "npcName": "Doktor Nowak",
+   "turns": [
+    {
+     "npc": "Dzień dobry. Co panu dolega?",
+     "npcPt": "Bom dia. O que traz você aqui?",
+     "options": [
+      {
+       "text": "Mam gorączkę z poniedziałku.",
+       "textPt": "Estou com febre desde segunda.",
+       "hint": "Para 'desde' use 'od': 'od poniedziałku'; 'z' indica origem."
+      },
+      {
+       "text": "Mam dość mojego gardła.",
+       "textPt": "Estou farto da minha garganta.",
+       "hint": "'Mieć dość' é estar farto; para dor diga 'Boli mnie gardło'."
+      },
+      {
+       "text": "Boli mnie gardło od kilku dni.",
+       "textPt": "Estou com dor de garganta há dias."
+      }
+     ]
+    },
+    {
+     "npc": "Czy ma pan jakieś alergie?",
+     "npcPt": "Você tem alguma alergia?",
+     "options": [
+      {
+       "text": "Nie, nie jestem alergia.",
+       "textPt": "Não, eu não sou alergia.",
+       "hint": "Alergia é substantivo: diga 'Nie mam alergii' ou 'jestem uczulony'."
+      },
+      {
+       "text": "Nie, żadnych, o ile wiem.",
+       "textPt": "Não, nenhuma que eu saiba."
+      },
+      {
+       "text": "Tak, mam alergię od orzechów.",
+       "textPt": "Sim, tenho alergia de nozes.",
+       "hint": "Em polonês é 'alergia na orzechy', com 'na' e acusativo."
+      }
+     ]
+    },
+    {
+     "npc": "Proszę otworzyć usta i powiedzieć aaa.",
+     "npcPt": "Abra a boca e diga aah.",
+     "options": [
+      {
+       "text": "Aaa... Czy to poważne, doktorze?",
+       "textPt": "Aah... É sério, doutor?"
+      },
+      {
+       "text": "Aaa... Jest poważne?",
+       "textPt": "Aah... É sério?",
+       "hint": "Soa truncado; o natural é 'Czy to poważne?'."
+      },
+      {
+       "text": "Nie chcę, przepraszam.",
+       "textPt": "Não quero, desculpe.",
+       "hint": "Seco e incompleto; o exame é importante e o médico precisa dele."
+      }
+     ]
+    },
+    {
+     "npc": "To lekka infekcja. Odpocznij i pij wodę.",
+     "npcPt": "É uma infecção leve. Descanse e beba água.",
+     "options": [
+      {
+       "text": "Ja powinienem odpoczywać, dziękuję.",
+       "textPt": "Eu devo descansar, obrigado.",
+       "hint": "Soa como se você corrigisse o médico; basta agradecer e perguntar algo."
+      },
+      {
+       "text": "Czy muszę iść do pracy?",
+       "textPt": "Eu tenho que ir ao trabalho?",
+       "hint": "Pergunta possível, mas ignora o conselho; agradeça primeiro."
+      },
+      {
+       "text": "Dziękuję, doktorze. Czy brać leki?",
+       "textPt": "Obrigado, doutor. Devo tomar remédio?"
+      }
+     ]
+    }
+   ]
+  },
+  "sc10": {
+   "npcName": "Pani Zielińska",
+   "turns": [
+    {
+     "npc": "Dziękuję za przybycie. Opowiedz o sobie.",
+     "npcPt": "Obrigada por vir. Fale sobre você.",
+     "options": [
+      {
+       "text": "Mam 25 lat i lubię pizzę.",
+       "textPt": "Tenho 25 anos e gosto de pizza.",
+       "hint": "Gramática correta, mas a entrevista pede foco profissional."
+      },
+      {
+       "text": "Jestem projektantem z trzyletnim doświadczeniem.",
+       "textPt": "Sou designer com três anos de experiência."
+      },
+      {
+       "text": "Moje nazwisko jest na papierze.",
+       "textPt": "Meu nome está no papel.",
+       "hint": "Fora de contexto: ela quer saber da sua experiência."
+      }
+     ]
+    },
+    {
+     "npc": "Dlaczego chce pan tę pracę?",
+     "npcPt": "Por que você quer este emprego?",
+     "options": [
+      {
+       "text": "Lubię pracę zespołową i chcę się rozwijać.",
+       "textPt": "Gosto de trabalho em equipe e quero crescer."
+      },
+      {
+       "text": "Bo potrzebuję pieniędzy, tylko tyle.",
+       "textPt": "Porque preciso de dinheiro, só isso.",
+       "hint": "Honesto, mas mostra pouco interesse pela vaga."
+      },
+      {
+       "text": "Chcę, bo to jest fajne.",
+       "textPt": "Quero porque é legal.",
+       "hint": "Coloquial e vago demais para uma entrevista; dê um motivo concreto."
+      }
+     ]
+    },
+    {
+     "npc": "Jaka jest pana największa zaleta?",
+     "npcPt": "Qual é o seu maior ponto forte?",
+     "options": [
+      {
+       "text": "Jestem najlepszy na świecie.",
+       "textPt": "Sou o melhor do mundo.",
+       "hint": "Exagerado; prefira algo concreto e humilde."
+      },
+      {
+       "text": "Moją zaletą jest podnoszenie ciężarów.",
+       "textPt": "Meu ponto forte é levantar peso.",
+       "hint": "Possível, mas não é relevante para a vaga."
+      },
+      {
+       "text": "Jestem zorganizowany i szybko się uczę.",
+       "textPt": "Sou organizado e aprendo rápido."
+      }
+     ]
+    },
+    {
+     "npc": "Czy ma pan do nas pytania?",
+     "npcPt": "Você tem alguma pergunta para nós?",
+     "options": [
+      {
+       "text": "Bez pytań. Do widzenia.",
+       "textPt": "Sem perguntas. Tchau.",
+       "hint": "Seco demais; mostre interesse."
+      },
+      {
+       "text": "Tak. Jak wygląda typowy dzień?",
+       "textPt": "Sim. Como é um dia típico?"
+      },
+      {
+       "text": "Tak, ile zarobię jutro?",
+       "textPt": "Sim, quanto vou ganhar amanhã?",
+       "hint": "Falar de salário assim de cara soa abrupto, e 'jutro' (amanhã) não faz sentido."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

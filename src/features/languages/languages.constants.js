@@ -9,6 +9,10 @@ const LANGUAGES = [
   { code: 'th', name: 'Tailandês', nativeName: 'ไทย', flagEmoji: '🇹🇭', ttsLocale: 'th-TH', sttLocale: 'th-TH', usesTransliteration: true },
   { code: 'ja', name: 'Japonês', nativeName: '日本語', flagEmoji: '🇯🇵', ttsLocale: 'ja-JP', sttLocale: 'ja-JP', usesTransliteration: true },
   { code: 'zh', name: 'Chinês', nativeName: '中文', flagEmoji: '🇨🇳', ttsLocale: 'zh-CN', sttLocale: 'zh-CN', usesTransliteration: true },
+  { code: 'ar', name: 'Árabe', nativeName: 'العربية', flagEmoji: '🇸🇦', ttsLocale: 'ar-SA', sttLocale: 'ar-SA', usesTransliteration: true },
+  { code: 'ko', name: 'Coreano', nativeName: '한국어', flagEmoji: '🇰🇷', ttsLocale: 'ko-KR', sttLocale: 'ko-KR', usesTransliteration: true },
+  { code: 'fa', name: 'Persa', nativeName: 'فارسی', flagEmoji: '🇮🇷', ttsLocale: 'fa-IR', sttLocale: 'fa-IR', usesTransliteration: true },
+  { code: 'pl', name: 'Polonês', nativeName: 'Polski', flagEmoji: '🇵🇱', ttsLocale: 'pl-PL', sttLocale: 'pl-PL', usesTransliteration: false },
 ];
 
 module.exports = { LANGUAGES };

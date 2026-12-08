@@ -57,6 +57,8 @@ function dartShuffle(list, nextInt) {
 }
 
 // `String.hashCode` da Dart VM não é portável; os idiomas são poucos (valores medidos no Dart: `'xx'.hashCode`).
-const DART_LANGUAGE_HASH = { en: 140877528, es: 22745284, fr: 706175305, it: 383825714, ru: 252156293, de: 617306330, th: 709610959, ja: 214180331, zh: 1027566836 };
+const DART_LANGUAGE_HASH = { en: 140877528, es: 22745284, fr: 706175305, it: 383825714, ru: 252156293, de: 617306330, th: 709610959, ja: 214180331, zh: 1027566836,
+  // ar/ko/fa/pl: valores próprios da API (sem paridade com o mock do app, que usa String.hashCode do Dart).
+  ar: 301145611, ko: 912388021, fa: 455120937, pl: 786203419 };
 
 module.exports = { createDartRandom, dartShuffle, DART_LANGUAGE_HASH };

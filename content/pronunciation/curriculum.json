@@ -6,13 +6,18 @@
   "Conversa em Ação",
   "Papo de Gente Grande",
   "Voz de Viajante",
-  "Falar com Confiança"
+  "Falar com Confiança",
+  "Vozes do Mundo Real",
+  "Negócios e Carreira",
+  "Argumentos e Acordos",
+  "Fala Formal e Fluente",
+  "Mestre da Conversa"
  ],
  "phases": [
   {
    "phase": 1,
-   "globalPhase": 151,
-   "chapter": 16,
+   "globalPhase": 301,
+   "chapter": 31,
    "level": "A1",
    "theme": "Elogios em uma palavra",
    "concepts": [
@@ -60,8 +65,8 @@
   },
   {
    "phase": 2,
-   "globalPhase": 152,
-   "chapter": 16,
+   "globalPhase": 302,
+   "chapter": 31,
    "level": "A1",
    "theme": "Pedir com uma palavra",
    "concepts": [
@@ -109,8 +114,8 @@
   },
   {
    "phase": 3,
-   "globalPhase": 153,
-   "chapter": 16,
+   "globalPhase": 303,
+   "chapter": 31,
    "level": "A1",
    "theme": "Tipos de pessoas",
    "concepts": [
@@ -158,8 +163,8 @@
   },
   {
    "phase": 4,
-   "globalPhase": 154,
-   "chapter": 16,
+   "globalPhase": 304,
+   "chapter": 31,
    "level": "A1",
    "theme": "Dias da semana",
    "concepts": [
@@ -207,8 +212,8 @@
   },
   {
    "phase": 5,
-   "globalPhase": 155,
-   "chapter": 16,
+   "globalPhase": 305,
+   "chapter": 31,
    "level": "A1",
    "theme": "Meses do ano",
    "concepts": [
@@ -256,8 +261,8 @@
   },
   {
    "phase": 6,
-   "globalPhase": 156,
-   "chapter": 16,
+   "globalPhase": 306,
+   "chapter": 31,
    "level": "A1",
    "theme": "Chamar a atenção",
    "concepts": [
@@ -305,8 +310,8 @@
   },
   {
    "phase": 7,
-   "globalPhase": 157,
-   "chapter": 16,
+   "globalPhase": 307,
+   "chapter": 31,
    "level": "A1",
    "theme": "Pratos do almoço",
    "concepts": [
@@ -354,8 +359,8 @@
   },
   {
    "phase": 8,
-   "globalPhase": 158,
-   "chapter": 16,
+   "globalPhase": 308,
+   "chapter": 31,
    "level": "A1",
    "theme": "Lanches rápidos",
    "concepts": [
@@ -403,8 +408,8 @@
   },
   {
    "phase": 9,
-   "globalPhase": 159,
-   "chapter": 16,
+   "globalPhase": 309,
+   "chapter": 31,
    "level": "A1",
    "theme": "Passeios e diversão",
    "concepts": [
@@ -452,8 +457,8 @@
   },
   {
    "phase": 10,
-   "globalPhase": 160,
-   "chapter": 16,
+   "globalPhase": 310,
+   "chapter": 31,
    "level": "A1",
    "theme": "Quando as coisas acontecem",
    "concepts": [
@@ -501,8 +506,8 @@
   },
   {
    "phase": 11,
-   "globalPhase": 161,
-   "chapter": 17,
+   "globalPhase": 311,
+   "chapter": 32,
    "level": "A2",
    "theme": "Oferecer algo",
    "concepts": [
@@ -550,8 +555,8 @@
   },
   {
    "phase": 12,
-   "globalPhase": 162,
-   "chapter": 17,
+   "globalPhase": 312,
+   "chapter": 32,
    "level": "A2",
    "theme": "Responder a um agradecimento",
    "concepts": [
@@ -599,8 +604,8 @@
   },
   {
    "phase": 13,
-   "globalPhase": 163,
-   "chapter": 17,
+   "globalPhase": 313,
+   "chapter": 32,
    "level": "A2",
    "theme": "Elogiar alguém",
    "concepts": [
@@ -648,8 +653,8 @@
   },
   {
    "phase": 14,
-   "globalPhase": 164,
-   "chapter": 17,
+   "globalPhase": 314,
+   "chapter": 32,
    "level": "A2",
    "theme": "Combinar um encontro",
    "concepts": [
@@ -697,8 +702,8 @@
   },
   {
    "phase": 15,
-   "globalPhase": 165,
-   "chapter": 17,
+   "globalPhase": 315,
+   "chapter": 32,
    "level": "A2",
    "theme": "Reagir a notícias",
    "concepts": [
@@ -746,8 +751,8 @@
   },
   {
    "phase": 16,
-   "globalPhase": 166,
-   "chapter": 17,
+   "globalPhase": 316,
+   "chapter": 32,
    "level": "A2",
    "theme": "Viajar de ônibus e trem",
    "concepts": [
@@ -795,8 +800,8 @@
   },
   {
    "phase": 17,
-   "globalPhase": 167,
-   "chapter": 17,
+   "globalPhase": 317,
+   "chapter": 32,
    "level": "A2",
    "theme": "Pedir na lanchonete",
    "concepts": [
@@ -844,8 +849,8 @@
   },
   {
    "phase": 18,
-   "globalPhase": 168,
-   "chapter": 17,
+   "globalPhase": 318,
+   "chapter": 32,
    "level": "A2",
    "theme": "Dizer como me sinto",
    "concepts": [
@@ -893,8 +898,8 @@
   },
   {
    "phase": 19,
-   "globalPhase": 169,
-   "chapter": 17,
+   "globalPhase": 319,
+   "chapter": 32,
    "level": "A2",
    "theme": "Conversa para conhecer alguém",
    "concepts": [
@@ -942,8 +947,8 @@
   },
   {
    "phase": 20,
-   "globalPhase": 170,
-   "chapter": 17,
+   "globalPhase": 320,
+   "chapter": 32,
    "level": "A2",
    "theme": "Convites para brincar",
    "concepts": [
@@ -991,8 +996,8 @@
   },
   {
    "phase": 21,
-   "globalPhase": 171,
-   "chapter": 18,
+   "globalPhase": 321,
+   "chapter": 33,
    "level": "B1",
    "theme": "Pedir ajuda na rua",
    "concepts": [
@@ -1040,8 +1045,8 @@
   },
   {
    "phase": 22,
-   "globalPhase": 172,
-   "chapter": 18,
+   "globalPhase": 322,
+   "chapter": 33,
    "level": "B1",
    "theme": "Conversas no trabalho",
    "concepts": [
@@ -1089,8 +1094,8 @@
   },
   {
    "phase": 23,
-   "globalPhase": 173,
-   "chapter": 18,
+   "globalPhase": 323,
+   "chapter": 33,
    "level": "B1",
    "theme": "Opiniões sobre gostos",
    "concepts": [
@@ -1138,8 +1143,8 @@
   },
   {
    "phase": 24,
-   "globalPhase": 174,
-   "chapter": 18,
+   "globalPhase": 324,
+   "chapter": 33,
    "level": "B1",
    "theme": "Planos para o futuro",
    "concepts": [
@@ -1187,8 +1192,8 @@
   },
   {
    "phase": 25,
-   "globalPhase": 175,
-   "chapter": 18,
+   "globalPhase": 325,
+   "chapter": 33,
    "level": "B1",
    "theme": "Contar o fim de semana",
    "concepts": [
@@ -1236,8 +1241,8 @@
   },
   {
    "phase": 26,
-   "globalPhase": 176,
-   "chapter": 18,
+   "globalPhase": 326,
+   "chapter": 33,
    "level": "B1",
    "theme": "Fazer novas amizades",
    "concepts": [
@@ -1285,8 +1290,8 @@
   },
   {
    "phase": 27,
-   "globalPhase": 177,
-   "chapter": 18,
+   "globalPhase": 327,
+   "chapter": 33,
    "level": "B1",
    "theme": "À mesa com visitas",
    "concepts": [
@@ -1334,8 +1339,8 @@
   },
   {
    "phase": 28,
-   "globalPhase": 178,
-   "chapter": 18,
+   "globalPhase": 328,
+   "chapter": 33,
    "level": "B1",
    "theme": "Cuidar da saúde",
    "concepts": [
@@ -1383,8 +1388,8 @@
   },
   {
    "phase": 29,
-   "globalPhase": 179,
-   "chapter": 18,
+   "globalPhase": 329,
+   "chapter": 33,
    "level": "B1",
    "theme": "Planejar uma viagem",
    "concepts": [
@@ -1432,8 +1437,8 @@
   },
   {
    "phase": 30,
-   "globalPhase": 180,
-   "chapter": 18,
+   "globalPhase": 330,
+   "chapter": 33,
    "level": "B1",
    "theme": "Despedidas e promessas",
    "concepts": [
@@ -1481,8 +1486,8 @@
   },
   {
    "phase": 31,
-   "globalPhase": 181,
-   "chapter": 19,
+   "globalPhase": 331,
+   "chapter": 34,
    "level": "B1",
    "theme": "Pedir um favor educado",
    "concepts": [
@@ -1530,8 +1535,8 @@
   },
   {
    "phase": 32,
-   "globalPhase": 182,
-   "chapter": 19,
+   "globalPhase": 332,
+   "chapter": 34,
    "level": "B1",
    "theme": "Pedidos no restaurante",
    "concepts": [
@@ -1579,8 +1584,8 @@
   },
   {
    "phase": 33,
-   "globalPhase": 183,
-   "chapter": 19,
+   "globalPhase": 333,
+   "chapter": 34,
    "level": "B1",
    "theme": "Comprar na loja",
    "concepts": [
@@ -1628,8 +1633,8 @@
   },
   {
    "phase": 34,
-   "globalPhase": 184,
-   "chapter": 19,
+   "globalPhase": 334,
+   "chapter": 34,
    "level": "B1",
    "theme": "Resolver no aeroporto",
    "concepts": [
@@ -1677,8 +1682,8 @@
   },
   {
    "phase": 35,
-   "globalPhase": 185,
-   "chapter": 19,
+   "globalPhase": 335,
+   "chapter": 34,
    "level": "B1",
    "theme": "Falar com o hotel",
    "concepts": [
@@ -1726,8 +1731,8 @@
   },
   {
    "phase": 36,
-   "globalPhase": 186,
-   "chapter": 19,
+   "globalPhase": 336,
+   "chapter": 34,
    "level": "B1",
    "theme": "Achar o caminho de carro",
    "concepts": [
@@ -1775,8 +1780,8 @@
   },
   {
    "phase": 37,
-   "globalPhase": 187,
-   "chapter": 19,
+   "globalPhase": 337,
+   "chapter": 34,
    "level": "B1",
    "theme": "Consulta e farmácia",
    "concepts": [
@@ -1824,8 +1829,8 @@
   },
   {
    "phase": 38,
-   "globalPhase": 188,
-   "chapter": 19,
+   "globalPhase": 338,
+   "chapter": 34,
    "level": "B1",
    "theme": "Emoções intensas",
    "concepts": [
@@ -1873,8 +1878,8 @@
   },
   {
    "phase": 39,
-   "globalPhase": 189,
-   "chapter": 19,
+   "globalPhase": 339,
+   "chapter": 34,
    "level": "B1",
    "theme": "Reunião de trabalho",
    "concepts": [
@@ -1922,8 +1927,8 @@
   },
   {
    "phase": 40,
-   "globalPhase": 190,
-   "chapter": 19,
+   "globalPhase": 340,
+   "chapter": 34,
    "level": "B1",
    "theme": "Entrevista de emprego",
    "concepts": [
@@ -1971,8 +1976,8 @@
   },
   {
    "phase": 41,
-   "globalPhase": 191,
-   "chapter": 20,
+   "globalPhase": 341,
+   "chapter": 35,
    "level": "B2",
    "theme": "Dar e pedir opinião",
    "concepts": [
@@ -2020,8 +2025,8 @@
   },
   {
    "phase": 42,
-   "globalPhase": 192,
-   "chapter": 20,
+   "globalPhase": 342,
+   "chapter": 35,
    "level": "B2",
    "theme": "Pedir desculpas de verdade",
    "concepts": [
@@ -2069,8 +2074,8 @@
   },
   {
    "phase": 43,
-   "globalPhase": 193,
-   "chapter": 20,
+   "globalPhase": 343,
+   "chapter": 35,
    "level": "B2",
    "theme": "Humor e brincadeiras",
    "concepts": [
@@ -2118,8 +2123,8 @@
   },
   {
    "phase": 44,
-   "globalPhase": 194,
-   "chapter": 20,
+   "globalPhase": 344,
+   "chapter": 35,
    "level": "B2",
    "theme": "Convites e recusas gentis",
    "concepts": [
@@ -2167,8 +2172,8 @@
   },
   {
    "phase": 45,
-   "globalPhase": 195,
-   "chapter": 20,
+   "globalPhase": 345,
+   "chapter": 35,
    "level": "B2",
    "theme": "Conversa sobre o clima",
    "concepts": [
@@ -2216,8 +2221,8 @@
   },
   {
    "phase": 46,
-   "globalPhase": 196,
-   "chapter": 20,
+   "globalPhase": 346,
+   "chapter": 35,
    "level": "B2",
    "theme": "Tecnologia no dia a dia",
    "concepts": [
@@ -2265,8 +2270,8 @@
   },
   {
    "phase": 47,
-   "globalPhase": 197,
-   "chapter": 20,
+   "globalPhase": 347,
+   "chapter": 35,
    "level": "B2",
    "theme": "Memórias e histórias",
    "concepts": [
@@ -2314,8 +2319,8 @@
   },
   {
    "phase": 48,
-   "globalPhase": 198,
-   "chapter": 20,
+   "globalPhase": 348,
+   "chapter": 35,
    "level": "B2",
    "theme": "Metas e sonhos",
    "concepts": [
@@ -2363,8 +2368,8 @@
   },
   {
    "phase": 49,
-   "globalPhase": 199,
-   "chapter": 20,
+   "globalPhase": 349,
+   "chapter": 35,
    "level": "B2",
    "theme": "Cuidar da cidade",
    "concepts": [
@@ -2412,8 +2417,8 @@
   },
   {
    "phase": 50,
-   "globalPhase": 200,
-   "chapter": 20,
+   "globalPhase": 350,
+   "chapter": 35,
    "level": "B2",
    "theme": "Discurso de agradecimento",
    "concepts": [
@@ -2456,6 +2461,2456 @@
      "id": "sp50-08",
      "emoji": "👋",
      "pt": "Até a próxima, de coração"
+    }
+   ]
+  },
+  {
+   "phase": 51,
+   "globalPhase": 351,
+   "chapter": 36,
+   "level": "B2",
+   "theme": "Reservar mesa no restaurante",
+   "concepts": [
+    {
+     "id": "sp51-01",
+     "emoji": "📞",
+     "pt": "Quero reservar mesa para quatro"
+    },
+    {
+     "id": "sp51-02",
+     "emoji": "🕗",
+     "pt": "Temos reserva para as oito da noite"
+    },
+    {
+     "id": "sp51-03",
+     "emoji": "🪟",
+     "pt": "Preferimos uma mesa perto da janela"
+    },
+    {
+     "id": "sp51-04",
+     "emoji": "📜",
+     "pt": "Pode trazer o cardápio, por favor?"
+    },
+    {
+     "id": "sp51-05",
+     "emoji": "🌿",
+     "pt": "Sou alérgico a frutos do mar"
+    },
+    {
+     "id": "sp51-06",
+     "emoji": "🍷",
+     "pt": "Qual vinho o senhor recomenda?"
+    },
+    {
+     "id": "sp51-07",
+     "emoji": "🧾",
+     "pt": "Podemos dividir a conta em três?"
+    },
+    {
+     "id": "sp51-08",
+     "emoji": "😋",
+     "pt": "O prato do dia estava delicioso"
+    }
+   ]
+  },
+  {
+   "phase": 52,
+   "globalPhase": 352,
+   "chapter": 36,
+   "level": "B2",
+   "theme": "Hospedagem e check-in",
+   "concepts": [
+    {
+     "id": "sp52-01",
+     "emoji": "🛎️",
+     "pt": "Fiz uma reserva no meu nome"
+    },
+    {
+     "id": "sp52-02",
+     "emoji": "🔑",
+     "pt": "Posso fazer o check-in agora?"
+    },
+    {
+     "id": "sp52-03",
+     "emoji": "🛏️",
+     "pt": "O quarto tem duas camas de solteiro?"
+    },
+    {
+     "id": "sp52-04",
+     "emoji": "☕",
+     "pt": "O café da manhã está incluído?"
+    },
+    {
+     "id": "sp52-05",
+     "emoji": "📶",
+     "pt": "Qual é a senha do wi-fi?"
+    },
+    {
+     "id": "sp52-06",
+     "emoji": "🧳",
+     "pt": "Pode guardar nossas malas até a tarde?"
+    },
+    {
+     "id": "sp52-07",
+     "emoji": "⏰",
+     "pt": "A que horas é o check-out?"
+    },
+    {
+     "id": "sp52-08",
+     "emoji": "🔇",
+     "pt": "Há muito barulho no corredor"
+    }
+   ]
+  },
+  {
+   "phase": 53,
+   "globalPhase": 353,
+   "chapter": 36,
+   "level": "B2",
+   "theme": "Aeroporto e embarque",
+   "concepts": [
+    {
+     "id": "sp53-01",
+     "emoji": "🛂",
+     "pt": "Aqui está meu passaporte e a passagem"
+    },
+    {
+     "id": "sp53-02",
+     "emoji": "🧳",
+     "pt": "Quero despachar apenas uma mala"
+    },
+    {
+     "id": "sp53-03",
+     "emoji": "🚪",
+     "pt": "Qual é o portão de embarque?"
+    },
+    {
+     "id": "sp53-04",
+     "emoji": "⏳",
+     "pt": "O voo sofreu um atraso de uma hora"
+    },
+    {
+     "id": "sp53-05",
+     "emoji": "🔁",
+     "pt": "Perdi minha conexão por poucos minutos"
+    },
+    {
+     "id": "sp53-06",
+     "emoji": "💺",
+     "pt": "Prefiro um assento no corredor"
+    },
+    {
+     "id": "sp53-07",
+     "emoji": "🛄",
+     "pt": "Minha bagagem não chegou ainda"
+    },
+    {
+     "id": "sp53-08",
+     "emoji": "🛬",
+     "pt": "Boa viagem e bom desembarque"
+    }
+   ]
+  },
+  {
+   "phase": 54,
+   "globalPhase": 354,
+   "chapter": 36,
+   "level": "B2",
+   "theme": "Consulta médica",
+   "concepts": [
+    {
+     "id": "sp54-01",
+     "emoji": "🤒",
+     "pt": "Estou com febre desde ontem à noite"
+    },
+    {
+     "id": "sp54-02",
+     "emoji": "🤕",
+     "pt": "Sinto uma dor forte na cabeça"
+    },
+    {
+     "id": "sp54-03",
+     "emoji": "💊",
+     "pt": "Preciso tomar o remédio quantas vezes?"
+    },
+    {
+     "id": "sp54-04",
+     "emoji": "🩹",
+     "pt": "Machuquei o joelho jogando bola"
+    },
+    {
+     "id": "sp54-05",
+     "emoji": "🌡️",
+     "pt": "Minha garganta arde quando engulo"
+    },
+    {
+     "id": "sp54-06",
+     "emoji": "📅",
+     "pt": "Marque meu retorno na semana que vem"
+    },
+    {
+     "id": "sp54-07",
+     "emoji": "🧪",
+     "pt": "Preciso fazer exames de sangue?"
+    },
+    {
+     "id": "sp54-08",
+     "emoji": "😴",
+     "pt": "Não consigo dormir direito há dias"
+    }
+   ]
+  },
+  {
+   "phase": 55,
+   "globalPhase": 355,
+   "chapter": 36,
+   "level": "B2",
+   "theme": "Entrevista: apresentar-se bem",
+   "concepts": [
+    {
+     "id": "sp55-01",
+     "emoji": "🤝",
+     "pt": "Prazer, obrigado pela oportunidade"
+    },
+    {
+     "id": "sp55-02",
+     "emoji": "📄",
+     "pt": "Trabalhei cinco anos na área de vendas"
+    },
+    {
+     "id": "sp55-03",
+     "emoji": "💪",
+     "pt": "Minha maior qualidade é ser organizado"
+    },
+    {
+     "id": "sp55-04",
+     "emoji": "🎯",
+     "pt": "Busco desafio e crescimento"
+    },
+    {
+     "id": "sp55-05",
+     "emoji": "🧩",
+     "pt": "Gosto de resolver problemas em equipe"
+    },
+    {
+     "id": "sp55-06",
+     "emoji": "💰",
+     "pt": "Qual é a faixa salarial da vaga?"
+    },
+    {
+     "id": "sp55-07",
+     "emoji": "🚀",
+     "pt": "Posso começar já no próximo mês"
+    },
+    {
+     "id": "sp55-08",
+     "emoji": "📬",
+     "pt": "Fico no aguardo do retorno de vocês"
+    }
+   ]
+  },
+  {
+   "phase": 56,
+   "globalPhase": 356,
+   "chapter": 36,
+   "level": "B2",
+   "theme": "Conduzir uma reunião",
+   "concepts": [
+    {
+     "id": "sp56-01",
+     "emoji": "📋",
+     "pt": "Vamos começar pela pauta de hoje"
+    },
+    {
+     "id": "sp56-02",
+     "emoji": "🗣️",
+     "pt": "Alguém quer acrescentar algum ponto?"
+    },
+    {
+     "id": "sp56-03",
+     "emoji": "⏱️",
+     "pt": "Temos apenas meia hora para decidir"
+    },
+    {
+     "id": "sp56-04",
+     "emoji": "📈",
+     "pt": "As vendas subiram neste trimestre"
+    },
+    {
+     "id": "sp56-05",
+     "emoji": "🧮",
+     "pt": "Precisamos revisar o orçamento"
+    },
+    {
+     "id": "sp56-06",
+     "emoji": "✅",
+     "pt": "Ficou combinado entregar até sexta-feira"
+    },
+    {
+     "id": "sp56-07",
+     "emoji": "🔄",
+     "pt": "Podemos adiar esta decisão para amanhã?"
+    },
+    {
+     "id": "sp56-08",
+     "emoji": "📝",
+     "pt": "Eu envio a ata por e-mail depois"
+    }
+   ]
+  },
+  {
+   "phase": 57,
+   "globalPhase": 357,
+   "chapter": 36,
+   "level": "B2",
+   "theme": "Reclamação educada",
+   "concepts": [
+    {
+     "id": "sp57-01",
+     "emoji": "📦",
+     "pt": "O pedido chegou com uma peça quebrada"
+    },
+    {
+     "id": "sp57-02",
+     "emoji": "⌛",
+     "pt": "Esperei quase uma hora pelo atendimento"
+    },
+    {
+     "id": "sp57-03",
+     "emoji": "🧾",
+     "pt": "Acho que há um erro na conta"
+    },
+    {
+     "id": "sp57-04",
+     "emoji": "🔁",
+     "pt": "Gostaria de trocar este produto"
+    },
+    {
+     "id": "sp57-05",
+     "emoji": "💸",
+     "pt": "Posso receber o reembolso integral?"
+    },
+    {
+     "id": "sp57-06",
+     "emoji": "👔",
+     "pt": "Poderia falar com o gerente, por favor?"
+    },
+    {
+     "id": "sp57-07",
+     "emoji": "🔧",
+     "pt": "O aparelho parou de funcionar ontem"
+    },
+    {
+     "id": "sp57-08",
+     "emoji": "🙏",
+     "pt": "Agradeço a atenção e a compreensão"
+    }
+   ]
+  },
+  {
+   "phase": 58,
+   "globalPhase": 358,
+   "chapter": 36,
+   "level": "B2",
+   "theme": "Compras na loja de roupas",
+   "concepts": [
+    {
+     "id": "sp58-01",
+     "emoji": "👕",
+     "pt": "Tem este modelo em um tamanho maior?"
+    },
+    {
+     "id": "sp58-02",
+     "emoji": "🪞",
+     "pt": "Posso experimentar no provador?"
+    },
+    {
+     "id": "sp58-03",
+     "emoji": "🎨",
+     "pt": "Há outras cores desta camisa?"
+    },
+    {
+     "id": "sp58-04",
+     "emoji": "🏷️",
+     "pt": "Esta peça está em promoção?"
+    },
+    {
+     "id": "sp58-05",
+     "emoji": "🧥",
+     "pt": "A jaqueta ficou larga nos ombros"
+    },
+    {
+     "id": "sp58-06",
+     "emoji": "👟",
+     "pt": "Estes sapatos apertam um pouco os pés"
+    },
+    {
+     "id": "sp58-07",
+     "emoji": "💳",
+     "pt": "Aceitam pagamento parcelado no cartão?"
+    },
+    {
+     "id": "sp58-08",
+     "emoji": "🛍️",
+     "pt": "Vou levar os dois, obrigado"
+    }
+   ]
+  },
+  {
+   "phase": 59,
+   "globalPhase": 359,
+   "chapter": 36,
+   "level": "B2",
+   "theme": "Alugar um carro",
+   "concepts": [
+    {
+     "id": "sp59-01",
+     "emoji": "🪪",
+     "pt": "Preciso de carteira internacional?"
+    },
+    {
+     "id": "sp59-02",
+     "emoji": "⛽",
+     "pt": "O tanque deve ser devolvido cheio?"
+    },
+    {
+     "id": "sp59-03",
+     "emoji": "🛡️",
+     "pt": "O seguro cobre danos ao veículo?"
+    },
+    {
+     "id": "sp59-04",
+     "emoji": "🗺️",
+     "pt": "Pode me indicar a melhor rota?"
+    },
+    {
+     "id": "sp59-05",
+     "emoji": "📅",
+     "pt": "Quero alugar por uma semana inteira"
+    },
+    {
+     "id": "sp59-06",
+     "emoji": "🔧",
+     "pt": "Notei um arranhão na porta traseira"
+    },
+    {
+     "id": "sp59-07",
+     "emoji": "🅿️",
+     "pt": "Onde devo devolver o carro?"
+    },
+    {
+     "id": "sp59-08",
+     "emoji": "🧭",
+     "pt": "O carro tem navegador por satélite?"
+    }
+   ]
+  },
+  {
+   "phase": 60,
+   "globalPhase": 360,
+   "chapter": 36,
+   "level": "B2",
+   "theme": "Agendar serviços em casa",
+   "concepts": [
+    {
+     "id": "sp60-01",
+     "emoji": "🚰",
+     "pt": "A torneira da cozinha está vazando"
+    },
+    {
+     "id": "sp60-02",
+     "emoji": "💡",
+     "pt": "Falta energia só na sala"
+    },
+    {
+     "id": "sp60-03",
+     "emoji": "📞",
+     "pt": "Quando o técnico pode vir aqui?"
+    },
+    {
+     "id": "sp60-04",
+     "emoji": "🧰",
+     "pt": "Quanto custa o conserto, mais ou menos?"
+    },
+    {
+     "id": "sp60-05",
+     "emoji": "🧹",
+     "pt": "Precisamos de uma faxina completa"
+    },
+    {
+     "id": "sp60-06",
+     "emoji": "🎨",
+     "pt": "Quero pintar o quarto de azul-claro"
+    },
+    {
+     "id": "sp60-07",
+     "emoji": "🔌",
+     "pt": "A tomada faz faíscas quando ligo algo"
+    },
+    {
+     "id": "sp60-08",
+     "emoji": "🗓️",
+     "pt": "Posso remarcar a visita para segunda?"
+    }
+   ]
+  },
+  {
+   "phase": 61,
+   "globalPhase": 361,
+   "chapter": 37,
+   "level": "B2",
+   "theme": "Pedir desculpas com classe",
+   "concepts": [
+    {
+     "id": "sp61-01",
+     "emoji": "😔",
+     "pt": "Sinto muito pelo atraso de hoje"
+    },
+    {
+     "id": "sp61-02",
+     "emoji": "🙏",
+     "pt": "Peço desculpas por esquecer o encontro"
+    },
+    {
+     "id": "sp61-03",
+     "emoji": "🤦",
+     "pt": "Foi um erro meu, vou corrigir"
+    },
+    {
+     "id": "sp61-04",
+     "emoji": "💬",
+     "pt": "Não quis ofender você com aquilo"
+    },
+    {
+     "id": "sp61-05",
+     "emoji": "🌧️",
+     "pt": "Chegamos tarde por causa da chuva forte"
+    },
+    {
+     "id": "sp61-06",
+     "emoji": "🕊️",
+     "pt": "Podemos esquecer esse mal-entendido?"
+    },
+    {
+     "id": "sp61-07",
+     "emoji": "🫂",
+     "pt": "Você aceita minhas desculpas sinceras?"
+    },
+    {
+     "id": "sp61-08",
+     "emoji": "🔜",
+     "pt": "Prometo que não acontece de novo"
+    }
+   ]
+  },
+  {
+   "phase": 62,
+   "globalPhase": 362,
+   "chapter": 37,
+   "level": "B2",
+   "theme": "Convidar e recusar com tato",
+   "concepts": [
+    {
+     "id": "sp62-01",
+     "emoji": "🎂",
+     "pt": "Você vem à minha festa de aniversário?"
+    },
+    {
+     "id": "sp62-02",
+     "emoji": "🏖️",
+     "pt": "Que tal um fim de semana na praia?"
+    },
+    {
+     "id": "sp62-03",
+     "emoji": "😅",
+     "pt": "Adoraria, mas já tenho outro compromisso"
+    },
+    {
+     "id": "sp62-04",
+     "emoji": "🤗",
+     "pt": "Fico feliz que você pôde vir"
+    },
+    {
+     "id": "sp62-05",
+     "emoji": "🌃",
+     "pt": "Vamos sair para jantar na sexta?"
+    },
+    {
+     "id": "sp62-06",
+     "emoji": "🚫",
+     "pt": "Hoje não dá, estou muito cansado"
+    },
+    {
+     "id": "sp62-07",
+     "emoji": "📆",
+     "pt": "Quem sabe na próxima semana?"
+    },
+    {
+     "id": "sp62-08",
+     "emoji": "🍰",
+     "pt": "Traga um doce para dividirmos"
+    }
+   ]
+  },
+  {
+   "phase": 63,
+   "globalPhase": 363,
+   "chapter": 37,
+   "level": "B2",
+   "theme": "Elogiar e agradecer",
+   "concepts": [
+    {
+     "id": "sp63-01",
+     "emoji": "🍲",
+     "pt": "A comida estava simplesmente maravilhosa"
+    },
+    {
+     "id": "sp63-02",
+     "emoji": "👏",
+     "pt": "Parabéns pelo excelente trabalho"
+    },
+    {
+     "id": "sp63-03",
+     "emoji": "🏡",
+     "pt": "Sua casa é muito aconchegante"
+    },
+    {
+     "id": "sp63-04",
+     "emoji": "🎁",
+     "pt": "Obrigado pelo presente carinhoso"
+    },
+    {
+     "id": "sp63-05",
+     "emoji": "🌟",
+     "pt": "Você tem um talento enorme para isso"
+    },
+    {
+     "id": "sp63-06",
+     "emoji": "🤝",
+     "pt": "Agradeço de coração pela sua ajuda"
+    },
+    {
+     "id": "sp63-07",
+     "emoji": "🎤",
+     "pt": "Adorei a sua apresentação de hoje"
+    },
+    {
+     "id": "sp63-08",
+     "emoji": "💐",
+     "pt": "Foi uma surpresa muito agradável"
+    }
+   ]
+  },
+  {
+   "phase": 64,
+   "globalPhase": 364,
+   "chapter": 37,
+   "level": "B2",
+   "theme": "Combinar o fim de semana",
+   "concepts": [
+    {
+     "id": "sp64-01",
+     "emoji": "🥾",
+     "pt": "Vamos fazer uma trilha no sábado cedo"
+    },
+    {
+     "id": "sp64-02",
+     "emoji": "🎬",
+     "pt": "Pensei em ver um filme em casa"
+    },
+    {
+     "id": "sp64-03",
+     "emoji": "🧺",
+     "pt": "Que tal um piquenique no parque?"
+    },
+    {
+     "id": "sp64-04",
+     "emoji": "🛒",
+     "pt": "Preciso ir ao mercado antes do almoço"
+    },
+    {
+     "id": "sp64-05",
+     "emoji": "🎳",
+     "pt": "Vamos chamar o pessoal pro boliche"
+    },
+    {
+     "id": "sp64-06",
+     "emoji": "😴",
+     "pt": "Domingo quero descansar o dia inteiro"
+    },
+    {
+     "id": "sp64-07",
+     "emoji": "🚲",
+     "pt": "Podemos andar de bicicleta à beira-mar"
+    },
+    {
+     "id": "sp64-08",
+     "emoji": "🏞️",
+     "pt": "Ainda não decidi o que vou fazer"
+    }
+   ]
+  },
+  {
+   "phase": 65,
+   "globalPhase": 365,
+   "chapter": 37,
+   "level": "B2",
+   "theme": "Conversa sobre o tempo",
+   "concepts": [
+    {
+     "id": "sp65-01",
+     "emoji": "🥶",
+     "pt": "Hoje está muito mais frio que ontem"
+    },
+    {
+     "id": "sp65-02",
+     "emoji": "☔",
+     "pt": "Pegue o guarda-chuva, vai chover à tarde"
+    },
+    {
+     "id": "sp65-03",
+     "emoji": "🌤️",
+     "pt": "O sol apareceu depois da tempestade"
+    },
+    {
+     "id": "sp65-04",
+     "emoji": "🌬️",
+     "pt": "Ventou tanto que derrubou as cadeiras"
+    },
+    {
+     "id": "sp65-05",
+     "emoji": "🍂",
+     "pt": "O outono é a minha estação favorita"
+    },
+    {
+     "id": "sp65-06",
+     "emoji": "🔥",
+     "pt": "Este verão está mais quente que o normal"
+    },
+    {
+     "id": "sp65-07",
+     "emoji": "❄️",
+     "pt": "Dizem que vai nevar na serra"
+    },
+    {
+     "id": "sp65-08",
+     "emoji": "🌈",
+     "pt": "Olhe o arco-íris depois da chuva"
+    }
+   ]
+  },
+  {
+   "phase": 66,
+   "globalPhase": 366,
+   "chapter": 37,
+   "level": "B2",
+   "theme": "Contar o que aconteceu",
+   "concepts": [
+    {
+     "id": "sp66-01",
+     "emoji": "🚌",
+     "pt": "Perdi o ônibus por apenas um minuto"
+    },
+    {
+     "id": "sp66-02",
+     "emoji": "🔑",
+     "pt": "Vi que deixei a chave dentro de casa"
+    },
+    {
+     "id": "sp66-03",
+     "emoji": "🐕",
+     "pt": "O cachorro correu atrás do carteiro"
+    },
+    {
+     "id": "sp66-04",
+     "emoji": "📱",
+     "pt": "Meu celular caiu na água ontem"
+    },
+    {
+     "id": "sp66-05",
+     "emoji": "🎉",
+     "pt": "Ganhei uma viagem num sorteio da escola"
+    },
+    {
+     "id": "sp66-06",
+     "emoji": "🚦",
+     "pt": "Ficamos duas horas no trânsito"
+    },
+    {
+     "id": "sp66-07",
+     "emoji": "🔦",
+     "pt": "A luz acabou bem na hora do jantar"
+    },
+    {
+     "id": "sp66-08",
+     "emoji": "🎭",
+     "pt": "Foi a primeira vez que fui ao teatro"
+    }
+   ]
+  },
+  {
+   "phase": 67,
+   "globalPhase": 367,
+   "chapter": 37,
+   "level": "B2",
+   "theme": "Falar de saudade e memórias",
+   "concepts": [
+    {
+     "id": "sp67-01",
+     "emoji": "👵",
+     "pt": "Lembro das histórias que vovó contava"
+    },
+    {
+     "id": "sp67-02",
+     "emoji": "🏫",
+     "pt": "Sinto saudade dos meus colegas de escola"
+    },
+    {
+     "id": "sp67-03",
+     "emoji": "🎒",
+     "pt": "Eu adorava as férias de julho"
+    },
+    {
+     "id": "sp67-04",
+     "emoji": "📸",
+     "pt": "Olhe esta foto antiga da nossa família"
+    },
+    {
+     "id": "sp67-05",
+     "emoji": "🏠",
+     "pt": "Cresci numa cidade pequena perto do rio"
+    },
+    {
+     "id": "sp67-06",
+     "emoji": "🎶",
+     "pt": "Esta música me leva de volta à infância"
+    },
+    {
+     "id": "sp67-07",
+     "emoji": "👫",
+     "pt": "Fazia anos que não encontrava você"
+    },
+    {
+     "id": "sp67-08",
+     "emoji": "🌅",
+     "pt": "Foram dias que nunca vou esquecer"
+    }
+   ]
+  },
+  {
+   "phase": 68,
+   "globalPhase": 368,
+   "chapter": 37,
+   "level": "B2",
+   "theme": "Emoções do dia a dia",
+   "concepts": [
+    {
+     "id": "sp68-01",
+     "emoji": "😰",
+     "pt": "Estou nervoso com a prova de amanhã"
+    },
+    {
+     "id": "sp68-02",
+     "emoji": "😤",
+     "pt": "Fiquei irritado com tanta demora"
+    },
+    {
+     "id": "sp68-03",
+     "emoji": "🥳",
+     "pt": "Mal posso esperar pelas férias"
+    },
+    {
+     "id": "sp68-04",
+     "emoji": "😢",
+     "pt": "Fiquei triste quando soube da notícia"
+    },
+    {
+     "id": "sp68-05",
+     "emoji": "😌",
+     "pt": "Agora me sinto muito mais tranquilo"
+    },
+    {
+     "id": "sp68-06",
+     "emoji": "😳",
+     "pt": "Passei vergonha na frente de todo mundo"
+    },
+    {
+     "id": "sp68-07",
+     "emoji": "🤗",
+     "pt": "Tenho orgulho do que fizemos juntos"
+    },
+    {
+     "id": "sp68-08",
+     "emoji": "😮",
+     "pt": "Não acredito que aconteceu mesmo"
+    }
+   ]
+  },
+  {
+   "phase": 69,
+   "globalPhase": 369,
+   "chapter": 37,
+   "level": "B2",
+   "theme": "Conversa na academia",
+   "concepts": [
+    {
+     "id": "sp69-01",
+     "emoji": "🏃",
+     "pt": "Corro cerca de cinco quilômetros por dia"
+    },
+    {
+     "id": "sp69-02",
+     "emoji": "🧘",
+     "pt": "Faço alongamento antes de cada treino"
+    },
+    {
+     "id": "sp69-03",
+     "emoji": "💧",
+     "pt": "Não esqueça de beber bastante água"
+    },
+    {
+     "id": "sp69-04",
+     "emoji": "📉",
+     "pt": "Quero perder uns quilos até o verão"
+    },
+    {
+     "id": "sp69-05",
+     "emoji": "🦵",
+     "pt": "Hoje o treino de pernas foi pesado"
+    },
+    {
+     "id": "sp69-06",
+     "emoji": "🏊",
+     "pt": "Você prefere nadar ou levantar peso?"
+    },
+    {
+     "id": "sp69-07",
+     "emoji": "🥗",
+     "pt": "Procuro comer melhor durante a semana"
+    },
+    {
+     "id": "sp69-08",
+     "emoji": "😮‍💨",
+     "pt": "Estou exausto, mas me sinto ótimo"
+    }
+   ]
+  },
+  {
+   "phase": 70,
+   "globalPhase": 370,
+   "chapter": 37,
+   "level": "B2",
+   "theme": "Tecnologia e redes sociais",
+   "concepts": [
+    {
+     "id": "sp70-01",
+     "emoji": "🔋",
+     "pt": "Esqueci o carregador em casa de novo"
+    },
+    {
+     "id": "sp70-02",
+     "emoji": "🔒",
+     "pt": "Mude sua senha por motivos de segurança"
+    },
+    {
+     "id": "sp70-03",
+     "emoji": "📤",
+     "pt": "Vou publicar as fotos da viagem hoje"
+    },
+    {
+     "id": "sp70-04",
+     "emoji": "🛜",
+     "pt": "A conexão caiu bem durante a chamada"
+    },
+    {
+     "id": "sp70-05",
+     "emoji": "🔕",
+     "pt": "Deixe o celular no silencioso na reunião"
+    },
+    {
+     "id": "sp70-06",
+     "emoji": "🧑‍💻",
+     "pt": "Preciso atualizar o computador"
+    },
+    {
+     "id": "sp70-07",
+     "emoji": "📧",
+     "pt": "Enviei o arquivo para o seu e-mail"
+    },
+    {
+     "id": "sp70-08",
+     "emoji": "👍",
+     "pt": "Aquele vídeo ficou famoso rápido"
+    }
+   ]
+  },
+  {
+   "phase": 71,
+   "globalPhase": 371,
+   "chapter": 38,
+   "level": "C1",
+   "theme": "Negociar um preço",
+   "concepts": [
+    {
+     "id": "sp71-01",
+     "emoji": "💵",
+     "pt": "Faz desconto para pagar à vista?"
+    },
+    {
+     "id": "sp71-02",
+     "emoji": "🤔",
+     "pt": "Esse valor passa do meu limite"
+    },
+    {
+     "id": "sp71-03",
+     "emoji": "🤝",
+     "pt": "Podemos chegar a um meio-termo?"
+    },
+    {
+     "id": "sp71-04",
+     "emoji": "📉",
+     "pt": "Encontrei o mesmo item mais barato"
+    },
+    {
+     "id": "sp71-05",
+     "emoji": "🧮",
+     "pt": "Qual é o menor preço que você faz?"
+    },
+    {
+     "id": "sp71-06",
+     "emoji": "📦",
+     "pt": "O frete está incluído nesse valor?"
+    },
+    {
+     "id": "sp71-07",
+     "emoji": "✋",
+     "pt": "Preciso pensar um pouco antes de fechar"
+    },
+    {
+     "id": "sp71-08",
+     "emoji": "✅",
+     "pt": "Fechado, levo por esse preço"
+    }
+   ]
+  },
+  {
+   "phase": 72,
+   "globalPhase": 372,
+   "chapter": 38,
+   "level": "C1",
+   "theme": "Delegar tarefas no trabalho",
+   "concepts": [
+    {
+     "id": "sp72-01",
+     "emoji": "📌",
+     "pt": "Você cuida deste relatório até quarta?"
+    },
+    {
+     "id": "sp72-02",
+     "emoji": "🧑‍🤝‍🧑",
+     "pt": "Vou dividir o trabalho com a equipe"
+    },
+    {
+     "id": "sp72-03",
+     "emoji": "🆘",
+     "pt": "Se tiver dúvida, me procure sem receio"
+    },
+    {
+     "id": "sp72-04",
+     "emoji": "⏰",
+     "pt": "O prazo final é no fim do mês"
+    },
+    {
+     "id": "sp72-05",
+     "emoji": "🔍",
+     "pt": "Revise os números antes de enviar"
+    },
+    {
+     "id": "sp72-06",
+     "emoji": "📞",
+     "pt": "Fique de ligar para o fornecedor"
+    },
+    {
+     "id": "sp72-07",
+     "emoji": "🎯",
+     "pt": "A prioridade é terminar o projeto novo"
+    },
+    {
+     "id": "sp72-08",
+     "emoji": "👌",
+     "pt": "Confio plenamente no seu trabalho"
+    }
+   ]
+  },
+  {
+   "phase": 73,
+   "globalPhase": 373,
+   "chapter": 38,
+   "level": "C1",
+   "theme": "Atendimento ao cliente",
+   "concepts": [
+    {
+     "id": "sp73-01",
+     "emoji": "😊",
+     "pt": "Em que posso ajudar o senhor hoje?"
+    },
+    {
+     "id": "sp73-02",
+     "emoji": "🔎",
+     "pt": "Vou verificar o seu cadastro agora mesmo"
+    },
+    {
+     "id": "sp73-03",
+     "emoji": "⏳",
+     "pt": "Poderia aguardar um instante na linha?"
+    },
+    {
+     "id": "sp73-04",
+     "emoji": "📑",
+     "pt": "O prazo de entrega é de cinco dias úteis"
+    },
+    {
+     "id": "sp73-05",
+     "emoji": "🔄",
+     "pt": "Sinto muito, vamos resolver isso"
+    },
+    {
+     "id": "sp73-06",
+     "emoji": "📧",
+     "pt": "Enviaremos a confirmação por mensagem"
+    },
+    {
+     "id": "sp73-07",
+     "emoji": "🛠️",
+     "pt": "Um técnico irá até o seu endereço"
+    },
+    {
+     "id": "sp73-08",
+     "emoji": "⭐",
+     "pt": "Sua opinião é muito importante para nós"
+    }
+   ]
+  },
+  {
+   "phase": 74,
+   "globalPhase": 374,
+   "chapter": 38,
+   "level": "C1",
+   "theme": "Apresentação em público",
+   "concepts": [
+    {
+     "id": "sp74-01",
+     "emoji": "👋",
+     "pt": "Bom dia a todos, obrigado pela presença"
+    },
+    {
+     "id": "sp74-02",
+     "emoji": "🖥️",
+     "pt": "Hoje apresento os resultados do semestre"
+    },
+    {
+     "id": "sp74-03",
+     "emoji": "📊",
+     "pt": "Como mostra o gráfico, houve alta"
+    },
+    {
+     "id": "sp74-04",
+     "emoji": "➡️",
+     "pt": "Passando agora para o próximo tópico"
+    },
+    {
+     "id": "sp74-05",
+     "emoji": "🔚",
+     "pt": "Para concluir, resumo os pontos"
+    },
+    {
+     "id": "sp74-06",
+     "emoji": "🙋",
+     "pt": "Alguém tem perguntas ou comentários?"
+    },
+    {
+     "id": "sp74-07",
+     "emoji": "📚",
+     "pt": "Os dados vêm de uma pesquisa recente"
+    },
+    {
+     "id": "sp74-08",
+     "emoji": "👏",
+     "pt": "Obrigado pela atenção de todos vocês"
+    }
+   ]
+  },
+  {
+   "phase": 75,
+   "globalPhase": 375,
+   "chapter": 38,
+   "level": "C1",
+   "theme": "Trabalho remoto",
+   "concepts": [
+    {
+     "id": "sp75-01",
+     "emoji": "🎥",
+     "pt": "Pode ligar a câmera durante a reunião?"
+    },
+    {
+     "id": "sp75-02",
+     "emoji": "🔇",
+     "pt": "Seu microfone está mudo, não ouvimos"
+    },
+    {
+     "id": "sp75-03",
+     "emoji": "🧑‍💻",
+     "pt": "Trabalho de casa duas vezes por semana"
+    },
+    {
+     "id": "sp75-04",
+     "emoji": "📅",
+     "pt": "Vamos marcar uma chamada amanhã cedo"
+    },
+    {
+     "id": "sp75-05",
+     "emoji": "🖥️",
+     "pt": "Posso compartilhar minha tela?"
+    },
+    {
+     "id": "sp75-06",
+     "emoji": "🌐",
+     "pt": "Minha conexão está instável hoje"
+    },
+    {
+     "id": "sp75-07",
+     "emoji": "☕",
+     "pt": "Faço pausas curtas para me alongar"
+    },
+    {
+     "id": "sp75-08",
+     "emoji": "⚖️",
+     "pt": "É difícil separar trabalho e descanso"
+    }
+   ]
+  },
+  {
+   "phase": 76,
+   "globalPhase": 376,
+   "chapter": 38,
+   "level": "C1",
+   "theme": "Pedir aumento e feedback",
+   "concepts": [
+    {
+     "id": "sp76-01",
+     "emoji": "🗣️",
+     "pt": "Podemos falar do meu desempenho?"
+    },
+    {
+     "id": "sp76-02",
+     "emoji": "🏅",
+     "pt": "Cumpri todas as metas deste ano"
+    },
+    {
+     "id": "sp76-03",
+     "emoji": "💬",
+     "pt": "Aceito sugestões para melhorar"
+    },
+    {
+     "id": "sp76-04",
+     "emoji": "🌱",
+     "pt": "Quero mais responsabilidades aqui"
+    },
+    {
+     "id": "sp76-05",
+     "emoji": "💰",
+     "pt": "Quero discutir um reajuste salarial"
+    },
+    {
+     "id": "sp76-06",
+     "emoji": "👂",
+     "pt": "Entendo, obrigado pela franqueza"
+    },
+    {
+     "id": "sp76-07",
+     "emoji": "🧭",
+     "pt": "Quais os próximos passos na carreira?"
+    },
+    {
+     "id": "sp76-08",
+     "emoji": "🤞",
+     "pt": "Espero uma resposta nas próximas semanas"
+    }
+   ]
+  },
+  {
+   "phase": 77,
+   "globalPhase": 377,
+   "chapter": 38,
+   "level": "C1",
+   "theme": "Viagem de negócios",
+   "concepts": [
+    {
+     "id": "sp77-01",
+     "emoji": "🛫",
+     "pt": "Meu voo para a conferência sai cedo"
+    },
+    {
+     "id": "sp77-02",
+     "emoji": "🏢",
+     "pt": "A reunião com o cliente é no centro"
+    },
+    {
+     "id": "sp77-03",
+     "emoji": "🚖",
+     "pt": "Preciso de um táxi até o hotel"
+    },
+    {
+     "id": "sp77-04",
+     "emoji": "🧾",
+     "pt": "Guarde os recibos para pedir reembolso"
+    },
+    {
+     "id": "sp77-05",
+     "emoji": "💶",
+     "pt": "Posso trocar dinheiro por aqui?"
+    },
+    {
+     "id": "sp77-06",
+     "emoji": "🌍",
+     "pt": "Estarei fora do escritório até quinta"
+    },
+    {
+     "id": "sp77-07",
+     "emoji": "🍽️",
+     "pt": "Vamos jantar com os parceiros hoje"
+    },
+    {
+     "id": "sp77-08",
+     "emoji": "📝",
+     "pt": "Preciso escrever o relatório da viagem"
+    }
+   ]
+  },
+  {
+   "phase": 78,
+   "globalPhase": 378,
+   "chapter": 38,
+   "level": "C1",
+   "theme": "Planejar um projeto",
+   "concepts": [
+    {
+     "id": "sp78-01",
+     "emoji": "🧠",
+     "pt": "Vamos reunir ideias antes de começar"
+    },
+    {
+     "id": "sp78-02",
+     "emoji": "📆",
+     "pt": "Quais são as etapas até o lançamento?"
+    },
+    {
+     "id": "sp78-03",
+     "emoji": "👥",
+     "pt": "Quem entra na equipe do projeto?"
+    },
+    {
+     "id": "sp78-04",
+     "emoji": "💡",
+     "pt": "Tenho uma proposta diferente"
+    },
+    {
+     "id": "sp78-05",
+     "emoji": "⚠️",
+     "pt": "O maior risco é estourar o orçamento"
+    },
+    {
+     "id": "sp78-06",
+     "emoji": "🧱",
+     "pt": "Antes, vamos definir a base do plano"
+    },
+    {
+     "id": "sp78-07",
+     "emoji": "📍",
+     "pt": "Estamos um pouco atrasados no cronograma"
+    },
+    {
+     "id": "sp78-08",
+     "emoji": "🏁",
+     "pt": "Ao final, faremos uma avaliação geral"
+    }
+   ]
+  },
+  {
+   "phase": 79,
+   "globalPhase": 379,
+   "chapter": 38,
+   "level": "C1",
+   "theme": "Banco e finanças pessoais",
+   "concepts": [
+    {
+     "id": "sp79-01",
+     "emoji": "💳",
+     "pt": "Quero abrir uma conta corrente aqui"
+    },
+    {
+     "id": "sp79-02",
+     "emoji": "📉",
+     "pt": "As taxas do cartão estão muito altas"
+    },
+    {
+     "id": "sp79-03",
+     "emoji": "🐷",
+     "pt": "Guardo uma parte do salário por mês"
+    },
+    {
+     "id": "sp79-04",
+     "emoji": "🏠",
+     "pt": "Pensamos em financiar um apartamento"
+    },
+    {
+     "id": "sp79-05",
+     "emoji": "📊",
+     "pt": "Como acompanho meus gastos do mês?"
+    },
+    {
+     "id": "sp79-06",
+     "emoji": "🔐",
+     "pt": "Perdi o cartão e preciso bloqueá-lo"
+    },
+    {
+     "id": "sp79-07",
+     "emoji": "📈",
+     "pt": "Esse investimento oferece segurança?"
+    },
+    {
+     "id": "sp79-08",
+     "emoji": "🧾",
+     "pt": "Preciso de um extrato dos últimos meses"
+    }
+   ]
+  },
+  {
+   "phase": 80,
+   "globalPhase": 380,
+   "chapter": 38,
+   "level": "C1",
+   "theme": "Mudar de casa",
+   "concepts": [
+    {
+     "id": "sp80-01",
+     "emoji": "🚚",
+     "pt": "O caminhão de mudança chega às nove"
+    },
+    {
+     "id": "sp80-02",
+     "emoji": "📦",
+     "pt": "Embalei os livros em caixas pequenas"
+    },
+    {
+     "id": "sp80-03",
+     "emoji": "🔑",
+     "pt": "Hoje recebemos as chaves do apê novo"
+    },
+    {
+     "id": "sp80-04",
+     "emoji": "🛋️",
+     "pt": "O sofá não passa pela porta estreita"
+    },
+    {
+     "id": "sp80-05",
+     "emoji": "🏘️",
+     "pt": "A vizinhança é tranquila e bem segura"
+    },
+    {
+     "id": "sp80-06",
+     "emoji": "💡",
+     "pt": "Peça para ligarem a luz e a água"
+    },
+    {
+     "id": "sp80-07",
+     "emoji": "📮",
+     "pt": "Preciso avisar o correio do endereço"
+    },
+    {
+     "id": "sp80-08",
+     "emoji": "🥳",
+     "pt": "Vamos fazer uma festa de inauguração"
+    }
+   ]
+  },
+  {
+   "phase": 81,
+   "globalPhase": 381,
+   "chapter": 39,
+   "level": "C1",
+   "theme": "Defender um ponto de vista",
+   "concepts": [
+    {
+     "id": "sp81-01",
+     "emoji": "🧐",
+     "pt": "Entendo o argumento, mas penso diferente"
+    },
+    {
+     "id": "sp81-02",
+     "emoji": "📚",
+     "pt": "Os fatos apontam para outra conclusão"
+    },
+    {
+     "id": "sp81-03",
+     "emoji": "🔍",
+     "pt": "Convém analisar com mais cuidado"
+    },
+    {
+     "id": "sp81-04",
+     "emoji": "🗯️",
+     "pt": "Não concordo totalmente com isso"
+    },
+    {
+     "id": "sp81-05",
+     "emoji": "📌",
+     "pt": "O principal ponto é a segurança de todos"
+    },
+    {
+     "id": "sp81-06",
+     "emoji": "🧩",
+     "pt": "Isso explica apenas uma parte da questão"
+    },
+    {
+     "id": "sp81-07",
+     "emoji": "🤨",
+     "pt": "Será que estamos exagerando um pouco?"
+    },
+    {
+     "id": "sp81-08",
+     "emoji": "🛡️",
+     "pt": "Sustento minha opinião nos dados"
+    }
+   ]
+  },
+  {
+   "phase": 82,
+   "globalPhase": 382,
+   "chapter": 39,
+   "level": "C1",
+   "theme": "Concordar e discordar com tato",
+   "concepts": [
+    {
+     "id": "sp82-01",
+     "emoji": "👍",
+     "pt": "Você tem toda a razão neste ponto"
+    },
+    {
+     "id": "sp82-02",
+     "emoji": "🤷",
+     "pt": "Em certo sentido, você está certo"
+    },
+    {
+     "id": "sp82-03",
+     "emoji": "🙋",
+     "pt": "Permita-me discordar com todo o respeito"
+    },
+    {
+     "id": "sp82-04",
+     "emoji": "🌓",
+     "pt": "Há prós e contras dos dois lados"
+    },
+    {
+     "id": "sp82-05",
+     "emoji": "🧭",
+     "pt": "Vejo a questão de um modo diferente"
+    },
+    {
+     "id": "sp82-06",
+     "emoji": "🤝",
+     "pt": "Talvez a gente se encontre no meio"
+    },
+    {
+     "id": "sp82-07",
+     "emoji": "👂",
+     "pt": "Obrigado por ouvir meu ponto de vista"
+    },
+    {
+     "id": "sp82-08",
+     "emoji": "🚧",
+     "pt": "Ainda tenho algumas dúvidas sobre isso"
+    }
+   ]
+  },
+  {
+   "phase": 83,
+   "globalPhase": 383,
+   "chapter": 39,
+   "level": "C1",
+   "theme": "Fazer uma contraproposta",
+   "concepts": [
+    {
+     "id": "sp83-01",
+     "emoji": "📝",
+     "pt": "Posso sugerir uma alternativa?"
+    },
+    {
+     "id": "sp83-02",
+     "emoji": "⏱️",
+     "pt": "Precisamos de um prazo um pouco maior"
+    },
+    {
+     "id": "sp83-03",
+     "emoji": "🪙",
+     "pt": "Aceitamos, se o valor for reajustado"
+    },
+    {
+     "id": "sp83-04",
+     "emoji": "🤲",
+     "pt": "Cedemos em alguns pontos"
+    },
+    {
+     "id": "sp83-05",
+     "emoji": "📑",
+     "pt": "Vamos colocar tudo isso por escrito"
+    },
+    {
+     "id": "sp83-06",
+     "emoji": "🔒",
+     "pt": "Esta condição não é negociável para nós"
+    },
+    {
+     "id": "sp83-07",
+     "emoji": "⚓",
+     "pt": "Fechamos o acordo ainda esta semana"
+    },
+    {
+     "id": "sp83-08",
+     "emoji": "🌐",
+     "pt": "Ambas as partes precisam sair ganhando"
+    }
+   ]
+  },
+  {
+   "phase": 84,
+   "globalPhase": 384,
+   "chapter": 39,
+   "level": "C1",
+   "theme": "Explicar causas e consequências",
+   "concepts": [
+    {
+     "id": "sp84-01",
+     "emoji": "⛈️",
+     "pt": "Com a tempestade, cancelaram o evento"
+    },
+    {
+     "id": "sp84-02",
+     "emoji": "📉",
+     "pt": "Com a queda nas vendas, cortamos gastos"
+    },
+    {
+     "id": "sp84-03",
+     "emoji": "🧯",
+     "pt": "Se não agirmos agora, o problema cresce"
+    },
+    {
+     "id": "sp84-04",
+     "emoji": "🔋",
+     "pt": "Já que faltou energia, perdemos os dados"
+    },
+    {
+     "id": "sp84-05",
+     "emoji": "🌱",
+     "pt": "Graças ao esforço de todos, vencemos"
+    },
+    {
+     "id": "sp84-06",
+     "emoji": "🚫",
+     "pt": "Sem o documento, ninguém entra"
+    },
+    {
+     "id": "sp84-07",
+     "emoji": "⚙️",
+     "pt": "Acontece quando o aparelho esquenta"
+    },
+    {
+     "id": "sp84-08",
+     "emoji": "📊",
+     "pt": "O resultado superou o esperado"
+    }
+   ]
+  },
+  {
+   "phase": 85,
+   "globalPhase": 385,
+   "chapter": 39,
+   "level": "C1",
+   "theme": "Fazer comparações",
+   "concepts": [
+    {
+     "id": "sp85-01",
+     "emoji": "🏙️",
+     "pt": "A cidade é mais agitada que a praia"
+    },
+    {
+     "id": "sp85-02",
+     "emoji": "📱",
+     "pt": "Este modelo é bem mais leve que o outro"
+    },
+    {
+     "id": "sp85-03",
+     "emoji": "🚆",
+     "pt": "Trem custa menos do que avião"
+    },
+    {
+     "id": "sp85-04",
+     "emoji": "📖",
+     "pt": "O livro é muito melhor do que o filme"
+    },
+    {
+     "id": "sp85-05",
+     "emoji": "🏃",
+     "pt": "Ele corre tão rápido quanto o irmão"
+    },
+    {
+     "id": "sp85-06",
+     "emoji": "🧊",
+     "pt": "O inverno aqui é bem mais rigoroso"
+    },
+    {
+     "id": "sp85-07",
+     "emoji": "🍰",
+     "pt": "Prefiro bolo de laranja a chocolate"
+    },
+    {
+     "id": "sp85-08",
+     "emoji": "🥇",
+     "pt": "Este foi, de longe, o melhor dia do ano"
+    }
+   ]
+  },
+  {
+   "phase": 86,
+   "globalPhase": 386,
+   "chapter": 39,
+   "level": "C1",
+   "theme": "Fazer hipóteses e condições",
+   "concepts": [
+    {
+     "id": "sp86-01",
+     "emoji": "🎰",
+     "pt": "Se eu ganhasse na loteria, viajaria"
+    },
+    {
+     "id": "sp86-02",
+     "emoji": "🌧️",
+     "pt": "Se chover, adiamos o passeio"
+    },
+    {
+     "id": "sp86-03",
+     "emoji": "🕰️",
+     "pt": "Com mais tempo, estudaria outro idioma"
+    },
+    {
+     "id": "sp86-04",
+     "emoji": "🧑‍🏫",
+     "pt": "Eu aceitaria se fosse flexível"
+    },
+    {
+     "id": "sp86-05",
+     "emoji": "🚀",
+     "pt": "Se tudo der certo, abriremos em março"
+    },
+    {
+     "id": "sp86-06",
+     "emoji": "🤷",
+     "pt": "Talvez ele apareça mais tarde"
+    },
+    {
+     "id": "sp86-07",
+     "emoji": "🧳",
+     "pt": "Se eu fosse você, levaria um casaco"
+    },
+    {
+     "id": "sp86-08",
+     "emoji": "🌍",
+     "pt": "Ficaria feliz em morar em outro país"
+    }
+   ]
+  },
+  {
+   "phase": 87,
+   "globalPhase": 387,
+   "chapter": 39,
+   "level": "C1",
+   "theme": "Expressar dúvida e certeza",
+   "concepts": [
+    {
+     "id": "sp87-01",
+     "emoji": "✔️",
+     "pt": "Tenho absoluta certeza de que ele vem"
+    },
+    {
+     "id": "sp87-02",
+     "emoji": "🤔",
+     "pt": "Não sei se isso vai funcionar mesmo"
+    },
+    {
+     "id": "sp87-03",
+     "emoji": "🔎",
+     "pt": "Parece que alguém mexeu nos meus papéis"
+    },
+    {
+     "id": "sp87-04",
+     "emoji": "🎲",
+     "pt": "É bem provável que ela aceite o convite"
+    },
+    {
+     "id": "sp87-05",
+     "emoji": "🙄",
+     "pt": "Duvido muito que isso seja verdade"
+    },
+    {
+     "id": "sp87-06",
+     "emoji": "📰",
+     "pt": "Pelas notícias, o trânsito está livre"
+    },
+    {
+     "id": "sp87-07",
+     "emoji": "🧪",
+     "pt": "Testar antes de afirmar qualquer coisa"
+    },
+    {
+     "id": "sp87-08",
+     "emoji": "😶",
+     "pt": "Não posso garantir nada por enquanto"
+    }
+   ]
+  },
+  {
+   "phase": 88,
+   "globalPhase": 388,
+   "chapter": 39,
+   "level": "C1",
+   "theme": "Pedir e dar conselhos",
+   "concepts": [
+    {
+     "id": "sp88-01",
+     "emoji": "🪑",
+     "pt": "Se eu fosse você, conversaria com ele"
+    },
+    {
+     "id": "sp88-02",
+     "emoji": "💭",
+     "pt": "O que você faria no meu lugar?"
+    },
+    {
+     "id": "sp88-03",
+     "emoji": "⏳",
+     "pt": "Acho melhor esperar um pouco mais"
+    },
+    {
+     "id": "sp88-04",
+     "emoji": "🌙",
+     "pt": "Durma bem e decida amanhã com calma"
+    },
+    {
+     "id": "sp88-05",
+     "emoji": "🧱",
+     "pt": "Não tenha medo de começar do zero"
+    },
+    {
+     "id": "sp88-06",
+     "emoji": "📖",
+     "pt": "Sugiro que você leia o contrato todo"
+    },
+    {
+     "id": "sp88-07",
+     "emoji": "🔔",
+     "pt": "Vale a pena ouvir uma segunda opinião"
+    },
+    {
+     "id": "sp88-08",
+     "emoji": "💪",
+     "pt": "Confie em si mesmo e siga em frente"
+    }
+   ]
+  },
+  {
+   "phase": 89,
+   "globalPhase": 389,
+   "chapter": 39,
+   "level": "C1",
+   "theme": "Situação formal: pedir informação",
+   "concepts": [
+    {
+     "id": "sp89-01",
+     "emoji": "📋",
+     "pt": "Como peço este documento?"
+    },
+    {
+     "id": "sp89-02",
+     "emoji": "🕘",
+     "pt": "Qual o horário deste setor?"
+    },
+    {
+     "id": "sp89-03",
+     "emoji": "📂",
+     "pt": "Quais papéis devo levar para o cadastro?"
+    },
+    {
+     "id": "sp89-04",
+     "emoji": "🖋️",
+     "pt": "Onde devo assinar este formulário?"
+    },
+    {
+     "id": "sp89-05",
+     "emoji": "🪑",
+     "pt": "Em qual andar fica a secretaria?"
+    },
+    {
+     "id": "sp89-06",
+     "emoji": "📞",
+     "pt": "Posso deixar um recado para o diretor?"
+    },
+    {
+     "id": "sp89-07",
+     "emoji": "📬",
+     "pt": "O protocolo será enviado por correio?"
+    },
+    {
+     "id": "sp89-08",
+     "emoji": "🙏",
+     "pt": "Agradeço desde já pela gentileza"
+    }
+   ]
+  },
+  {
+   "phase": 90,
+   "globalPhase": 390,
+   "chapter": 39,
+   "level": "C1",
+   "theme": "Falar com autoridades e segurança",
+   "concepts": [
+    {
+     "id": "sp90-01",
+     "emoji": "🚨",
+     "pt": "Quero comunicar um furto ocorrido na rua"
+    },
+    {
+     "id": "sp90-02",
+     "emoji": "🆔",
+     "pt": "Perdi meus documentos durante a viagem"
+    },
+    {
+     "id": "sp90-03",
+     "emoji": "🕵️",
+     "pt": "Vi um homem entrando pelo portão lateral"
+    },
+    {
+     "id": "sp90-04",
+     "emoji": "📝",
+     "pt": "Pode registrar a ocorrência para mim?"
+    },
+    {
+     "id": "sp90-05",
+     "emoji": "📍",
+     "pt": "O acidente aconteceu perto da esquina"
+    },
+    {
+     "id": "sp90-06",
+     "emoji": "🚑",
+     "pt": "Chamem logo uma ambulância"
+    },
+    {
+     "id": "sp90-07",
+     "emoji": "🔥",
+     "pt": "Há fumaça saindo do segundo andar"
+    },
+    {
+     "id": "sp90-08",
+     "emoji": "🧍",
+     "pt": "Procuro uma criança que se perdeu"
+    }
+   ]
+  },
+  {
+   "phase": 91,
+   "globalPhase": 391,
+   "chapter": 40,
+   "level": "C1",
+   "theme": "Dar notícias a amigos",
+   "concepts": [
+    {
+     "id": "sp91-01",
+     "emoji": "🎊",
+     "pt": "Tenho uma ótima notícia para vocês"
+    },
+    {
+     "id": "sp91-02",
+     "emoji": "💔",
+     "pt": "Infelizmente tenho uma notícia difícil"
+    },
+    {
+     "id": "sp91-03",
+     "emoji": "👶",
+     "pt": "Vamos ter um bebê na família"
+    },
+    {
+     "id": "sp91-04",
+     "emoji": "🏠",
+     "pt": "Enfim compramos a nossa casa"
+    },
+    {
+     "id": "sp91-05",
+     "emoji": "🎓",
+     "pt": "Passei no concurso que tanto desejava"
+    },
+    {
+     "id": "sp91-06",
+     "emoji": "🐾",
+     "pt": "Nosso gatinho adoeceu e foi ao vet"
+    },
+    {
+     "id": "sp91-07",
+     "emoji": "🤕",
+     "pt": "Meu pai sofreu um pequeno acidente"
+    },
+    {
+     "id": "sp91-08",
+     "emoji": "🌈",
+     "pt": "Tudo acabou bem no final das contas"
+    }
+   ]
+  },
+  {
+   "phase": 92,
+   "globalPhase": 392,
+   "chapter": 40,
+   "level": "C1",
+   "theme": "Combinar um encontro e imprevistos",
+   "concepts": [
+    {
+     "id": "sp92-01",
+     "emoji": "🕐",
+     "pt": "Nos encontramos em frente ao cinema?"
+    },
+    {
+     "id": "sp92-02",
+     "emoji": "⏰",
+     "pt": "Chego com dez minutos de antecedência"
+    },
+    {
+     "id": "sp92-03",
+     "emoji": "📲",
+     "pt": "Me avise quando estiver perto do local"
+    },
+    {
+     "id": "sp92-04",
+     "emoji": "🚧",
+     "pt": "Houve um imprevisto e vou me atrasar"
+    },
+    {
+     "id": "sp92-05",
+     "emoji": "🔁",
+     "pt": "Dá para mudar para o horário seguinte?"
+    },
+    {
+     "id": "sp92-06",
+     "emoji": "🧭",
+     "pt": "Não acho a entrada do prédio"
+    },
+    {
+     "id": "sp92-07",
+     "emoji": "🤝",
+     "pt": "Combinado, nos vemos lá então"
+    },
+    {
+     "id": "sp92-08",
+     "emoji": "✨",
+     "pt": "Foi ótimo rever você depois de tanto"
+    }
+   ]
+  },
+  {
+   "phase": 93,
+   "globalPhase": 393,
+   "chapter": 40,
+   "level": "C1",
+   "theme": "Explicar passo a passo",
+   "concepts": [
+    {
+     "id": "sp93-01",
+     "emoji": "1️⃣",
+     "pt": "Primeiro, misture a farinha com o ovo"
+    },
+    {
+     "id": "sp93-02",
+     "emoji": "🔧",
+     "pt": "Aperte o parafuso até ficar bem firme"
+    },
+    {
+     "id": "sp93-03",
+     "emoji": "🖱️",
+     "pt": "Clique no botão azul no canto da tela"
+    },
+    {
+     "id": "sp93-04",
+     "emoji": "👣",
+     "pt": "Depois, caminhe até o fim do corredor"
+    },
+    {
+     "id": "sp93-05",
+     "emoji": "🧮",
+     "pt": "Anote o resultado antes de continuar"
+    },
+    {
+     "id": "sp93-06",
+     "emoji": "🔄",
+     "pt": "Se não funcionar, repita o procedimento"
+    },
+    {
+     "id": "sp93-07",
+     "emoji": "📏",
+     "pt": "Meça duas vezes e corte uma vez"
+    },
+    {
+     "id": "sp93-08",
+     "emoji": "🎉",
+     "pt": "Pronto, agora ficou muito fácil"
+    }
+   ]
+  },
+  {
+   "phase": 94,
+   "globalPhase": 394,
+   "chapter": 40,
+   "level": "C1",
+   "theme": "Humor leve e brincadeiras",
+   "concepts": [
+    {
+     "id": "sp94-01",
+     "emoji": "😂",
+     "pt": "Essa foi a piada mais sem graça do dia"
+    },
+    {
+     "id": "sp94-02",
+     "emoji": "🤣",
+     "pt": "Quase morri de rir com aquela cena"
+    },
+    {
+     "id": "sp94-03",
+     "emoji": "🐔",
+     "pt": "Por que a galinha atravessou a rua?"
+    },
+    {
+     "id": "sp94-04",
+     "emoji": "😜",
+     "pt": "Você está brincando comigo, não está?"
+    },
+    {
+     "id": "sp94-05",
+     "emoji": "🎈",
+     "pt": "Não leve a sério, foi só uma brincadeira"
+    },
+    {
+     "id": "sp94-06",
+     "emoji": "🥱",
+     "pt": "Ele dorme até em pé durante a aula"
+    },
+    {
+     "id": "sp94-07",
+     "emoji": "🎩",
+     "pt": "Esse truque de mágica é muito bom"
+    },
+    {
+     "id": "sp94-08",
+     "emoji": "🍕",
+     "pt": "Prometo que a pizza vai acabar rápido"
+    }
+   ]
+  },
+  {
+   "phase": 95,
+   "globalPhase": 395,
+   "chapter": 40,
+   "level": "C1",
+   "theme": "Expressões do cotidiano",
+   "concepts": [
+    {
+     "id": "sp95-01",
+     "emoji": "🤞",
+     "pt": "Boa sorte, estou torcendo muito por você"
+    },
+    {
+     "id": "sp95-02",
+     "emoji": "🧐",
+     "pt": "Pensando bem, mudei de ideia agora"
+    },
+    {
+     "id": "sp95-03",
+     "emoji": "🤯",
+     "pt": "Isso supera qualquer expectativa"
+    },
+    {
+     "id": "sp95-04",
+     "emoji": "🐢",
+     "pt": "Devagar se vai ao longe, calma"
+    },
+    {
+     "id": "sp95-05",
+     "emoji": "🌟",
+     "pt": "Cada coisa no seu devido tempo"
+    },
+    {
+     "id": "sp95-06",
+     "emoji": "🧂",
+     "pt": "Isso tudo me cheira a confusão"
+    },
+    {
+     "id": "sp95-07",
+     "emoji": "🤌",
+     "pt": "Não tem problema, a gente se vira"
+    },
+    {
+     "id": "sp95-08",
+     "emoji": "🍀",
+     "pt": "Que tudo dê certo para você"
+    }
+   ]
+  },
+  {
+   "phase": 96,
+   "globalPhase": 396,
+   "chapter": 40,
+   "level": "C1",
+   "theme": "Cinema, livros e música",
+   "concepts": [
+    {
+     "id": "sp96-01",
+     "emoji": "🍿",
+     "pt": "O filme prende do começo ao fim"
+    },
+    {
+     "id": "sp96-02",
+     "emoji": "📚",
+     "pt": "Li esse romance em dois dias"
+    },
+    {
+     "id": "sp96-03",
+     "emoji": "🎸",
+     "pt": "A banda tocou meus sucessos favoritos"
+    },
+    {
+     "id": "sp96-04",
+     "emoji": "🎞️",
+     "pt": "O final da história me surpreendeu"
+    },
+    {
+     "id": "sp96-05",
+     "emoji": "🎻",
+     "pt": "Gosto de música clássica para estudar"
+    },
+    {
+     "id": "sp96-06",
+     "emoji": "🎤",
+     "pt": "Vamos cantar juntos esta canção bonita"
+    },
+    {
+     "id": "sp96-07",
+     "emoji": "🖼️",
+     "pt": "A exposição de arte abre neste sábado"
+    },
+    {
+     "id": "sp96-08",
+     "emoji": "🎭",
+     "pt": "A peça de teatro durou duas horas"
+    }
+   ]
+  },
+  {
+   "phase": 97,
+   "globalPhase": 397,
+   "chapter": 40,
+   "level": "C1",
+   "theme": "Reclamar em serviços e hotéis",
+   "concepts": [
+    {
+     "id": "sp97-01",
+     "emoji": "🚿",
+     "pt": "O chuveiro está sem água quente"
+    },
+    {
+     "id": "sp97-02",
+     "emoji": "🐜",
+     "pt": "Achamos insetos perto da cama"
+    },
+    {
+     "id": "sp97-03",
+     "emoji": "🧼",
+     "pt": "O quarto estava sujo quando chegamos"
+    },
+    {
+     "id": "sp97-04",
+     "emoji": "🔊",
+     "pt": "A música alta não nos deixou dormir"
+    },
+    {
+     "id": "sp97-05",
+     "emoji": "🍳",
+     "pt": "O café da manhã veio frio e atrasado"
+    },
+    {
+     "id": "sp97-06",
+     "emoji": "🧾",
+     "pt": "Fomos cobrados por uma diária a mais"
+    },
+    {
+     "id": "sp97-07",
+     "emoji": "🔄",
+     "pt": "Pode me mudar para outro quarto?"
+    },
+    {
+     "id": "sp97-08",
+     "emoji": "📢",
+     "pt": "Vou registrar minha queixa por escrito"
+    }
+   ]
+  },
+  {
+   "phase": 98,
+   "globalPhase": 398,
+   "chapter": 40,
+   "level": "C1",
+   "theme": "Responder a críticas",
+   "concepts": [
+    {
+     "id": "sp98-01",
+     "emoji": "🧠",
+     "pt": "Aceito a crítica e vou melhorar"
+    },
+    {
+     "id": "sp98-02",
+     "emoji": "😌",
+     "pt": "Prefiro resolver isso com calma"
+    },
+    {
+     "id": "sp98-03",
+     "emoji": "🔍",
+     "pt": "Posso saber o que exatamente deu errado?"
+    },
+    {
+     "id": "sp98-04",
+     "emoji": "🙌",
+     "pt": "Obrigado pelo retorno construtivo"
+    },
+    {
+     "id": "sp98-05",
+     "emoji": "⚖️",
+     "pt": "Acho que houve um pequeno mal-entendido"
+    },
+    {
+     "id": "sp98-06",
+     "emoji": "🌱",
+     "pt": "Errar é uma forma de aprender"
+    },
+    {
+     "id": "sp98-07",
+     "emoji": "🤝",
+     "pt": "Vamos achar uma solução para todos"
+    },
+    {
+     "id": "sp98-08",
+     "emoji": "📝",
+     "pt": "Anotei todos os pontos que citou"
+    }
+   ]
+  },
+  {
+   "phase": 99,
+   "globalPhase": 399,
+   "chapter": 40,
+   "level": "C1",
+   "theme": "Liderar e motivar equipes",
+   "concepts": [
+    {
+     "id": "sp99-01",
+     "emoji": "🔥",
+     "pt": "Cada um de vocês fez a diferença"
+    },
+    {
+     "id": "sp99-02",
+     "emoji": "🏔️",
+     "pt": "Chegamos longe porque trabalhamos juntos"
+    },
+    {
+     "id": "sp99-03",
+     "emoji": "🧭",
+     "pt": "Nosso objetivo é claro e está ao alcance"
+    },
+    {
+     "id": "sp99-04",
+     "emoji": "🌟",
+     "pt": "Reconheço quem ficou até tarde"
+    },
+    {
+     "id": "sp99-05",
+     "emoji": "🤝",
+     "pt": "Confio que vamos superar esse desafio"
+    },
+    {
+     "id": "sp99-06",
+     "emoji": "📣",
+     "pt": "Quero ouvir ideias de todos os membros"
+    },
+    {
+     "id": "sp99-07",
+     "emoji": "🏁",
+     "pt": "Falta pouco para batermos a nossa meta"
+    },
+    {
+     "id": "sp99-08",
+     "emoji": "🥂",
+     "pt": "Hoje merecemos comemorar a conquista"
+    }
+   ]
+  },
+  {
+   "phase": 100,
+   "globalPhase": 400,
+   "chapter": 40,
+   "level": "C1",
+   "theme": "Conversa sobre saúde mental",
+   "concepts": [
+    {
+     "id": "sp100-01",
+     "emoji": "🌿",
+     "pt": "Reservar um tempo para si mesmo faz bem"
+    },
+    {
+     "id": "sp100-02",
+     "emoji": "😮‍💨",
+     "pt": "Respirar fundo controla a ansiedade"
+    },
+    {
+     "id": "sp100-03",
+     "emoji": "💤",
+     "pt": "Dormir bem é essencial para a mente"
+    },
+    {
+     "id": "sp100-04",
+     "emoji": "🗨️",
+     "pt": "Conversar com alguém alivia o peso"
+    },
+    {
+     "id": "sp100-05",
+     "emoji": "🏃",
+     "pt": "Caminhar ao ar livre melhora o meu humor"
+    },
+    {
+     "id": "sp100-06",
+     "emoji": "📵",
+     "pt": "Às vezes é bom ficar longe das telas"
+    },
+    {
+     "id": "sp100-07",
+     "emoji": "🌅",
+     "pt": "Um dia de cada vez, sem pressa"
+    },
+    {
+     "id": "sp100-08",
+     "emoji": "🤲",
+     "pt": "Pedir ajuda não é sinal de fraqueza"
     }
    ]
   }

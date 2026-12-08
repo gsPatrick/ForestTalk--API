@@ -1,0 +1,3007 @@
+{
+ "game": "image",
+ "language": "ko",
+ "version": 2,
+ "entries": {
+  "im01-01": {
+   "word": "사자",
+   "translit": "saja"
+  },
+  "im01-02": {
+   "word": "호랑이",
+   "translit": "horangi"
+  },
+  "im01-03": {
+   "word": "코끼리",
+   "translit": "kokkiri"
+  },
+  "im01-04": {
+   "word": "기린",
+   "translit": "girin"
+  },
+  "im01-05": {
+   "word": "원숭이",
+   "translit": "wonsungi"
+  },
+  "im01-06": {
+   "word": "얼룩말",
+   "translit": "eollungmal"
+  },
+  "im01-07": {
+   "word": "하마",
+   "translit": "hama"
+  },
+  "im01-08": {
+   "word": "코뿔소",
+   "translit": "koppulso"
+  },
+  "im01-09": {
+   "word": "악어",
+   "translit": "ageo"
+  },
+  "im01-10": {
+   "word": "곰",
+   "translit": "gom"
+  },
+  "im02-01": {
+   "word": "소",
+   "translit": "so"
+  },
+  "im02-02": {
+   "word": "돼지",
+   "translit": "dwaeji"
+  },
+  "im02-03": {
+   "word": "양",
+   "translit": "yang"
+  },
+  "im02-04": {
+   "word": "염소",
+   "translit": "yeomso"
+  },
+  "im02-05": {
+   "word": "닭",
+   "translit": "dak"
+  },
+  "im02-06": {
+   "word": "수탉",
+   "translit": "sutak"
+  },
+  "im02-07": {
+   "word": "말",
+   "translit": "mal"
+  },
+  "im02-08": {
+   "word": "황소",
+   "translit": "hwangso"
+  },
+  "im02-09": {
+   "word": "칠면조",
+   "translit": "chilmyeonjo"
+  },
+  "im02-10": {
+   "word": "오리",
+   "translit": "ori"
+  },
+  "im03-01": {
+   "word": "개",
+   "translit": "gae"
+  },
+  "im03-02": {
+   "word": "고양이",
+   "translit": "goyangi"
+  },
+  "im03-03": {
+   "word": "햄스터",
+   "translit": "haemseuteo"
+  },
+  "im03-04": {
+   "word": "토끼",
+   "translit": "tokki"
+  },
+  "im03-05": {
+   "word": "거북이",
+   "translit": "geobugi"
+  },
+  "im03-06": {
+   "word": "물고기",
+   "translit": "mulgogi"
+  },
+  "im03-07": {
+   "word": "쥐",
+   "translit": "jwi"
+  },
+  "im03-08": {
+   "word": "도마뱀",
+   "translit": "domabaem"
+  },
+  "im03-09": {
+   "word": "뱀",
+   "translit": "baem"
+  },
+  "im03-10": {
+   "word": "개구리",
+   "translit": "gaeguri"
+  },
+  "im04-01": {
+   "word": "사과",
+   "translit": "sagwa"
+  },
+  "im04-02": {
+   "word": "바나나",
+   "translit": "banana"
+  },
+  "im04-03": {
+   "word": "귤",
+   "translit": "gyul"
+  },
+  "im04-04": {
+   "word": "포도",
+   "translit": "podo"
+  },
+  "im04-05": {
+   "word": "딸기",
+   "translit": "ttalgi"
+  },
+  "im04-06": {
+   "word": "수박",
+   "translit": "subak"
+  },
+  "im04-07": {
+   "word": "파인애플",
+   "translit": "painaepeul"
+  },
+  "im04-08": {
+   "word": "체리",
+   "translit": "cheri"
+  },
+  "im04-09": {
+   "word": "복숭아",
+   "translit": "boksunga"
+  },
+  "im04-10": {
+   "word": "배",
+   "translit": "bae"
+  },
+  "im05-01": {
+   "word": "빵",
+   "translit": "ppang"
+  },
+  "im05-02": {
+   "word": "치즈",
+   "translit": "chijeu"
+  },
+  "im05-03": {
+   "word": "달걀",
+   "translit": "dalgyal"
+  },
+  "im05-04": {
+   "word": "밥",
+   "translit": "bap"
+  },
+  "im05-05": {
+   "word": "파스타",
+   "translit": "paseuta"
+  },
+  "im05-06": {
+   "word": "피자",
+   "translit": "pija"
+  },
+  "im05-07": {
+   "word": "햄버거",
+   "translit": "haembeogeo"
+  },
+  "im05-08": {
+   "word": "감자튀김",
+   "translit": "gamjatwigim"
+  },
+  "im05-09": {
+   "word": "고기",
+   "translit": "gogi"
+  },
+  "im05-10": {
+   "word": "치킨",
+   "translit": "chikin"
+  },
+  "im06-01": {
+   "word": "빨간색",
+   "translit": "ppalgansaek"
+  },
+  "im06-02": {
+   "word": "주황색",
+   "translit": "juhwangsaek"
+  },
+  "im06-03": {
+   "word": "노란색",
+   "translit": "noransaek"
+  },
+  "im06-04": {
+   "word": "초록색",
+   "translit": "choroksaek"
+  },
+  "im06-05": {
+   "word": "파란색",
+   "translit": "paransaek"
+  },
+  "im06-06": {
+   "word": "보라색",
+   "translit": "borasaek"
+  },
+  "im06-07": {
+   "word": "갈색",
+   "translit": "galsaek"
+  },
+  "im06-08": {
+   "word": "검은색",
+   "translit": "geomeunsaek"
+  },
+  "im06-09": {
+   "word": "흰색",
+   "translit": "huinsaek"
+  },
+  "im06-10": {
+   "word": "분홍색",
+   "translit": "bunhongsaek"
+  },
+  "im07-01": {
+   "word": "눈",
+   "translit": "nun"
+  },
+  "im07-02": {
+   "word": "코",
+   "translit": "ko"
+  },
+  "im07-03": {
+   "word": "입",
+   "translit": "ip"
+  },
+  "im07-04": {
+   "word": "귀",
+   "translit": "gwi"
+  },
+  "im07-05": {
+   "word": "손",
+   "translit": "son"
+  },
+  "im07-06": {
+   "word": "발",
+   "translit": "bal"
+  },
+  "im07-07": {
+   "word": "다리",
+   "translit": "dari"
+  },
+  "im07-08": {
+   "word": "치아",
+   "translit": "chia"
+  },
+  "im07-09": {
+   "word": "혀",
+   "translit": "hyeo"
+  },
+  "im07-10": {
+   "word": "뇌",
+   "translit": "noe"
+  },
+  "im08-01": {
+   "word": "티셔츠",
+   "translit": "tisyeocheu"
+  },
+  "im08-02": {
+   "word": "바지",
+   "translit": "baji"
+  },
+  "im08-03": {
+   "word": "원피스",
+   "translit": "wonpiseu"
+  },
+  "im08-04": {
+   "word": "코트",
+   "translit": "koteu"
+  },
+  "im08-05": {
+   "word": "양말",
+   "translit": "yangmal"
+  },
+  "im08-06": {
+   "word": "운동화",
+   "translit": "undonghwa"
+  },
+  "im08-07": {
+   "word": "구두",
+   "translit": "gudu"
+  },
+  "im08-08": {
+   "word": "야구모자",
+   "translit": "yagumoja"
+  },
+  "im08-09": {
+   "word": "목도리",
+   "translit": "mokdori"
+  },
+  "im08-10": {
+   "word": "장갑",
+   "translit": "janggap"
+  },
+  "im09-01": {
+   "word": "침대",
+   "translit": "chimdae"
+  },
+  "im09-02": {
+   "word": "문",
+   "translit": "mun"
+  },
+  "im09-03": {
+   "word": "창문",
+   "translit": "changmun"
+  },
+  "im09-04": {
+   "word": "소파",
+   "translit": "sopa"
+  },
+  "im09-05": {
+   "word": "샤워기",
+   "translit": "syawogi"
+  },
+  "im09-06": {
+   "word": "변기",
+   "translit": "byeongi"
+  },
+  "im09-07": {
+   "word": "열쇠",
+   "translit": "yeolsoe"
+  },
+  "im09-08": {
+   "word": "전구",
+   "translit": "jeongu"
+  },
+  "im09-09": {
+   "word": "텔레비전",
+   "translit": "tellebijeon"
+  },
+  "im09-10": {
+   "word": "자명종",
+   "translit": "jamyeongjong"
+  },
+  "im10-01": {
+   "word": "자동차",
+   "translit": "jadongcha"
+  },
+  "im10-02": {
+   "word": "버스",
+   "translit": "beoseu"
+  },
+  "im10-03": {
+   "word": "자전거",
+   "translit": "jajeongeo"
+  },
+  "im10-04": {
+   "word": "비행기",
+   "translit": "bihaenggi"
+  },
+  "im10-05": {
+   "word": "기차",
+   "translit": "gicha"
+  },
+  "im10-06": {
+   "word": "여객선",
+   "translit": "yeogaekseon"
+  },
+  "im10-07": {
+   "word": "헬리콥터",
+   "translit": "hellikopteo"
+  },
+  "im10-08": {
+   "word": "오토바이",
+   "translit": "otobai"
+  },
+  "im10-09": {
+   "word": "구급차",
+   "translit": "gugeupcha"
+  },
+  "im10-10": {
+   "word": "트럭",
+   "translit": "teureok"
+  },
+  "im11-01": {
+   "word": "독수리",
+   "translit": "doksuri"
+  },
+  "im11-02": {
+   "word": "펭귄",
+   "translit": "penggwin"
+  },
+  "im11-03": {
+   "word": "부엉이",
+   "translit": "bueongi"
+  },
+  "im11-04": {
+   "word": "백조",
+   "translit": "baekjo"
+  },
+  "im11-05": {
+   "word": "홍학",
+   "translit": "honghak"
+  },
+  "im11-06": {
+   "word": "비둘기",
+   "translit": "bidulgi"
+  },
+  "im11-07": {
+   "word": "공작",
+   "translit": "gongjak"
+  },
+  "im11-08": {
+   "word": "병아리",
+   "translit": "byeongari"
+  },
+  "im11-09": {
+   "word": "앵무새",
+   "translit": "aengmusae"
+  },
+  "im11-10": {
+   "word": "새",
+   "translit": "sae"
+  },
+  "im12-01": {
+   "word": "나무",
+   "translit": "namu"
+  },
+  "im12-02": {
+   "word": "해바라기",
+   "translit": "haebaragi"
+  },
+  "im12-03": {
+   "word": "선인장",
+   "translit": "seoninjang"
+  },
+  "im12-04": {
+   "word": "야자수",
+   "translit": "yajasu"
+  },
+  "im12-05": {
+   "word": "튤립",
+   "translit": "tyullip"
+  },
+  "im12-06": {
+   "word": "산",
+   "translit": "san"
+  },
+  "im12-07": {
+   "word": "파도",
+   "translit": "pado"
+  },
+  "im12-08": {
+   "word": "화산",
+   "translit": "hwasan"
+  },
+  "im12-09": {
+   "word": "섬",
+   "translit": "seom"
+  },
+  "im12-10": {
+   "word": "사막",
+   "translit": "samak"
+  },
+  "im13-01": {
+   "word": "해",
+   "translit": "hae"
+  },
+  "im13-02": {
+   "word": "달",
+   "translit": "dal"
+  },
+  "im13-03": {
+   "word": "별",
+   "translit": "byeol"
+  },
+  "im13-04": {
+   "word": "구름",
+   "translit": "gureum"
+  },
+  "im13-05": {
+   "word": "비",
+   "translit": "bi"
+  },
+  "im13-06": {
+   "word": "눈송이",
+   "translit": "nunsongi"
+  },
+  "im13-07": {
+   "word": "무지개",
+   "translit": "mujigae"
+  },
+  "im13-08": {
+   "word": "번개",
+   "translit": "beongae"
+  },
+  "im13-09": {
+   "word": "토네이도",
+   "translit": "toneido"
+  },
+  "im13-10": {
+   "word": "우산",
+   "translit": "usan"
+  },
+  "im14-01": {
+   "word": "벌",
+   "translit": "beol"
+  },
+  "im14-02": {
+   "word": "나비",
+   "translit": "nabi"
+  },
+  "im14-03": {
+   "word": "개미",
+   "translit": "gaemi"
+  },
+  "im14-04": {
+   "word": "무당벌레",
+   "translit": "mudangbeolle"
+  },
+  "im14-05": {
+   "word": "애벌레",
+   "translit": "aebeolle"
+  },
+  "im14-06": {
+   "word": "귀뚜라미",
+   "translit": "gwitturami"
+  },
+  "im14-07": {
+   "word": "거미",
+   "translit": "geomi"
+  },
+  "im14-08": {
+   "word": "전갈",
+   "translit": "jeongal"
+  },
+  "im14-09": {
+   "word": "모기",
+   "translit": "mogi"
+  },
+  "im14-10": {
+   "word": "달팽이",
+   "translit": "dalpaengi"
+  },
+  "im15-01": {
+   "word": "돌고래",
+   "translit": "dolgorae"
+  },
+  "im15-02": {
+   "word": "고래",
+   "translit": "gorae"
+  },
+  "im15-03": {
+   "word": "상어",
+   "translit": "sangeo"
+  },
+  "im15-04": {
+   "word": "문어",
+   "translit": "muneo"
+  },
+  "im15-05": {
+   "word": "게",
+   "translit": "ge"
+  },
+  "im15-06": {
+   "word": "바닷가재",
+   "translit": "badatgajae"
+  },
+  "im15-07": {
+   "word": "새우",
+   "translit": "saeu"
+  },
+  "im15-08": {
+   "word": "복어",
+   "translit": "bogeo"
+  },
+  "im15-09": {
+   "word": "오징어",
+   "translit": "ojingeo"
+  },
+  "im15-10": {
+   "word": "조개",
+   "translit": "jogae"
+  },
+  "im16-01": {
+   "word": "망고",
+   "translit": "manggo"
+  },
+  "im16-02": {
+   "word": "코코넛",
+   "translit": "kokoneot"
+  },
+  "im16-03": {
+   "word": "키위",
+   "translit": "kiwi"
+  },
+  "im16-04": {
+   "word": "레몬",
+   "translit": "remon"
+  },
+  "im16-05": {
+   "word": "멜론",
+   "translit": "mellon"
+  },
+  "im16-06": {
+   "word": "아보카도",
+   "translit": "abokado"
+  },
+  "im16-07": {
+   "word": "땅콩",
+   "translit": "ttangkong"
+  },
+  "im16-08": {
+   "word": "밤",
+   "translit": "bam"
+  },
+  "im16-09": {
+   "word": "토마토",
+   "translit": "tomato"
+  },
+  "im16-10": {
+   "word": "오이",
+   "translit": "oi"
+  },
+  "im17-01": {
+   "word": "당근",
+   "translit": "danggeun"
+  },
+  "im17-02": {
+   "word": "옥수수",
+   "translit": "oksusu"
+  },
+  "im17-03": {
+   "word": "감자",
+   "translit": "gamja"
+  },
+  "im17-04": {
+   "word": "가지",
+   "translit": "gaji"
+  },
+  "im17-05": {
+   "word": "브로콜리",
+   "translit": "beurokolli"
+  },
+  "im17-06": {
+   "word": "상추",
+   "translit": "sangchu"
+  },
+  "im17-07": {
+   "word": "양파",
+   "translit": "yangpa"
+  },
+  "im17-08": {
+   "word": "마늘",
+   "translit": "maneul"
+  },
+  "im17-09": {
+   "word": "고추",
+   "translit": "gochu"
+  },
+  "im17-10": {
+   "word": "버섯",
+   "translit": "beoseot"
+  },
+  "im18-01": {
+   "word": "커피",
+   "translit": "keopi"
+  },
+  "im18-02": {
+   "word": "우유",
+   "translit": "uyu"
+  },
+  "im18-03": {
+   "word": "주스",
+   "translit": "juseu"
+  },
+  "im18-04": {
+   "word": "맥주",
+   "translit": "maekju"
+  },
+  "im18-05": {
+   "word": "와인",
+   "translit": "wain"
+  },
+  "im18-06": {
+   "word": "초콜릿",
+   "translit": "chokollit"
+  },
+  "im18-07": {
+   "word": "아이스크림",
+   "translit": "aiseukeurim"
+  },
+  "im18-08": {
+   "word": "케이크",
+   "translit": "keikeu"
+  },
+  "im18-09": {
+   "word": "쿠키",
+   "translit": "kuki"
+  },
+  "im18-10": {
+   "word": "도넛",
+   "translit": "doneot"
+  },
+  "im19-01": {
+   "word": "휴대폰",
+   "translit": "hyudaepon"
+  },
+  "im19-02": {
+   "word": "손목시계",
+   "translit": "sonmoksigye"
+  },
+  "im19-03": {
+   "word": "안경",
+   "translit": "angyeong"
+  },
+  "im19-04": {
+   "word": "배낭",
+   "translit": "baenang"
+  },
+  "im19-05": {
+   "word": "가위",
+   "translit": "gawi"
+  },
+  "im19-06": {
+   "word": "손전등",
+   "translit": "sonjeondeung"
+  },
+  "im19-07": {
+   "word": "카메라",
+   "translit": "kamera"
+  },
+  "im19-08": {
+   "word": "건전지",
+   "translit": "geonjeonji"
+  },
+  "im19-09": {
+   "word": "곰인형",
+   "translit": "gominhyeong"
+  },
+  "im19-10": {
+   "word": "자석",
+   "translit": "jaseok"
+  },
+  "im20-01": {
+   "word": "책",
+   "translit": "chaek"
+  },
+  "im20-02": {
+   "word": "연필",
+   "translit": "yeonpil"
+  },
+  "im20-03": {
+   "word": "볼펜",
+   "translit": "bolpen"
+  },
+  "im20-04": {
+   "word": "공책",
+   "translit": "gongchaek"
+  },
+  "im20-05": {
+   "word": "자",
+   "translit": "ja"
+  },
+  "im20-06": {
+   "word": "클립",
+   "translit": "keullip"
+  },
+  "im20-07": {
+   "word": "삼각자",
+   "translit": "samgakja"
+  },
+  "im20-08": {
+   "word": "주판",
+   "translit": "jupan"
+  },
+  "im20-09": {
+   "word": "학교",
+   "translit": "hakgyo"
+  },
+  "im20-10": {
+   "word": "팔레트",
+   "translit": "palleteu"
+  },
+  "im21-01": {
+   "word": "축구공",
+   "translit": "chukgugong"
+  },
+  "im21-02": {
+   "word": "농구공",
+   "translit": "nonggugong"
+  },
+  "im21-03": {
+   "word": "테니스공",
+   "translit": "teniseugong"
+  },
+  "im21-04": {
+   "word": "배구공",
+   "translit": "baegugong"
+  },
+  "im21-05": {
+   "word": "탁구",
+   "translit": "takgu"
+  },
+  "im21-06": {
+   "word": "권투장갑",
+   "translit": "gwontujanggap"
+  },
+  "im21-07": {
+   "word": "볼링",
+   "translit": "bolling"
+  },
+  "im21-08": {
+   "word": "활",
+   "translit": "hwal"
+  },
+  "im21-09": {
+   "word": "스케이트보드",
+   "translit": "seukeiteubodeu"
+  },
+  "im21-10": {
+   "word": "스케이트",
+   "translit": "seukeiteu"
+  },
+  "im22-01": {
+   "word": "접시",
+   "translit": "jeopsi"
+  },
+  "im22-02": {
+   "word": "숟가락",
+   "translit": "sutgarak"
+  },
+  "im22-03": {
+   "word": "칼",
+   "translit": "kal"
+  },
+  "im22-04": {
+   "word": "프라이팬",
+   "translit": "peuraipaen"
+  },
+  "im22-05": {
+   "word": "그릇",
+   "translit": "geureut"
+  },
+  "im22-06": {
+   "word": "젓가락",
+   "translit": "jeotgarak"
+  },
+  "im22-07": {
+   "word": "소금",
+   "translit": "sogeum"
+  },
+  "im22-08": {
+   "word": "통조림",
+   "translit": "tongjorim"
+  },
+  "im22-09": {
+   "word": "컵",
+   "translit": "keop"
+  },
+  "im22-10": {
+   "word": "얼음",
+   "translit": "eoreum"
+  },
+  "im23-01": {
+   "word": "칫솔",
+   "translit": "chitsol"
+  },
+  "im23-02": {
+   "word": "비누",
+   "translit": "binu"
+  },
+  "im23-03": {
+   "word": "화장지",
+   "translit": "hwajangji"
+  },
+  "im23-04": {
+   "word": "면도칼",
+   "translit": "myeondokal"
+  },
+  "im23-05": {
+   "word": "욕조",
+   "translit": "yokjo"
+  },
+  "im23-06": {
+   "word": "스펀지",
+   "translit": "seupeonji"
+  },
+  "im23-07": {
+   "word": "빗자루",
+   "translit": "bitjaru"
+  },
+  "im23-08": {
+   "word": "양동이",
+   "translit": "yangdongi"
+  },
+  "im23-09": {
+   "word": "거울",
+   "translit": "geoul"
+  },
+  "im23-10": {
+   "word": "바구니",
+   "translit": "baguni"
+  },
+  "im24-01": {
+   "word": "의자",
+   "translit": "uija"
+  },
+  "im24-02": {
+   "word": "액자",
+   "translit": "aekja"
+  },
+  "im24-03": {
+   "word": "양초",
+   "translit": "yangcho"
+  },
+  "im24-04": {
+   "word": "여행가방",
+   "translit": "yeohaenggabang"
+  },
+  "im24-05": {
+   "word": "자물쇠",
+   "translit": "jamulsoe"
+  },
+  "im24-06": {
+   "word": "쓰레기통",
+   "translit": "sseuregitong"
+  },
+  "im24-07": {
+   "word": "사다리",
+   "translit": "sadari"
+  },
+  "im24-08": {
+   "word": "라디오",
+   "translit": "radio"
+  },
+  "im24-09": {
+   "word": "종",
+   "translit": "jong"
+  },
+  "im24-10": {
+   "word": "소화기",
+   "translit": "sohwagi"
+  },
+  "im25-01": {
+   "word": "망치",
+   "translit": "mangchi"
+  },
+  "im25-02": {
+   "word": "도끼",
+   "translit": "dokki"
+  },
+  "im25-03": {
+   "word": "스패너",
+   "translit": "seupaeneo"
+  },
+  "im25-04": {
+   "word": "드라이버",
+   "translit": "deuraibeo"
+  },
+  "im25-05": {
+   "word": "톱",
+   "translit": "top"
+  },
+  "im25-06": {
+   "word": "곡괭이",
+   "translit": "gokgwaengi"
+  },
+  "im25-07": {
+   "word": "공구함",
+   "translit": "gongguham"
+  },
+  "im25-08": {
+   "word": "나사",
+   "translit": "nasa"
+  },
+  "im25-09": {
+   "word": "톱니바퀴",
+   "translit": "toknibakwi"
+  },
+  "im25-10": {
+   "word": "사슬",
+   "translit": "saseul"
+  },
+  "im26-01": {
+   "word": "병원",
+   "translit": "byeongwon"
+  },
+  "im26-02": {
+   "word": "은행",
+   "translit": "eunhaeng"
+  },
+  "im26-03": {
+   "word": "교회",
+   "translit": "gyohoe"
+  },
+  "im26-04": {
+   "word": "호텔",
+   "translit": "hotel"
+  },
+  "im26-05": {
+   "word": "공장",
+   "translit": "gongjang"
+  },
+  "im26-06": {
+   "word": "주유소",
+   "translit": "juyuso"
+  },
+  "im26-07": {
+   "word": "신호등",
+   "translit": "sinhodeung"
+  },
+  "im26-08": {
+   "word": "교량",
+   "translit": "gyoryang"
+  },
+  "im26-09": {
+   "word": "경기장",
+   "translit": "gyeonggijang"
+  },
+  "im26-10": {
+   "word": "가게",
+   "translit": "gage"
+  },
+  "im27-01": {
+   "word": "노트북",
+   "translit": "noteubuk"
+  },
+  "im27-02": {
+   "word": "키보드",
+   "translit": "kibodeu"
+  },
+  "im27-03": {
+   "word": "마우스",
+   "translit": "mauseu"
+  },
+  "im27-04": {
+   "word": "프린터",
+   "translit": "peurinteo"
+  },
+  "im27-05": {
+   "word": "플로피디스크",
+   "translit": "peullopidiseukeu"
+  },
+  "im27-06": {
+   "word": "헤드폰",
+   "translit": "hedeupon"
+  },
+  "im27-07": {
+   "word": "마이크",
+   "translit": "maikeu"
+  },
+  "im27-08": {
+   "word": "안테나",
+   "translit": "antena"
+  },
+  "im27-09": {
+   "word": "플러그",
+   "translit": "peulleogeu"
+  },
+  "im27-10": {
+   "word": "조이스틱",
+   "translit": "joiseutik"
+  },
+  "im28-01": {
+   "word": "기타",
+   "translit": "gita"
+  },
+  "im28-02": {
+   "word": "피아노",
+   "translit": "piano"
+  },
+  "im28-03": {
+   "word": "트럼펫",
+   "translit": "teureompet"
+  },
+  "im28-04": {
+   "word": "바이올린",
+   "translit": "baiollin"
+  },
+  "im28-05": {
+   "word": "드럼",
+   "translit": "deureom"
+  },
+  "im28-06": {
+   "word": "색소폰",
+   "translit": "saeksopon"
+  },
+  "im28-07": {
+   "word": "밴조",
+   "translit": "baenjo"
+  },
+  "im28-08": {
+   "word": "아코디언",
+   "translit": "akodieon"
+  },
+  "im28-09": {
+   "word": "악보",
+   "translit": "akbo"
+  },
+  "im28-10": {
+   "word": "음표",
+   "translit": "eumpyo"
+  },
+  "im29-01": {
+   "word": "주사위",
+   "translit": "jusawi"
+  },
+  "im29-02": {
+   "word": "퍼즐",
+   "translit": "peojeul"
+  },
+  "im29-03": {
+   "word": "과녁",
+   "translit": "gwanyeok"
+  },
+  "im29-04": {
+   "word": "체스",
+   "translit": "cheseu"
+  },
+  "im29-05": {
+   "word": "게임기",
+   "translit": "geimgi"
+  },
+  "im29-06": {
+   "word": "관람차",
+   "translit": "gwallamcha"
+  },
+  "im29-07": {
+   "word": "롤러코스터",
+   "translit": "rolleokoseuteo"
+  },
+  "im29-08": {
+   "word": "풍선",
+   "translit": "pungseon"
+  },
+  "im29-09": {
+   "word": "연",
+   "translit": "yeon"
+  },
+  "im29-10": {
+   "word": "회전목마",
+   "translit": "hoejeonmongma"
+  },
+  "im30-01": {
+   "word": "선물",
+   "translit": "seonmul"
+  },
+  "im30-02": {
+   "word": "생일케이크",
+   "translit": "saengilkeikeu"
+  },
+  "im30-03": {
+   "word": "크리스마스트리",
+   "translit": "keuriseumaseuteuri"
+  },
+  "im30-04": {
+   "word": "호박",
+   "translit": "hobak"
+  },
+  "im30-05": {
+   "word": "불꽃놀이",
+   "translit": "bulkkonnori"
+  },
+  "im30-06": {
+   "word": "등불",
+   "translit": "deungbul"
+  },
+  "im30-07": {
+   "word": "산타클로스",
+   "translit": "santakeulloseu"
+  },
+  "im30-08": {
+   "word": "피냐타",
+   "translit": "pinyata"
+  },
+  "im30-09": {
+   "word": "리본",
+   "translit": "ribon"
+  },
+  "im30-10": {
+   "word": "샴페인",
+   "translit": "syampein"
+  },
+  "im31-01": {
+   "word": "청진기",
+   "translit": "cheongjingi"
+  },
+  "im31-02": {
+   "word": "주사기",
+   "translit": "jusagi"
+  },
+  "im31-03": {
+   "word": "알약",
+   "translit": "allyak"
+  },
+  "im31-04": {
+   "word": "반창고",
+   "translit": "banchanggo"
+  },
+  "im31-05": {
+   "word": "체온계",
+   "translit": "cheongye"
+  },
+  "im31-06": {
+   "word": "휠체어",
+   "translit": "hwilcheeo"
+  },
+  "im31-07": {
+   "word": "지팡이",
+   "translit": "jipangi"
+  },
+  "im31-08": {
+   "word": "세균",
+   "translit": "segyun"
+  },
+  "im31-09": {
+   "word": "뼈",
+   "translit": "ppyeo"
+  },
+  "im31-10": {
+   "word": "유전자",
+   "translit": "yujeonja"
+  },
+  "im32-01": {
+   "word": "현미경",
+   "translit": "hyeonmigyeong"
+  },
+  "im32-02": {
+   "word": "망원경",
+   "translit": "mangwongyeong"
+  },
+  "im32-03": {
+   "word": "시험관",
+   "translit": "siheomgwan"
+  },
+  "im32-04": {
+   "word": "증류기",
+   "translit": "jeungnyugi"
+  },
+  "im32-05": {
+   "word": "샬레",
+   "translit": "syalle"
+  },
+  "im32-06": {
+   "word": "저울",
+   "translit": "jeoul"
+  },
+  "im32-07": {
+   "word": "나침반",
+   "translit": "nachimban"
+  },
+  "im32-08": {
+   "word": "돋보기",
+   "translit": "dotbogi"
+  },
+  "im32-09": {
+   "word": "모래시계",
+   "translit": "moraesigye"
+  },
+  "im32-10": {
+   "word": "원자",
+   "translit": "wonja"
+  },
+  "im33-01": {
+   "word": "서류철",
+   "translit": "seoryucheol"
+  },
+  "im33-02": {
+   "word": "달력",
+   "translit": "dallyeok"
+  },
+  "im33-03": {
+   "word": "그래프",
+   "translit": "geuraepeu"
+  },
+  "im33-04": {
+   "word": "봉투",
+   "translit": "bongtu"
+  },
+  "im33-05": {
+   "word": "우체통",
+   "translit": "uchetong"
+  },
+  "im33-06": {
+   "word": "소포",
+   "translit": "sopo"
+  },
+  "im33-07": {
+   "word": "신문",
+   "translit": "sinmun"
+  },
+  "im33-08": {
+   "word": "신용카드",
+   "translit": "sinyongkadeu"
+  },
+  "im33-09": {
+   "word": "동전",
+   "translit": "dongjeon"
+  },
+  "im33-10": {
+   "word": "두루마리",
+   "translit": "durumari"
+  },
+  "im34-01": {
+   "word": "집",
+   "translit": "jip"
+  },
+  "im34-02": {
+   "word": "건물",
+   "translit": "geonmul"
+  },
+  "im34-03": {
+   "word": "벽돌",
+   "translit": "byeokdol"
+  },
+  "im34-04": {
+   "word": "기중기",
+   "translit": "gijunggi"
+  },
+  "im34-05": {
+   "word": "오두막",
+   "translit": "odumak"
+  },
+  "im34-06": {
+   "word": "텐트",
+   "translit": "tenteu"
+  },
+  "im34-07": {
+   "word": "공사장",
+   "translit": "gongsajang"
+  },
+  "im34-08": {
+   "word": "성",
+   "translit": "seong"
+  },
+  "im34-09": {
+   "word": "분수",
+   "translit": "bunsu"
+  },
+  "im34-10": {
+   "word": "모아이",
+   "translit": "moai"
+  },
+  "im35-01": {
+   "word": "행성",
+   "translit": "haengseong"
+  },
+  "im35-02": {
+   "word": "지구",
+   "translit": "jigu"
+  },
+  "im35-03": {
+   "word": "보름달",
+   "translit": "boreumdal"
+  },
+  "im35-04": {
+   "word": "혜성",
+   "translit": "hyeseong"
+  },
+  "im35-05": {
+   "word": "로켓",
+   "translit": "roket"
+  },
+  "im35-06": {
+   "word": "위성",
+   "translit": "wiseong"
+  },
+  "im35-07": {
+   "word": "비행접시",
+   "translit": "bihaengjeopsi"
+  },
+  "im35-08": {
+   "word": "외계인",
+   "translit": "oegyein"
+  },
+  "im35-09": {
+   "word": "별똥별",
+   "translit": "byeolttongbyeol"
+  },
+  "im35-10": {
+   "word": "은하",
+   "translit": "eunha"
+  },
+  "im36-01": {
+   "word": "돛단배",
+   "translit": "dotdanbae"
+  },
+  "im36-02": {
+   "word": "카누",
+   "translit": "kanu"
+  },
+  "im36-03": {
+   "word": "모터보트",
+   "translit": "moteoboteu"
+  },
+  "im36-04": {
+   "word": "택시",
+   "translit": "taeksi"
+  },
+  "im36-05": {
+   "word": "스쿠터",
+   "translit": "seukuteo"
+  },
+  "im36-06": {
+   "word": "트랙터",
+   "translit": "teuraekteo"
+  },
+  "im36-07": {
+   "word": "지하철",
+   "translit": "jihacheol"
+  },
+  "im36-08": {
+   "word": "킥보드",
+   "translit": "kikbodeu"
+  },
+  "im36-09": {
+   "word": "낙하산",
+   "translit": "nakasan"
+  },
+  "im36-10": {
+   "word": "경찰차",
+   "translit": "gyeongchalcha"
+  },
+  "im37-01": {
+   "word": "초밥",
+   "translit": "chobap"
+  },
+  "im37-02": {
+   "word": "라멘",
+   "translit": "ramen"
+  },
+  "im37-03": {
+   "word": "파에야",
+   "translit": "paeya"
+  },
+  "im37-04": {
+   "word": "카레",
+   "translit": "kare"
+  },
+  "im37-05": {
+   "word": "만두",
+   "translit": "mandu"
+  },
+  "im37-06": {
+   "word": "도시락",
+   "translit": "dosirak"
+  },
+  "im37-07": {
+   "word": "주먹밥",
+   "translit": "jumeokbap"
+  },
+  "im37-08": {
+   "word": "팔라펠",
+   "translit": "pallapel"
+  },
+  "im37-09": {
+   "word": "샐러드",
+   "translit": "saelleodeu"
+  },
+  "im37-10": {
+   "word": "스튜",
+   "translit": "seutyu"
+  },
+  "im38-01": {
+   "word": "크루아상",
+   "translit": "keuruasang"
+  },
+  "im38-02": {
+   "word": "프레첼",
+   "translit": "peuretchel"
+  },
+  "im38-03": {
+   "word": "베이글",
+   "translit": "beigeul"
+  },
+  "im38-04": {
+   "word": "팬케이크",
+   "translit": "paenkeikeu"
+  },
+  "im38-05": {
+   "word": "와플",
+   "translit": "wapeul"
+  },
+  "im38-06": {
+   "word": "타코",
+   "translit": "tako"
+  },
+  "im38-07": {
+   "word": "부리토",
+   "translit": "burito"
+  },
+  "im38-08": {
+   "word": "샌드위치",
+   "translit": "saendeuwichi"
+  },
+  "im38-09": {
+   "word": "팝콘",
+   "translit": "papkon"
+  },
+  "im38-10": {
+   "word": "핫도그",
+   "translit": "hatdogeu"
+  },
+  "im39-01": {
+   "word": "푸딩",
+   "translit": "pudeong"
+  },
+  "im39-02": {
+   "word": "파이",
+   "translit": "pai"
+  },
+  "im39-03": {
+   "word": "컵케이크",
+   "translit": "keopkeikeu"
+  },
+  "im39-04": {
+   "word": "사탕",
+   "translit": "satang"
+  },
+  "im39-05": {
+   "word": "막대사탕",
+   "translit": "makdaesatang"
+  },
+  "im39-06": {
+   "word": "꿀",
+   "translit": "kkul"
+  },
+  "im39-07": {
+   "word": "빙수",
+   "translit": "bingsu"
+  },
+  "im39-08": {
+   "word": "포춘쿠키",
+   "translit": "pochunkuki"
+  },
+  "im39-09": {
+   "word": "버터",
+   "translit": "beoteo"
+  },
+  "im39-10": {
+   "word": "경단",
+   "translit": "gyeongdan"
+  },
+  "im40-01": {
+   "word": "차",
+   "translit": "cha"
+  },
+  "im40-02": {
+   "word": "칵테일",
+   "translit": "kaktteil"
+  },
+  "im40-03": {
+   "word": "사케",
+   "translit": "sake"
+  },
+  "im40-04": {
+   "word": "위스키",
+   "translit": "wiseuki"
+  },
+  "im40-05": {
+   "word": "마테차",
+   "translit": "matecha"
+  },
+  "im40-06": {
+   "word": "버블티",
+   "translit": "beobeulti"
+  },
+  "im40-07": {
+   "word": "열대 음료",
+   "translit": "yeoldae eumnyo"
+  },
+  "im40-08": {
+   "word": "젖병",
+   "translit": "jeotbyeong"
+  },
+  "im40-09": {
+   "word": "물방울",
+   "translit": "mulbangul"
+  },
+  "im40-10": {
+   "word": "건배",
+   "translit": "geonbae"
+  },
+  "im41-01": {
+   "word": "늑대",
+   "translit": "neukdae"
+  },
+  "im41-02": {
+   "word": "여우",
+   "translit": "yeou"
+  },
+  "im41-03": {
+   "word": "사슴",
+   "translit": "saseum"
+  },
+  "im41-04": {
+   "word": "다람쥐",
+   "translit": "daramjwi"
+  },
+  "im41-05": {
+   "word": "멧돼지",
+   "translit": "metdwaeji"
+  },
+  "im41-06": {
+   "word": "오소리",
+   "translit": "osori"
+  },
+  "im41-07": {
+   "word": "너구리",
+   "translit": "neoguri"
+  },
+  "im41-08": {
+   "word": "박쥐",
+   "translit": "bakjwi"
+  },
+  "im41-09": {
+   "word": "고슴도치",
+   "translit": "goseumdochi"
+  },
+  "im41-10": {
+   "word": "스컹크",
+   "translit": "seukengkeu"
+  },
+  "im42-01": {
+   "word": "캥거루",
+   "translit": "kaenggeoru"
+  },
+  "im42-02": {
+   "word": "코알라",
+   "translit": "koalla"
+  },
+  "im42-03": {
+   "word": "판다",
+   "translit": "panda"
+  },
+  "im42-04": {
+   "word": "낙타",
+   "translit": "nakta"
+  },
+  "im42-05": {
+   "word": "라마",
+   "translit": "rama"
+  },
+  "im42-06": {
+   "word": "나무늘보",
+   "translit": "namuneulbo"
+  },
+  "im42-07": {
+   "word": "고릴라",
+   "translit": "gorilla"
+  },
+  "im42-08": {
+   "word": "오랑우탄",
+   "translit": "orangutan"
+  },
+  "im42-09": {
+   "word": "표범",
+   "translit": "pyobeom"
+  },
+  "im42-10": {
+   "word": "들소",
+   "translit": "deulso"
+  },
+  "im43-01": {
+   "word": "티라노사우루스",
+   "translit": "tiranosauruseu"
+  },
+  "im43-02": {
+   "word": "브라키오사우루스",
+   "translit": "beurakiosauruseu"
+  },
+  "im43-03": {
+   "word": "매머드",
+   "translit": "maemeodeu"
+  },
+  "im43-04": {
+   "word": "물범",
+   "translit": "mulbeom"
+  },
+  "im43-05": {
+   "word": "수달",
+   "translit": "sudal"
+  },
+  "im43-06": {
+   "word": "물소",
+   "translit": "mulso"
+  },
+  "im43-07": {
+   "word": "비버",
+   "translit": "bibeo"
+  },
+  "im43-08": {
+   "word": "숫양",
+   "translit": "sunnyang"
+  },
+  "im43-09": {
+   "word": "푸들",
+   "translit": "pudeul"
+  },
+  "im43-10": {
+   "word": "안내견",
+   "translit": "annaegyeon"
+  },
+  "im44-01": {
+   "word": "소나무",
+   "translit": "sonamu"
+  },
+  "im44-02": {
+   "word": "밀",
+   "translit": "mil"
+  },
+  "im44-03": {
+   "word": "클로버",
+   "translit": "keulobeo"
+  },
+  "im44-04": {
+   "word": "새싹",
+   "translit": "saessak"
+  },
+  "im44-05": {
+   "word": "꽃다발",
+   "translit": "kkotdabal"
+  },
+  "im44-06": {
+   "word": "벚꽃",
+   "translit": "beotkkot"
+  },
+  "im44-07": {
+   "word": "데이지",
+   "translit": "deiji"
+  },
+  "im44-08": {
+   "word": "히비스커스",
+   "translit": "hibiseukeoseu"
+  },
+  "im44-09": {
+   "word": "낙엽",
+   "translit": "nagyeop"
+  },
+  "im44-10": {
+   "word": "시든 꽃",
+   "translit": "sideun kkot"
+  },
+  "im45-01": {
+   "word": "넥타이",
+   "translit": "nektai"
+  },
+  "im45-02": {
+   "word": "블라우스",
+   "translit": "beullauseu"
+  },
+  "im45-03": {
+   "word": "기모노",
+   "translit": "gimono"
+  },
+  "im45-04": {
+   "word": "비키니",
+   "translit": "bikini"
+  },
+  "im45-05": {
+   "word": "반바지",
+   "translit": "banbaji"
+  },
+  "im45-06": {
+   "word": "하이힐",
+   "translit": "haihil"
+  },
+  "im45-07": {
+   "word": "부츠",
+   "translit": "bucheu"
+  },
+  "im45-08": {
+   "word": "슬리퍼",
+   "translit": "seullipeo"
+  },
+  "im45-09": {
+   "word": "모자",
+   "translit": "moja"
+  },
+  "im45-10": {
+   "word": "가운",
+   "translit": "gaun"
+  },
+  "im46-01": {
+   "word": "반지",
+   "translit": "banji"
+  },
+  "im46-02": {
+   "word": "다이아몬드",
+   "translit": "daiamondeu"
+  },
+  "im46-03": {
+   "word": "핸드백",
+   "translit": "haendeubaek"
+  },
+  "im46-04": {
+   "word": "동전지갑",
+   "translit": "dongjeonjigap"
+  },
+  "im46-05": {
+   "word": "중절모",
+   "translit": "jungjeolmo"
+  },
+  "im46-06": {
+   "word": "선글라스",
+   "translit": "seongeullaseu"
+  },
+  "im46-07": {
+   "word": "학사모",
+   "translit": "haksamo"
+  },
+  "im46-08": {
+   "word": "립스틱",
+   "translit": "ripseutik"
+  },
+  "im46-09": {
+   "word": "구슬목걸이",
+   "translit": "gusulmokgeori"
+  },
+  "im46-10": {
+   "word": "조끼",
+   "translit": "jokki"
+  },
+  "im47-01": {
+   "word": "트로피",
+   "translit": "teuropi"
+  },
+  "im47-02": {
+   "word": "메달",
+   "translit": "medal"
+  },
+  "im47-03": {
+   "word": "낚싯대",
+   "translit": "nakkitdae"
+  },
+  "im47-04": {
+   "word": "스키",
+   "translit": "seuki"
+  },
+  "im47-05": {
+   "word": "썰매",
+   "translit": "sseolmae"
+  },
+  "im47-06": {
+   "word": "배드민턴채",
+   "translit": "baedeuminteonchae"
+  },
+  "im47-07": {
+   "word": "골대",
+   "translit": "goldae"
+  },
+  "im47-08": {
+   "word": "골프깃발",
+   "translit": "golpeugitbal"
+  },
+  "im47-09": {
+   "word": "요요",
+   "translit": "yoyo"
+  },
+  "im47-10": {
+   "word": "물안경",
+   "translit": "mulangyeong"
+  },
+  "im48-01": {
+   "word": "클래퍼보드",
+   "translit": "keullaepeobodeu"
+  },
+  "im48-02": {
+   "word": "캠코더",
+   "translit": "kaemkodeo"
+  },
+  "im48-03": {
+   "word": "연극",
+   "translit": "yeongeuk"
+  },
+  "im48-04": {
+   "word": "서커스",
+   "translit": "seokeoseu"
+  },
+  "im48-05": {
+   "word": "필름",
+   "translit": "pilleum"
+  },
+  "im48-06": {
+   "word": "영사기",
+   "translit": "yeongsagi"
+  },
+  "im48-07": {
+   "word": "노래방",
+   "translit": "noraebang"
+  },
+  "im48-08": {
+   "word": "입장권",
+   "translit": "ipjanggwon"
+  },
+  "im48-09": {
+   "word": "붓",
+   "translit": "but"
+  },
+  "im48-10": {
+   "word": "나팔",
+   "translit": "napal"
+  },
+  "im49-01": {
+   "word": "방패",
+   "translit": "bangpae"
+  },
+  "im49-02": {
+   "word": "검",
+   "translit": "geom"
+  },
+  "im49-03": {
+   "word": "단검",
+   "translit": "dangeom"
+  },
+  "im49-04": {
+   "word": "용",
+   "translit": "yong"
+  },
+  "im49-05": {
+   "word": "유니콘",
+   "translit": "yunikon"
+  },
+  "im49-06": {
+   "word": "마술봉",
+   "translit": "masulbong"
+  },
+  "im49-07": {
+   "word": "수정구",
+   "translit": "sujeonggu"
+  },
+  "im49-08": {
+   "word": "왕관",
+   "translit": "wanggwan"
+  },
+  "im49-09": {
+   "word": "마법사",
+   "translit": "mabeopsa"
+  },
+  "im49-10": {
+   "word": "요정",
+   "translit": "yojeong"
+  },
+  "im50-01": {
+   "word": "항아리",
+   "translit": "hangari"
+  },
+  "im50-02": {
+   "word": "닻",
+   "translit": "dat"
+  },
+  "im50-03": {
+   "word": "돌",
+   "translit": "dol"
+  },
+  "im50-04": {
+   "word": "통나무",
+   "translit": "tongnamu"
+  },
+  "im50-05": {
+   "word": "전화기",
+   "translit": "jeonhwagi"
+  },
+  "im50-06": {
+   "word": "팩스",
+   "translit": "paekseu"
+  },
+  "im50-07": {
+   "word": "카세트테이프",
+   "translit": "kasetteuteipeu"
+  },
+  "im50-08": {
+   "word": "확성기",
+   "translit": "hwakseonggi"
+  },
+  "im50-09": {
+   "word": "옛날 열쇠",
+   "translit": "yennal yeolsoe"
+  },
+  "im50-10": {
+   "word": "석유통",
+   "translit": "seogyutong"
+  },
+  "im51-01": {
+   "word": "사이클론",
+   "translit": "saikeullon"
+  },
+  "im51-02": {
+   "word": "안개",
+   "translit": "angae"
+  },
+  "im51-03": {
+   "word": "눈사람",
+   "translit": "nunsaram"
+  },
+  "im51-04": {
+   "word": "뇌우",
+   "translit": "noeu"
+  },
+  "im51-05": {
+   "word": "눈보라",
+   "translit": "nunbora"
+  },
+  "im51-06": {
+   "word": "빛나는 별",
+   "translit": "binnaneun byeol"
+  },
+  "im51-07": {
+   "word": "별밤",
+   "translit": "byeolbam"
+  },
+  "im51-08": {
+   "word": "노을",
+   "translit": "noeul"
+  },
+  "im51-09": {
+   "word": "일출",
+   "translit": "ilchul"
+  },
+  "im51-10": {
+   "word": "접은 우산",
+   "translit": "jeobeun usan"
+  },
+  "im52-01": {
+   "word": "쌀과자",
+   "translit": "ssalgwaja"
+  },
+  "im52-02": {
+   "word": "고구마",
+   "translit": "gogoma"
+  },
+  "im52-03": {
+   "word": "오뎅",
+   "translit": "odeng"
+  },
+  "im52-04": {
+   "word": "새우튀김",
+   "translit": "saeutwigim"
+  },
+  "im52-05": {
+   "word": "어묵",
+   "translit": "eomuk"
+  },
+  "im52-06": {
+   "word": "월병",
+   "translit": "wolbyeong"
+  },
+  "im52-07": {
+   "word": "일본 인형",
+   "translit": "ilbon inhyeong"
+  },
+  "im52-08": {
+   "word": "잉어 깃발",
+   "translit": "ingeo gitbal"
+  },
+  "im52-09": {
+   "word": "풍경",
+   "translit": "punggyeong"
+  },
+  "im52-10": {
+   "word": "칠석",
+   "translit": "chilseok"
+  },
+  "im53-01": {
+   "word": "포장 음식",
+   "translit": "pojang eumsik"
+  },
+  "im53-02": {
+   "word": "피타",
+   "translit": "pita"
+  },
+  "im53-03": {
+   "word": "바게트",
+   "translit": "bageteu"
+  },
+  "im53-04": {
+   "word": "갈비",
+   "translit": "galbi"
+  },
+  "im53-05": {
+   "word": "베이컨",
+   "translit": "beikeon"
+  },
+  "im53-06": {
+   "word": "풋사과",
+   "translit": "pusagwa"
+  },
+  "im53-07": {
+   "word": "선데",
+   "translit": "seonde"
+  },
+  "im53-08": {
+   "word": "포크와 나이프",
+   "translit": "pokeuwa naipeu"
+  },
+  "im53-09": {
+   "word": "맥주잔",
+   "translit": "maekjujan"
+  },
+  "im53-10": {
+   "word": "영수증",
+   "translit": "yeongsujeung"
+  },
+  "im54-01": {
+   "word": "크리켓",
+   "translit": "keuriket"
+  },
+  "im54-02": {
+   "word": "필드하키",
+   "translit": "pildeuhaki"
+  },
+  "im54-03": {
+   "word": "아이스하키",
+   "translit": "aiseuhaki"
+  },
+  "im54-04": {
+   "word": "럭비공",
+   "translit": "reokbigong"
+  },
+  "im54-05": {
+   "word": "미식축구",
+   "translit": "misikchukgu"
+  },
+  "im54-06": {
+   "word": "야구",
+   "translit": "yagu"
+  },
+  "im54-07": {
+   "word": "컬링",
+   "translit": "keolling"
+  },
+  "im54-08": {
+   "word": "라크로스",
+   "translit": "rakeuroseu"
+  },
+  "im54-09": {
+   "word": "당구",
+   "translit": "danggu"
+  },
+  "im54-10": {
+   "word": "원반",
+   "translit": "wonban"
+  },
+  "im55-01": {
+   "word": "유도복",
+   "translit": "yudobok"
+  },
+  "im55-02": {
+   "word": "서퍼",
+   "translit": "seopeo"
+  },
+  "im55-03": {
+   "word": "수영 선수",
+   "translit": "suyeong seonsu"
+  },
+  "im55-04": {
+   "word": "골퍼",
+   "translit": "golpeo"
+  },
+  "im55-05": {
+   "word": "펜싱 선수",
+   "translit": "pensing seonsu"
+  },
+  "im55-06": {
+   "word": "레슬링",
+   "translit": "reseulling"
+  },
+  "im55-07": {
+   "word": "스키어",
+   "translit": "seukieo"
+  },
+  "im55-08": {
+   "word": "기수",
+   "translit": "gisu"
+  },
+  "im55-09": {
+   "word": "롤러스케이트",
+   "translit": "rolleoseukeiteu"
+  },
+  "im55-10": {
+   "word": "체크무늬 깃발",
+   "translit": "chekeumunui gitbal"
+  },
+  "im56-01": {
+   "word": "훈장",
+   "translit": "hunjang"
+  },
+  "im56-02": {
+   "word": "스포츠 메달",
+   "translit": "seupocheu medal"
+  },
+  "im56-03": {
+   "word": "은메달",
+   "translit": "eunmedal"
+  },
+  "im56-04": {
+   "word": "동메달",
+   "translit": "dongmedal"
+  },
+  "im56-05": {
+   "word": "로제트",
+   "translit": "rojeteu"
+  },
+  "im56-06": {
+   "word": "티켓",
+   "translit": "tiket"
+  },
+  "im56-07": {
+   "word": "슬롯머신",
+   "translit": "seullosmeosin"
+  },
+  "im56-08": {
+   "word": "색종이 공",
+   "translit": "saekjongi gong"
+  },
+  "im56-09": {
+   "word": "스파클러",
+   "translit": "seupakeulleo"
+  },
+  "im56-10": {
+   "word": "교차 깃발",
+   "translit": "gyocha gitbal"
+  },
+  "im57-01": {
+   "word": "모스크",
+   "translit": "moseukeu"
+  },
+  "im57-02": {
+   "word": "카바",
+   "translit": "kaba"
+  },
+  "im57-03": {
+   "word": "힌두 사원",
+   "translit": "hindu sawon"
+  },
+  "im57-04": {
+   "word": "유대교 회당",
+   "translit": "yudaegyo hoedang"
+  },
+  "im57-05": {
+   "word": "신사",
+   "translit": "sinsa"
+  },
+  "im57-06": {
+   "word": "도쿄 타워",
+   "translit": "dokyo tawo"
+  },
+  "im57-07": {
+   "word": "자유의 여신상",
+   "translit": "jayuui yeosinsang"
+  },
+  "im57-08": {
+   "word": "일본 성",
+   "translit": "ilbon seong"
+  },
+  "im57-09": {
+   "word": "신전",
+   "translit": "sinjeon"
+  },
+  "im57-10": {
+   "word": "후지산",
+   "translit": "hujisan"
+  },
+  "im58-01": {
+   "word": "폐가",
+   "translit": "pyega"
+  },
+  "im58-02": {
+   "word": "정원 있는 집",
+   "translit": "jeongwon inneun jip"
+  },
+  "im58-03": {
+   "word": "우체국",
+   "translit": "ucheguk"
+  },
+  "im58-04": {
+   "word": "현금 인출기",
+   "translit": "hyeongeum inchulgi"
+  },
+  "im58-05": {
+   "word": "백화점",
+   "translit": "baekhwajeom"
+  },
+  "im58-06": {
+   "word": "도시 풍경",
+   "translit": "dosi punggyeong"
+  },
+  "im58-07": {
+   "word": "국립공원",
+   "translit": "gungnipgongwon"
+  },
+  "im58-08": {
+   "word": "캠핑장",
+   "translit": "kaempingjang"
+  },
+  "im58-09": {
+   "word": "해변",
+   "translit": "haebyeon"
+  },
+  "im58-10": {
+   "word": "예배당",
+   "translit": "yebaedang"
+  },
+  "im59-01": {
+   "word": "케이블카",
+   "translit": "keibeulka"
+  },
+  "im59-02": {
+   "word": "모노레일",
+   "translit": "monoreil"
+  },
+  "im59-03": {
+   "word": "고속열차",
+   "translit": "gosokyeolcha"
+  },
+  "im59-04": {
+   "word": "전차",
+   "translit": "jeoncha"
+  },
+  "im59-05": {
+   "word": "무궤도 전차",
+   "translit": "mugwedo jeoncha"
+  },
+  "im59-06": {
+   "word": "역",
+   "translit": "yeok"
+  },
+  "im59-07": {
+   "word": "버스 정류장",
+   "translit": "beoseu jeongnyujang"
+  },
+  "im59-08": {
+   "word": "선로",
+   "translit": "seonno"
+  },
+  "im59-09": {
+   "word": "고속도로",
+   "translit": "gosokdoro"
+  },
+  "im59-10": {
+   "word": "엘리베이터",
+   "translit": "ellibeiteo"
+  },
+  "im60-01": {
+   "word": "툭툭",
+   "translit": "tuktuk"
+  },
+  "im60-02": {
+   "word": "픽업트럭",
+   "translit": "pigeopteureok"
+  },
+  "im60-03": {
+   "word": "소방차",
+   "translit": "sobangcha"
+  },
+  "im60-04": {
+   "word": "대형 트럭",
+   "translit": "daehyeong teureok"
+  },
+  "im60-05": {
+   "word": "스포츠 유틸리티카",
+   "translit": "seupocheu yutillitika"
+  },
+  "im60-06": {
+   "word": "경주용 자동차",
+   "translit": "gyeongjuyong jadongcha"
+  },
+  "im60-07": {
+   "word": "미니버스",
+   "translit": "minibeoseu"
+  },
+  "im60-08": {
+   "word": "경비행기",
+   "translit": "gyeongbihaenggi"
+  },
+  "im60-09": {
+   "word": "유람선",
+   "translit": "yuramseon"
+  },
+  "im60-10": {
+   "word": "페리",
+   "translit": "peri"
+  },
+  "im61-01": {
+   "word": "실패",
+   "translit": "silpae"
+  },
+  "im61-02": {
+   "word": "털실",
+   "translit": "teolsil"
+  },
+  "im61-03": {
+   "word": "안전핀",
+   "translit": "anjeonpin"
+  },
+  "im61-04": {
+   "word": "바늘",
+   "translit": "baneul"
+  },
+  "im61-05": {
+   "word": "매듭",
+   "translit": "maedeup"
+  },
+  "im61-06": {
+   "word": "갈고리",
+   "translit": "galgori"
+  },
+  "im61-07": {
+   "word": "마트료시카",
+   "translit": "mateuryosika"
+  },
+  "im61-08": {
+   "word": "등잔",
+   "translit": "deungjan"
+  },
+  "im61-09": {
+   "word": "부메랑",
+   "translit": "bumerang"
+  },
+  "im61-10": {
+   "word": "나자르",
+   "translit": "najareu"
+  },
+  "im62-01": {
+   "word": "사리",
+   "translit": "sari"
+  },
+  "im62-02": {
+   "word": "발레 슈즈",
+   "translit": "balle syujeu"
+  },
+  "im62-03": {
+   "word": "수영복",
+   "translit": "suyeongbok"
+  },
+  "im62-04": {
+   "word": "남성 수영복",
+   "translit": "namseong suyeongbok"
+  },
+  "im62-05": {
+   "word": "수경",
+   "translit": "sugyeong"
+  },
+  "im62-06": {
+   "word": "등산화",
+   "translit": "deungsanhwa"
+  },
+  "im62-07": {
+   "word": "군용 헬멧",
+   "translit": "gunyong helmet"
+  },
+  "im62-08": {
+   "word": "구조대 헬멧",
+   "translit": "gujodae helmet"
+  },
+  "im62-09": {
+   "word": "작은 가방",
+   "translit": "jageun gabang"
+  },
+  "im62-10": {
+   "word": "샌들",
+   "translit": "saendeul"
+  },
+  "im63-01": {
+   "word": "데스크톱 컴퓨터",
+   "translit": "deseukteop keompyuteo"
+  },
+  "im63-02": {
+   "word": "호출기",
+   "translit": "hochulgi"
+  },
+  "im63-03": {
+   "word": "카드 파일",
+   "translit": "kadeu pail"
+  },
+  "im63-04": {
+   "word": "클립보드",
+   "translit": "keullipbodeu"
+  },
+  "im63-05": {
+   "word": "압정",
+   "translit": "apjeong"
+  },
+  "im63-06": {
+   "word": "서류함",
+   "translit": "seoryuham"
+  },
+  "im63-07": {
+   "word": "투표함",
+   "translit": "tupyoham"
+  },
+  "im63-08": {
+   "word": "만년필",
+   "translit": "mannyeonpil"
+  },
+  "im63-09": {
+   "word": "크레용",
+   "translit": "keureyong"
+  },
+  "im63-10": {
+   "word": "서류가방",
+   "translit": "seoryugabang"
+  },
+  "im64-01": {
+   "word": "상승 그래프",
+   "translit": "sangseung geuraepeu"
+  },
+  "im64-02": {
+   "word": "하락 그래프",
+   "translit": "harak geuraepeu"
+  },
+  "im64-03": {
+   "word": "열린 폴더",
+   "translit": "yeollin poldeo"
+  },
+  "im64-04": {
+   "word": "책더미",
+   "translit": "chaekdeomi"
+  },
+  "im64-05": {
+   "word": "메모장",
+   "translit": "memojang"
+  },
+  "im64-06": {
+   "word": "책갈피",
+   "translit": "chaekgalpi"
+  },
+  "im64-07": {
+   "word": "시디",
+   "translit": "sidi"
+  },
+  "im64-08": {
+   "word": "플래시 카메라",
+   "translit": "peullaesi kamera"
+  },
+  "im64-09": {
+   "word": "비디오 카메라",
+   "translit": "bidio kamera"
+  },
+  "im64-10": {
+   "word": "잠금 장치",
+   "translit": "jamgeum jangchi"
+  },
+  "im65-01": {
+   "word": "파리",
+   "translit": "pari"
+  },
+  "im65-02": {
+   "word": "지렁이",
+   "translit": "jireongi"
+  },
+  "im65-03": {
+   "word": "딱정벌레",
+   "translit": "ttakjeongbeolle"
+  },
+  "im65-04": {
+   "word": "바퀴벌레",
+   "translit": "bakwibeolle"
+  },
+  "im65-05": {
+   "word": "거미줄",
+   "translit": "geomijul"
+  },
+  "im65-06": {
+   "word": "쌍봉낙타",
+   "translit": "ssangbongnakta"
+  },
+  "im65-07": {
+   "word": "열대어",
+   "translit": "yeoldaeeo"
+  },
+  "im65-08": {
+   "word": "도도새",
+   "translit": "dodosae"
+  },
+  "im65-09": {
+   "word": "굴",
+   "translit": "gul"
+  },
+  "im65-10": {
+   "word": "발자국",
+   "translit": "baljaguk"
+  },
+  "im66-01": {
+   "word": "장미",
+   "translit": "jangmi"
+  },
+  "im66-02": {
+   "word": "허브",
+   "translit": "heobeu"
+  },
+  "im66-03": {
+   "word": "단풍잎",
+   "translit": "danpungnip"
+  },
+  "im66-04": {
+   "word": "나뭇잎",
+   "translit": "namunnip"
+  },
+  "im66-05": {
+   "word": "세잎클로버",
+   "translit": "seipkeullobeo"
+  },
+  "im66-06": {
+   "word": "화분",
+   "translit": "hwabun"
+  },
+  "im66-07": {
+   "word": "깃털",
+   "translit": "gitteol"
+  },
+  "im66-08": {
+   "word": "파라솔",
+   "translit": "parasol"
+  },
+  "im66-09": {
+   "word": "온천",
+   "translit": "oncheon"
+  },
+  "im66-10": {
+   "word": "산 위의 해",
+   "translit": "san wiui hae"
+  },
+  "im67-01": {
+   "word": "돈 자루",
+   "translit": "don jaru"
+  },
+  "im67-02": {
+   "word": "엔",
+   "translit": "en"
+  },
+  "im67-03": {
+   "word": "달러",
+   "translit": "dalleo"
+  },
+  "im67-04": {
+   "word": "유로",
+   "translit": "yuro"
+  },
+  "im67-05": {
+   "word": "파운드",
+   "translit": "paundeu"
+  },
+  "im67-06": {
+   "word": "날아가는 돈",
+   "translit": "naraganeun don"
+  },
+  "im67-07": {
+   "word": "쇼핑백",
+   "translit": "syopingbaek"
+  },
+  "im67-08": {
+   "word": "쇼핑 카트",
+   "translit": "syoping kateu"
+  },
+  "im67-09": {
+   "word": "가격표",
+   "translit": "gagyeokpyo"
+  },
+  "im67-10": {
+   "word": "홍바오",
+   "translit": "hongbao"
+  },
+  "im68-01": {
+   "word": "경광등",
+   "translit": "gyeonggwangdeung"
+  },
+  "im68-02": {
+   "word": "정지 표지판",
+   "translit": "jeongji pyojipan"
+  },
+  "im68-03": {
+   "word": "진입 금지",
+   "translit": "jinip geumji"
+  },
+  "im68-04": {
+   "word": "표지판",
+   "translit": "pyojipan"
+  },
+  "im68-05": {
+   "word": "호출벨",
+   "translit": "hochulbel"
+  },
+  "im68-06": {
+   "word": "불",
+   "translit": "bul"
+  },
+  "im68-07": {
+   "word": "폭탄",
+   "translit": "poktan"
+  },
+  "im68-08": {
+   "word": "폭죽",
+   "translit": "pokjuk"
+  },
+  "im68-09": {
+   "word": "쥐덫",
+   "translit": "jwideot"
+  },
+  "im68-10": {
+   "word": "뚫어뻥",
+   "translit": "ttureoppeong"
+  },
+  "im69-01": {
+   "word": "피",
+   "translit": "pi"
+  },
+  "im69-02": {
+   "word": "목발",
+   "translit": "mokbal"
+  },
+  "im69-03": {
+   "word": "전동 휠체어",
+   "translit": "jeondong hwilcheeo"
+  },
+  "im69-04": {
+   "word": "로봇 팔",
+   "translit": "robot pal"
+  },
+  "im69-05": {
+   "word": "의족",
+   "translit": "uijok"
+  },
+  "im69-06": {
+   "word": "보청기",
+   "translit": "bocheonggi"
+  },
+  "im69-07": {
+   "word": "심장",
+   "translit": "simjang"
+  },
+  "im69-08": {
+   "word": "폐",
+   "translit": "pye"
+  },
+  "im69-09": {
+   "word": "알통",
+   "translit": "altong"
+  },
+  "im69-10": {
+   "word": "눈알",
+   "translit": "nunal"
+  },
+  "im70-01": {
+   "word": "뱀파이어",
+   "translit": "baempaieo"
+  },
+  "im70-02": {
+   "word": "지니",
+   "translit": "jini"
+  },
+  "im70-03": {
+   "word": "인어",
+   "translit": "ineo"
+  },
+  "im70-04": {
+   "word": "엘프",
+   "translit": "elpeu"
+  },
+  "im70-05": {
+   "word": "좀비",
+   "translit": "jombi"
+  },
+  "im70-06": {
+   "word": "유령",
+   "translit": "yuryeong"
+  },
+  "im70-07": {
+   "word": "도깨비",
+   "translit": "dokkaebi"
+  },
+  "im70-08": {
+   "word": "고블린",
+   "translit": "gobeullin"
+  },
+  "im70-09": {
+   "word": "천사",
+   "translit": "cheonsa"
+  },
+  "im70-10": {
+   "word": "해골",
+   "translit": "haegol"
+  },
+  "im71-01": {
+   "word": "슈퍼히어로",
+   "translit": "syupeohieoro"
+  },
+  "im71-02": {
+   "word": "악당",
+   "translit": "akdang"
+  },
+  "im71-03": {
+   "word": "닌자",
+   "translit": "ninja"
+  },
+  "im71-04": {
+   "word": "광대",
+   "translit": "gwangdae"
+  },
+  "im71-05": {
+   "word": "로봇",
+   "translit": "robot"
+  },
+  "im71-06": {
+   "word": "근위병",
+   "translit": "geunwibyeong"
+  },
+  "im71-07": {
+   "word": "인부",
+   "translit": "inbu"
+  },
+  "im71-08": {
+   "word": "경찰관",
+   "translit": "gyeongchalgwan"
+  },
+  "im71-09": {
+   "word": "침략자",
+   "translit": "chimnyakja"
+  },
+  "im71-10": {
+   "word": "로션",
+   "translit": "rosyeon"
+  },
+  "im72-01": {
+   "word": "아기",
+   "translit": "agi"
+  },
+  "im72-02": {
+   "word": "할아버지",
+   "translit": "harabeoji"
+  },
+  "im72-03": {
+   "word": "할머니",
+   "translit": "halmeoni"
+  },
+  "im72-04": {
+   "word": "신부",
+   "translit": "sinbu"
+  },
+  "im72-05": {
+   "word": "신랑",
+   "translit": "sinrang"
+  },
+  "im72-06": {
+   "word": "임산부",
+   "translit": "imsanbu"
+  },
+  "im72-07": {
+   "word": "산타 부인",
+   "translit": "santa buin"
+  },
+  "im72-08": {
+   "word": "공주",
+   "translit": "gongju"
+  },
+  "im72-09": {
+   "word": "왕자",
+   "translit": "wangja"
+  },
+  "im72-10": {
+   "word": "히잡",
+   "translit": "hijab"
+  },
+  "im73-01": {
+   "word": "스피커",
+   "translit": "seupikeo"
+  },
+  "im73-02": {
+   "word": "수화기",
+   "translit": "suhwagi"
+  },
+  "im73-03": {
+   "word": "조절기",
+   "translit": "jojeolgi"
+  },
+  "im73-04": {
+   "word": "슬라이더",
+   "translit": "seullaideo"
+  },
+  "im73-05": {
+   "word": "말풍선",
+   "translit": "malpungseon"
+  },
+  "im73-06": {
+   "word": "생각풍선",
+   "translit": "saenggakpungseon"
+  },
+  "im73-07": {
+   "word": "러브레터",
+   "translit": "reobeureteo"
+  },
+  "im73-08": {
+   "word": "말하는 사람",
+   "translit": "malhaneun saram"
+  },
+  "im73-09": {
+   "word": "음악",
+   "translit": "eumak"
+  },
+  "im73-10": {
+   "word": "키스마크",
+   "translit": "kiseumakeu"
+  },
+  "im74-01": {
+   "word": "탁상시계",
+   "translit": "taksangsigye"
+  },
+  "im74-02": {
+   "word": "스톱워치",
+   "translit": "seutopwochi"
+  },
+  "im74-03": {
+   "word": "타이머",
+   "translit": "taimeo"
+  },
+  "im74-04": {
+   "word": "곡괭이와 망치",
+   "translit": "gokgaengiwa mangchi"
+  },
+  "im74-05": {
+   "word": "삼지창",
+   "translit": "samjichang"
+  },
+  "im74-06": {
+   "word": "백합 문장",
+   "translit": "baekhap munjang"
+  },
+  "im74-07": {
+   "word": "구멍",
+   "translit": "gumeong"
+  },
+  "im74-08": {
+   "word": "백기",
+   "translit": "baekgi"
+  },
+  "im74-09": {
+   "word": "검은 깃발",
+   "translit": "geomeun gitbal"
+  },
+  "im74-10": {
+   "word": "묘비",
+   "translit": "myobi"
+  },
+  "im75-01": {
+   "word": "저글러",
+   "translit": "jeogeulleo"
+  },
+  "im75-02": {
+   "word": "수구",
+   "translit": "sugu"
+  },
+  "im75-03": {
+   "word": "핸드볼",
+   "translit": "haendeubol"
+  },
+  "im75-04": {
+   "word": "역도 선수",
+   "translit": "yeokdo seonsu"
+  },
+  "im75-05": {
+   "word": "암벽 등반가",
+   "translit": "ambyeok deungbanga"
+  },
+  "im75-06": {
+   "word": "사우나",
+   "translit": "sauna"
+  },
+  "im75-07": {
+   "word": "명상",
+   "translit": "myeongsang"
+  },
+  "im75-08": {
+   "word": "스노보더",
+   "translit": "seunobodeo"
+  },
+  "im75-09": {
+   "word": "체조 선수",
+   "translit": "chejo seonsu"
+  },
+  "im75-10": {
+   "word": "목욕",
+   "translit": "mogyok"
+  }
+ }
+}

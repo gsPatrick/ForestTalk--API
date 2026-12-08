@@ -643,6 +643,70 @@
    "pron": "DIÊN-te — 'ie' sai num golpe só de voz",
    "curiosity": "'Diente de león' é o dente-de-leão, a flor que voa com o sopro."
   },
+  "pr100-01": {
+   "word": "el discurso",
+   "translit": null,
+   "example": "El discurso del director duró diez minutos.",
+   "examplePt": "O discurso do diretor durou dez minutos.",
+   "pron": "el dis-KUR-so — o 'c' é duro",
+   "curiosity": "'Discurso' vem de 'discurrir', correr de um lado para outro com as ideias."
+  },
+  "pr100-02": {
+   "word": "el debate",
+   "translit": null,
+   "example": "¿Quién ganó el debate de anoche?",
+   "examplePt": "Quem ganhou o debate de ontem à noite?",
+   "pron": "el de-BA-te — o 'b' é suave",
+   "curiosity": "'Debate' vem de 'batir', e é uma discussão em que se trocam ideias."
+  },
+  "pr100-03": {
+   "word": "el elogio",
+   "translit": null,
+   "example": "Un elogio sincero alegra el día.",
+   "examplePt": "Um elogio sincero alegra o dia.",
+   "pron": "el e-LO-jio — o 'g' antes de 'i' é um 'rr' suave",
+   "curiosity": "'Elogio' é o que se diz de bom, e 'elogiar' é o verbo."
+  },
+  "pr100-04": {
+   "word": "la crítica",
+   "translit": null,
+   "example": "La crítica del libro fue muy positiva.",
+   "examplePt": "A crítica do livro foi muito positiva.",
+   "pron": "la KRÍ-ti-ka — o 'c' é duro",
+   "curiosity": "'Crítica' leva acento no 'crí', e 'criticar' é comentar o que se pensa."
+  },
+  "pr100-05": {
+   "word": "la broma",
+   "translit": null,
+   "example": "Su broma hizo reír a toda la clase.",
+   "examplePt": "Sua brincadeira fez a classe inteira rir.",
+   "pron": "la BRO-ma — o 'br' é pronunciado junto",
+   "curiosity": "'Broma' é a brincadeira, e 'en broma' é 'de brincadeira', sem a pessoa levar a sério."
+  },
+  "pr100-06": {
+   "word": "el apodo",
+   "translit": null,
+   "example": "Todos lo llaman por su apodo desde niño.",
+   "examplePt": "Todos o chamam pelo apelido desde criança.",
+   "pron": "el a-PO-do — o 'd' é suave",
+   "curiosity": "'Apodo' é o apelido, e 'apodar' é dar um nome informal a alguém."
+  },
+  "pr100-07": {
+   "word": "el recado",
+   "translit": null,
+   "example": "Dejé un recado en la puerta de su casa.",
+   "examplePt": "Deixei um recado na porta da casa dele.",
+   "pron": "el rre-KA-do — o 'rr' inicial é forte",
+   "curiosity": "'Recado' é uma mensagem curta, em muitos países se diz 'mensaje'."
+  },
+  "pr100-08": {
+   "word": "el chisme",
+   "translit": null,
+   "example": "¿Quién contó ese chisme sobre el vecino?",
+   "examplePt": "Quem contou essa fofoca sobre o vizinho?",
+   "pron": "el CHIS-me — o 'ch' soa como 'tch'",
+   "curiosity": "'Chisme' é a fofoca e 'chismoso' é a pessoa que adora contá-la."
+  },
   "pr11-01": {
    "word": "la camiseta",
    "translit": null,
@@ -3202,6 +3266,3142 @@
    "examplePt": "Onde fica o balcão de informação?",
    "pron": "in-for-ma-SYÓN — o 'r' é brando e 'ción' soa 'siôn'",
    "curiosity": "As palavras terminadas em '-ción' são todas femininas: 'la información'."
+  },
+  "pr51-01": {
+   "word": "la almádena",
+   "translit": null,
+   "example": "Con una almádena rompimos el muro viejo.",
+   "examplePt": "Com uma marreta quebramos o muro velho.",
+   "pron": "al-MÁ-de-na — o 'd' é suave, quase um 'dh' de 'the'",
+   "curiosity": "A 'almádena' é um martelo pesado, de cabo longo, usado para demolir paredes."
+  },
+  "pr51-02": {
+   "word": "la sierra circular",
+   "translit": null,
+   "example": "¡La sierra circular gira muy rápido y hace ruido!",
+   "examplePt": "A serra circular gira muito rápido e faz barulho!",
+   "pron": "SIÉ-rra si-kur-LAR — o 'rr' é forte, como em 'carro'",
+   "curiosity": "Em espanhol, 'sierra' é a ferramenta e também a cadeia de montanhas."
+  },
+  "pr51-03": {
+   "word": "el rodillo",
+   "translit": null,
+   "example": "¿Quién pintó la pared con este rodillo?",
+   "examplePt": "Quem pintou a parede com este rolo?",
+   "pron": "ro-DI-yo — o 'll' soa como um 'i' ou 'j' suave",
+   "curiosity": "'Rodillo' também é o rolo de abrir massa e o rolo compressor das estradas."
+  },
+  "pr51-04": {
+   "word": "el formón",
+   "translit": null,
+   "example": "El carpintero talla la madera con un formón.",
+   "examplePt": "O carpinteiro entalha a madeira com um formão.",
+   "pron": "for-MÓN — a força cai no 'món' e o 'n' final é leve",
+   "curiosity": "'Formón' é masculino e termina em 'ón': o plural perde o acento, 'formones'."
+  },
+  "pr51-05": {
+   "word": "la garlopa",
+   "translit": null,
+   "example": "La garlopa alisa la tabla de punta a punta.",
+   "examplePt": "A plaina alisa a tábua de ponta a ponta.",
+   "pron": "gar-LO-pa — o 'r' é suave e a força cai no 'lo'",
+   "curiosity": "A garlopa é uma plaina longa, própria para deixar madeiras bem retas."
+  },
+  "pr51-06": {
+   "word": "el cable de acero",
+   "translit": null,
+   "example": "El cable de acero sostiene el puente colgante.",
+   "examplePt": "O cabo de aço sustenta a ponte pênsil.",
+   "pron": "KÁ-ble de a-SÉ-ro — o 'c' de 'acero' soa como 's'",
+   "curiosity": "Em espanhol, 'cable' é cabo de aço e também o cabo de internet ou TV."
+  },
+  "pr51-07": {
+   "word": "el cúter",
+   "translit": null,
+   "example": "¿Dónde guardaste el cúter de la caja?",
+   "examplePt": "Onde você guardou o estilete da caixa?",
+   "pron": "KÚ-ter — a força cai no 'cú', com acento escrito",
+   "curiosity": "'Cúter' vem do inglês 'cutter' e se escreve com acento para marcar a sílaba forte."
+  },
+  "pr51-08": {
+   "word": "el yunque",
+   "translit": null,
+   "example": "El herrero golpea el hierro sobre el yunque.",
+   "examplePt": "O ferreiro bate o ferro sobre a bigorna.",
+   "pron": "YUN-ke — o 'y' é como 'i' forte e o 'qu' soa como 'k'",
+   "curiosity": "O 'yunque' também é um osso minúsculo do ouvido, ao lado do martelo!"
+  },
+  "pr52-01": {
+   "word": "el motor",
+   "translit": null,
+   "example": "El motor del camión hace un ruido extraño.",
+   "examplePt": "O motor do caminhão faz um barulho estranho.",
+   "pron": "mo-TOR — o 'r' final é brando e a força cai no 'tor'",
+   "curiosity": "'Motor' é igual ao português, mas em espanhol o 'r' final é bem curto."
+  },
+  "pr52-02": {
+   "word": "el capó",
+   "translit": null,
+   "example": "Abre el capó para revisar el aceite.",
+   "examplePt": "Abra o capô para verificar o óleo.",
+   "pron": "ka-PÓ — a força cai no 'pó' final, com acento escrito",
+   "curiosity": "Em espanhol 'capó' leva acento escrito e se usa também para o capô do carro."
+  },
+  "pr52-03": {
+   "word": "el tanque",
+   "translit": null,
+   "example": "¿Cuánto cuesta llenar el tanque de gasolina?",
+   "examplePt": "Quanto custa encher o tanque de gasolina?",
+   "pron": "TAN-ke — o 'qu' soa como 'k'",
+   "curiosity": "'Tanque' em espanhol também é o veículo militar blindado."
+  },
+  "pr52-04": {
+   "word": "la grasa",
+   "translit": null,
+   "example": "Mis manos terminaron llenas de grasa negra.",
+   "examplePt": "Minhas mãos ficaram cheias de graxa preta.",
+   "pron": "GRA-sa — o 'g' é duro e o 's' é suave, sem chiado",
+   "curiosity": "'Grasa' é a graxa de máquinas e também a gordura dos alimentos."
+  },
+  "pr52-05": {
+   "word": "el velocímetro",
+   "translit": null,
+   "example": "El velocímetro marca ochenta kilómetros por hora.",
+   "examplePt": "O velocímetro marca oitenta quilômetros por hora.",
+   "pron": "be-lo-SÍ-me-tro — o 'v' soa como 'b' e a força cai no 'sí'",
+   "curiosity": "Palavras terminadas em '-ómetro' levam acento: 'velocímetro', 'termómetro'."
+  },
+  "pr52-06": {
+   "word": "la bujía",
+   "translit": null,
+   "example": "La bujía enciende la mezcla dentro del motor.",
+   "examplePt": "A vela de ignição acende a mistura dentro do motor.",
+   "pron": "bu-RI-a — o 'j' é um 'rr' forte e o 'í' é a sílaba tônica",
+   "curiosity": "'Bujía' também era a unidade de intensidade luminosa, a 'vela'."
+  },
+  "pr52-07": {
+   "word": "el amortiguador",
+   "translit": null,
+   "example": "¿Por qué rebota tanto el amortiguador trasero?",
+   "examplePt": "Por que o amortecedor traseiro balança tanto?",
+   "pron": "a-mor-ti-gua-DOR — o 'gu' antes de 'a' soa 'gu' como em 'guarda'",
+   "curiosity": "Vem do verbo 'amortiguar', que significa suavizar ou reduzir um golpe."
+  },
+  "pr52-08": {
+   "word": "la llave de cruz",
+   "translit": null,
+   "example": "Con la llave de cruz aflojé la rueda.",
+   "examplePt": "Com a chave de roda afrouxei a roda.",
+   "pron": "YA-be de KRUS — o 'll' soa como 'i' e o 'v' como 'b'",
+   "curiosity": "'Llave' é chave de porta, de tubulação e até a tecla de um instrumento."
+  },
+  "pr53-01": {
+   "word": "el cono",
+   "translit": null,
+   "example": "Un cono naranja marca la zona peligrosa.",
+   "examplePt": "Um cone laranja marca a zona perigosa.",
+   "pron": "KÓ-no — o 'o' final é puro, sem virar 'u'",
+   "curiosity": "'Cono' também é a casquinha de sorvete em muitos países."
+  },
+  "pr53-02": {
+   "word": "el protector auditivo",
+   "translit": null,
+   "example": "El protector auditivo cuida tus oídos del ruido.",
+   "examplePt": "O protetor auricular cuida dos seus ouvidos do barulho.",
+   "pron": "pro-tek-TOR au-di-TI-bo — o 'v' soa como 'b'",
+   "curiosity": "'Oído' é o ouvido que escuta; 'oreja' é a orelha que se vê por fora."
+  },
+  "pr53-03": {
+   "word": "el visor",
+   "translit": null,
+   "example": "¡El visor del casco se empañó con la lluvia!",
+   "examplePt": "O visor do capacete embaçou com a chuva!",
+   "pron": "bi-SOR — o 'v' soa como 'b' e o 'r' final é suave",
+   "curiosity": "'Visor' vem de 'ver': é a peça transparente por onde se olha."
+  },
+  "pr53-04": {
+   "word": "la venda",
+   "translit": null,
+   "example": "La enfermera puso una venda en mi rodilla.",
+   "examplePt": "A enfermeira pôs uma atadura no meu joelho.",
+   "pron": "BEN-da — o 'v' soa como 'b'",
+   "curiosity": "Cuidado: 'venda' em espanhol é atadura; vender se diz 'venta'!"
+  },
+  "pr53-05": {
+   "word": "el cabestrillo",
+   "translit": null,
+   "example": "Llevó el brazo en cabestrillo durante un mes.",
+   "examplePt": "Ele levou o braço na tipoia por um mês.",
+   "pron": "ka-bes-TRI-yo — o 'll' soa como 'i' e o 'rr' não existe aqui",
+   "curiosity": "Vem de 'cabestro', a corda que prende a cabeça de um animal."
+  },
+  "pr53-06": {
+   "word": "el detector de humo",
+   "translit": null,
+   "example": "¿Funciona bien el detector de humo del pasillo?",
+   "examplePt": "O detector de fumaça do corredor funciona bem?",
+   "pron": "de-tek-TOR de U-mo — o 'h' de 'humo' é mudo",
+   "curiosity": "Em espanhol o 'h' nunca se pronuncia: 'humo' soa como 'umo'."
+  },
+  "pr53-07": {
+   "word": "el pararrayos",
+   "translit": null,
+   "example": "El pararrayos del edificio atrajo la tormenta.",
+   "examplePt": "O para-raios do prédio atraiu a tempestade.",
+   "pron": "pa-ra-RRA-yos — o 'rr' é forte e o 'y' soa como 'i'",
+   "curiosity": "'Pararrayos' não muda no plural: 'el pararrayos', 'los pararrayos'."
+  },
+  "pr53-08": {
+   "word": "el hidrante",
+   "translit": null,
+   "example": "Los bomberos conectaron la manguera al hidrante.",
+   "examplePt": "Os bombeiros conectaram a mangueira ao hidrante.",
+   "pron": "i-DRAN-te — o 'h' é mudo",
+   "curiosity": "Em vários países se diz também 'boca de incendio' para o hidrante."
+  },
+  "pr54-01": {
+   "word": "el botón",
+   "translit": null,
+   "example": "Se me cayó un botón de la camisa.",
+   "examplePt": "Caiu um botão da minha camisa.",
+   "pron": "bo-TÓN — o 'b' é suave e a força cai no 'tón'",
+   "curiosity": "'Botón' também é o broto de uma flor, e a flor se 'abotona' ao abrir."
+  },
+  "pr54-02": {
+   "word": "la cremallera",
+   "translit": null,
+   "example": "¿Se atascó la cremallera de tu mochila?",
+   "examplePt": "O zíper da sua mochila emperrou?",
+   "pron": "kre-ma-YE-ra — o 'll' soa como 'i' ou 'j' suave",
+   "curiosity": "No México e na Colômbia, se diz 'cierre' em vez de 'cremallera'."
+  },
+  "pr54-03": {
+   "word": "el alfiler",
+   "translit": null,
+   "example": "Un alfiler sujeta la tela antes de coser.",
+   "examplePt": "Um alfinete prende o tecido antes de costurar.",
+   "pron": "al-fi-LER — o 'r' final é bem curto",
+   "curiosity": "A frase 'prendido con alfileres' descreve algo mal-arranjado ou frágil."
+  },
+  "pr54-04": {
+   "word": "la cinta",
+   "translit": null,
+   "example": "Até la cinta roja alrededor del regalo.",
+   "examplePt": "Amarrei a fita vermelha ao redor do presente.",
+   "pron": "SIN-ta — o 'c' antes de 'i' soa como 's'",
+   "curiosity": "'Cinta' também é a fita métrica e a esteira de academia."
+  },
+  "pr54-05": {
+   "word": "el tejido de punto",
+   "translit": null,
+   "example": "Mi abuela hace un tejido de punto muy suave.",
+   "examplePt": "Minha avó faz um tricô muito macio.",
+   "pron": "te-JI-do de PUN-to — o 'j' é um 'rr' forte, como 'rato'",
+   "curiosity": "'Tejido' vem de 'tejer' e serve para tecidos e também para tecidos do corpo."
+  },
+  "pr54-06": {
+   "word": "el bordado",
+   "translit": null,
+   "example": "Este bordado tiene flores en cada esquina.",
+   "examplePt": "Este bordado tem flores em cada canto.",
+   "pron": "bor-DA-do — o 'd' entre vogais é bem suave",
+   "curiosity": "Na Espanha, 'te quedó bordado' quer dizer que ficou perfeito, feito com capricho."
+  },
+  "pr54-07": {
+   "word": "el cordón",
+   "translit": null,
+   "example": "¿Quién me ata el cordón del zapato?",
+   "examplePt": "Quem amarra o cadarço do sapato para mim?",
+   "pron": "kor-DÓN — a força cai no 'dón' final",
+   "curiosity": "'Cordón' é também o cordão umbilical: 'cordón umbilical'."
+  },
+  "pr54-08": {
+   "word": "el carrete",
+   "translit": null,
+   "example": "Sobró un carrete de hilo rojo en la caja.",
+   "examplePt": "Sobrou um carretel de linha vermelha na caixa.",
+   "pron": "ka-RRE-te — o 'rr' é forte, como em 'carro'",
+   "curiosity": "'Carrete' também é o rolo de filme das câmeras antigas."
+  },
+  "pr55-01": {
+   "word": "el aire acondicionado",
+   "translit": null,
+   "example": "¿Puedes encender el aire acondicionado, por favor?",
+   "examplePt": "Você pode ligar o ar-condicionado, por favor?",
+   "pron": "AI-re a-kon-di-sio-NA-do — 'ai' é um ditongo só e o 'c' final soa como 'k'",
+   "curiosity": "Em conversa, muita gente abrevia: 'el aire' já basta para pedir o ar-condicionado."
+  },
+  "pr55-02": {
+   "word": "la calefacción",
+   "translit": null,
+   "example": "La calefacción mantiene tibia toda la casa.",
+   "examplePt": "O aquecedor mantém a casa toda morna.",
+   "pron": "ka-le-fak-SIÓN — o 'cc' soa como 'k' + 's'",
+   "curiosity": "Palavras em '-ción' são sempre femininas: 'la calefacción', 'la canción'."
+  },
+  "pr55-03": {
+   "word": "la lámpara de araña",
+   "translit": null,
+   "example": "Una lámpara de araña cuelga sobre la mesa.",
+   "examplePt": "Um lustre pende sobre a mesa.",
+   "pron": "LÁM-pa-ra de a-RA-nya — o 'ñ' soa como 'nh' de 'ninho'",
+   "curiosity": "Em espanhol o lustre é chamado de 'lámpara de araña' porque lembra uma aranha."
+  },
+  "pr55-04": {
+   "word": "la turbina",
+   "translit": null,
+   "example": "La turbina gira con la fuerza del viento.",
+   "examplePt": "A turbina gira com a força do vento.",
+   "pron": "tur-BI-na — o 'b' é suave e a força cai no 'bi'",
+   "curiosity": "'Turbina' vem do latim 'turbo', que significa redemoinho ou pião."
+  },
+  "pr55-05": {
+   "word": "el radar",
+   "translit": null,
+   "example": "¿El radar detecta aviones a gran distancia?",
+   "examplePt": "O radar detecta aviões a grande distância?",
+   "pron": "ra-DAR — o 'r' inicial é forte e o final é curto",
+   "curiosity": "'Radar' é uma sigla inglesa que virou palavra comum, como 'láser'."
+  },
+  "pr55-06": {
+   "word": "el router",
+   "translit": null,
+   "example": "Reinicia el router si falla la conexión.",
+   "examplePt": "Reinicie o roteador se a conexão falhar.",
+   "pron": "RRÁU-ter — o 'r' inicial é forte, como em 'rato'",
+   "curiosity": "Na América Latina também se usa 'enrutador' em vez de 'router'."
+  },
+  "pr55-07": {
+   "word": "la extensión",
+   "translit": null,
+   "example": "Necesito una extensión más larga para el ventilador.",
+   "examplePt": "Preciso de uma extensão mais comprida para o ventilador.",
+   "pron": "eks-ten-SIÓN — o 'x' soa como 'ks'",
+   "curiosity": "'Extensión' é também o ramal de telefone e a extensão de um arquivo."
+  },
+  "pr55-08": {
+   "word": "el reflector",
+   "translit": null,
+   "example": "El reflector ilumina todo el campo de fútbol.",
+   "examplePt": "O holofote ilumina todo o campo de futebol.",
+   "pron": "rre-flek-TOR — o 'r' inicial é forte, como em 'rato'",
+   "curiosity": "'Reflector' vem de 'reflejar': a luz bate no espelho e vai longe."
+  },
+  "pr56-01": {
+   "word": "el hervidor",
+   "translit": null,
+   "example": "El hervidor silba cuando el agua hierve.",
+   "examplePt": "O bule apita quando a água ferve.",
+   "pron": "er-bi-DOR — o 'h' é mudo e o 'v' soa como 'b'",
+   "curiosity": "'Hervidor' vem de 'hervir', ferver, e o 'h' não se pronuncia."
+  },
+  "pr56-02": {
+   "word": "la bodega",
+   "translit": null,
+   "example": "Guardan el vino en una bodega fresca.",
+   "examplePt": "Eles guardam o vinho numa adega fresca.",
+   "pron": "bo-DE-ga — o 'd' entre vogais é bem suave",
+   "curiosity": "Na América Latina, 'bodega' também é a mercearia do bairro."
+  },
+  "pr56-03": {
+   "word": "la copa",
+   "translit": null,
+   "example": "¿Quién brindó con esta copa de cristal?",
+   "examplePt": "Quem brindou com esta taça de cristal?",
+   "pron": "KO-pa — o 'o' é puro, sem virar 'u'",
+   "curiosity": "'Copa' também é a copa de uma árvore e a Copa do Mundo de futebol."
+  },
+  "pr56-04": {
+   "word": "la bandeja",
+   "translit": null,
+   "example": "El camarero lleva la bandeja con cuidado.",
+   "examplePt": "O garçom leva a bandeja com cuidado.",
+   "pron": "ban-DE-ja — o 'j' é um 'rr' forte, como em 'rato'",
+   "curiosity": "'Bandeja' também é o 'plato' típico da Colômbia, a 'bandeja paisa'."
+  },
+  "pr56-05": {
+   "word": "el sacacorchos",
+   "translit": null,
+   "example": "Sin el sacacorchos no abrimos la botella.",
+   "examplePt": "Sem o saca-rolhas não abrimos a garrafa.",
+   "pron": "sa-ka-KOR-chos — 'ch' soa como o 'tch' de 'tchau'",
+   "curiosity": "A palavra junta 'saca' e 'corchos' e fica igual no singular e no plural."
+  },
+  "pr56-06": {
+   "word": "la estufa",
+   "translit": null,
+   "example": "¿Quién apagó la estufa de la cocina?",
+   "examplePt": "Quem apagou o fogão da cozinha?",
+   "pron": "es-TU-fa — o 'e' inicial é puro, sem 'i' antes",
+   "curiosity": "No México e na Colômbia, 'estufa' é o fogão; em outros países é um aquecedor."
+  },
+  "pr56-07": {
+   "word": "el pilón",
+   "translit": null,
+   "example": "El chef muele el ajo en el pilón.",
+   "examplePt": "O chef soca o alho no pilão.",
+   "pron": "pi-LÓN — a força cai no 'lón', com acento escrito",
+   "curiosity": "'Pilón' vem de 'pilar', verbo que significa golpear no pilão para moer."
+  },
+  "pr56-08": {
+   "word": "el barril",
+   "translit": null,
+   "example": "Un barril de roble guarda el vino añejo.",
+   "examplePt": "Um barril de carvalho guarda o vinho envelhecido.",
+   "pron": "ba-RRIL — o 'rr' é forte e a força cai no 'rril'",
+   "curiosity": "'Barril' também é a medida do petróleo em todo o mundo."
+  },
+  "pr57-01": {
+   "word": "la baguette",
+   "translit": null,
+   "example": "La baguette crujiente huele a recién horneado.",
+   "examplePt": "A baguete crocante cheira a recém-assado.",
+   "pron": "ba-GUET — o 'gu' soa como 'g' de 'gato'",
+   "curiosity": "Palavra francesa que significa 'vareta'; o pão tem a forma de uma vara."
+  },
+  "pr57-02": {
+   "word": "el brioche",
+   "translit": null,
+   "example": "¿Quieres un brioche con mermelada de fresa?",
+   "examplePt": "Quer um brioche com geleia de morango?",
+   "pron": "bri-OCH — o 'ch' final é como 'tch'",
+   "curiosity": "'Brioche' é um pão macio feito com manteiga e ovos, de origem francesa."
+  },
+  "pr57-03": {
+   "word": "el panettone",
+   "translit": null,
+   "example": "El panettone aparece en las mesas de Navidad.",
+   "examplePt": "O panetone aparece nas mesas de Natal.",
+   "pron": "pa-ne-TO-ne — o 'tt' dobrado é lido como um 't' só",
+   "curiosity": "'Panettone' veio do italiano e é um clássico de Natal em vários países latino-americanos."
+  },
+  "pr57-04": {
+   "word": "la rosquilla",
+   "translit": null,
+   "example": "La rosquilla de chocolate tiene colores encima.",
+   "examplePt": "A rosquinha de chocolate tem cores por cima.",
+   "pron": "rros-KI-ya — o 'rr' inicial é forte e o 'll' soa como 'i'",
+   "curiosity": "'Rosquilla' é diminutivo de 'rosca', e o formato lembra um anel."
+  },
+  "pr57-05": {
+   "word": "el brownie",
+   "translit": null,
+   "example": "Comimos un brownie caliente con helado.",
+   "examplePt": "Comemos um brownie quente com sorvete.",
+   "pron": "BRAU-ni — o 'ow' inglês vira 'au' em espanhol",
+   "curiosity": "'Brownie' é um empréstimo do inglês, que mantém a grafia original."
+  },
+  "pr57-06": {
+   "word": "la mousse",
+   "translit": null,
+   "example": "¿Prefieres mousse de limón o de chocolate?",
+   "examplePt": "Prefere mousse de limão ou de chocolate?",
+   "pron": "MUS — o 'ou' francês soa como 'u' e o 'e' final é mudo",
+   "curiosity": "Em espanhol existem as duas grafias: 'mousse' e 'mus'."
+  },
+  "pr57-07": {
+   "word": "la rebanada",
+   "translit": null,
+   "example": "Corta una rebanada gruesa de pan fresco.",
+   "examplePt": "Corte uma fatia grossa de pão fresco.",
+   "pron": "rre-ba-NA-da — o 'rr' inicial é forte",
+   "curiosity": "'Rebanada' vem de 'rebanar', cortar em fatias finas."
+  },
+  "pr57-08": {
+   "word": "el bagel",
+   "translit": null,
+   "example": "Pidió un bagel con queso crema.",
+   "examplePt": "Ele pediu um bagel com cream cheese.",
+   "pron": "BEI-guel — o 'g' é duro, como em 'gato'",
+   "curiosity": "O 'bagel' tem um buraco no meio e é cozido na água antes de assar."
+  },
+  "pr58-01": {
+   "word": "el salmón",
+   "translit": null,
+   "example": "El salmón nada contra la corriente del río.",
+   "examplePt": "O salmão nada contra a correnteza do rio.",
+   "pron": "sal-MÓN — a força cai no 'món', com acento escrito",
+   "curiosity": "Os salmões sobem os rios para voltar ao lugar onde nasceram."
+  },
+  "pr58-02": {
+   "word": "el mejillón",
+   "translit": null,
+   "example": "¿Cuántos mejillones caben en esta olla?",
+   "examplePt": "Quantos mexilhões cabem nesta panela?",
+   "pron": "me-ji-YÓN — o 'j' é um 'rr' forte e o 'll' soa como 'i'",
+   "curiosity": "O plural perde o acento: 'mejillón' vira 'mejillones'."
+  },
+  "pr58-03": {
+   "word": "el filete de res",
+   "translit": null,
+   "example": "Asaron un filete de res en la parrilla.",
+   "examplePt": "Assaram um filé de carne na grelha.",
+   "pron": "fi-LE-te de RRES — o 'rr' inicial é forte",
+   "curiosity": "Na América Latina 'res' é a carne bovina; na Espanha, 'ternera' ou 'vaca'."
+  },
+  "pr58-04": {
+   "word": "el chorizo",
+   "translit": null,
+   "example": "El chorizo chisporrotea sobre la brasa.",
+   "examplePt": "A linguiça chia sobre a brasa.",
+   "pron": "cho-RI-so — o 'z' soa como 's' na América Latina",
+   "curiosity": "Em espanhol, 'chorizo' é uma linguiça temperada com pimentão em pó."
+  },
+  "pr58-05": {
+   "word": "el muslo de pollo",
+   "translit": null,
+   "example": "Mi hermano devoró tres muslos de pollo.",
+   "examplePt": "Meu irmão devorou três coxas de frango.",
+   "pron": "MUS-lo de PO-yo — o 'll' soa como 'i' ou 'j' suave",
+   "curiosity": "'Muslo' é a coxa das aves e também a parte do corpo humano."
+  },
+  "pr58-06": {
+   "word": "el tocino",
+   "translit": null,
+   "example": "El tocino se dora en la sartén.",
+   "examplePt": "O toucinho dora na frigideira.",
+   "pron": "to-SI-no — o 'c' antes de 'i' soa como 's'",
+   "curiosity": "Em alguns países, 'tocino' é bacon; outros dizem 'panceta'."
+  },
+  "pr58-07": {
+   "word": "el atún",
+   "translit": null,
+   "example": "¿Compraste atún en lata para el almuerzo?",
+   "examplePt": "Você comprou atum em lata para o almoço?",
+   "pron": "a-TÚN — a força cai no 'tún', com acento escrito",
+   "curiosity": "O plural é 'atunes': a palavra perde o acento escrito."
+  },
+  "pr58-08": {
+   "word": "el salami",
+   "translit": null,
+   "example": "Pon una rodaja de salami en la pizza.",
+   "examplePt": "Ponha uma rodela de salame na pizza.",
+   "pron": "sa-LA-mi — o 'a' é aberto e o 'i' final é bem claro",
+   "curiosity": "'Salami' vem do italiano e em espanhol se usa muito no singular."
+  },
+  "pr59-01": {
+   "word": "la trufa de chocolate",
+   "translit": null,
+   "example": "La trufa de chocolate se derrite en la boca.",
+   "examplePt": "A trufa de chocolate derrete na boca.",
+   "pron": "TRU-fa — o 'u' é puro, sem virar 'o'",
+   "curiosity": "'Trufa' é também um cogumelo caro que cresce debaixo da terra."
+  },
+  "pr59-02": {
+   "word": "el algodón de azúcar",
+   "translit": null,
+   "example": "¡Compré un algodón de azúcar rosado en la feria!",
+   "examplePt": "Comprei um algodão-doce rosa na feira!",
+   "pron": "al-go-DÓN de a-SÚ-kar — o 'z' soa como 's'",
+   "curiosity": "Em espanhol, 'algodón' é o do campo e também o que se usa em curativos."
+  },
+  "pr59-03": {
+   "word": "el omelette",
+   "translit": null,
+   "example": "El omelette lleva queso y jamón.",
+   "examplePt": "A omelete leva queijo e presunto.",
+   "pron": "o-me-LET — o 'e' final soa como 'ét'",
+   "curiosity": "Na Espanha chamam de 'tortilla francesa'; no México, 'omelette' mesmo."
+  },
+  "pr59-04": {
+   "word": "la yema",
+   "translit": null,
+   "example": "Separa la yema de la clara con cuidado.",
+   "examplePt": "Separe a gema da clara com cuidado.",
+   "pron": "YE-ma — o 'y' soa como 'i' forte",
+   "curiosity": "'Yema' também é a parte da ponta do dedo e o botão de uma planta."
+  },
+  "pr59-05": {
+   "word": "la crema de leche",
+   "translit": null,
+   "example": "¿Echamos crema de leche al postre?",
+   "examplePt": "Colocamos creme de leite na sobremesa?",
+   "pron": "KRE-ma de LE-che — o 'ch' soa como 'tch' de 'tchau'",
+   "curiosity": "'Crema' também é a pomada para a pele e o creme das sopas."
+  },
+  "pr59-06": {
+   "word": "la compota",
+   "translit": null,
+   "example": "Mi tía prepara compota de manzana casera.",
+   "examplePt": "Minha tia prepara compota de maçã caseira.",
+   "pron": "kom-PO-ta — o 'o' é puro e a força cai no 'po'",
+   "curiosity": "'Compota' vem do latim 'composita', algo composto e misturado."
+  },
+  "pr59-07": {
+   "word": "el queso crema",
+   "translit": null,
+   "example": "El queso crema se unta sobre el pan.",
+   "examplePt": "O requeijão cremoso se passa sobre o pão.",
+   "pron": "KE-so KRE-ma — o 'qu' soa como 'k'",
+   "curiosity": "O 'queso' é masculino, mas 'leche' e 'crema' são femininas."
+  },
+  "pr59-08": {
+   "word": "el caramelo",
+   "translit": null,
+   "example": "Cubre el flan con caramelo líquido.",
+   "examplePt": "Cubra o pudim com caramelo líquido.",
+   "pron": "ka-ra-ME-lo — a força cai no 'me'",
+   "curiosity": "'Caramelo' também é a bala dura em muitos países da América Latina."
+  },
+  "pr60-01": {
+   "word": "el calabacín",
+   "translit": null,
+   "example": "¿Qué cocinas con el calabacín de la huerta?",
+   "examplePt": "O que você cozinha com a abobrinha da horta?",
+   "pron": "ka-la-ba-SIN — o 'c' final soa como 's'",
+   "curiosity": "Em várias regiões, 'calabacín' é chamado de 'zapallito' ou 'calabacita'."
+  },
+  "pr60-02": {
+   "word": "el repollo",
+   "translit": null,
+   "example": "El repollo crece apretado en capas verdes.",
+   "examplePt": "O repolho cresce apertado em camadas verdes.",
+   "pron": "rre-PO-yo — o 'll' soa como 'i' ou 'j' suave",
+   "curiosity": "'Repollo' é o repolho; a couve-flor em espanhol é 'coliflor'."
+  },
+  "pr60-03": {
+   "word": "la yuca",
+   "translit": null,
+   "example": "La yuca hervida es un plato típico del Caribe.",
+   "examplePt": "A mandioca cozida é um prato típico do Caribe.",
+   "pron": "YU-ka — o 'y' soa como 'i' forte",
+   "curiosity": "'Yuca' é a mandioca, a raiz da qual também se faz a tapioca."
+  },
+  "pr60-04": {
+   "word": "el pimiento",
+   "translit": null,
+   "example": "El pimiento rojo es más dulce que el verde.",
+   "examplePt": "O pimentão vermelho é mais doce que o verde.",
+   "pron": "pi-MIEN-to — o 'ie' é um ditongo só, como 'iên'",
+   "curiosity": "'Pimiento' vem de 'pimienta', a pimenta, mas é bem menos picante."
+  },
+  "pr60-05": {
+   "word": "la arveja",
+   "translit": null,
+   "example": "¿Cuántas arvejas caben en una vaina?",
+   "examplePt": "Quantas ervilhas cabem em uma vagem?",
+   "pron": "ar-BE-ja — o 'j' é um 'rr' forte e o 'v' soa como 'b'",
+   "curiosity": "Na Espanha se diz 'guisante' ou 'chícharo' no México."
+  },
+  "pr60-06": {
+   "word": "la espinaca",
+   "translit": null,
+   "example": "Popeye comía espinaca para ganar fuerza.",
+   "examplePt": "O Popeye comia espinafre para ganhar força.",
+   "pron": "es-pi-NA-ka — o 'e' inicial é puro, sem 'i' antes",
+   "curiosity": "Em espanhol, 'espinaca' é feminina e costuma aparecer no plural: 'las espinacas'."
+  },
+  "pr60-07": {
+   "word": "el ñame",
+   "translit": null,
+   "example": "Hoy cocinamos ñame con un poco de sal.",
+   "examplePt": "Hoje cozinhamos inhame com um pouco de sal.",
+   "pron": "NHA-me — o 'ñ' soa como 'nh' de 'ninho'",
+   "curiosity": "Poucas palavras começam com 'ñ', como 'ñame', 'ñu' e 'ñandú'."
+  },
+  "pr60-08": {
+   "word": "el puerro",
+   "translit": null,
+   "example": "El puerro da buen sabor a la sopa.",
+   "examplePt": "O alho-poró dá bom sabor à sopa.",
+   "pron": "PUE-rro — o 'ue' é um ditongo e o 'rr' é forte",
+   "curiosity": "'Puerro' parece 'perro', o cachorro: um 'u' muda tudo!"
+  },
+  "pr61-01": {
+   "word": "la pista",
+   "translit": null,
+   "example": "El avión corre por la pista antes de despegar.",
+   "examplePt": "O avião corre pela pista antes de decolar.",
+   "pron": "PIS-ta — o 's' antes de 't' é suave",
+   "curiosity": "'Pista' também é uma dica policial e o lugar onde se dança."
+  },
+  "pr61-02": {
+   "word": "la torre de control",
+   "translit": null,
+   "example": "¿Quién habla con la torre de control?",
+   "examplePt": "Quem fala com a torre de controle?",
+   "pron": "TO-rre de kon-TROL — o 'rr' é forte, como em 'carro'",
+   "curiosity": "'Control' leva a força na última sílaba e não tem acento: kon-TROL."
+  },
+  "pr61-03": {
+   "word": "el jet",
+   "translit": null,
+   "example": "Un jet privado aterrizó sobre la pista corta.",
+   "examplePt": "Um jato particular pousou na pista curta.",
+   "pron": "YET — o 'j' é um 'rr' forte, bem aspirado",
+   "curiosity": "A palavra vem do inglês e é bem usada em espanhol para o avião a jato."
+  },
+  "pr61-04": {
+   "word": "el planeador",
+   "translit": null,
+   "example": "El planeador flota sin ningún motor.",
+   "examplePt": "O planador flutua sem motor algum.",
+   "pron": "pla-ne-a-DOR — o 'ea' soa em duas sílabas: 'ne-a'",
+   "curiosity": "'Planeador' vem de 'planear': voar sem bater as asas nem usar motor."
+  },
+  "pr61-05": {
+   "word": "el dirigible",
+   "translit": null,
+   "example": "El dirigible navega suave por el cielo azul.",
+   "examplePt": "O dirigível navega suave pelo céu azul.",
+   "pron": "di-ri-JI-ble — o 'g' antes de 'i' soa como 'rr' aspirado",
+   "curiosity": "'Dirigible' vem de 'dirigir': é um balão que se pode controlar."
+  },
+  "pr61-06": {
+   "word": "la tarjeta de embarque",
+   "translit": null,
+   "example": "¿Dónde dejaste la tarjeta de embarque?",
+   "examplePt": "Onde você deixou o cartão de embarque?",
+   "pron": "tar-JE-ta de em-BAR-ke — o 'j' é um 'rr' aspirado",
+   "curiosity": "'Embarcar' vem de 'barco', mesmo quando se vai de avião."
+  },
+  "pr61-07": {
+   "word": "la cinta de equipaje",
+   "translit": null,
+   "example": "La cinta de equipaje gira con las maletas.",
+   "examplePt": "A esteira de bagagem gira com as malas.",
+   "pron": "SIN-ta de e-ki-PA-je — o 'qu' soa como 'k'",
+   "curiosity": "'Equipaje' é incontável em muitos contextos: 'mucho equipaje', nunca 'equipajes'."
+  },
+  "pr61-08": {
+   "word": "la puerta de embarque",
+   "translit": null,
+   "example": "La puerta de embarque cierra en diez minutos.",
+   "examplePt": "O portão de embarque fecha em dez minutos.",
+   "pron": "PUER-ta de em-BAR-ke — o 'ue' é um ditongo só",
+   "curiosity": "'Puerta' é a porta; 'portón' é o portão grande de uma casa."
+  },
+  "pr62-01": {
+   "word": "el peaje",
+   "translit": null,
+   "example": "¿Cuánto cuesta pagar el peaje de la autopista?",
+   "examplePt": "Quanto custa pagar o pedágio da rodovia?",
+   "pron": "pe-A-je — o 'j' é um 'rr' aspirado e 'e-a' formam duas sílabas",
+   "curiosity": "'Peaje' é masculino e termina em '-aje', como 'viaje' e 'garaje'."
+  },
+  "pr62-02": {
+   "word": "el paso peatonal",
+   "translit": null,
+   "example": "Los niños cruzan por el paso peatonal.",
+   "examplePt": "As crianças cruzam pela faixa de pedestres.",
+   "pron": "PA-so pe-a-to-NAL — 'e-a' são duas sílabas separadas",
+   "curiosity": "Na Espanha, a faixa de pedestres é 'paso de cebra', em alusão às listras da zebra."
+  },
+  "pr62-03": {
+   "word": "la bocina",
+   "translit": null,
+   "example": "La bocina del camión suena muy fuerte.",
+   "examplePt": "A buzina do caminhão soa muito forte.",
+   "pron": "bo-SI-na — o 'c' antes de 'i' soa como 's'",
+   "curiosity": "'Bocina' também é uma corneta antiga, usada para ampliar a voz."
+  },
+  "pr62-04": {
+   "word": "el retrovisor",
+   "translit": null,
+   "example": "Ajusta el retrovisor antes de arrancar.",
+   "examplePt": "Ajuste o retrovisor antes de arrancar.",
+   "pron": "rre-tro-bi-SOR — o 'v' soa como 'b' e o 'rr' inicial é forte",
+   "curiosity": "'Retro' quer dizer 'para trás' e 'visor' vem de 'ver': ver atrás."
+  },
+  "pr62-05": {
+   "word": "la combi",
+   "translit": null,
+   "example": "La combi azul recorre todo el barrio.",
+   "examplePt": "A kombi azul percorre todo o bairro.",
+   "pron": "KOM-bi — o 'o' é puro e o 'b' é suave",
+   "curiosity": "No México e no Peru, 'combi' é também um micro-ônibus de transporte público."
+  },
+  "pr62-06": {
+   "word": "la camioneta",
+   "translit": null,
+   "example": "¿Cabe todo en la camioneta de mi tío?",
+   "examplePt": "Cabe tudo na caminhonete do meu tio?",
+   "pron": "ka-mio-NE-ta — o 'io' é um ditongo",
+   "curiosity": "'Camioneta' é o diminutivo de 'camión', caminhão pequeno."
+  },
+  "pr62-07": {
+   "word": "el todoterreno",
+   "translit": null,
+   "example": "El todoterreno sube sin problema por el barro.",
+   "examplePt": "O jipe sobe sem problema pela lama.",
+   "pron": "to-do-te-RRE-no — o 'rr' é forte, como em 'carro'",
+   "curiosity": "A palavra junta 'todo' e 'terreno': um carro para qualquer terreno."
+  },
+  "pr62-08": {
+   "word": "el freno",
+   "translit": null,
+   "example": "Pisé el freno justo a tiempo.",
+   "examplePt": "Pisei no freio bem a tempo.",
+   "pron": "FRE-no — o 'r' depois de 'f' é suave e curto",
+   "curiosity": "'Freno' em espanhol também é a parte da boca do cavalo, onde vai o freio."
+  },
+  "pr63-01": {
+   "word": "el yate",
+   "translit": null,
+   "example": "El yate blanco brilla bajo el sol.",
+   "examplePt": "O iate branco brilha sob o sol.",
+   "pron": "YA-te — o 'y' soa como 'i' forte, quase 'iá-te'",
+   "curiosity": "'Yate' veio do inglês 'yacht', mas o espanhol simplificou a grafia."
+  },
+  "pr63-02": {
+   "word": "la balsa",
+   "translit": null,
+   "example": "Cruzamos el río sobre una balsa de troncos.",
+   "examplePt": "Cruzamos o rio sobre uma jangada de troncos.",
+   "pron": "BAL-sa — o 'l' final da sílaba é suave",
+   "curiosity": "'Balsa' também é o nome de uma árvore muito leve, a madeira de balsa."
+  },
+  "pr63-03": {
+   "word": "el transatlántico",
+   "translit": null,
+   "example": "¡El transatlántico tiene piscina y teatro!",
+   "examplePt": "O transatlântico tem piscina e teatro!",
+   "pron": "trans-at-LAN-ti-ko — o 'c' antes de 'o' soa como 'k'",
+   "curiosity": "'Trans-' quer dizer 'através': cruza o Atlântico de um lado ao outro."
+  },
+  "pr63-04": {
+   "word": "el rickshaw",
+   "translit": null,
+   "example": "El rickshaw avanza entre la multitud.",
+   "examplePt": "O riquixá avança entre a multidão.",
+   "pron": "RIK-shô — o 'sh' é como 'ch' de 'chuva'",
+   "curiosity": "O 'rickshaw' é um veículo pequeno, puxado a pé ou com motor, comum na Ásia."
+  },
+  "pr63-05": {
+   "word": "la calesa",
+   "translit": null,
+   "example": "Una calesa tirada por caballos llegó al palacio.",
+   "examplePt": "Uma charrete puxada por cavalos chegou ao palácio.",
+   "pron": "ka-LE-sa — o 's' é suave, sem chiado",
+   "curiosity": "A 'calesa' é uma carruagem leve e aberta, de duas ou quatro rodas."
+  },
+  "pr63-06": {
+   "word": "el andén",
+   "translit": null,
+   "example": "¿Desde qué andén sale el tren?",
+   "examplePt": "De qual plataforma sai o trem?",
+   "pron": "an-DÉN — a força cai no 'dén', com acento escrito",
+   "curiosity": "Na Colômbia, 'andén' também é a calçada da rua."
+  },
+  "pr63-07": {
+   "word": "el vagón",
+   "translit": null,
+   "example": "El último vagón del tren va casi vacío.",
+   "examplePt": "O último vagão do trem vai quase vazio.",
+   "pron": "ba-GÓN — o 'v' soa como 'b' e o 'g' é duro",
+   "curiosity": "'Vagón' vem do inglês 'wagon' e é masculino em espanhol."
+  },
+  "pr63-08": {
+   "word": "la góndola",
+   "translit": null,
+   "example": "La góndola desliza por los canales de Venecia.",
+   "examplePt": "A gôndola desliza pelos canais de Veneza.",
+   "pron": "GÓN-do-la — a força cai no 'gón', com acento escrito",
+   "curiosity": "Em vários países, 'góndola' é a prateleira do supermercado!"
+  },
+  "pr64-01": {
+   "word": "la posada",
+   "translit": null,
+   "example": "Dormimos en una posada pequeña y acogedora.",
+   "examplePt": "Dormimos numa pousada pequena e aconchegante.",
+   "pron": "po-SA-da — o 's' entre vogais soa como 's' normal",
+   "curiosity": "'Posada' também é a festa de Natal mexicana, as 'posadas'."
+  },
+  "pr64-02": {
+   "word": "el albergue",
+   "translit": null,
+   "example": "Mochileros comparten cuarto en el albergue.",
+   "examplePt": "Mochileiros dividem quarto no albergue.",
+   "pron": "al-BER-ge — o 'g' antes de 'e' soa como 'rr' aspirado",
+   "curiosity": "'Albergue' também é um abrigo para quem precisa de teto."
+  },
+  "pr64-03": {
+   "word": "el complejo turístico",
+   "translit": null,
+   "example": "El complejo turístico tiene playa privada.",
+   "examplePt": "O resort tem praia privativa.",
+   "pron": "kom-PLE-jo tu-RIS-ti-ko — o 'j' é um 'rr' aspirado",
+   "curiosity": "'Complejo' é adjetivo (difícil) e também substantivo (um conjunto de edifícios)."
+  },
+  "pr64-04": {
+   "word": "el frigobar",
+   "translit": null,
+   "example": "¿Hay agua fría en el frigobar?",
+   "examplePt": "Tem água gelada no frigobar?",
+   "pron": "fri-go-BAR — o 'g' é duro, como em 'gato'",
+   "curiosity": "'Frigobar' junta 'frigorífico' e 'bar': uma geladeira pequena do quarto."
+  },
+  "pr64-05": {
+   "word": "el souvenir",
+   "translit": null,
+   "example": "Compré un souvenir para mi abuela.",
+   "examplePt": "Comprei um souvenir para minha avó.",
+   "pron": "su-be-NIR — o 'v' soa como 'b' e o 'r' é curto",
+   "curiosity": "'Souvenir' é palavra francesa; em espanhol também se diz 'recuerdo'."
+  },
+  "pr64-06": {
+   "word": "la postal",
+   "translit": null,
+   "example": "¿Cuándo llega la postal que enviaste?",
+   "examplePt": "Quando chega o cartão-postal que você enviou?",
+   "pron": "pos-TAL — a força cai no 'tal' final",
+   "curiosity": "'Postal' é feminino aqui, mas também é adjetivo: 'servicio postal', serviço de correio."
+  },
+  "pr64-07": {
+   "word": "la excursión",
+   "translit": null,
+   "example": "La excursión empieza temprano, a las seis.",
+   "examplePt": "A excursão começa cedo, às seis.",
+   "pron": "eks-kur-SIÓN — o 'x' soa como 'ks'",
+   "curiosity": "'Excursión' é feminina, como todas as palavras terminadas em '-sión'."
+  },
+  "pr64-08": {
+   "word": "el mirador",
+   "translit": null,
+   "example": "Desde el mirador se ve todo el valle.",
+   "examplePt": "Do mirante se vê todo o vale.",
+   "pron": "mi-ra-DOR — o 'r' final é curto",
+   "curiosity": "'Mirador' vem de 'mirar': é o lugar para olhar a paisagem."
+  },
+  "pr65-01": {
+   "word": "la laptop",
+   "translit": null,
+   "example": "Mi laptop se apaga si no la cargo.",
+   "examplePt": "Meu laptop desliga se eu não carrego.",
+   "pron": "LAP-top — o 'p' final é leve, quase sem som",
+   "curiosity": "Na Espanha, usam 'portátil'; na América Latina, 'laptop' ou 'computadora portátil'."
+  },
+  "pr65-02": {
+   "word": "la tableta",
+   "translit": null,
+   "example": "La tableta cabe perfecto en mi mochila.",
+   "examplePt": "O tablet cabe perfeitamente na minha mochila.",
+   "pron": "ta-BLE-ta — o 'b' é suave",
+   "curiosity": "'Tableta' também é a barra de chocolate e a pastilha de remédio."
+  },
+  "pr65-03": {
+   "word": "el monitor",
+   "translit": null,
+   "example": "¿Cuántas pulgadas tiene este monitor?",
+   "examplePt": "Quantas polegadas tem este monitor?",
+   "pron": "mo-ni-TOR — o 'r' final é curto",
+   "curiosity": "'Monitor' também é o aluno que ajuda os outros em algumas escolas."
+  },
+  "pr65-04": {
+   "word": "la cámara web",
+   "translit": null,
+   "example": "La cámara web no enfoca bien mi cara.",
+   "examplePt": "A webcam não foca bem meu rosto.",
+   "pron": "KÁ-ma-ra UEB — o 'w' soa como 'u'",
+   "curiosity": "'Cámara' leva acento na 1ª sílaba e também significa câmara de deputados."
+  },
+  "pr65-05": {
+   "word": "la tarjeta de memoria",
+   "translit": null,
+   "example": "Esta tarjeta de memoria guarda mil fotos.",
+   "examplePt": "Este cartão de memória guarda mil fotos.",
+   "pron": "tar-JE-ta de me-MO-ria — o 'j' é um 'rr' aspirado",
+   "curiosity": "'Memoria' é a capacidade de lembrar; 'memorias' no plural são os livros de recordações."
+  },
+  "pr65-06": {
+   "word": "la consola",
+   "translit": null,
+   "example": "Mi hermano juega con la consola todo el fin de semana.",
+   "examplePt": "Meu irmão joga com o console o fim de semana todo.",
+   "pron": "kon-SO-la — o 's' é suave, sem chiado",
+   "curiosity": "Em espanhol, 'consola' (feminino) é o console de jogos; 'consolar' é dar consolo."
+  },
+  "pr65-07": {
+   "word": "el reloj inteligente",
+   "translit": null,
+   "example": "El reloj inteligente cuenta mis pasos cada día.",
+   "examplePt": "O smartwatch conta meus passos todo dia.",
+   "pron": "rre-LOJ in-te-li-JEN-te — 'j' e 'g' soam como 'rr' aspirado",
+   "curiosity": "'Reloj' termina em 'j', algo raro em espanhol; o plural é 'relojes'."
+  },
+  "pr65-08": {
+   "word": "el parlante",
+   "translit": null,
+   "example": "¿Puedes subir el volumen del parlante?",
+   "examplePt": "Você pode aumentar o volume da caixa de som?",
+   "pron": "par-LAN-te — o 'r' em 'par' é suave",
+   "curiosity": "Na Espanha se diz 'altavoz'; na América Latina, 'parlante' ou 'bocina'."
+  },
+  "pr66-01": {
+   "word": "el servidor",
+   "translit": null,
+   "example": "El servidor se cayó y nadie pudo entrar.",
+   "examplePt": "O servidor caiu e ninguém conseguiu entrar.",
+   "pron": "ser-bi-DOR — o 'v' soa como 'b'",
+   "curiosity": "'Servidor' também é quem serve: 'servidor público' trabalha para o Estado."
+  },
+  "pr66-02": {
+   "word": "el navegador",
+   "translit": null,
+   "example": "¿Qué navegador usas para ver videos?",
+   "examplePt": "Que navegador você usa para ver vídeos?",
+   "pron": "na-be-ga-DOR — o 'v' soa como 'b' e o 'g' é duro",
+   "curiosity": "'Navegar' vem de 'nave'; por isso se 'navega' também na internet."
+  },
+  "pr66-03": {
+   "word": "la descarga",
+   "translit": null,
+   "example": "La descarga tarda porque el archivo pesa mucho.",
+   "examplePt": "O download demora porque o arquivo é pesado.",
+   "pron": "des-KAR-ga — o 'c' antes de 'a' soa como 'k'",
+   "curiosity": "'Descarga' é também a descarga elétrica e a do vaso sanitário."
+  },
+  "pr66-04": {
+   "word": "el antivirus",
+   "translit": null,
+   "example": "Instalé un antivirus para proteger mi computadora.",
+   "examplePt": "Instalei um antivírus para proteger meu computador.",
+   "pron": "an-ti-BI-rus — o 'v' soa como 'b'",
+   "curiosity": "'Virus' leva a força no 'vi', sem acento escrito, e não muda no plural: 'los virus'."
+  },
+  "pr66-05": {
+   "word": "el hacker",
+   "translit": null,
+   "example": "Un hacker descubrió el error en el sistema.",
+   "examplePt": "Um hacker descobriu o erro no sistema.",
+   "pron": "JA-ker — o 'h' soa como 'rr' aspirado, o oposto do espanhol comum",
+   "curiosity": "'Hacker' se escreve como em inglês, mas se fala com 'j' aspirado: 'jáker'."
+  },
+  "pr66-06": {
+   "word": "el perfil",
+   "translit": null,
+   "example": "Actualicé la foto de mi perfil ayer.",
+   "examplePt": "Atualizei a foto do meu perfil ontem.",
+   "pron": "per-FIL — o 'r' é curto e a força cai no 'fil'",
+   "curiosity": "'Perfil' é a vista lateral de um rosto e também a página pessoal numa rede."
+  },
+  "pr66-07": {
+   "word": "el hashtag",
+   "translit": null,
+   "example": "¿Qué hashtag usarás en tu publicación?",
+   "examplePt": "Qual hashtag você usará na sua publicação?",
+   "pron": "YASH-tag — o 'h' vira um som aspirado como o 'rr'",
+   "curiosity": "'Hashtag' é masculino em espanhol: 'el hashtag', e muita gente diz também 'etiqueta'."
+  },
+  "pr66-08": {
+   "word": "la notificación",
+   "translit": null,
+   "example": "Cada notificación suena en mi bolsillo.",
+   "examplePt": "Cada notificação toca no meu bolso.",
+   "pron": "no-ti-fi-ka-SIÓN — o 'c' final soa como 's'",
+   "curiosity": "Todas as palavras terminadas em '-ción' em espanhol são femininas."
+  },
+  "pr67-01": {
+   "word": "el reportaje",
+   "translit": null,
+   "example": "El reportaje muestra la vida de los pescadores.",
+   "examplePt": "A reportagem mostra a vida dos pescadores.",
+   "pron": "rre-por-TA-je — o 'j' é um 'rr' aspirado",
+   "curiosity": "'Reportaje' vem de 'reportar', trazer notícias de um lugar."
+  },
+  "pr67-02": {
+   "word": "el titular",
+   "translit": null,
+   "example": "¿Leíste el titular del periódico de hoy?",
+   "examplePt": "Você leu a manchete do jornal de hoje?",
+   "pron": "ti-tu-LAR — a força cai no 'lar'",
+   "curiosity": "'Titular' é também quem detém um cargo e o verbo 'dar título'."
+  },
+  "pr67-03": {
+   "word": "el tráiler",
+   "translit": null,
+   "example": "El tráiler de la película dura dos minutos.",
+   "examplePt": "O trailer do filme dura dois minutos.",
+   "pron": "TRÁI-ler — a força cai no 'trái', com acento escrito",
+   "curiosity": "Na grafia espanhola, 'tráiler' ganha acento; no plural vira 'tráileres'."
+  },
+  "pr67-04": {
+   "word": "el episodio",
+   "translit": null,
+   "example": "¡Quiero ver otro episodio antes de dormir!",
+   "examplePt": "Quero ver outro episódio antes de dormir!",
+   "pron": "e-pi-SO-dio — o 'dio' é um ditongo só",
+   "curiosity": "'Episodio' vem do grego e significa algo que se acrescenta ao longo da história."
+  },
+  "pr67-05": {
+   "word": "el subtítulo",
+   "translit": null,
+   "example": "Prefiero el subtítulo en español.",
+   "examplePt": "Prefiro a legenda em espanhol.",
+   "pron": "sub-TÍ-tu-lo — a força cai no 'tí', com acento escrito",
+   "curiosity": "'Subtítulo' é o título pequeno que fica abaixo de outro maior."
+  },
+  "pr67-06": {
+   "word": "la orquesta",
+   "translit": null,
+   "example": "La orquesta toca bajo las estrellas.",
+   "examplePt": "A orquestra toca sob as estrelas.",
+   "pron": "or-KES-ta — o 'qu' soa como 'k'",
+   "curiosity": "A palavra vem do grego 'orchestra', o lugar onde o coro dançava."
+  },
+  "pr67-07": {
+   "word": "el festival",
+   "translit": null,
+   "example": "¿Vamos al festival de música este sábado?",
+   "examplePt": "Vamos ao festival de música neste sábado?",
+   "pron": "fes-ti-BAL — o 'v' soa como 'b'",
+   "curiosity": "'Festival' tem a mesma raiz latina de 'fiesta' e de 'festivo'."
+  },
+  "pr67-08": {
+   "word": "el dibujo animado",
+   "translit": null,
+   "example": "Mi hermanito adora cada dibujo animado nuevo.",
+   "examplePt": "Meu irmãozinho adora cada desenho animado novo.",
+   "pron": "di-BU-jo a-ni-MA-do — o 'j' é um 'rr' aspirado",
+   "curiosity": "'Dibujar' é desenhar, e 'dibujos animados' é o nome do gênero."
+  },
+  "pr68-01": {
+   "word": "el androide",
+   "translit": null,
+   "example": "El androide saluda a todos los visitantes.",
+   "examplePt": "O androide cumprimenta todos os visitantes.",
+   "pron": "an-dro-I-de — o 'oi' forma ditongo e a força cai no 'i'",
+   "curiosity": "'Androide' vem do grego e significa algo 'com forma de homem'."
+  },
+  "pr68-02": {
+   "word": "el holograma",
+   "translit": null,
+   "example": "El holograma flota sobre la mesa.",
+   "examplePt": "O holograma flutua sobre a mesa.",
+   "pron": "o-lo-GRA-ma — o 'h' é mudo",
+   "curiosity": "Palavra nascida de 'holo-' (todo) e '-grama' (escrito)."
+  },
+  "pr68-03": {
+   "word": "la realidad virtual",
+   "translit": null,
+   "example": "La realidad virtual me llevó al fondo del mar.",
+   "examplePt": "A realidade virtual me levou ao fundo do mar.",
+   "pron": "rre-a-li-DAD bir-TUAL — o 'v' soa como 'b'",
+   "curiosity": "'Realidad' termina em '-dad', a mesma terminação de 'ciudad' e 'verdad'."
+  },
+  "pr68-04": {
+   "word": "el clon",
+   "translit": null,
+   "example": "¿Y si existieran dos clones míos?",
+   "examplePt": "E se existissem dois clones meus?",
+   "pron": "KLON — o 'o' é puro e fechado",
+   "curiosity": "'Clon' tem uma só sílaba e por isso não leva acento; o plural é 'clones'."
+  },
+  "pr68-05": {
+   "word": "el circuito",
+   "translit": null,
+   "example": "El circuito de la placa se quemó.",
+   "examplePt": "O circuito da placa queimou.",
+   "pron": "sir-KUI-to — o 'c' inicial soa como 's' e 'ui' é ditongo",
+   "curiosity": "'Circuito' é também a pista de corridas e o trajeto de um passeio."
+  },
+  "pr68-06": {
+   "word": "la sonda",
+   "translit": null,
+   "example": "La sonda espacial llegó a Marte.",
+   "examplePt": "A sonda espacial chegou a Marte.",
+   "pron": "SON-da — o 'o' é puro e fechado",
+   "curiosity": "'Sonda' também é o tubo médico e a ferramenta de medir profundidade."
+  },
+  "pr68-07": {
+   "word": "el traje espacial",
+   "translit": null,
+   "example": "El traje espacial pesa más que un niño.",
+   "examplePt": "O traje espacial pesa mais que uma criança.",
+   "pron": "TRA-je es-pa-SIAL — o 'j' é um 'rr' aspirado",
+   "curiosity": "'Traje' também é o passado de 'traer': 'ayer traje mi traje', trouxe meu traje."
+  },
+  "pr68-08": {
+   "word": "el láser",
+   "translit": null,
+   "example": "El láser dibuja una línea roja en la pared.",
+   "examplePt": "O laser desenha uma linha vermelha na parede.",
+   "pron": "LÁ-ser — a força cai no 'lá', com acento escrito",
+   "curiosity": "'Láser' é sigla inglesa, e o plural é 'láseres'."
+  },
+  "pr69-01": {
+   "word": "el remitente",
+   "translit": null,
+   "example": "¿Quién es el remitente de esta carta?",
+   "examplePt": "Quem é o remetente desta carta?",
+   "pron": "rre-mi-TEN-te — o 'rr' inicial é forte",
+   "curiosity": "'Remitente' vem de 'remitir', enviar algo a alguém."
+  },
+  "pr69-02": {
+   "word": "el destinatario",
+   "translit": null,
+   "example": "El destinatario firmó el paquete en la puerta.",
+   "examplePt": "O destinatário assinou o pacote na porta.",
+   "pron": "des-ti-na-TA-rio — o 'rio' é um ditongo",
+   "curiosity": "'Destinatario' vem de 'destino': a pessoa a quem a carta se destina."
+  },
+  "pr69-03": {
+   "word": "el lacre",
+   "translit": null,
+   "example": "Cerró el sobre con lacre rojo.",
+   "examplePt": "Ele fechou o envelope com lacre vermelho.",
+   "pron": "LA-kre — o 'c' antes de 'r' soa como 'k'",
+   "curiosity": "Antigamente, o lacre mostrava que a carta nunca fora aberta."
+  },
+  "pr69-04": {
+   "word": "el tintero",
+   "translit": null,
+   "example": "El tintero se volcó sobre el cuaderno.",
+   "examplePt": "O tinteiro virou sobre o caderno.",
+   "pron": "tin-TE-ro — o 'e' é puro, sem virar 'i'",
+   "curiosity": "'Tintero' vem de 'tinta' e também é o lugar onde se guarda a tinta."
+  },
+  "pr69-05": {
+   "word": "la imprenta",
+   "translit": null,
+   "example": "La imprenta imprimió mil libros en una semana.",
+   "examplePt": "A gráfica imprimiu mil livros em uma semana.",
+   "pron": "im-PREN-ta — o 'm' antes de 'p' é nasal",
+   "curiosity": "'Imprenta' é a oficina; 'impresora' é a máquina que usamos em casa."
+  },
+  "pr69-06": {
+   "word": "el panfleto",
+   "translit": null,
+   "example": "Repartieron un panfleto en la plaza.",
+   "examplePt": "Distribuíram um panfleto na praça.",
+   "pron": "pan-FLE-to — o 'a' é aberto e a força cai no 'fle'",
+   "curiosity": "'Panfleto' costuma ser político; para anúncios usa-se 'volante' ou 'folleto'."
+  },
+  "pr69-07": {
+   "word": "el telegrama",
+   "translit": null,
+   "example": "¿Todavía alguien envía un telegrama?",
+   "examplePt": "Alguém ainda envia um telegrama?",
+   "pron": "te-le-GRA-ma — o 'g' é duro, como em 'gato'",
+   "curiosity": "'Telegrama' é masculino, apesar de terminar em '-a'."
+  },
+  "pr69-08": {
+   "word": "el membrete",
+   "translit": null,
+   "example": "La carta oficial lleva membrete arriba.",
+   "examplePt": "A carta oficial leva timbre no alto.",
+   "pron": "mem-BRE-te — o 'e' é puro, sem virar 'i'",
+   "curiosity": "O 'membrete' é o nome ou logo impresso no topo de papéis oficiais."
+  },
+  "pr70-01": {
+   "word": "las cartas",
+   "translit": null,
+   "example": "Repartió las cartas sobre la mesa verde.",
+   "examplePt": "Distribuiu as cartas sobre a mesa verde.",
+   "pron": "KAR-tas — o 'r' é curto e brando",
+   "curiosity": "'Cartas' também são as cartas de correio: o contexto decide!"
+  },
+  "pr70-02": {
+   "word": "la ruleta",
+   "translit": null,
+   "example": "La ruleta se detuvo en el número siete.",
+   "examplePt": "A roleta parou no número sete.",
+   "pron": "rru-LE-ta — o 'rr' inicial é forte, como em 'rato'",
+   "curiosity": "'Ruleta' vem do francês 'roulette', que quer dizer rodinha."
+  },
+  "pr70-03": {
+   "word": "el póker",
+   "translit": null,
+   "example": "¿Sabes jugar al póker con tus primos?",
+   "examplePt": "Você sabe jogar pôquer com seus primos?",
+   "pron": "PÓ-ker — a força cai no 'pó', com acento escrito",
+   "curiosity": "Em espanhol existe também a grafia 'póquer', mais próxima da pronúncia."
+  },
+  "pr70-04": {
+   "word": "el bingo",
+   "translit": null,
+   "example": "Gritó bingo y ganó el primer premio.",
+   "examplePt": "Gritou bingo e ganhou o primeiro prêmio.",
+   "pron": "BIN-go — o 'g' é duro, como em 'gato'",
+   "curiosity": "Em espanhol, 'bingo' também se usa como exclamação: '¡Bingo!', acertei!"
+  },
+  "pr70-05": {
+   "word": "la lotería",
+   "translit": null,
+   "example": "Compraron un billete de la lotería navideña.",
+   "examplePt": "Compraram um bilhete da loteria de Natal.",
+   "pron": "lo-te-RÍ-a — o 'rí' leva a força e o 'a' final é outra sílaba",
+   "curiosity": "Na Espanha, o prêmio maior da loteria de Natal é chamado de 'El Gordo'."
+  },
+  "pr70-06": {
+   "word": "el dominó",
+   "translit": null,
+   "example": "El dominó cae pieza por pieza.",
+   "examplePt": "O dominó cai peça por peça.",
+   "pron": "do-mi-NÓ — a força cai no 'nó' final, com acento escrito",
+   "curiosity": "O plural é 'dominós': a palavra mantém o acento."
+  },
+  "pr70-07": {
+   "word": "el sorteo",
+   "translit": null,
+   "example": "¿Quién ganó el sorteo de la escuela?",
+   "examplePt": "Quem ganhou o sorteio da escola?",
+   "pron": "sor-TE-o — o 'e-o' formam duas sílabas",
+   "curiosity": "'Sorteo' vem de 'suerte', a sorte, e do verbo 'sortear'."
+  },
+  "pr70-08": {
+   "word": "la apuesta",
+   "translit": null,
+   "example": "Hicimos una apuesta sobre el partido.",
+   "examplePt": "Fizemos uma aposta sobre a partida.",
+   "pron": "a-PUES-ta — o 'ue' é um ditongo",
+   "curiosity": "'Apuesta' vem do verbo 'apostar', e 'apuesto' no presente também significa elegante."
+  },
+  "pr71-01": {
+   "word": "el traje",
+   "translit": null,
+   "example": "Mi papá estrena un traje azul oscuro.",
+   "examplePt": "Meu pai estreia um terno azul-escuro.",
+   "pron": "TRA-je — o 'j' é um 'rr' aspirado",
+   "curiosity": "No Chile e Peru também se diz 'terno'; em outros países, 'traje' ou 'saco'."
+  },
+  "pr71-02": {
+   "word": "los jeans",
+   "translit": null,
+   "example": "¿Dónde están mis jeans favoritos?",
+   "examplePt": "Onde estão meus jeans favoritos?",
+   "pron": "YINS — o 'j' é como o 'dj' inglês, suave em espanhol",
+   "curiosity": "Na Espanha dizem 'vaqueros'; na América Latina, 'jeans' ou 'mezclilla'."
+  },
+  "pr71-03": {
+   "word": "la falda",
+   "translit": null,
+   "example": "La falda gira cuando bailo cumbia.",
+   "examplePt": "A saia gira quando danço cúmbia.",
+   "pron": "FAL-da — o 'l' antes de 'd' é bem claro",
+   "curiosity": "'Falda' também é o sopé de uma montanha: 'la falda del cerro'."
+  },
+  "pr71-04": {
+   "word": "el short",
+   "translit": null,
+   "example": "Llevo un short fresco para ir a la playa.",
+   "examplePt": "Uso um short leve para ir à praia.",
+   "pron": "SHORT — o 'sh' é como 'ch' de 'chuva'",
+   "curiosity": "Em espanhol, usa-se 'short' ou 'shorts' conforme o país e o hábito."
+  },
+  "pr71-05": {
+   "word": "el poncho",
+   "translit": null,
+   "example": "Un poncho de lana abriga en la montaña.",
+   "examplePt": "Um poncho de lã aquece na montanha.",
+   "pron": "PON-cho — o 'ch' soa como 'tch' de 'tchau'",
+   "curiosity": "O 'poncho' é típico dos Andes e do sul da América, com um furo para a cabeça."
+  },
+  "pr71-06": {
+   "word": "el tutú",
+   "translit": null,
+   "example": "La bailarina salió con un tutú rosado.",
+   "examplePt": "A bailarina saiu com um tutu rosa.",
+   "pron": "tu-TÚ — a força cai no 'tú' final, com acento escrito",
+   "curiosity": "'Tutú' é palavra francesa que em espanhol ganhou acento escrito no 'tú'."
+  },
+  "pr71-07": {
+   "word": "el anorak",
+   "translit": null,
+   "example": "¿Llevas el anorak por si llueve?",
+   "examplePt": "Você leva o anoraque, caso chova?",
+   "pron": "a-no-RAK — o 'k' final é bem seco",
+   "curiosity": "'Anorak' vem da língua inuíte e é uma jaqueta com capuz."
+  },
+  "pr71-08": {
+   "word": "el cárdigan",
+   "translit": null,
+   "example": "Mi abuelo usa un cárdigan de botones.",
+   "examplePt": "Meu avô usa um cardigã de botões.",
+   "pron": "KÁR-di-gan — o 'g' é duro, como em 'gato'",
+   "curiosity": "'Cárdigan' é esdrújula: leva acento na antepenúltima, como 'música'."
+  },
+  "pr72-01": {
+   "word": "el mocasín",
+   "translit": null,
+   "example": "El mocasín es cómodo y no lleva cordones.",
+   "examplePt": "O mocassim é confortável e não tem cadarços.",
+   "pron": "mo-ka-SÍN — o 'c' antes de 'a' soa como 'k'",
+   "curiosity": "'Mocasín' vem de uma palavra indígena norte-americana para um sapato macio."
+  },
+  "pr72-02": {
+   "word": "la balerina",
+   "translit": null,
+   "example": "¿Dónde compraste esas balerinas de tela?",
+   "examplePt": "Onde você comprou essas sapatilhas de pano?",
+   "pron": "ba-le-RI-na — o 'b' é suave",
+   "curiosity": "'Balerina' é a sapatilha plana; 'bailarina' é quem dança."
+  },
+  "pr72-03": {
+   "word": "la bota militar",
+   "translit": null,
+   "example": "La bota militar protege el tobillo.",
+   "examplePt": "A bota militar protege o tornozelo.",
+   "pron": "BO-ta mi-li-TAR — o 'o' é puro e fechado",
+   "curiosity": "'Bota' é o calçado alto; 'bote' é o barco pequeno, cuidado."
+  },
+  "pr72-04": {
+   "word": "el botín de fútbol",
+   "translit": null,
+   "example": "Me ajusté el botín de fútbol antes del partido.",
+   "examplePt": "Ajustei a chuteira antes da partida.",
+   "pron": "bo-TÍN — a força cai no 'tín'",
+   "curiosity": "Em vários países as chuteiras são 'tacos', 'guayos' ou 'botines'."
+  },
+  "pr72-05": {
+   "word": "la tiara",
+   "translit": null,
+   "example": "La reina llevó una tiara de perlas.",
+   "examplePt": "A rainha usou uma tiara de pérolas.",
+   "pron": "TIA-ra — o 'ia' é um ditongo só",
+   "curiosity": "'Tiara' era o chapéu alto dos antigos reis persas."
+  },
+  "pr72-06": {
+   "word": "la pulsera",
+   "translit": null,
+   "example": "Mi pulsera de hilos cambia de color.",
+   "examplePt": "Minha pulseira de fios muda de cor.",
+   "pron": "pul-SE-ra — o 'l' é claro e o 'e' é puro",
+   "curiosity": "'Pulsera' vem de 'pulso': é o que se usa no pulso."
+  },
+  "pr72-07": {
+   "word": "la bota de lluvia",
+   "translit": null,
+   "example": "Salta en los charcos con la bota de lluvia.",
+   "examplePt": "Pule nas poças com a bota de chuva.",
+   "pron": "BO-ta de YU-via — o 'll' soa como 'i' ou 'j' suave",
+   "curiosity": "Na Colômbia chamam de 'botas pantaneras' e na Argentina, 'botas de goma'."
+  },
+  "pr72-08": {
+   "word": "el chal",
+   "translit": null,
+   "example": "El chal de seda cubre tus hombros.",
+   "examplePt": "O xale de seda cobre seus ombros.",
+   "pron": "CHAL — o 'ch' soa como 'tch' de 'tchau'",
+   "curiosity": "'Chal' veio do francês 'châle' e se escreve com 'ch' em espanhol."
+  },
+  "pr73-01": {
+   "word": "el rímel",
+   "translit": null,
+   "example": "¿Dónde está el rímel negro de mamá?",
+   "examplePt": "Onde está o rímel preto da mamãe?",
+   "pron": "RÍ-mel — a força cai no 'rí', com acento escrito",
+   "curiosity": "'Rímel' vem de uma marca antiga e virou o nome comum do produto."
+  },
+  "pr73-02": {
+   "word": "el perfume",
+   "translit": null,
+   "example": "Este perfume huele a flores frescas.",
+   "examplePt": "Este perfume cheira a flores frescas.",
+   "pron": "per-FU-me — o 'r' é suave e o 'u' é puro",
+   "curiosity": "'Perfume' vem do latim 'per fumum', 'pela fumaça', pois antes se queimava."
+  },
+  "pr73-03": {
+   "word": "el champú",
+   "translit": null,
+   "example": "El champú de manzana deja el pelo suave.",
+   "examplePt": "O xampu de maçã deixa o cabelo macio.",
+   "pron": "cham-PÚ — o 'ch' soa como 'tch' e a força cai no 'pú'",
+   "curiosity": "'Champú' vem do inglês 'shampoo' e leva acento escrito."
+  },
+  "pr73-04": {
+   "word": "el peine",
+   "translit": null,
+   "example": "¡Se me rompió el peine en el pelo enredado!",
+   "examplePt": "O pente quebrou no meu cabelo embaraçado!",
+   "pron": "PEI-ne — o 'ei' é um ditongo",
+   "curiosity": "'Peinar' é pentear: o verbo vem do mesmo 'peine'."
+  },
+  "pr73-05": {
+   "word": "el secador",
+   "translit": null,
+   "example": "El secador de pelo hace mucho ruido.",
+   "examplePt": "O secador de cabelo faz muito barulho.",
+   "pron": "se-ka-DOR — o 'c' antes de 'a' soa como 'k'",
+   "curiosity": "Na Espanha se diz 'secador'; em outros países, 'secadora' é a máquina de roupa."
+  },
+  "pr73-06": {
+   "word": "el esmalte",
+   "translit": null,
+   "example": "Pinté mis uñas con esmalte verde.",
+   "examplePt": "Pintei minhas unhas com esmalte verde.",
+   "pron": "es-MAL-te — o 's' antes de 'm' soa como 's' suave",
+   "curiosity": "'Esmalte' também é a camada dura que protege os dentes."
+  },
+  "pr73-07": {
+   "word": "las pinzas",
+   "translit": null,
+   "example": "Saca la espina con las pinzas.",
+   "examplePt": "Tire o espinho com a pinça.",
+   "pron": "PIN-sas — o 'z' soa como 's' na América Latina",
+   "curiosity": "'Pinza' no plural é a mais comum: 'las pinzas', mesmo para um só objeto."
+  },
+  "pr73-08": {
+   "word": "el tinte",
+   "translit": null,
+   "example": "¿Qué tinte usaste para el pelo?",
+   "examplePt": "Que tintura você usou no cabelo?",
+   "pron": "TIN-te — o 'i' é bem claro",
+   "curiosity": "'Tinte' vem de 'teñir' (tingir) e também é a tinta de uma tinturaria."
+  },
+  "pr74-01": {
+   "word": "el lápiz de color",
+   "translit": null,
+   "example": "Un lápiz de color pinta el cielo de naranja.",
+   "examplePt": "Um lápis de cor pinta o céu de laranja.",
+   "pron": "LÁ-pis de ko-LOR — o 'z' final soa como 's'",
+   "curiosity": "'Lápiz' no plural vira 'lápices': o 'z' troca por 'c'."
+  },
+  "pr74-02": {
+   "word": "el resaltador",
+   "translit": null,
+   "example": "El resaltador marca las ideas más importantes.",
+   "examplePt": "O marca-texto destaca as ideias mais importantes.",
+   "pron": "rre-sal-ta-DOR — o 'rr' inicial é forte",
+   "curiosity": "'Resaltar' significa fazer algo destacar-se."
+  },
+  "pr74-03": {
+   "word": "el sacapuntas",
+   "translit": null,
+   "example": "¿Me prestas el sacapuntas de tu estuche?",
+   "examplePt": "Você me empresta o apontador do seu estojo?",
+   "pron": "sa-ka-PUN-tas — o 'p' é suave e a força cai no 'pun'",
+   "curiosity": "A palavra junta 'saca' (tira) e 'puntas', as pontas do lápis."
+  },
+  "pr74-04": {
+   "word": "el compás",
+   "translit": null,
+   "example": "Dibujé un círculo perfecto con el compás.",
+   "examplePt": "Desenhei um círculo perfeito com o compasso.",
+   "pron": "kom-PÁS — a força cai no 'pás', com acento escrito",
+   "curiosity": "'Compás' também é o ritmo da música: 'seguir el compás'."
+  },
+  "pr74-05": {
+   "word": "la plastilina",
+   "translit": null,
+   "example": "Hice un dinosaurio con plastilina verde.",
+   "examplePt": "Fiz um dinossauro com massinha verde.",
+   "pron": "plas-ti-LI-na — o 'l' é claro e a força cai no 'li'",
+   "curiosity": "'Plastilina' vem de 'plástico' e é uma massa de modelar."
+  },
+  "pr74-06": {
+   "word": "el estuche",
+   "translit": null,
+   "example": "¿Dónde dejaste el estuche de los lápices?",
+   "examplePt": "Onde você deixou o estojo dos lápis?",
+   "pron": "es-TU-che — o 'ch' soa como 'tch' de 'tchau'",
+   "curiosity": "'Estuche' também é a caixa que guarda joias, óculos ou instrumentos."
+  },
+  "pr74-07": {
+   "word": "la lonchera",
+   "translit": null,
+   "example": "La lonchera lleva sándwich y una fruta.",
+   "examplePt": "A merendeira leva sanduíche e uma fruta.",
+   "pron": "lon-CHE-ra — o 'ch' soa como 'tch' de 'tchau'",
+   "curiosity": "'Lonchera' vem de 'lunch' e muda de nome conforme o país."
+  },
+  "pr74-08": {
+   "word": "el atlas",
+   "translit": null,
+   "example": "El atlas muestra montañas, ríos y desiertos.",
+   "examplePt": "O atlas mostra montanhas, rios e desertos.",
+   "pron": "AT-las — o 't' fecha a 1ª sílaba e o 'l' abre a 2ª",
+   "curiosity": "'Atlas' vem do titã grego que sustentava o céu e os mapas."
+  },
+  "pr75-01": {
+   "word": "el boletín",
+   "translit": null,
+   "example": "Mi boletín trae notas muy buenas este año.",
+   "examplePt": "Meu boletim traz notas muito boas este ano.",
+   "pron": "bo-le-TÍN — a força cai no 'tín', com acento escrito",
+   "curiosity": "'Boletín' também é o noticiário curto ou o informativo de uma empresa."
+  },
+  "pr75-02": {
+   "word": "el recreo",
+   "translit": null,
+   "example": "El recreo es el momento favorito del día.",
+   "examplePt": "O recreio é o momento favorito do dia.",
+   "pron": "rre-KRE-o — o 'rr' inicial é forte",
+   "curiosity": "'Recreo' em espanhol também é diversão, e 'recrear' é divertir."
+  },
+  "pr75-03": {
+   "word": "el refrigerio",
+   "translit": null,
+   "example": "El refrigerio del colegio trae fruta y jugo.",
+   "examplePt": "O lanche do colégio traz fruta e suco.",
+   "pron": "rre-fri-JE-rio — o 'j' é um 'rr' aspirado",
+   "curiosity": "'Refrigerio' é o lanche leve; 'refrigerador' é a geladeira, mas as palavras são parentes."
+  },
+  "pr75-04": {
+   "word": "el examen de admisión",
+   "translit": null,
+   "example": "¿Cuándo es el examen de admisión?",
+   "examplePt": "Quando é o vestibular?",
+   "pron": "ek-SA-men de ad-mi-SIÓN — o 'x' soa como 'ks'",
+   "curiosity": "'Admisión' é entrada: o exame decide quem entra na universidade."
+  },
+  "pr75-05": {
+   "word": "la mensualidad",
+   "translit": null,
+   "example": "La mensualidad del colegio sube en marzo.",
+   "examplePt": "A mensalidade do colégio sobe em março.",
+   "pron": "men-sua-li-DAD — a força cai no 'dad' final",
+   "curiosity": "'Mensual' vem de 'mes': é o que se paga todo mês."
+  },
+  "pr75-06": {
+   "word": "la beca",
+   "translit": null,
+   "example": "Ganó una beca para estudiar en otro país.",
+   "examplePt": "Ela ganhou uma bolsa para estudar em outro país.",
+   "pron": "BE-ka — o 'e' é aberto e o 'c' soa como 'k'",
+   "curiosity": "'Beca' também é uma faixa de tecido que se usa sobre a toga acadêmica."
+  },
+  "pr75-07": {
+   "word": "el anfiteatro",
+   "translit": null,
+   "example": "El anfiteatro se llenó antes de la clase.",
+   "examplePt": "O anfiteatro encheu antes da aula.",
+   "pron": "an-fi-te-A-tro — o 'a' do 'a-tro' recebe a força",
+   "curiosity": "'Anfiteatro' vem do grego 'anphi', que quer dizer 'ao redor'."
+  },
+  "pr75-08": {
+   "word": "el campus",
+   "translit": null,
+   "example": "¿Cuántas facultades hay en este campus?",
+   "examplePt": "Quantas faculdades há neste campus?",
+   "pron": "KAM-pus — o 'u' é puro, sem virar 'o'",
+   "curiosity": "'Campus' vem do latim e quer dizer campo; no plural é 'campus' também."
+  },
+  "pr76-01": {
+   "word": "el vaso de laboratorio",
+   "translit": null,
+   "example": "Mide el agua en el vaso de laboratorio.",
+   "examplePt": "Meça a água no béquer.",
+   "pron": "el BA-so de la-bo-ra-TÓ-rio — o 'v' soa como 'b' e o 'r' de 'laboratorio' é suave",
+   "curiosity": "Em espanhol, 'vaso' é também o copo; o béquer é um 'vaso' com marcas de medida."
+  },
+  "pr76-02": {
+   "word": "el matraz",
+   "translit": null,
+   "example": "El líquido verde burbujea dentro del matraz.",
+   "examplePt": "O líquido verde borbulha dentro do balão.",
+   "pron": "el ma-TRAZ — o 'z' final soa como 's', sem o 'z' brasileiro",
+   "curiosity": "'Matraz' é um dos poucos substantivos masculinos em '-az': 'el matraz', 'el antifaz'."
+  },
+  "pr76-03": {
+   "word": "el conejillo de indias",
+   "translit": null,
+   "example": "Nuestro conejillo de indias come zanahoria.",
+   "examplePt": "Nossa cobaia come cenoura.",
+   "pron": "ko-ne-JI-yo de IN-dias — o 'j' é um 'rr' suave de garganta e o 'll' soa como 'i'",
+   "curiosity": "Em espanhol, 'conejillo de indias' é o nome da cobaia; 'conejillo' quer dizer 'coelhinho'."
+  },
+  "pr76-04": {
+   "word": "la ecuación",
+   "translit": null,
+   "example": "¿Quién resolvió la ecuación en la pizarra?",
+   "examplePt": "Quem resolveu a equação no quadro?",
+   "pron": "e-kua-SIÓN — o 'cu' soa como 'cua' e a força cai no 'sión'",
+   "curiosity": "'Ecuación' tem a mesma raiz de 'ecuador': ambas falam de igualdade, de 'igualar'."
+  },
+  "pr76-05": {
+   "word": "la molécula",
+   "translit": null,
+   "example": "Una molécula de agua tiene tres átomos.",
+   "examplePt": "Uma molécula de água tem três átomos.",
+   "pron": "mo-LÉ-ku-la — a força cai no 'lé', o 3º 'a' de trás para frente",
+   "curiosity": "Toda palavra espanhola com sílaba tônica na antepenúltima leva acento escrito: 'molécula'."
+  },
+  "pr76-06": {
+   "word": "el moho",
+   "translit": null,
+   "example": "Encontré moho verde en el pan viejo.",
+   "examplePt": "Encontrei mofo verde no pão velho.",
+   "pron": "el MO-o — o 'h' é mudo, 'moho' tem duas vogais separadas",
+   "curiosity": "'Moho' é o mofo: o 'h' no meio não se pronuncia e separa as duas 'o'."
+  },
+  "pr76-07": {
+   "word": "la lente",
+   "translit": null,
+   "example": "Con la lente grande vi las alas de la mosca.",
+   "examplePt": "Com a lente grande vi as asas da mosca.",
+   "pron": "la LEN-te — o 'e' é aberto e o 'nt' se pronuncia junto",
+   "curiosity": "'Lente' é feminino quando é o vidro da lupa, mas masculino em 'el lente' em alguns países."
+  },
+  "pr76-08": {
+   "word": "la hipótesis",
+   "translit": null,
+   "example": "Mi hipótesis es que las plantas necesitan luz.",
+   "examplePt": "Minha hipótese é que as plantas precisam de luz.",
+   "pron": "i-PÓ-te-sis — o 'h' é mudo e o 'p' é leve",
+   "curiosity": "'Hipótesis' não muda no plural: 'una hipótesis', 'dos hipótesis'."
+  },
+  "pr77-01": {
+   "word": "el cambio",
+   "translit": null,
+   "example": "Guarda el cambio en el bolsillo pequeño.",
+   "examplePt": "Guarde o troco no bolso pequeno.",
+   "pron": "el KAM-bio — o 'b' é suave e o 'io' final é uma sílaba só",
+   "curiosity": "Em muitos países se diz 'vuelto' para o troco, e no México, 'cambio'."
+  },
+  "pr77-02": {
+   "word": "la caja fuerte",
+   "translit": null,
+   "example": "La caja fuerte está detrás del cuadro.",
+   "examplePt": "O cofre está atrás do quadro.",
+   "pron": "la KA-ja FUER-te — o 'j' é um 'rr' suave de garganta",
+   "curiosity": "Literalmente é 'caixa forte': os espanhóis chamam o cofre pelo que ele resiste."
+  },
+  "pr77-03": {
+   "word": "la caja registradora",
+   "translit": null,
+   "example": "¿Funciona la caja registradora del almacén?",
+   "examplePt": "A caixa registradora do armazém funciona?",
+   "pron": "la KA-ja re-jis-tra-DÓ-ra — o 'g' antes de 'i' soa como 'rr' suave",
+   "curiosity": "'Caja' quer dizer caixa, mas também o lugar onde se paga: 'pase por caja'."
+  },
+  "pr77-04": {
+   "word": "el alquiler",
+   "translit": null,
+   "example": "El alquiler de la casa sube cada año.",
+   "examplePt": "O aluguel da casa sobe a cada ano.",
+   "pron": "el al-ki-LER — o 'qu' soa como 'k' e o 'r' final é suave",
+   "curiosity": "No México e na América Central se diz também 'renta' para o aluguel."
+  },
+  "pr77-05": {
+   "word": "la mesada",
+   "translit": null,
+   "example": "Mi hermana ahorra su mesada para una bici.",
+   "examplePt": "Minha irmã guarda a mesada para uma bici.",
+   "pron": "la me-SA-da — o 's' soa como 's' de 'sapo', nunca como 'z'",
+   "curiosity": "Em espanhol 'mesada' vem de 'mes', mas muita gente a recebe por semana."
+  },
+  "pr77-06": {
+   "word": "el lingote",
+   "translit": null,
+   "example": "El lingote de oro brilla en la vitrina.",
+   "examplePt": "A barra de ouro brilha na vitrine.",
+   "pron": "el lin-GO-te — o 'g' antes de 'o' é duro, como em 'gato'",
+   "curiosity": "'Lingote' é masculino, e o diminutivo 'lingotito' soa carinhoso para barras pequenas."
+  },
+  "pr77-07": {
+   "word": "la herencia",
+   "translit": null,
+   "example": "¿Qué hizo ella con la herencia del abuelo?",
+   "examplePt": "O que ela fez com a herança do avô?",
+   "pron": "la e-REN-sia — o 'h' é mudo e o 'c' antes de 'i' soa como 's'",
+   "curiosity": "'Herencia' também é a cultura e os costumes que passam de pais para filhos."
+  },
+  "pr77-08": {
+   "word": "el extracto",
+   "translit": null,
+   "example": "Revisa el extracto antes de pagar la cuenta.",
+   "examplePt": "Confira o extrato antes de pagar a conta.",
+   "pron": "el eks-TRAK-to — o 'x' soa como 'ks' e o 'c' é duro",
+   "curiosity": "'Extracto' é o resumo da conta e também o sumo concentrado de uma planta."
+  },
+  "pr78-01": {
+   "word": "la subasta",
+   "translit": null,
+   "example": "Vendieron el reloj antiguo en una subasta.",
+   "examplePt": "Venderam o relógio antigo num leilão.",
+   "pron": "la su-BAS-ta — o 'b' é suave e o 's' soa como em 'sol'",
+   "curiosity": "'Subasta' vem do latim 'sub hasta', 'sob a lança', que sinalizava as vendas romanas."
+  },
+  "pr78-02": {
+   "word": "el empeño",
+   "translit": null,
+   "example": "Dejó el anillo como empeño en la casa de crédito.",
+   "examplePt": "Deixou o anel como penhor na casa de crédito.",
+   "pron": "el em-PÉ-nyo — o 'ñ' soa como o 'nh' de 'ninho'",
+   "curiosity": "'Empeño' também quer dizer esforço: 'poner empeño' é se dedicar de verdade."
+  },
+  "pr78-03": {
+   "word": "el seguro",
+   "translit": null,
+   "example": "¿Tu seguro cubre los daños de la tormenta?",
+   "examplePt": "Seu seguro cobre os danos da tempestade?",
+   "pron": "el se-GU-ro — o 'g' antes de 'u' é duro, como em 'gato'",
+   "curiosity": "'Seguro' é também o adjetivo 'seguro, sem risco': dinheiro e confiança vêm da mesma ideia."
+  },
+  "pr78-04": {
+   "word": "la inflación",
+   "translit": null,
+   "example": "La inflación hace subir el precio del pan.",
+   "examplePt": "A inflação faz subir o preço do pão.",
+   "pron": "la in-fla-SIÓN — o 'ci' soa como 'si' e a força cai no 'sión'",
+   "curiosity": "'Inflar' é encher de ar: a inflação 'infla' os preços como um balão."
+  },
+  "pr78-05": {
+   "word": "la cotización",
+   "translit": null,
+   "example": "La cotización del dólar cambia cada hora.",
+   "examplePt": "A cotação do dólar muda a cada hora.",
+   "pron": "la ko-ti-sa-SIÓN — o 'z' soa como 's' na América Latina",
+   "curiosity": "'Cotizar' vem de 'cuota' e quer dizer fixar o preço ou pagar uma cota."
+  },
+  "pr78-06": {
+   "word": "el presupuesto",
+   "translit": null,
+   "example": "Nuestro presupuesto no alcanza para un viaje.",
+   "examplePt": "Nosso orçamento não dá para uma viagem.",
+   "pron": "el pre-su-PUES-to — o 'ue' é um ditongo e a força cai em 'pues'",
+   "curiosity": "'Presupuesto' quer dizer 'pressuposto': é o que se supõe gastar antes de gastar."
+  },
+  "pr78-07": {
+   "word": "la quiebra",
+   "translit": null,
+   "example": "La tienda cerró por quiebra el mes pasado.",
+   "examplePt": "A loja fechou por falência no mês passado.",
+   "pron": "la KIE-bra — o 'qu' soa como 'k' e o 'ie' é um ditongo",
+   "curiosity": "'Quiebra' vem de 'quebrar': a empresa se 'quebra' como um copo."
+  },
+  "pr78-08": {
+   "word": "la venta al por mayor",
+   "translit": null,
+   "example": "¿Cuánto cuesta en la venta al por mayor?",
+   "examplePt": "Quanto custa na venda no atacado?",
+   "pron": "la BEN-ta al por ma-YOR — o 'v' soa como 'b' e o 'y' como 'i'",
+   "curiosity": "'Mayor' quer dizer 'maior': quem compra em grande quantidade paga menos por unidade."
+  },
+  "pr79-01": {
+   "word": "el detective",
+   "translit": null,
+   "example": "El detective encontró una huella en el piso.",
+   "examplePt": "O detetive achou uma pegada no chão.",
+   "pron": "el de-tek-TI-be — o 'v' em espanhol soa como 'b'",
+   "curiosity": "'Detective' escreve-se com 'c' e 't', ao contrário do português 'detetive'."
+  },
+  "pr79-02": {
+   "word": "el acróbata",
+   "translit": null,
+   "example": "El acróbata salta entre dos columpios.",
+   "examplePt": "O acrobata salta entre dois trapézios.",
+   "pron": "el a-KRÓ-ba-ta — a força cai em 'kró', na antepenúltima sílaba",
+   "curiosity": "'Acróbata' vem do grego e quer dizer 'o que anda na ponta dos pés'."
+  },
+  "pr79-03": {
+   "word": "el vigilante",
+   "translit": null,
+   "example": "El vigilante revisa las puertas de noche.",
+   "examplePt": "O vigia confere as portas à noite.",
+   "pron": "el bi-ji-LAN-te — o 'v' soa como 'b' e o 'g' como 'rr' suave",
+   "curiosity": "'Vigilar' é o verbo; 'vigilia' é a noite em que ninguém dorme para vigiar."
+  },
+  "pr79-04": {
+   "word": "el mago",
+   "translit": null,
+   "example": "¿Cómo sacó el mago un conejo del sombrero?",
+   "examplePt": "Como o mágico tirou um coelho do chapéu?",
+   "pron": "el MA-go — o 'g' antes de 'o' é duro, como em 'gato'",
+   "curiosity": "Os 'Reyes Magos' da tradição hispânica são os três sábios que visitaram o menino Jesus."
+  },
+  "pr79-05": {
+   "word": "el domador",
+   "translit": null,
+   "example": "El domador y el león entran a la pista.",
+   "examplePt": "O domador e o leão entram na pista.",
+   "pron": "el do-ma-DOR — o 'd' do meio é suave, quase um 'dh'",
+   "curiosity": "'Domar' é amansar; o 'domador' é quem faz o animal obedecer sem machucá-lo."
+  },
+  "pr79-06": {
+   "word": "el mayordomo",
+   "translit": null,
+   "example": "El mayordomo sirvió el té en la sala.",
+   "examplePt": "O mordomo serviu o chá na sala.",
+   "pron": "el ma-yor-DO-mo — o 'y' soa como 'i' e o 'rd' é leve",
+   "curiosity": "'Mayordomo' junta 'mayor' e 'domus': o 'maior da casa'."
+  },
+  "pr79-07": {
+   "word": "el mesero",
+   "translit": null,
+   "example": "Un mesero trajo la sopa y una sonrisa.",
+   "examplePt": "Um garçom trouxe a sopa e um sorriso.",
+   "pron": "el me-SE-ro — o 's' soa como 's' de 'sapo'",
+   "curiosity": "Na Espanha se diz 'camarero'; na América Latina, 'mesero' ou 'mozo'."
+  },
+  "pr79-08": {
+   "word": "el héroe",
+   "translit": null,
+   "example": "¿Quién fue el héroe de la película?",
+   "examplePt": "Quem foi o herói do filme?",
+   "pron": "el É-ro-e — o 'h' é mudo e o 'oe' final forma duas sílabas",
+   "curiosity": "O plural é 'héroes' e o feminino é 'heroína', com a força no 'í'."
+  },
+  "pr80-01": {
+   "word": "el hombre lobo",
+   "translit": null,
+   "example": "El hombre lobo aúlla bajo la luna llena.",
+   "examplePt": "O lobisomem uiva sob a lua cheia.",
+   "pron": "el OM-bre LO-bo — o 'h' é mudo e o 'b' é suave",
+   "curiosity": "Em espanhol é 'hombre lobo': 'homem' mais 'lobo', na ordem inversa do português."
+  },
+  "pr80-02": {
+   "word": "la bruja",
+   "translit": null,
+   "example": "La bruja mezcla hierbas en su caldero.",
+   "examplePt": "A bruxa mistura ervas no caldeirão.",
+   "pron": "la BRU-ja — o 'j' é um 'rr' suave de garganta",
+   "curiosity": "'Bruja' também é a coruja em alguns países, e 'estar bruja' é estar sem dinheiro no México."
+  },
+  "pr80-03": {
+   "word": "el monstruo",
+   "translit": null,
+   "example": "Un monstruo peludo vive debajo de la cama.",
+   "examplePt": "Um monstro peludo vive debaixo da cama.",
+   "pron": "el MONS-truo — o 'uo' final é um ditongo, com 'u' rápido",
+   "curiosity": "'Monstruo' vem do latim 'monstrum', que era um sinal estranho dos deuses."
+  },
+  "pr80-04": {
+   "word": "el duende",
+   "translit": null,
+   "example": "El duende escondió mis llaves otra vez.",
+   "examplePt": "O duende escondeu minhas chaves de novo.",
+   "pron": "el DUEN-de — o 'ue' é ditongo e a força cai no 'duen'",
+   "curiosity": "'Tener duende' é ter um encanto especial, uma expressão típica do flamenco."
+  },
+  "pr80-05": {
+   "word": "el centauro",
+   "translit": null,
+   "example": "El centauro corre como caballo y piensa como hombre.",
+   "examplePt": "O centauro corre como cavalo e pensa como homem.",
+   "pron": "el sen-TAU-ro — o 'c' antes de 'e' soa como 's' e o 'au' é ditongo",
+   "curiosity": "O centauro tem torso humano e corpo de cavalo, segundo a mitologia grega."
+  },
+  "pr80-06": {
+   "word": "la mula sin cabeza",
+   "translit": null,
+   "example": "¿Conoces la leyenda de la mula sin cabeza?",
+   "examplePt": "Você conhece a lenda da mula sem cabeça?",
+   "pron": "la MU-la sin ka-BE-sa — o 'z' e o 'c' soam como 's'",
+   "curiosity": "Essa lenda é muito contada no folclore brasileiro, e também em outros países."
+  },
+  "pr80-07": {
+   "word": "el trol",
+   "translit": null,
+   "example": "El trol vive debajo del puente de piedra.",
+   "examplePt": "O troll vive embaixo da ponte de pedra.",
+   "pron": "el TROL — uma sílaba só, com o 'r' suave depois do 't'",
+   "curiosity": "Os trols vêm do folclore escandinavo e em espanhol se escreve 'trol'."
+  },
+  "pr80-08": {
+   "word": "el gnomo",
+   "translit": null,
+   "example": "El gnomo cuida el jardín desde hace siglos.",
+   "examplePt": "O gnomo cuida do jardim há séculos.",
+   "pron": "el NO-mo — o 'g' é mudo antes de 'n'",
+   "curiosity": "Em espanhol existem duas grafias: 'gnomo' e 'nomo', e as duas são aceitas."
+  },
+  "pr81-01": {
+   "word": "la chimenea",
+   "translit": null,
+   "example": "Junto a la chimenea el gato duerme tranquilo.",
+   "examplePt": "Junto à lareira o gato dorme tranquilo.",
+   "pron": "la chi-me-NE-a — o 'ch' soa como 'tch' de 'tchau'",
+   "curiosity": "'Chimenea' é a lareira e também o cano por onde sai a fumaça."
+  },
+  "pr81-02": {
+   "word": "la choza",
+   "translit": null,
+   "example": "La choza tiene el techo de paja.",
+   "examplePt": "O casebre tem o teto de palha.",
+   "pron": "la CHO-sa — o 'ch' soa como 'tch' e o 'z' como 's'",
+   "curiosity": "'Choza' é uma casa pequena e simples, feita com materiais que a natureza dá."
+  },
+  "pr81-03": {
+   "word": "la carpa",
+   "translit": null,
+   "example": "Montamos la carpa junto al río al atardecer.",
+   "examplePt": "Montamos a barraca junto ao rio ao entardecer.",
+   "pron": "la KAR-pa — o 'c' é duro e o 'r' é suave",
+   "curiosity": "'Carpa' é também um peixe de água doce: o contexto mostra qual é."
+  },
+  "pr81-04": {
+   "word": "la manija",
+   "translit": null,
+   "example": "La manija de la puerta está muy fría.",
+   "examplePt": "A maçaneta da porta está muito fria.",
+   "pron": "la ma-NI-ja — o 'j' é um 'rr' suave de garganta",
+   "curiosity": "Em muitos países se diz 'perilla' ou 'picaporte' para a maçaneta."
+  },
+  "pr81-05": {
+   "word": "el muro",
+   "translit": null,
+   "example": "El muro del patio está cubierto de hiedra.",
+   "examplePt": "O muro do pátio está coberto de hera.",
+   "pron": "el MU-ro — o 'r' é fraco, uma batida só da língua",
+   "curiosity": "'Muro' é a parede externa e 'pared' a de dentro de um quarto."
+  },
+  "pr81-06": {
+   "word": "el pozo",
+   "translit": null,
+   "example": "¿Cuántos metros tiene el pozo del pueblo?",
+   "examplePt": "Quantos metros tem o poço do povoado?",
+   "pron": "el PO-so — o 'z' soa como 's'",
+   "curiosity": "'Pozo' também é o 'poço' de petróleo, e no Uruguai 'pozo' é um buraco no asfalto."
+  },
+  "pr81-07": {
+   "word": "el invernadero",
+   "translit": null,
+   "example": "Los tomates maduran en el invernadero.",
+   "examplePt": "Os tomates amadurecem na estufa.",
+   "pron": "el in-ber-na-DE-ro — o 'v' soa como 'b'",
+   "curiosity": "'Invernadero' vem de 'invierno': é o lugar que protege as plantas do frio."
+  },
+  "pr81-08": {
+   "word": "la cerradura",
+   "translit": null,
+   "example": "Mi llave no entra en la cerradura.",
+   "examplePt": "Minha chave não entra na fechadura.",
+   "pron": "la se-rra-DU-ra — o 'rr' é forte, vibrado",
+   "curiosity": "'Cerrar' é fechar e 'cerradura' é o mecanismo que fecha a porta."
+  },
+  "pr82-01": {
+   "word": "el sillón",
+   "translit": null,
+   "example": "Mi abuelo lee el periódico en el sillón.",
+   "examplePt": "Meu avô lê o jornal na poltrona.",
+   "pron": "el si-YÓN — o 'll' soa como 'i' ou 'j' suave",
+   "curiosity": "'Sillón' é a cadeira grande: 'silla' aumentada com '-ón'."
+  },
+  "pr82-02": {
+   "word": "la cuna",
+   "translit": null,
+   "example": "El bebé duerme tranquilo en la cuna.",
+   "examplePt": "O bebê dorme tranquilo no berço.",
+   "pron": "la KU-na — o 'cu' soa como 'ku'",
+   "curiosity": "'Cuna' também é a origem: 'la cuna de la civilización' é onde ela nasceu."
+  },
+  "pr82-03": {
+   "word": "la estantería",
+   "translit": null,
+   "example": "La estantería está llena de libros viejos.",
+   "examplePt": "A estante está cheia de livros velhos.",
+   "pron": "la es-tan-te-RÍ-a — o 'í' leva acento e forma outra sílaba",
+   "curiosity": "Muitas palavras que terminam em '-ería' indicam lugar: 'librería', 'panadería'."
+  },
+  "pr82-04": {
+   "word": "el reloj de pared",
+   "translit": null,
+   "example": "El reloj de pared marca las tres.",
+   "examplePt": "O relógio de parede marca as três.",
+   "pron": "el re-LOJ de pa-RED — o 'j' é um 'rr' suave de garganta",
+   "curiosity": "'Reloj' é masculino em espanhol, ao contrário do que muita gente espera."
+  },
+  "pr82-05": {
+   "word": "el portarretrato",
+   "translit": null,
+   "example": "El portarretrato tiene una foto de mis abuelos.",
+   "examplePt": "O porta-retrato tem uma foto dos meus avós.",
+   "pron": "el por-ta-rre-TRA-to — o 'rr' é forte e vibrado",
+   "curiosity": "'Retrato' vem de 'retraer' e junta com 'portar': aquilo que leva um retrato."
+  },
+  "pr82-06": {
+   "word": "la lámpara de mesa",
+   "translit": null,
+   "example": "¿Dónde pusiste la lámpara de mesa?",
+   "examplePt": "Onde você pôs o abajur?",
+   "pron": "la LÁM-pa-ra de ME-sa — a força cai em 'lám'",
+   "curiosity": "'Lámpara' leva acento escrito porque a força cai na antepenúltima sílaba."
+  },
+  "pr82-07": {
+   "word": "la litera",
+   "translit": null,
+   "example": "Mi primo duerme en la litera de arriba.",
+   "examplePt": "Meu primo dorme na beliche de cima.",
+   "pron": "la li-TE-ra — o 'r' é suave",
+   "curiosity": "'Litera' também é a cama de dois andares nos navios e nos trens."
+  },
+  "pr82-08": {
+   "word": "la tumbona",
+   "translit": null,
+   "example": "Descansa en la tumbona bajo la sombrilla.",
+   "examplePt": "Descanse na espreguiçadeira sob o guarda-sol.",
+   "pron": "la tum-BO-na — o 'b' é suave",
+   "curiosity": "'Tumbarse' é deitar-se, e a 'tumbona' é a cadeira onde a gente se deita."
+  },
+  "pr83-01": {
+   "word": "la azada",
+   "translit": null,
+   "example": "Con la azada abrimos un surco en la tierra.",
+   "examplePt": "Com a enxada abrimos um sulco na terra.",
+   "pron": "la a-SA-da — o 'z' soa como 's' e o 'd' é suave",
+   "curiosity": "'Azada' é a enxada de cabo curto, e 'azadón' é a mais grande."
+  },
+  "pr83-02": {
+   "word": "la regadera",
+   "translit": null,
+   "example": "La regadera de latón gotea un poco.",
+   "examplePt": "O regador de latão pinga um pouco.",
+   "pron": "la re-ga-DE-ra — o 'g' é duro, como em 'gato'",
+   "curiosity": "'Regar' é molhar as plantas, e 'regadera' é feminino, 'una regadera'."
+  },
+  "pr83-03": {
+   "word": "las tijeras de podar",
+   "translit": null,
+   "example": "Las tijeras de podar cortan ramas gruesas.",
+   "examplePt": "A tesoura de poda corta galhos grossos.",
+   "pron": "las ti-JE-ras de po-DAR — o 'j' é um 'rr' suave de garganta",
+   "curiosity": "Em espanhol 'tijeras' é plural: não se diz 'una tijera' para a tesoura comum."
+  },
+  "pr83-04": {
+   "word": "el rosal",
+   "translit": null,
+   "example": "¿Cuántas rosas tiene tu rosal este año?",
+   "examplePt": "Quantas rosas tem sua roseira este ano?",
+   "pron": "el rro-SAL — o 'r' inicial é forte, como em 'rato'",
+   "curiosity": "Árvores e arbustos costumam ter nomes em '-al': 'rosal', 'peral', 'manzanal'."
+  },
+  "pr83-05": {
+   "word": "la colmena",
+   "translit": null,
+   "example": "La colmena zumba cuando llega el calor.",
+   "examplePt": "A colmeia zumbe quando chega o calor.",
+   "pron": "la kol-ME-na — o 'l' e o 'm' são pronunciados juntos",
+   "curiosity": "'Colmena' é a casa das abelhas, e 'colmenar' é um conjunto de colmeias."
+  },
+  "pr83-06": {
+   "word": "el hormiguero",
+   "translit": null,
+   "example": "El hormiguero crece junto a la raíz.",
+   "examplePt": "O formigueiro cresce junto à raiz.",
+   "pron": "el or-mi-GE-ro — o 'h' é mudo e o 'gu' é um 'g' duro",
+   "curiosity": "'Hormiguero' é o lugar das formigas, e 'hormiguear' é sentir formigamento."
+  },
+  "pr83-07": {
+   "word": "el capullo",
+   "translit": null,
+   "example": "Dentro del capullo la oruga se transforma.",
+   "examplePt": "Dentro do casulo a lagarta se transforma.",
+   "pron": "el ka-PU-yo — o 'll' soa como 'i' ou 'j' suave",
+   "curiosity": "'Capullo' é o casulo e também o botão de uma flor que ainda não abriu."
+  },
+  "pr83-08": {
+   "word": "la luciérnaga",
+   "translit": null,
+   "example": "¿Viste la luciérnaga brillar entre las flores?",
+   "examplePt": "Você viu o vaga-lume brilhar entre as flores?",
+   "pron": "la lu-SIÉR-na-ga — o 'c' antes de 'i' soa como 's'",
+   "curiosity": "'Luciérnaga' vem de 'lux', luz, e é feminina mesmo no caso do macho."
+  },
+  "pr84-01": {
+   "word": "la comisaría",
+   "translit": null,
+   "example": "La comisaría está en la esquina del parque.",
+   "examplePt": "A delegacia fica na esquina do parque.",
+   "pron": "la ko-mi-sa-RÍ-a — o 'í' leva acento e forma sílaba separada",
+   "curiosity": "'Comisaría' é o posto da polícia de bairro em vários países da América Latina."
+  },
+  "pr84-02": {
+   "word": "el acuario",
+   "translit": null,
+   "example": "Los peces payaso nadan en el acuario.",
+   "examplePt": "Os peixes-palhaço nadam no aquário.",
+   "pron": "el a-KUA-rio — o 'cu' soa como 'kua'",
+   "curiosity": "'Acuario' é também o signo de Aquário, 'el aguador' no zodíaco."
+  },
+  "pr84-03": {
+   "word": "el planetario",
+   "translit": null,
+   "example": "En el planetario vimos Saturno de cerca.",
+   "examplePt": "No planetário vimos Saturno de perto.",
+   "pron": "el pla-ne-TA-rio — o 'rio' final é uma sílaba rápida",
+   "curiosity": "'Planeta' vem do grego e queria dizer 'astro errante'."
+  },
+  "pr84-04": {
+   "word": "el cuartel",
+   "translit": null,
+   "example": "Los soldados duermen en el cuartel.",
+   "examplePt": "Os soldados dormem no quartel.",
+   "pron": "el kuar-TEL — o 'cu' soa como 'ku'",
+   "curiosity": "'Cuartel' vem de 'cuarto': originalmente era a quarta parte de uma cidade."
+  },
+  "pr84-05": {
+   "word": "el cementerio",
+   "translit": null,
+   "example": "¿Quién dejó flores frescas en el cementerio?",
+   "examplePt": "Quem deixou flores frescas no cemitério?",
+   "pron": "el se-men-TE-rio — o 'c' inicial soa como 's'",
+   "curiosity": "'Cementerio' vem de um termo grego que quer dizer 'lugar de dormir'."
+  },
+  "pr84-06": {
+   "word": "la penitenciaría",
+   "translit": null,
+   "example": "La penitenciaría tiene muros muy altos.",
+   "examplePt": "A penitenciária tem muros muito altos.",
+   "pron": "la pe-ni-ten-sia-RÍ-a — o 'c' antes de 'i' soa como 's'",
+   "curiosity": "'Penitenciaría' vem de 'penitencia', e a prisão é um lugar de cumprir pena."
+  },
+  "pr84-07": {
+   "word": "la pasarela",
+   "translit": null,
+   "example": "Cruzamos la pasarela sobre la autopista.",
+   "examplePt": "Atravessamos a passarela sobre a rodovia.",
+   "pron": "la pa-sa-RE-la — o 's' soa como 's' de 'sapo'",
+   "curiosity": "'Pasarela' também é o desfile de moda: as modelos 'caminan por la pasarela'."
+  },
+  "pr84-08": {
+   "word": "el templo",
+   "translit": null,
+   "example": "El templo antiguo guarda esculturas de piedra.",
+   "examplePt": "O templo antigo guarda esculturas de pedra.",
+   "pron": "el TEM-plo — o 'pl' se pronuncia junto",
+   "curiosity": "'Templo' vem do latim 'templum', um espaço marcado como sagrado."
+  },
+  "pr85-01": {
+   "word": "ligero",
+   "translit": null,
+   "example": "Esta mochila es ligera como una pluma.",
+   "examplePt": "Esta mochila é leve como uma pena.",
+   "pron": "li-JE-ro — o 'j' é um 'rr' suave de garganta",
+   "curiosity": "'Ligero' é leve ou rápido: 'una comida ligera' é uma refeição leve."
+  },
+  "pr85-02": {
+   "word": "veloz",
+   "translit": null,
+   "example": "El guepardo es el animal más veloz.",
+   "examplePt": "O guepardo é o animal mais veloz.",
+   "pron": "be-LOS — o 'v' soa como 'b' e o 'z' final como 's'",
+   "curiosity": "O plural de 'veloz' é 'veloces': o 'z' vira 'c' antes do 'e'."
+  },
+  "pr85-03": {
+   "word": "helado",
+   "translit": null,
+   "example": "¿Quién dejó el té helado afuera?",
+   "examplePt": "Quem deixou o chá gelado lá fora?",
+   "pron": "e-LA-do — o 'h' é mudo",
+   "curiosity": "'Helado' é também o sorvete: 'un helado' é uma delícia gelada."
+  },
+  "pr85-04": {
+   "word": "afilado",
+   "translit": null,
+   "example": "El cuchillo afilado corta el pan fácilmente.",
+   "examplePt": "A faca afiada corta o pão facilmente.",
+   "pron": "a-fi-LA-do — o 'd' é suave, quase um 'dh'",
+   "curiosity": "'Filo' é o fio da lâmina, daí 'afilar', deixar com fio."
+  },
+  "pr85-05": {
+   "word": "áspero",
+   "translit": null,
+   "example": "La lija es áspera y rasca la madera.",
+   "examplePt": "A lixa é áspera e raspa a madeira.",
+   "pron": "ÁS-pe-ro — a força cai em 'ás' e o 'p' é leve",
+   "curiosity": "'Áspero' leva acento na primeira sílaba, e o feminino 'áspera' o mantém."
+  },
+  "pr85-06": {
+   "word": "pegajoso",
+   "translit": null,
+   "example": "La miel deja las manos pegajosas.",
+   "examplePt": "O mel deixa as mãos pegajosas.",
+   "pron": "pe-ga-JO-so — o 'g' é duro e o 'j' é um 'rr' suave",
+   "curiosity": "'Pegar' é colar, e daí vem 'pegajoso', o que gruda."
+  },
+  "pr85-07": {
+   "word": "resbaladizo",
+   "translit": null,
+   "example": "El suelo mojado está muy resbaladizo.",
+   "examplePt": "O chão molhado está muito escorregadio.",
+   "pron": "rres-ba-la-DI-so — o 'rr' inicial é forte e o 'z' soa como 's'",
+   "curiosity": "'Resbalar' é escorregar, e '-izo' marca a tendência de fazer isso."
+  },
+  "pr85-08": {
+   "word": "transparente",
+   "translit": null,
+   "example": "¿Es transparente el vidrio de la ventana?",
+   "examplePt": "O vidro da janela é transparente?",
+   "pron": "trans-pa-REN-te — o 'ns' se pronuncia nítido",
+   "curiosity": "'Transparente' no feminino não muda: 'una tela transparente'."
+  },
+  "pr86-01": {
+   "word": "exhausto",
+   "translit": null,
+   "example": "Después de la carrera quedó exhausto.",
+   "examplePt": "Depois da corrida ficou exausto.",
+   "pron": "ek-SAUS-to — o 'x' soa como 'ks' e o 'h' é mudo",
+   "curiosity": "'Exhausto' escreve-se com 'h', ao contrário do português 'exausto'."
+  },
+  "pr86-02": {
+   "word": "aturdido",
+   "translit": null,
+   "example": "Un ruido fuerte me dejó aturdido.",
+   "examplePt": "Um barulho forte me deixou atordoado.",
+   "pron": "a-tur-DI-do — o 'd' final de sílaba é suave",
+   "curiosity": "'Aturdir' é causar confusão ou desorientar com barulho ou susto."
+  },
+  "pr86-03": {
+   "word": "furioso",
+   "translit": null,
+   "example": "Mi tío se puso furioso con el tráfico.",
+   "examplePt": "Meu tio ficou furioso com o trânsito.",
+   "pron": "fu-RIO-so — o 'io' é ditongo e o 'r' é suave",
+   "curiosity": "'Furia' é fúria, e 'furioso' é o adjetivo para quem está tomado por ela."
+  },
+  "pr86-04": {
+   "word": "asustado",
+   "translit": null,
+   "example": "El gatito quedó asustado con el trueno.",
+   "examplePt": "O gatinho ficou assustado com o trovão.",
+   "pron": "a-sus-TA-do — o 'd' é suave",
+   "curiosity": "'Susto' é a palavra para o sobressalto, e 'asustado' é quem o sentiu."
+  },
+  "pr86-05": {
+   "word": "avergonzado",
+   "translit": null,
+   "example": "Se sintió avergonzado al tropezar frente a todos.",
+   "examplePt": "Sentiu-se envergonhado ao tropeçar diante de todos.",
+   "pron": "a-ber-gon-SA-do — o 'v' soa como 'b' e o 'z' como 's'",
+   "curiosity": "'Vergüenza' leva trema no 'ü', mas 'avergonzado' não leva."
+  },
+  "pr86-06": {
+   "word": "radiante",
+   "translit": null,
+   "example": "La novia estaba radiante de felicidad.",
+   "examplePt": "A noiva estava radiante de felicidade.",
+   "pron": "rra-DIAN-te — o 'rr' inicial é forte",
+   "curiosity": "'Radiante' é a luz que se irradia e também a pessoa muito feliz."
+  },
+  "pr86-07": {
+   "word": "con náuseas",
+   "translit": null,
+   "example": "Me siento con náuseas en el barco.",
+   "examplePt": "Sinto-me enjoado no barco.",
+   "pron": "kon NAU-se-as — o 'au' é ditongo",
+   "curiosity": "'Náusea' vem do grego 'nautía', relacionada ao enjoo no mar."
+  },
+  "pr86-08": {
+   "word": "resfriado",
+   "translit": null,
+   "example": "Mi papá está resfriado y tose mucho.",
+   "examplePt": "Meu pai está gripado e tosse muito.",
+   "pron": "rres-FRIA-do — o 'rr' é forte e o 'ia' é um ditongo",
+   "curiosity": "'Resfriado' é o resfriado comum, e 'gripe' é uma doença mais forte."
+  },
+  "pr87-01": {
+   "word": "rubio",
+   "translit": null,
+   "example": "La niña rubia lleva una trenza larga.",
+   "examplePt": "A menina loira usa uma trança longa.",
+   "pron": "RRU-bio — o 'rr' inicial é forte",
+   "curiosity": "'Rubio' vem de 'rubeus', 'vermelho', e 'rubí' é uma pedra preciosa da mesma família."
+  },
+  "pr87-02": {
+   "word": "barbudo",
+   "translit": null,
+   "example": "El pirata barbudo guarda un mapa viejo.",
+   "examplePt": "O pirata barbudo guarda um mapa velho.",
+   "pron": "bar-BU-do — o 'b' é suave e o 'd' é leve",
+   "curiosity": "'Barba' mais '-udo' indica 'com muito de': 'barbudo' é o que tem muita barba."
+  },
+  "pr87-03": {
+   "word": "canoso",
+   "translit": null,
+   "example": "¿Tu abuelo canoso aún juega al fútbol?",
+   "examplePt": "Seu avô grisalho ainda joga futebol?",
+   "pron": "ka-NO-so — o 's' soa como 's' de 'sapo'",
+   "curiosity": "'Cana' é cabelo branco e 'canoso' é quem tem muitos, uma palavra com '-oso'."
+  },
+  "pr87-04": {
+   "word": "pelirrojo",
+   "translit": null,
+   "example": "El niño pelirrojo tiene pecas en la nariz.",
+   "examplePt": "O menino ruivo tem sardas no nariz.",
+   "pron": "pe-li-RRO-jo — o 'rr' é forte e o 'j' um 'rr' suave",
+   "curiosity": "'Pelirrojo' junta 'pelo' e 'rojo': 'cabelo vermelho', com 'rr' no meio."
+  },
+  "pr87-05": {
+   "word": "musculoso",
+   "translit": null,
+   "example": "El nadador musculoso levantó la copa.",
+   "examplePt": "O nadador musculoso levantou a taça.",
+   "pron": "mus-ku-LO-so — o 'c' antes de 'u' é duro, como 'k'",
+   "curiosity": "'Músculo' tem acento, mas o adjetivo 'musculoso' perde o acento."
+  },
+  "pr87-06": {
+   "word": "descalzo",
+   "translit": null,
+   "example": "Caminó descalzo por la arena caliente.",
+   "examplePt": "Caminhou descalço pela areia quente.",
+   "pron": "des-KAL-so — o 'z' final soa como 's'",
+   "curiosity": "'Calzado' é calçado: 'descalzo' é literalmente 'sem calçado'."
+  },
+  "pr87-07": {
+   "word": "sonriente",
+   "translit": null,
+   "example": "El payaso sonriente saludó a los niños.",
+   "examplePt": "O palhaço sorridente cumprimentou as crianças.",
+   "pron": "son-RIEN-te — o 'rr' junta-se com o 'n' num som forte",
+   "curiosity": "'Sonreír' é sorrir, e 'sonriente' não muda no feminino."
+  },
+  "pr87-08": {
+   "word": "maquillado",
+   "translit": null,
+   "example": "El actor maquillado parecía un viejo.",
+   "examplePt": "O ator maquiado parecia um velho.",
+   "pron": "ma-ki-YA-do — o 'll' soa como 'i' ou 'j' suave",
+   "curiosity": "'Maquillaje' vem do francês 'maquiller', e a palavra tem 'll' no espanhol."
+  },
+  "pr88-01": {
+   "word": "el mediodía",
+   "translit": null,
+   "example": "Almorzamos juntos al mediodía en el patio.",
+   "examplePt": "Almoçamos juntos ao meio-dia no pátio.",
+   "pron": "el me-dio-DÍ-a — o 'í' leva acento e forma uma sílaba",
+   "curiosity": "'Mediodía' escreve-se junto, uma só palavra, e também designa o sul."
+  },
+  "pr88-02": {
+   "word": "la medianoche",
+   "translit": null,
+   "example": "¿Qué ocurre a la medianoche en el cuento?",
+   "examplePt": "O que acontece à meia-noite no conto?",
+   "pron": "la me-dia-NO-che — o 'ch' soa como 'tch'",
+   "curiosity": "'Medianoche' junta 'media' e 'noche': é a metade exata da noite."
+  },
+  "pr88-03": {
+   "word": "la madrugada",
+   "translit": null,
+   "example": "Salimos de madrugada para ver el amanecer.",
+   "examplePt": "Saímos de madrugada para ver o amanhecer.",
+   "pron": "la ma-dru-GA-da — o 'g' é duro e o 'd' suave",
+   "curiosity": "'Madrugada' vem de 'madrugar', acordar cedo, e 'temprano' é a ideia de cedo."
+  },
+  "pr88-04": {
+   "word": "el vendaval",
+   "translit": null,
+   "example": "Un vendaval arrancó el techo del cobertizo.",
+   "examplePt": "Um vendaval arrancou o teto do galpão.",
+   "pron": "el ben-da-BAL — o 'v' soa como 'b'",
+   "curiosity": "'Vendaval' vem do latim 'ventus', vento, e é masculino em espanhol."
+  },
+  "pr88-05": {
+   "word": "el huso horario",
+   "translit": null,
+   "example": "Viajar cambia el huso horario del reloj.",
+   "examplePt": "Viajar muda o fuso horário do relógio.",
+   "pron": "el U-so o-RA-rio — o 'h' é mudo",
+   "curiosity": "'Huso' é também o fuso de fiar lã, e o 'huso horario' é uma fatia do mundo."
+  },
+  "pr88-06": {
+   "word": "la quincena",
+   "translit": null,
+   "example": "Cobra su sueldo cada quincena.",
+   "examplePt": "Recebe o salário a cada quinzena.",
+   "pron": "la kin-SE-na — o 'qu' soa como 'k' e o 'c' como 's'",
+   "curiosity": "'Quincena' vem de 'quince', quinze, e em muitos países se paga por quinzenas."
+  },
+  "pr88-07": {
+   "word": "la década",
+   "translit": null,
+   "example": "Esa década fue muy difícil para el pueblo.",
+   "examplePt": "Essa década foi muito difícil para o povo.",
+   "pron": "la DÉ-ka-da — a força cai no 'dé'",
+   "curiosity": "'Década' leva acento no 'é': o 'décimo' vem do mesmo 'dez'."
+  },
+  "pr88-08": {
+   "word": "el semestre",
+   "translit": null,
+   "example": "¿Cuándo termina el semestre en tu escuela?",
+   "examplePt": "Quando termina o semestre na sua escola?",
+   "pron": "el se-MES-tre — o 'tre' final soa leve",
+   "curiosity": "'Semestre' vem do latim e quer dizer 'de seis meses'."
+  },
+  "pr89-01": {
+   "word": "despacio",
+   "translit": null,
+   "example": "Camina despacio para no pisar los charcos.",
+   "examplePt": "Caminhe devagar para não pisar nas poças.",
+   "pron": "des-PA-sio — o 'sio' é ditongo",
+   "curiosity": "'Despacio' é um advérbio e não varia: 'habla despacio' vale para todos."
+  },
+  "pr89-02": {
+   "word": "deprisa",
+   "translit": null,
+   "example": "¿Cómo corres tan deprisa por el pasillo?",
+   "examplePt": "Como você corre tão depressa pelo corredor?",
+   "pron": "de-PRI-sa — o 'p' e o 'r' juntos",
+   "curiosity": "'Deprisa' e 'de prisa' são duas grafias possíveis para o mesmo advérbio."
+  },
+  "pr89-03": {
+   "word": "solo",
+   "translit": null,
+   "example": "Viajó solo por los Andes en bicicleta.",
+   "examplePt": "Viajou sozinho pelos Andes de bicicleta.",
+   "pron": "SO-lo — o 'o' final é puro",
+   "curiosity": "Antes se escrevia 'sólo' com acento, mas hoje se escreve 'solo' sem acento."
+  },
+  "pr89-04": {
+   "word": "en vivo",
+   "translit": null,
+   "example": "El concierto se transmite en vivo por radio.",
+   "examplePt": "O show é transmitido ao vivo pelo rádio.",
+   "pron": "en BI-bo — o 'v' soa como 'b'",
+   "curiosity": "'En vivo' é o contrário de 'grabado': o que acontece neste exato momento."
+  },
+  "pr89-05": {
+   "word": "gratis",
+   "translit": null,
+   "example": "Hoy la entrada al museo es gratis.",
+   "examplePt": "Hoje a entrada do museu é de graça.",
+   "pron": "GRA-tis — o 'r' vem logo após o 'g'",
+   "curiosity": "'Gratis' não varia: 'entradas gratis' e 'entrada gratis' têm a mesma forma."
+  },
+  "pr89-06": {
+   "word": "a pie",
+   "translit": null,
+   "example": "¿Vas al colegio a pie o en bus?",
+   "examplePt": "Você vai à escola a pé ou de ônibus?",
+   "pron": "a PIE — o 'ie' é um ditongo",
+   "curiosity": "'Pie' é o pé: 'a pie' é 'com os pés', e 'un pie de foto' é a legenda."
+  },
+  "pr89-07": {
+   "word": "a caballo",
+   "translit": null,
+   "example": "Cruzaron el valle a caballo al amanecer.",
+   "examplePt": "Cruzaram o vale a cavalo ao amanhecer.",
+   "pron": "a ka-BA-yo — o 'll' soa como 'i' ou 'j' suave",
+   "curiosity": "'Caballo' vem do latim 'caballus', e daí vêm 'caballero' e 'cavalaria'."
+  },
+  "pr89-08": {
+   "word": "de nuevo",
+   "translit": null,
+   "example": "Léelo de nuevo, por favor, más claro.",
+   "examplePt": "Leia de novo, por favor, mais claro.",
+   "pron": "de NUE-bo — o 'ue' é um ditongo e o 'v' soa como 'b'",
+   "curiosity": "'Nuevo' é novo, e 'de nuevo' é 'outra vez', como o 'de novo' do português."
+  },
+  "pr90-01": {
+   "word": "antiguo",
+   "translit": null,
+   "example": "El museo guarda un jarrón antiguo de arcilla.",
+   "examplePt": "O museu guarda um jarro antigo de argila.",
+   "pron": "an-TI-guo — o 'gu' antes de 'u' soa como 'g' duro",
+   "curiosity": "'Antiguo' é muito velho, e 'viejo' é velho em geral; 'anciano' é quem tem idade."
+  },
+  "pr90-02": {
+   "word": "reluciente",
+   "translit": null,
+   "example": "La armadura reluciente brilla bajo el sol.",
+   "examplePt": "A armadura reluzente brilha sob o sol.",
+   "pron": "rre-lu-SIEN-te — o 'rr' inicial é forte",
+   "curiosity": "'Relucir' é brilhar, e 'reluciente' é o particípio do que reluz."
+  },
+  "pr90-03": {
+   "word": "desordenado",
+   "translit": null,
+   "example": "¿Por qué está tan desordenado tu cuarto?",
+   "examplePt": "Por que seu quarto está tão bagunçado?",
+   "pron": "des-or-de-NA-do — o 's' soa como 's' de 'sapo'",
+   "curiosity": "'Orden' é ordem, e 'des-' nega: 'desordenado' é o que não tem ordem."
+  },
+  "pr90-04": {
+   "word": "soleado",
+   "translit": null,
+   "example": "El domingo amaneció soleado y tibio.",
+   "examplePt": "O domingo amanheceu ensolarado e morno.",
+   "pron": "so-le-A-do — o 'a' é aberto",
+   "curiosity": "'Sol' mais '-eado' dá 'soleado'; 'asolearse' é tomar sol."
+  },
+  "pr90-05": {
+   "word": "nublado",
+   "translit": null,
+   "example": "El cielo nublado anuncia lluvia para la tarde.",
+   "examplePt": "O céu nublado anuncia chuva para a tarde.",
+   "pron": "nu-BLA-do — o 'bl' se pronuncia junto",
+   "curiosity": "'Nube' é nuvem, e 'nublado' é o céu coberto delas."
+  },
+  "pr90-06": {
+   "word": "lluvioso",
+   "translit": null,
+   "example": "Fue un otoño lluvioso en la montaña.",
+   "examplePt": "Foi um outono chuvoso na montanha.",
+   "pron": "yu-BIO-so — o 'll' soa como 'i' ou 'j' e o 'v' como 'b'",
+   "curiosity": "'Lluvia' é chuva, e 'lluvioso' é o adjetivo; o 'll' é um 'i' suave."
+  },
+  "pr90-07": {
+   "word": "polvoriento",
+   "translit": null,
+   "example": "El camino polvoriento levanta nubes de arena.",
+   "examplePt": "O caminho empoeirado levanta nuvens de areia.",
+   "pron": "pol-bo-RIEN-to — o 'v' soa como 'b'",
+   "curiosity": "'Polvo' é pó e 'polvoriento' é o que está cheio dele."
+  },
+  "pr90-08": {
+   "word": "nevado",
+   "translit": null,
+   "example": "Subimos al pico nevado con guantes gruesos.",
+   "examplePt": "Subimos ao pico nevado com luvas grossas.",
+   "pron": "ne-BA-do — o 'v' soa como 'b'",
+   "curiosity": "'Nevado' é também o nome de altas montanhas cobertas de neve nos Andes."
+  },
+  "pr91-01": {
+   "word": "la paz",
+   "translit": null,
+   "example": "Todos los niños quieren la paz del mundo.",
+   "examplePt": "Todas as crianças querem a paz do mundo.",
+   "pron": "la PAS — o 'z' final soa como 's'",
+   "curiosity": "O plural de 'paz' é 'paces', com 'c' no lugar do 'z'."
+  },
+  "pr91-02": {
+   "word": "la guerra",
+   "translit": null,
+   "example": "La guerra dejó vacía la ciudad.",
+   "examplePt": "A guerra deixou vazia a cidade.",
+   "pron": "la GUE-rra — o 'gu' é um 'g' duro e o 'rr' é forte",
+   "curiosity": "'Guerra' vem de uma palavra germânica, como o português 'guerra'."
+  },
+  "pr91-03": {
+   "word": "la verdad",
+   "translit": null,
+   "example": "¿Quién dice la verdad en este juego?",
+   "examplePt": "Quem diz a verdade neste jogo?",
+   "pron": "la ber-DAD — o 'v' soa como 'b' e o 'd' final é suave",
+   "curiosity": "'Verdad' é 'verdade', e 'de verdad' é uma forma comum de dizer 'sério'."
+  },
+  "pr91-04": {
+   "word": "la mentira",
+   "translit": null,
+   "example": "Su nariz crecía con cada mentira.",
+   "examplePt": "Seu nariz crescia a cada mentira.",
+   "pron": "la men-TI-ra — o 'r' é suave",
+   "curiosity": "'Mentira' vem de 'mentir', e 'una mentira piadosa' é a que se conta para poupar alguém."
+  },
+  "pr91-05": {
+   "word": "la victoria",
+   "translit": null,
+   "example": "La victoria llegó en el último minuto.",
+   "examplePt": "A vitória chegou no último minuto.",
+   "pron": "la bik-TO-ria — o 'v' soa como 'b' e o 'c' é duro",
+   "curiosity": "'Victoria' é também nome próprio e a 'Victoria' era a deusa romana da vitória."
+  },
+  "pr91-06": {
+   "word": "la derrota",
+   "translit": null,
+   "example": "Aprendió mucho de cada derrota del torneo.",
+   "examplePt": "Aprendeu muito com cada derrota do torneio.",
+   "pron": "la de-RRO-ta — o 'rr' é forte",
+   "curiosity": "'Derrota' em espanhol é também o rumo de um barco."
+  },
+  "pr91-07": {
+   "word": "la mala suerte",
+   "translit": null,
+   "example": "¿Tienes mala suerte o solo estás distraído?",
+   "examplePt": "Você tem azar ou só está distraído?",
+   "pron": "la MA-la SUER-te — o 'ue' é um ditongo",
+   "curiosity": "'Suerte' é sorte, e 'mala suerte' é o seu oposto direto; 'buena suerte' é a boa."
+  },
+  "pr91-08": {
+   "word": "la justicia",
+   "translit": null,
+   "example": "La justicia debe tratar igual a todos.",
+   "examplePt": "A justiça deve tratar a todos igualmente.",
+   "pron": "la jus-TI-sia — o 'j' é um 'rr' suave e o 'c' soa como 's'",
+   "curiosity": "A deusa Justiça sempre aparece com uma balança e os olhos vendados."
+  },
+  "pr92-01": {
+   "word": "la risa",
+   "translit": null,
+   "example": "La risa del bebé alegró toda la casa.",
+   "examplePt": "O riso do bebê alegrou a casa toda.",
+   "pron": "la RRI-sa — o 'rr' inicial é forte",
+   "curiosity": "'Risa' é o riso e 'sonrisa' é o sorriso, mas 'reír' é o verbo."
+  },
+  "pr92-02": {
+   "word": "el llanto",
+   "translit": null,
+   "example": "El llanto del niño se calmó con un abrazo.",
+   "examplePt": "O choro do menino se acalmou com um abraço.",
+   "pron": "el YAN-to — o 'll' soa como 'i' ou 'j' suave",
+   "curiosity": "'Llanto' é o choro e 'llorar' é o verbo, ambos com 'll' no começo."
+  },
+  "pr92-03": {
+   "word": "la libertad",
+   "translit": null,
+   "example": "Los pájaros cantan con libertad en el bosque.",
+   "examplePt": "Os pássaros cantam com liberdade no bosque.",
+   "pron": "la li-ber-TAD — o 'd' final é muito suave",
+   "curiosity": "Os nomes abstratos em '-tad' são sempre femininos: 'la libertad', 'la amistad'."
+  },
+  "pr92-04": {
+   "word": "la cárcel",
+   "translit": null,
+   "example": "El bandido pasó un año en la cárcel.",
+   "examplePt": "O bandido passou um ano na cadeia.",
+   "pron": "la KAR-sel — a força cai no 'kar'",
+   "curiosity": "'Cárcel' leva acento no 'cá', e o plural é 'cárceles'."
+  },
+  "pr92-05": {
+   "word": "la enfermedad",
+   "translit": null,
+   "example": "Descubrieron la cura de esa enfermedad rara.",
+   "examplePt": "Descobriram a cura dessa doença rara.",
+   "pron": "la en-fer-me-DAD — o 'd' final é suave",
+   "curiosity": "'Enfermo' é doente e 'enfermedad' é a doença; 'firme' tem raiz diferente."
+  },
+  "pr92-06": {
+   "word": "la salud",
+   "translit": null,
+   "example": "¿Cuidas tu salud con ejercicio y sueño?",
+   "examplePt": "Você cuida da sua saúde com exercício e sono?",
+   "pron": "la sa-LUD — o 'd' final é muito suave",
+   "curiosity": "'¡Salud!' é o que se diz ao brindar e também ao alguém espirrar."
+  },
+  "pr92-07": {
+   "word": "el secreto",
+   "translit": null,
+   "example": "Guardé tu secreto bajo siete llaves.",
+   "examplePt": "Guardei seu segredo a sete chaves.",
+   "pron": "el se-KRE-to — o 'c' é duro, como 'k'",
+   "curiosity": "'Secreto' é masculino e 'en secreto' quer dizer 'às escondidas'."
+  },
+  "pr92-08": {
+   "word": "la juventud",
+   "translit": null,
+   "example": "La juventud es la edad de los sueños.",
+   "examplePt": "A juventude é a idade dos sonhos.",
+   "pron": "la ju-ben-TUD — o 'j' é um 'rr' suave e o 'v' soa como 'b'",
+   "curiosity": "'Joven' é jovem e 'juventud' é a época em que se é jovem."
+  },
+  "pr93-01": {
+   "word": "la subida",
+   "translit": null,
+   "example": "La subida a la colina cansa mucho.",
+   "examplePt": "A subida até a colina cansa muito.",
+   "pron": "la su-BI-da — o 'b' é suave",
+   "curiosity": "'Subida' e 'bajada' são opostos: uma sobe e outra baixa."
+  },
+  "pr93-02": {
+   "word": "la bajada",
+   "translit": null,
+   "example": "La bajada en bicicleta es muy emocionante.",
+   "examplePt": "A descida de bicicleta é muito emocionante.",
+   "pron": "la ba-JA-da — o 'j' é um 'rr' suave",
+   "curiosity": "'Bajar' é descer, e 'bajada' é o caminho que desce."
+  },
+  "pr93-03": {
+   "word": "el regreso",
+   "translit": null,
+   "example": "¿Cuándo es el regreso de tus tíos?",
+   "examplePt": "Quando é o retorno dos seus tios?",
+   "pron": "el rre-GRE-so — o 'rr' inicial é forte",
+   "curiosity": "'Regreso' vem de 'regresar' e 'volver' também quer dizer voltar."
+  },
+  "pr93-04": {
+   "word": "el giro",
+   "translit": null,
+   "example": "El giro del volante fue demasiado brusco.",
+   "examplePt": "O giro do volante foi muito brusco.",
+   "pron": "el JI-ro — o 'g' antes de 'i' é um 'rr' suave",
+   "curiosity": "'Giro' é a volta, e 'girasol' é a flor que gira com o sol."
+  },
+  "pr93-05": {
+   "word": "el avance",
+   "translit": null,
+   "example": "Hubo un gran avance en la ciencia.",
+   "examplePt": "Houve um grande avanço na ciência.",
+   "pron": "el a-BAN-se — o 'v' soa como 'b'",
+   "curiosity": "'Avance' também é a prévia curta de um filme: 'el avance de la película'."
+  },
+  "pr93-06": {
+   "word": "la parada",
+   "translit": null,
+   "example": "Bajamos en la próxima parada del bus.",
+   "examplePt": "Descemos na próxima parada do ônibus.",
+   "pron": "la pa-RA-da — o 'r' é suave",
+   "curiosity": "'Parada' vem de 'parar', e 'parada militar' é um desfile."
+  },
+  "pr93-07": {
+   "word": "la mezcla",
+   "translit": null,
+   "example": "La mezcla de colores forma uno nuevo.",
+   "examplePt": "A mistura de cores forma uma nova.",
+   "pron": "la MES-kla — o 'z' soa como 's' e o 'c' é duro",
+   "curiosity": "'Mezcla' é também o som misturado de uma música no estúdio."
+  },
+  "pr93-08": {
+   "word": "la repetición",
+   "translit": null,
+   "example": "La repetición ayuda a recordar las palabras.",
+   "examplePt": "A repetição ajuda a lembrar as palavras.",
+   "pron": "la rre-pe-ti-SIÓN — o 'rr' inicial é forte",
+   "curiosity": "'Repetición' termina em '-ción', como 'acción', e é sempre feminina."
+  },
+  "pr94-01": {
+   "word": "el acuerdo",
+   "translit": null,
+   "example": "¿Hicieron un acuerdo antes de empezar?",
+   "examplePt": "Fizeram um acordo antes de começar?",
+   "pron": "el a-KUER-do — o 'ue' é ditongo",
+   "curiosity": "'Estar de acuerdo' é concordar, e 'de acuerdo' também significa 'combinado'."
+  },
+  "pr94-02": {
+   "word": "la meta",
+   "translit": null,
+   "example": "Mi meta es leer un libro por semana.",
+   "examplePt": "Minha meta é ler um livro por semana.",
+   "pron": "la ME-ta — o 'e' é aberto",
+   "curiosity": "'Meta' é também a linha de chegada de uma corrida."
+  },
+  "pr94-03": {
+   "word": "la propuesta",
+   "translit": null,
+   "example": "Su propuesta nos pareció muy interesante.",
+   "examplePt": "Sua proposta nos pareceu muito interessante.",
+   "pron": "la pro-PUES-ta — o 'ue' é ditongo",
+   "curiosity": "'Propuesta' é feminino e vem do verbo 'proponer', como 'puesto'."
+  },
+  "pr94-04": {
+   "word": "la firma",
+   "translit": null,
+   "example": "La firma del contrato está al final.",
+   "examplePt": "A assinatura do contrato está no final.",
+   "pron": "la FIR-ma — o 'r' é suave",
+   "curiosity": "'Firma' é também a empresa, e 'firmar' é assinar um documento."
+  },
+  "pr94-05": {
+   "word": "el socio",
+   "translit": null,
+   "example": "Mi socio y yo abrimos una pequeña tienda.",
+   "examplePt": "Meu sócio e eu abrimos uma pequena loja.",
+   "pron": "el SO-sio — o 'c' é 's', e o 'io' é uma sílaba só",
+   "curiosity": "'Socio' é o sócio de um negócio e também o membro de um clube."
+  },
+  "pr94-06": {
+   "word": "el anuncio",
+   "translit": null,
+   "example": "Vimos un anuncio de zapatos en la calle.",
+   "examplePt": "Vimos um anúncio de sapatos na rua.",
+   "pron": "el a-NUN-sio — o 'c' antes de 'i' soa como 's'",
+   "curiosity": "'Anuncio' é masculino e o verbo é 'anunciar', com 'c' no começo da sílaba."
+  },
+  "pr94-07": {
+   "word": "el cliente",
+   "translit": null,
+   "example": "El cliente pidió hablar con el gerente.",
+   "examplePt": "O cliente pediu para falar com o gerente.",
+   "pron": "el kli-EN-te — o 'cl' se pronuncia junto",
+   "curiosity": "'Cliente' não muda no feminino: 'la cliente' é a mulher que compra."
+  },
+  "pr94-08": {
+   "word": "el informe",
+   "translit": null,
+   "example": "¿Dónde está el informe de la reunión?",
+   "examplePt": "Onde está o relatório da reunião?",
+   "pron": "el in-FOR-me — o 'r' é suave",
+   "curiosity": "'Informe' é o documento e 'informar' é o verbo; o plural é 'informes'."
+  },
+  "pr95-01": {
+   "word": "la oferta",
+   "translit": null,
+   "example": "Hoy hay una oferta de dos por uno.",
+   "examplePt": "Hoje tem uma oferta de dois por um.",
+   "pron": "la o-FER-ta — o 'f' como no português",
+   "curiosity": "'Oferta' e 'demanda' são as duas forças do mercado."
+  },
+  "pr95-02": {
+   "word": "la entrega",
+   "translit": null,
+   "example": "La entrega del paquete llegó antes de tiempo.",
+   "examplePt": "A entrega do pacote chegou antes da hora.",
+   "pron": "la en-TRE-ga — o 'g' é duro, como em 'gato'",
+   "curiosity": "'Entrega' vem do verbo 'entregar' e também é a dedicação, como em 'la entrega total'."
+  },
+  "pr95-03": {
+   "word": "la competencia",
+   "translit": null,
+   "example": "La competencia bajó los precios esta semana.",
+   "examplePt": "A concorrência baixou os preços esta semana.",
+   "pron": "la kom-pe-TEN-sia — o 'c' antes de 'i' soa como 's'",
+   "curiosity": "'Competencia' pode ser também a habilidade: 'tiene mucha competencia' é ser capaz."
+  },
+  "pr95-04": {
+   "word": "el impuesto",
+   "translit": null,
+   "example": "¿Cuánto es el impuesto de este producto?",
+   "examplePt": "Quanto é o imposto deste produto?",
+   "pron": "el im-PUES-to — o 'ue' é ditongo",
+   "curiosity": "'Impuesto' vem do verbo 'imponer', e é o que se impõe pagar."
+  },
+  "pr95-05": {
+   "word": "el inventario",
+   "translit": null,
+   "example": "Hacemos el inventario de la bodega cada mes.",
+   "examplePt": "Fazemos o estoque do depósito todo mês.",
+   "pron": "el in-ben-TA-rio — o 'v' soa como 'b'",
+   "curiosity": "'Inventario' é a lista do que há, e 'inventar' tem a mesma raiz de 'encontrar'."
+  },
+  "pr95-06": {
+   "word": "la pérdida",
+   "translit": null,
+   "example": "La pérdida del año fue mayor de lo esperado.",
+   "examplePt": "O prejuízo do ano foi maior do que o esperado.",
+   "pron": "la PÉR-di-da — a força cai no 'pér'",
+   "curiosity": "'Pérdida' leva acento por ser esdrújula, e vem de 'perder'."
+  },
+  "pr95-07": {
+   "word": "el proveedor",
+   "translit": null,
+   "example": "El proveedor trae fruta fresca cada mañana.",
+   "examplePt": "O fornecedor traz fruta fresca toda manhã.",
+   "pron": "el pro-be-e-DOR — o 'v' soa como 'b'",
+   "curiosity": "'Proveer' é fornecer, e 'proveedor' é quem entrega o necessário."
+  },
+  "pr95-08": {
+   "word": "la franquicia",
+   "translit": null,
+   "example": "Abrieron una franquicia de helados en el centro.",
+   "examplePt": "Abriram uma franquia de sorvetes no centro.",
+   "pron": "la fran-KI-sia — o 'qu' soa como 'k' e o 'c' como 's'",
+   "curiosity": "'Franquicia' vem de 'franco', 'livre', pois dava liberdade de usar uma marca."
+  },
+  "pr96-01": {
+   "word": "el palco",
+   "translit": null,
+   "example": "Desde el palco vimos toda la ópera.",
+   "examplePt": "Do camarote vimos toda a ópera.",
+   "pron": "el PAL-ko — o 'c' é duro, como 'k'",
+   "curiosity": "'Palco' é a palavra de teatro e também significa as cabines laterais."
+  },
+  "pr96-02": {
+   "word": "la coral",
+   "translit": null,
+   "example": "La coral de la escuela canta en la plaza.",
+   "examplePt": "O coral da escola canta na praça.",
+   "pron": "la ko-RAL — o 'c' é duro e o 'r' é suave",
+   "curiosity": "'Coral' é feminino para o grupo de cantores e igual a 'coral', o animal do mar."
+  },
+  "pr96-03": {
+   "word": "la escenografía",
+   "translit": null,
+   "example": "La escenografía del teatro parecía un castillo.",
+   "examplePt": "O cenário do teatro parecia um castelo.",
+   "pron": "la es-se-no-gra-FÍ-a — o 'ce' soa como 'se'",
+   "curiosity": "'Escena' é palco e cena, e 'escenografía' é a arte de montar um cenário."
+  },
+  "pr96-04": {
+   "word": "los bastidores",
+   "translit": null,
+   "example": "Los actores esperan nerviosos en los bastidores.",
+   "examplePt": "Os atores esperam nervosos nos bastidores.",
+   "pron": "los bas-ti-DO-res — o 'd' do meio é suave",
+   "curiosity": "'Bastidor' é o marco de madeira onde se estica um tecido ou cenário."
+  },
+  "pr96-05": {
+   "word": "el presentador",
+   "translit": null,
+   "example": "El presentador anunció al ganador del concurso.",
+   "examplePt": "O apresentador anunciou o vencedor do concurso.",
+   "pron": "el pre-sen-ta-DOR — o 'r' final é suave",
+   "curiosity": "'Presentar' é apresentar, e 'presentador' é quem conduz o programa."
+  },
+  "pr96-06": {
+   "word": "el doblaje",
+   "translit": null,
+   "example": "¿Te gusta el doblaje de las películas?",
+   "examplePt": "Você gosta da dublagem dos filmes?",
+   "pron": "el do-BLA-je — o 'j' é um 'rr' suave",
+   "curiosity": "'Doblar' tem vários sentidos: dobrar, duplicar e dublar a voz de um filme."
+  },
+  "pr96-07": {
+   "word": "la telenovela",
+   "translit": null,
+   "example": "Mi abuela mira la telenovela cada tarde.",
+   "examplePt": "Minha avó assiste à novela toda tarde.",
+   "pron": "la te-le-no-BE-la — o 'v' soa como 'b'",
+   "curiosity": "A 'telenovela' latino-americana é famosa no mundo e costuma durar meses."
+  },
+  "pr96-08": {
+   "word": "el concierto",
+   "translit": null,
+   "example": "El concierto empieza cuando se apagan las luces.",
+   "examplePt": "O show começa quando as luzes se apagam.",
+   "pron": "el kon-SIER-to — o 'c' antes de 'i' soa como 's'",
+   "curiosity": "'Concierto' é também uma obra para solista e orquestra."
+  },
+  "pr97-01": {
+   "word": "el esmoquin",
+   "translit": null,
+   "example": "Mi tío llegó a la boda con esmoquin.",
+   "examplePt": "Meu tio chegou ao casamento de smoking.",
+   "pron": "el es-MO-kin — o 'qu' soa como 'k'",
+   "curiosity": "'Esmoquin' é a forma aportuguesada da palavra inglesa, aceita em espanhol."
+  },
+  "pr97-02": {
+   "word": "el blazer",
+   "translit": null,
+   "example": "Ese blazer azul combina con tus zapatos.",
+   "examplePt": "Esse blazer azul combina com seus sapatos.",
+   "pron": "el BLÉ-ser — o 'z' soa como 's'",
+   "curiosity": "'Blazer' veio do inglês e em espanhol se usa também 'saco' ou 'chaqueta'."
+  },
+  "pr97-03": {
+   "word": "la piyama",
+   "translit": null,
+   "example": "Los niños andan en piyama después de la cena.",
+   "examplePt": "As crianças andam de pijama depois do jantar.",
+   "pron": "la pi-YA-ma — o 'y' soa como 'i' ou 'j' suave",
+   "curiosity": "'Piyama' vem do hindi, e 'pijama' e 'piyama' são ambos aceitos em espanhol."
+  },
+  "pr97-04": {
+   "word": "el disfraz",
+   "translit": null,
+   "example": "¿De qué disfraz irás a la fiesta?",
+   "examplePt": "De que fantasia você irá à festa?",
+   "pron": "el dis-FRAS — o 'z' final soa como 's'",
+   "curiosity": "'Disfraz' vem de 'disfrazar', que é esconder quem se é."
+  },
+  "pr97-05": {
+   "word": "el impermeable",
+   "translit": null,
+   "example": "El impermeable amarillo me salvó de la lluvia.",
+   "examplePt": "A capa de chuva amarela me salvou da chuva.",
+   "pron": "el im-per-me-A-ble — o 'b' é suave",
+   "curiosity": "'Impermeable' é o que a água não atravessa; 'permeable' é seu contrário."
+  },
+  "pr97-06": {
+   "word": "el overol",
+   "translit": null,
+   "example": "Papá usa overol azul en el taller.",
+   "examplePt": "Papai usa macacão azul na oficina.",
+   "pron": "el o-be-ROL — o 'v' soa como 'b'",
+   "curiosity": "'Overol' vem do inglês 'overall' e na Espanha se usa 'mono'."
+  },
+  "pr97-07": {
+   "word": "la bata de baño",
+   "translit": null,
+   "example": "Después de la ducha me puse la bata de baño.",
+   "examplePt": "Depois do chuveiro vesti o roupão.",
+   "pron": "la BA-ta de BA-nyo — o 'ñ' soa como 'nh' de 'ninho'",
+   "curiosity": "'Bata' é também o avental branco dos médicos e dos cientistas."
+  },
+  "pr97-08": {
+   "word": "el camisón",
+   "translit": null,
+   "example": "La niña dormía con su camisón de flores.",
+   "examplePt": "A menina dormia com sua camisola de flores.",
+   "pron": "el ka-mi-SÓN — o 'c' é duro, como 'k'",
+   "curiosity": "'Camisón' vem de 'camisa' mais '-ón', aumentativo: uma camisa bem grande."
+  },
+  "pr98-01": {
+   "word": "el apretón de manos",
+   "translit": null,
+   "example": "El apretón de manos cerró el trato.",
+   "examplePt": "O aperto de mão fechou o trato.",
+   "pron": "el a-pre-TÓN de MA-nos — o 'tón' é a sílaba forte",
+   "curiosity": "'Apretón' vem de 'apretar', e 'apretar las manos' é um gesto de cortesia."
+  },
+  "pr98-02": {
+   "word": "el saludo con la mano",
+   "translit": null,
+   "example": "Le hice un saludo con la mano desde el bus.",
+   "examplePt": "Dei um aceno com a mão do ônibus.",
+   "pron": "el sa-LU-do kon la MA-no — o 'ludo' tem a força",
+   "curiosity": "'Saludo' é muito usado em cartas: 'un saludo cordial'."
+  },
+  "pr98-03": {
+   "word": "la reverencia",
+   "translit": null,
+   "example": "La bailarina hizo una reverencia al final.",
+   "examplePt": "A bailarina fez uma reverência no final.",
+   "pron": "la rre-be-REN-sia — o 'rr' inicial é forte",
+   "curiosity": "'Reverencia' é também o respeito, e 'reverenciar' é mostrar admiração."
+  },
+  "pr98-04": {
+   "word": "el aplauso",
+   "translit": null,
+   "example": "Un fuerte aplauso llenó la sala entera.",
+   "examplePt": "Um forte aplauso encheu a sala inteira.",
+   "pron": "el a-PLAU-so — o 'au' é um ditongo",
+   "curiosity": "'Aplauso' é masculino e 'aplaudir' é o verbo; 'una ovación' é um aplauso muito longo."
+  },
+  "pr98-05": {
+   "word": "el beso",
+   "translit": null,
+   "example": "¿Quién mandó un beso por la ventana?",
+   "examplePt": "Quem mandou um beijo pela janela?",
+   "pron": "el BE-so — o 's' soa como 's' de 'sapo'",
+   "curiosity": "'Beso' é beijo, e 'besar' é o verbo; 'un besito' é um beijinho carinhoso."
+  },
+  "pr98-06": {
+   "word": "el abrazo",
+   "translit": null,
+   "example": "El abrazo de mi mamá me tranquilizó.",
+   "examplePt": "O abraço da minha mãe me tranquilizou.",
+   "pron": "el a-BRA-so — o 'z' soa como 's'",
+   "curiosity": "'Abrazo' vem de 'brazo', braço, e 'un abrazo' fecha muitos e-mails e cartas."
+  },
+  "pr98-07": {
+   "word": "la oración",
+   "translit": null,
+   "example": "Antes de dormir hizo su oración en silencio.",
+   "examplePt": "Antes de dormir fez sua prece em silêncio.",
+   "pron": "la o-ra-SIÓN — o 'ci' soa como 'si'",
+   "curiosity": "'Oración' em gramática é a frase; no uso religioso é a prece."
+  },
+  "pr98-08": {
+   "word": "el guiño",
+   "translit": null,
+   "example": "Me hizo un guiño y soltó una risita.",
+   "examplePt": "Ele piscou para mim e deu uma risadinha.",
+   "pron": "el GUI-nyo — o 'ñ' soa como 'nh' de 'ninho'",
+   "curiosity": "'Guiño' é o piscar de um olho; 'guiñar' é o verbo, com 'ñ'."
+  },
+  "pr99-01": {
+   "word": "el certificado",
+   "translit": null,
+   "example": "Necesito el certificado de nacimiento hoy.",
+   "examplePt": "Preciso do certificado de nascimento hoje.",
+   "pron": "el ser-ti-fi-KA-do — o 'c' antes de 'e' soa como 's'",
+   "curiosity": "'Certificado' vem de 'cierto', e é o papel que garante algo."
+  },
+  "pr99-02": {
+   "word": "el sello",
+   "translit": null,
+   "example": "Pusieron un sello rojo en la hoja.",
+   "examplePt": "Puseram um carimbo vermelho na folha.",
+   "pron": "el SE-yo — o 'll' soa como 'i' ou 'j' suave",
+   "curiosity": "'Sello' é o carimbo e também o selo do correio, de acordo com o país."
+  },
+  "pr99-03": {
+   "word": "el formulario",
+   "translit": null,
+   "example": "Llena el formulario con letra clara.",
+   "examplePt": "Preencha o formulário com letra clara.",
+   "pron": "el for-mu-LA-rio — o 'rio' final é uma sílaba só",
+   "curiosity": "'Formulario' vem de 'forma', o modelo para completar com dados."
+  },
+  "pr99-04": {
+   "word": "el documento",
+   "translit": null,
+   "example": "¿Trajiste el documento de identidad?",
+   "examplePt": "Trouxe o documento de identidade?",
+   "pron": "el do-ku-MEN-to — o 'c' é duro, como 'k'",
+   "curiosity": "'Documento' vem de 'docere', ensinar, e 'documental' é o filme que 'ensina'."
+  },
+  "pr99-05": {
+   "word": "la ley",
+   "translit": null,
+   "example": "La ley protege a todos los ciudadanos.",
+   "examplePt": "A lei protege todos os cidadãos.",
+   "pron": "la LEI — o 'ey' é um ditongo",
+   "curiosity": "'Ley' é feminino e o plural é 'leyes', com 'y' no meio."
+  },
+  "pr99-06": {
+   "word": "el acuse de recibo",
+   "translit": null,
+   "example": "Pidió un acuse de recibo por correo.",
+   "examplePt": "Pediu um protocolo de recebimento pelo correio.",
+   "pron": "el a-KU-se de rre-SI-bo — o 'c' é duro",
+   "curiosity": "'Acuse de recibo' confirma que uma carta ou pacote chegou ao destino."
+  },
+  "pr99-07": {
+   "word": "el testigo",
+   "translit": null,
+   "example": "El testigo contó lo que vio en la calle.",
+   "examplePt": "A testemunha contou o que viu na rua.",
+   "pron": "el tes-TI-go — o 'g' é duro, como em 'gato'",
+   "curiosity": "'Testigo' é masculino e feminino, e 'testigo' vem do latim 'testis'."
+  },
+  "pr99-08": {
+   "word": "el poder notarial",
+   "translit": null,
+   "example": "El abogado preparó un poder notarial.",
+   "examplePt": "O advogado preparou uma procuração.",
+   "pron": "el po-DER no-ta-RIAL — o 'r' é suave",
+   "curiosity": "'Poder' é também o verbo 'poder', e o 'poder notarial' dá autoridade a outra pessoa."
   }
  }
 }
