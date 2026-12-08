@@ -16,7 +16,10 @@ function validateCurriculum(game, data) {
     if (p.phase !== i + 1 || !p.theme || !Array.isArray(p.concepts)) fail(`${game}/curriculum.json fase ${i + 1} malformada`);
     if (p.concepts.length !== count) fail(`${game}/curriculum.json fase ${i + 1} deve ter ${count} conceitos`);
     for (const c of p.concepts) {
-      if (!c.id || !c.pt || !c.emoji) fail(`${game}/curriculum.json fase ${i + 1} tem conceito sem id/pt/emoji`);
+      // Imagem 76–100: `image` (= id do conceito) no lugar do emoji; os demais jogos exigem emoji.
+      const visual = game === 'image' ? c.emoji || c.image : c.emoji;
+      if (!c.id || !c.pt || !visual) fail(`${game}/curriculum.json fase ${i + 1} tem conceito sem id/pt/emoji`);
+      if (c.image && c.image !== c.id) fail(`${game}/curriculum.json ${c.id}: image deve ser igual ao id`);
     }
   });
 }

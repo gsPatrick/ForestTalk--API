@@ -20,7 +20,11 @@ function writeFixtures() {
   fs.mkdirSync(dir, { recursive: true });
   const phases = Array.from({ length: 100 }, (_, p) => ({
     phase: p + 1, globalPhase: 401 + p, chapter: 41 + Math.floor(p / 10), level: 'A1', theme: `t${p + 1}`,
-    concepts: Array.from({ length: 10 }, (_, i) => ({ id: `im${String(p + 1).padStart(2, '0')}-${String(i + 1).padStart(2, '0')}`, emoji: '🐶', pt: `pt${p}-${i}` })),
+    // Fases 76–100: ilustração (`image` = id) no lugar do emoji.
+    concepts: Array.from({ length: 10 }, (_, i) => {
+      const id = `im${String(p + 1).padStart(2, '0')}-${String(i + 1).padStart(2, '0')}`;
+      return { id, pt: `pt${p}-${i}`, ...(p >= 75 ? { image: id } : { emoji: '🐶' }) };
+    }),
   }));
   fs.writeFileSync(path.join(dir, 'curriculum.json'), JSON.stringify({ version: 1, phases }));
   for (const code of constants.LANGUAGE_CODES) {
@@ -71,7 +75,12 @@ test('gerador: 10 itens, 3 opções únicas, correctIndex válido, translit só 
         assert.ok(i.correctIndex >= 0 && i.correctIndex < 3);
         assert.equal(i.options[i.correctIndex].text, i.studyWord.text);
         for (const o of [i.studyWord, ...i.options]) assert.equal(o.translit !== null, hasTranslit);
-        assert.deepEqual(Object.keys(i).sort(), ['correctIndex', 'emoji', 'id', 'options', 'studyWord', 'translation']);
+        const keys = ['correctIndex', 'emoji', 'id', 'options', 'studyWord', 'translation'];
+        if (k >= 76) {
+          assert.ok(i.image && i.id.endsWith(i.image) && i.emoji === '');
+          keys.push('image');
+        }
+        assert.deepEqual(Object.keys(i).sort(), keys.sort());
       }
     }
   }
@@ -113,4 +122,13 @@ test('provider: idioma sem arquivo = fases "em breve" (404 PHASE_CONTENT_UNAVAIL
   const out = await client.get('/v1/languages/zh/phases/401/image');
   assert.equal(out.status, 404);
   assert.equal(out.body.error.code, 'PHASE_CONTENT_UNAVAILABLE');
+});
+
+test('validação do currículo: Imagem aceita image no lugar do emoji; demais jogos exigem emoji', () => {
+  const { validateCurriculum } = require('../../providers/content/content.validation');
+  const mk = (c) => ({ phases: [{ phase: 1, theme: 't', concepts: Array.from({ length: 10 }, () => c) }] });
+  assert.doesNotThrow(() => validateCurriculum('image', mk({ id: 'im76-01', pt: 'x', image: 'im76-01' })));
+  assert.throws(() => validateCurriculum('image', mk({ id: 'im76-01', pt: 'x', image: 'outro' })), /image deve ser igual ao id/);
+  assert.throws(() => validateCurriculum('image', mk({ id: 'a', pt: 'x' })), /sem id\/pt\/emoji/);
+  assert.throws(() => validateCurriculum('true_false', mk({ id: 'a', pt: 'x', image: 'a' })), /sem id\/pt\/emoji/);
 });

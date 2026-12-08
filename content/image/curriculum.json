@@ -9,7 +9,9 @@
   "Floresta, Moda & Fantasia",
   "Tempo, Sabores & Esportes",
   "Ofício, Escritório & Fantasia",
-  "Gente, Som & Curiosidades"
+  "Gente, Som & Curiosidades",
+  "Ciência, Natureza & Bichos",
+  "Mesa, Casa & Aventura"
  ],
  "phases": [
   {
@@ -4434,6 +4436,1481 @@
      "id": "im75-10",
      "emoji": "🛀",
      "pt": "banho de banheira"
+    }
+   ]
+  },
+  {
+   "phase": 76,
+   "globalPhase": 476,
+   "chapter": 48,
+   "level": "C1",
+   "theme": "Oficina de carpintaria",
+   "concepts": [
+    {
+     "id": "im76-01",
+     "pt": "plaina",
+     "image": "im76-01"
+    },
+    {
+     "id": "im76-02",
+     "pt": "formão",
+     "image": "im76-02"
+    },
+    {
+     "id": "im76-03",
+     "pt": "grampo de bancada",
+     "image": "im76-03"
+    },
+    {
+     "id": "im76-04",
+     "pt": "trena",
+     "image": "im76-04"
+    },
+    {
+     "id": "im76-05",
+     "pt": "nível de bolha",
+     "image": "im76-05"
+    },
+    {
+     "id": "im76-06",
+     "pt": "lixa",
+     "image": "im76-06"
+    },
+    {
+     "id": "im76-07",
+     "pt": "furadeira",
+     "image": "im76-07"
+    },
+    {
+     "id": "im76-08",
+     "pt": "torno de bancada",
+     "image": "im76-08"
+    },
+    {
+     "id": "im76-09",
+     "pt": "marreta",
+     "image": "im76-09"
+    },
+    {
+     "id": "im76-10",
+     "pt": "alicate",
+     "image": "im76-10"
+    }
+   ]
+  },
+  {
+   "phase": 77,
+   "globalPhase": 477,
+   "chapter": 48,
+   "level": "C1",
+   "theme": "Ferramentas de jardim",
+   "concepts": [
+    {
+     "id": "im77-01",
+     "pt": "pá",
+     "image": "im77-01"
+    },
+    {
+     "id": "im77-02",
+     "pt": "rastelo",
+     "image": "im77-02"
+    },
+    {
+     "id": "im77-03",
+     "pt": "enxada",
+     "image": "im77-03"
+    },
+    {
+     "id": "im77-04",
+     "pt": "tesoura de poda",
+     "image": "im77-04"
+    },
+    {
+     "id": "im77-05",
+     "pt": "regador",
+     "image": "im77-05"
+    },
+    {
+     "id": "im77-06",
+     "pt": "mangueira",
+     "image": "im77-06"
+    },
+    {
+     "id": "im77-07",
+     "pt": "carrinho de mão",
+     "image": "im77-07"
+    },
+    {
+     "id": "im77-08",
+     "pt": "cortador de grama",
+     "image": "im77-08"
+    },
+    {
+     "id": "im77-09",
+     "pt": "espantalho",
+     "image": "im77-09"
+    },
+    {
+     "id": "im77-10",
+     "pt": "colmeia",
+     "image": "im77-10"
+    }
+   ]
+  },
+  {
+   "phase": 78,
+   "globalPhase": 478,
+   "chapter": 48,
+   "level": "C1",
+   "theme": "Utensílios de cozinha",
+   "concepts": [
+    {
+     "id": "im78-01",
+     "pt": "concha de sopa",
+     "image": "im78-01"
+    },
+    {
+     "id": "im78-02",
+     "pt": "espátula",
+     "image": "im78-02"
+    },
+    {
+     "id": "im78-03",
+     "pt": "ralador",
+     "image": "im78-03"
+    },
+    {
+     "id": "im78-04",
+     "pt": "peneira",
+     "image": "im78-04"
+    },
+    {
+     "id": "im78-05",
+     "pt": "rolo de massa",
+     "image": "im78-05"
+    },
+    {
+     "id": "im78-06",
+     "pt": "batedor de ovos",
+     "image": "im78-06"
+    },
+    {
+     "id": "im78-07",
+     "pt": "abridor de latas",
+     "image": "im78-07"
+    },
+    {
+     "id": "im78-08",
+     "pt": "escorredor de macarrão",
+     "image": "im78-08"
+    },
+    {
+     "id": "im78-09",
+     "pt": "panela de pressão",
+     "image": "im78-09"
+    },
+    {
+     "id": "im78-10",
+     "pt": "liquidificador",
+     "image": "im78-10"
+    }
+   ]
+  },
+  {
+   "phase": 79,
+   "globalPhase": 479,
+   "chapter": 48,
+   "level": "C1",
+   "theme": "Costura e passar roupa",
+   "concepts": [
+    {
+     "id": "im79-01",
+     "pt": "dedal",
+     "image": "im79-01"
+    },
+    {
+     "id": "im79-02",
+     "pt": "máquina de costura",
+     "image": "im79-02"
+    },
+    {
+     "id": "im79-03",
+     "pt": "fita métrica",
+     "image": "im79-03"
+    },
+    {
+     "id": "im79-04",
+     "pt": "manequim",
+     "image": "im79-04"
+    },
+    {
+     "id": "im79-05",
+     "pt": "alfineteira",
+     "image": "im79-05"
+    },
+    {
+     "id": "im79-06",
+     "pt": "bastidor de bordado",
+     "image": "im79-06"
+    },
+    {
+     "id": "im79-07",
+     "pt": "ferro de passar",
+     "image": "im79-07"
+    },
+    {
+     "id": "im79-08",
+     "pt": "tábua de passar",
+     "image": "im79-08"
+    },
+    {
+     "id": "im79-09",
+     "pt": "cabide",
+     "image": "im79-09"
+    },
+    {
+     "id": "im79-10",
+     "pt": "varal",
+     "image": "im79-10"
+    }
+   ]
+  },
+  {
+   "phase": 80,
+   "globalPhase": 480,
+   "chapter": 48,
+   "level": "C1",
+   "theme": "Laboratório de química",
+   "concepts": [
+    {
+     "id": "im80-01",
+     "pt": "béquer",
+     "image": "im80-01"
+    },
+    {
+     "id": "im80-02",
+     "pt": "erlenmeyer",
+     "image": "im80-02"
+    },
+    {
+     "id": "im80-03",
+     "pt": "bico de bunsen",
+     "image": "im80-03"
+    },
+    {
+     "id": "im80-04",
+     "pt": "pipeta",
+     "image": "im80-04"
+    },
+    {
+     "id": "im80-05",
+     "pt": "proveta",
+     "image": "im80-05"
+    },
+    {
+     "id": "im80-06",
+     "pt": "funil",
+     "image": "im80-06"
+    },
+    {
+     "id": "im80-07",
+     "pt": "pinça",
+     "image": "im80-07"
+    },
+    {
+     "id": "im80-08",
+     "pt": "balão de destilação",
+     "image": "im80-08"
+    },
+    {
+     "id": "im80-09",
+     "pt": "suporte universal",
+     "image": "im80-09"
+    },
+    {
+     "id": "im80-10",
+     "pt": "lâmina de microscópio",
+     "image": "im80-10"
+    }
+   ]
+  },
+  {
+   "phase": 81,
+   "globalPhase": 481,
+   "chapter": 49,
+   "level": "C1",
+   "theme": "Instrumentos de medida",
+   "concepts": [
+    {
+     "id": "im81-01",
+     "pt": "paquímetro",
+     "image": "im81-01"
+    },
+    {
+     "id": "im81-02",
+     "pt": "transferidor",
+     "image": "im81-02"
+    },
+    {
+     "id": "im81-03",
+     "pt": "compasso",
+     "image": "im81-03"
+    },
+    {
+     "id": "im81-04",
+     "pt": "barômetro",
+     "image": "im81-04"
+    },
+    {
+     "id": "im81-05",
+     "pt": "anemômetro",
+     "image": "im81-05"
+    },
+    {
+     "id": "im81-06",
+     "pt": "pluviômetro",
+     "image": "im81-06"
+    },
+    {
+     "id": "im81-07",
+     "pt": "sextante",
+     "image": "im81-07"
+    },
+    {
+     "id": "im81-08",
+     "pt": "velocímetro",
+     "image": "im81-08"
+    },
+    {
+     "id": "im81-09",
+     "pt": "relógio de sol",
+     "image": "im81-09"
+    },
+    {
+     "id": "im81-10",
+     "pt": "manômetro",
+     "image": "im81-10"
+    }
+   ]
+  },
+  {
+   "phase": 82,
+   "globalPhase": 482,
+   "chapter": 49,
+   "level": "C1",
+   "theme": "Mais instrumentos musicais",
+   "concepts": [
+    {
+     "id": "im82-01",
+     "pt": "harpa",
+     "image": "im82-01"
+    },
+    {
+     "id": "im82-02",
+     "pt": "flauta",
+     "image": "im82-02"
+    },
+    {
+     "id": "im82-03",
+     "pt": "clarinete",
+     "image": "im82-03"
+    },
+    {
+     "id": "im82-04",
+     "pt": "trombone",
+     "image": "im82-04"
+    },
+    {
+     "id": "im82-05",
+     "pt": "tuba",
+     "image": "im82-05"
+    },
+    {
+     "id": "im82-06",
+     "pt": "violoncelo",
+     "image": "im82-06"
+    },
+    {
+     "id": "im82-07",
+     "pt": "ukulele",
+     "image": "im82-07"
+    },
+    {
+     "id": "im82-08",
+     "pt": "pandeiro",
+     "image": "im82-08"
+    },
+    {
+     "id": "im82-09",
+     "pt": "xilofone",
+     "image": "im82-09"
+    },
+    {
+     "id": "im82-10",
+     "pt": "gaita de boca",
+     "image": "im82-10"
+    }
+   ]
+  },
+  {
+   "phase": 83,
+   "globalPhase": 483,
+   "chapter": 49,
+   "level": "C1",
+   "theme": "Hospital e primeiros socorros",
+   "concepts": [
+    {
+     "id": "im83-01",
+     "pt": "maca",
+     "image": "im83-01"
+    },
+    {
+     "id": "im83-02",
+     "pt": "bisturi",
+     "image": "im83-02"
+    },
+    {
+     "id": "im83-03",
+     "pt": "braço engessado",
+     "image": "im83-03"
+    },
+    {
+     "id": "im83-04",
+     "pt": "radiografia",
+     "image": "im83-04"
+    },
+    {
+     "id": "im83-05",
+     "pt": "soro",
+     "image": "im83-05"
+    },
+    {
+     "id": "im83-06",
+     "pt": "caixa de curativos",
+     "image": "im83-06"
+    },
+    {
+     "id": "im83-07",
+     "pt": "tensiômetro",
+     "image": "im83-07"
+    },
+    {
+     "id": "im83-08",
+     "pt": "ataduras",
+     "image": "im83-08"
+    },
+    {
+     "id": "im83-09",
+     "pt": "cadeira de dentista",
+     "image": "im83-09"
+    },
+    {
+     "id": "im83-10",
+     "pt": "otoscópio",
+     "image": "im83-10"
+    }
+   ]
+  },
+  {
+   "phase": 84,
+   "globalPhase": 484,
+   "chapter": 49,
+   "level": "C1",
+   "theme": "Espaço e exploração",
+   "concepts": [
+    {
+     "id": "im84-01",
+     "pt": "astronauta",
+     "image": "im84-01"
+    },
+    {
+     "id": "im84-02",
+     "pt": "ônibus espacial",
+     "image": "im84-02"
+    },
+    {
+     "id": "im84-03",
+     "pt": "estação espacial",
+     "image": "im84-03"
+    },
+    {
+     "id": "im84-04",
+     "pt": "sonda espacial",
+     "image": "im84-04"
+    },
+    {
+     "id": "im84-05",
+     "pt": "jipe lunar",
+     "image": "im84-05"
+    },
+    {
+     "id": "im84-06",
+     "pt": "saturno",
+     "image": "im84-06"
+    },
+    {
+     "id": "im84-07",
+     "pt": "eclipse solar",
+     "image": "im84-07"
+    },
+    {
+     "id": "im84-08",
+     "pt": "buraco negro",
+     "image": "im84-08"
+    },
+    {
+     "id": "im84-09",
+     "pt": "constelação",
+     "image": "im84-09"
+    },
+    {
+     "id": "im84-10",
+     "pt": "observatório",
+     "image": "im84-10"
+    }
+   ]
+  },
+  {
+   "phase": 85,
+   "globalPhase": 485,
+   "chapter": 49,
+   "level": "C1",
+   "theme": "Geologia e paisagens",
+   "concepts": [
+    {
+     "id": "im85-01",
+     "pt": "cristal",
+     "image": "im85-01"
+    },
+    {
+     "id": "im85-02",
+     "pt": "fóssil",
+     "image": "im85-02"
+    },
+    {
+     "id": "im85-03",
+     "pt": "caverna",
+     "image": "im85-03"
+    },
+    {
+     "id": "im85-04",
+     "pt": "geleira",
+     "image": "im85-04"
+    },
+    {
+     "id": "im85-05",
+     "pt": "gêiser",
+     "image": "im85-05"
+    },
+    {
+     "id": "im85-06",
+     "pt": "cânion",
+     "image": "im85-06"
+    },
+    {
+     "id": "im85-07",
+     "pt": "pepita de ouro",
+     "image": "im85-07"
+    },
+    {
+     "id": "im85-08",
+     "pt": "iceberg",
+     "image": "im85-08"
+    },
+    {
+     "id": "im85-09",
+     "pt": "oásis",
+     "image": "im85-09"
+    },
+    {
+     "id": "im85-10",
+     "pt": "duna",
+     "image": "im85-10"
+    }
+   ]
+  },
+  {
+   "phase": 86,
+   "globalPhase": 486,
+   "chapter": 49,
+   "level": "C1",
+   "theme": "Mar e navegação",
+   "concepts": [
+    {
+     "id": "im86-01",
+     "pt": "farol",
+     "image": "im86-01"
+    },
+    {
+     "id": "im86-02",
+     "pt": "leme",
+     "image": "im86-02"
+    },
+    {
+     "id": "im86-03",
+     "pt": "boia salva-vidas",
+     "image": "im86-03"
+    },
+    {
+     "id": "im86-04",
+     "pt": "submarino",
+     "image": "im86-04"
+    },
+    {
+     "id": "im86-05",
+     "pt": "baú do tesouro",
+     "image": "im86-05"
+    },
+    {
+     "id": "im86-06",
+     "pt": "estrela-do-mar",
+     "image": "im86-06"
+    },
+    {
+     "id": "im86-07",
+     "pt": "cavalo-marinho",
+     "image": "im86-07"
+    },
+    {
+     "id": "im86-08",
+     "pt": "água-viva",
+     "image": "im86-08"
+    },
+    {
+     "id": "im86-09",
+     "pt": "barco a remo",
+     "image": "im86-09"
+    },
+    {
+     "id": "im86-10",
+     "pt": "navio pirata",
+     "image": "im86-10"
+    }
+   ]
+  },
+  {
+   "phase": 87,
+   "globalPhase": 487,
+   "chapter": 49,
+   "level": "C1",
+   "theme": "Aves específicas",
+   "concepts": [
+    {
+     "id": "im87-01",
+     "pt": "tucano",
+     "image": "im87-01"
+    },
+    {
+     "id": "im87-02",
+     "pt": "beija-flor",
+     "image": "im87-02"
+    },
+    {
+     "id": "im87-03",
+     "pt": "avestruz",
+     "image": "im87-03"
+    },
+    {
+     "id": "im87-04",
+     "pt": "gaivota",
+     "image": "im87-04"
+    },
+    {
+     "id": "im87-05",
+     "pt": "pelicano",
+     "image": "im87-05"
+    },
+    {
+     "id": "im87-06",
+     "pt": "cegonha",
+     "image": "im87-06"
+    },
+    {
+     "id": "im87-07",
+     "pt": "pica-pau",
+     "image": "im87-07"
+    },
+    {
+     "id": "im87-08",
+     "pt": "abutre",
+     "image": "im87-08"
+    },
+    {
+     "id": "im87-09",
+     "pt": "ganso",
+     "image": "im87-09"
+    },
+    {
+     "id": "im87-10",
+     "pt": "arara",
+     "image": "im87-10"
+    }
+   ]
+  },
+  {
+   "phase": 88,
+   "globalPhase": 488,
+   "chapter": 49,
+   "level": "C1",
+   "theme": "Mamíferos específicos",
+   "concepts": [
+    {
+     "id": "im88-01",
+     "pt": "tamanduá",
+     "image": "im88-01"
+    },
+    {
+     "id": "im88-02",
+     "pt": "tatu",
+     "image": "im88-02"
+    },
+    {
+     "id": "im88-03",
+     "pt": "hiena",
+     "image": "im88-03"
+    },
+    {
+     "id": "im88-04",
+     "pt": "suricato",
+     "image": "im88-04"
+    },
+    {
+     "id": "im88-05",
+     "pt": "capivara",
+     "image": "im88-05"
+    },
+    {
+     "id": "im88-06",
+     "pt": "onça",
+     "image": "im88-06"
+    },
+    {
+     "id": "im88-07",
+     "pt": "alce",
+     "image": "im88-07"
+    },
+    {
+     "id": "im88-08",
+     "pt": "morsa",
+     "image": "im88-08"
+    },
+    {
+     "id": "im88-09",
+     "pt": "ornitorrinco",
+     "image": "im88-09"
+    },
+    {
+     "id": "im88-10",
+     "pt": "lêmure",
+     "image": "im88-10"
+    }
+   ]
+  },
+  {
+   "phase": 89,
+   "globalPhase": 489,
+   "chapter": 49,
+   "level": "C1",
+   "theme": "Insetos e répteis",
+   "concepts": [
+    {
+     "id": "im89-01",
+     "pt": "libélula",
+     "image": "im89-01"
+    },
+    {
+     "id": "im89-02",
+     "pt": "louva-a-deus",
+     "image": "im89-02"
+    },
+    {
+     "id": "im89-03",
+     "pt": "vaga-lume",
+     "image": "im89-03"
+    },
+    {
+     "id": "im89-04",
+     "pt": "gafanhoto",
+     "image": "im89-04"
+    },
+    {
+     "id": "im89-05",
+     "pt": "vespa",
+     "image": "im89-05"
+    },
+    {
+     "id": "im89-06",
+     "pt": "camaleão",
+     "image": "im89-06"
+    },
+    {
+     "id": "im89-07",
+     "pt": "iguana",
+     "image": "im89-07"
+    },
+    {
+     "id": "im89-08",
+     "pt": "salamandra",
+     "image": "im89-08"
+    },
+    {
+     "id": "im89-09",
+     "pt": "centopeia",
+     "image": "im89-09"
+    },
+    {
+     "id": "im89-10",
+     "pt": "casulo",
+     "image": "im89-10"
+    }
+   ]
+  },
+  {
+   "phase": 90,
+   "globalPhase": 490,
+   "chapter": 49,
+   "level": "C1",
+   "theme": "Frutas e legumes específicos",
+   "concepts": [
+    {
+     "id": "im90-01",
+     "pt": "romã",
+     "image": "im90-01"
+    },
+    {
+     "id": "im90-02",
+     "pt": "figo",
+     "image": "im90-02"
+    },
+    {
+     "id": "im90-03",
+     "pt": "goiaba",
+     "image": "im90-03"
+    },
+    {
+     "id": "im90-04",
+     "pt": "maracujá",
+     "image": "im90-04"
+    },
+    {
+     "id": "im90-05",
+     "pt": "framboesa",
+     "image": "im90-05"
+    },
+    {
+     "id": "im90-06",
+     "pt": "caqui",
+     "image": "im90-06"
+    },
+    {
+     "id": "im90-07",
+     "pt": "pimentão",
+     "image": "im90-07"
+    },
+    {
+     "id": "im90-08",
+     "pt": "beterraba",
+     "image": "im90-08"
+    },
+    {
+     "id": "im90-09",
+     "pt": "couve-flor",
+     "image": "im90-09"
+    },
+    {
+     "id": "im90-10",
+     "pt": "alcachofra",
+     "image": "im90-10"
+    }
+   ]
+  },
+  {
+   "phase": 91,
+   "globalPhase": 491,
+   "chapter": 50,
+   "level": "C1",
+   "theme": "Doces e padaria",
+   "concepts": [
+    {
+     "id": "im91-01",
+     "pt": "algodão-doce",
+     "image": "im91-01"
+    },
+    {
+     "id": "im91-02",
+     "pt": "maçã do amor",
+     "image": "im91-02"
+    },
+    {
+     "id": "im91-03",
+     "pt": "churro",
+     "image": "im91-03"
+    },
+    {
+     "id": "im91-04",
+     "pt": "macaron",
+     "image": "im91-04"
+    },
+    {
+     "id": "im91-05",
+     "pt": "bombom",
+     "image": "im91-05"
+    },
+    {
+     "id": "im91-06",
+     "pt": "geleia",
+     "image": "im91-06"
+    },
+    {
+     "id": "im91-07",
+     "pt": "pão de forma",
+     "image": "im91-07"
+    },
+    {
+     "id": "im91-08",
+     "pt": "casquinha",
+     "image": "im91-08"
+    },
+    {
+     "id": "im91-09",
+     "pt": "bolo de casamento",
+     "image": "im91-09"
+    },
+    {
+     "id": "im91-10",
+     "pt": "rocambole",
+     "image": "im91-10"
+    }
+   ]
+  },
+  {
+   "phase": 92,
+   "globalPhase": 492,
+   "chapter": 50,
+   "level": "C1",
+   "theme": "Pratos do dia a dia",
+   "concepts": [
+    {
+     "id": "im92-01",
+     "pt": "ovo frito",
+     "image": "im92-01"
+    },
+    {
+     "id": "im92-02",
+     "pt": "omelete",
+     "image": "im92-02"
+    },
+    {
+     "id": "im92-03",
+     "pt": "sopa",
+     "image": "im92-03"
+    },
+    {
+     "id": "im92-04",
+     "pt": "espaguete",
+     "image": "im92-04"
+    },
+    {
+     "id": "im92-05",
+     "pt": "lasanha",
+     "image": "im92-05"
+    },
+    {
+     "id": "im92-06",
+     "pt": "salsicha",
+     "image": "im92-06"
+    },
+    {
+     "id": "im92-07",
+     "pt": "espetinho",
+     "image": "im92-07"
+    },
+    {
+     "id": "im92-08",
+     "pt": "peixe assado",
+     "image": "im92-08"
+    },
+    {
+     "id": "im92-09",
+     "pt": "torrada",
+     "image": "im92-09"
+    },
+    {
+     "id": "im92-10",
+     "pt": "marmita",
+     "image": "im92-10"
+    }
+   ]
+  },
+  {
+   "phase": 93,
+   "globalPhase": 493,
+   "chapter": 50,
+   "level": "C1",
+   "theme": "Mesa e bebidas",
+   "concepts": [
+    {
+     "id": "im93-01",
+     "pt": "bule",
+     "image": "im93-01"
+    },
+    {
+     "id": "im93-02",
+     "pt": "xícara",
+     "image": "im93-02"
+    },
+    {
+     "id": "im93-03",
+     "pt": "jarra",
+     "image": "im93-03"
+    },
+    {
+     "id": "im93-04",
+     "pt": "garrafa térmica",
+     "image": "im93-04"
+    },
+    {
+     "id": "im93-05",
+     "pt": "taça",
+     "image": "im93-05"
+    },
+    {
+     "id": "im93-06",
+     "pt": "saca-rolhas",
+     "image": "im93-06"
+    },
+    {
+     "id": "im93-07",
+     "pt": "cafeteira",
+     "image": "im93-07"
+    },
+    {
+     "id": "im93-08",
+     "pt": "bandeja",
+     "image": "im93-08"
+    },
+    {
+     "id": "im93-09",
+     "pt": "canudo",
+     "image": "im93-09"
+    },
+    {
+     "id": "im93-10",
+     "pt": "guardanapo",
+     "image": "im93-10"
+    }
+   ]
+  },
+  {
+   "phase": 94,
+   "globalPhase": 494,
+   "chapter": 50,
+   "level": "C1",
+   "theme": "Eletrodomésticos",
+   "concepts": [
+    {
+     "id": "im94-01",
+     "pt": "geladeira",
+     "image": "im94-01"
+    },
+    {
+     "id": "im94-02",
+     "pt": "fogão",
+     "image": "im94-02"
+    },
+    {
+     "id": "im94-03",
+     "pt": "micro-ondas",
+     "image": "im94-03"
+    },
+    {
+     "id": "im94-04",
+     "pt": "máquina de lavar",
+     "image": "im94-04"
+    },
+    {
+     "id": "im94-05",
+     "pt": "aspirador de pó",
+     "image": "im94-05"
+    },
+    {
+     "id": "im94-06",
+     "pt": "ventilador",
+     "image": "im94-06"
+    },
+    {
+     "id": "im94-07",
+     "pt": "torradeira",
+     "image": "im94-07"
+    },
+    {
+     "id": "im94-08",
+     "pt": "secador de cabelo",
+     "image": "im94-08"
+    },
+    {
+     "id": "im94-09",
+     "pt": "batedeira",
+     "image": "im94-09"
+    },
+    {
+     "id": "im94-10",
+     "pt": "aquecedor",
+     "image": "im94-10"
+    }
+   ]
+  },
+  {
+   "phase": 95,
+   "globalPhase": 495,
+   "chapter": 50,
+   "level": "C1",
+   "theme": "Móveis e decoração",
+   "concepts": [
+    {
+     "id": "im95-01",
+     "pt": "estante",
+     "image": "im95-01"
+    },
+    {
+     "id": "im95-02",
+     "pt": "cômoda",
+     "image": "im95-02"
+    },
+    {
+     "id": "im95-03",
+     "pt": "abajur",
+     "image": "im95-03"
+    },
+    {
+     "id": "im95-04",
+     "pt": "tapete",
+     "image": "im95-04"
+    },
+    {
+     "id": "im95-05",
+     "pt": "cortina",
+     "image": "im95-05"
+    },
+    {
+     "id": "im95-06",
+     "pt": "travesseiro",
+     "image": "im95-06"
+    },
+    {
+     "id": "im95-07",
+     "pt": "cobertor",
+     "image": "im95-07"
+    },
+    {
+     "id": "im95-08",
+     "pt": "rede",
+     "image": "im95-08"
+    },
+    {
+     "id": "im95-09",
+     "pt": "lareira",
+     "image": "im95-09"
+    },
+    {
+     "id": "im95-10",
+     "pt": "poltrona",
+     "image": "im95-10"
+    }
+   ]
+  },
+  {
+   "phase": 96,
+   "globalPhase": 496,
+   "chapter": 50,
+   "level": "C1",
+   "theme": "Equipamentos de esporte",
+   "concepts": [
+    {
+     "id": "im96-01",
+     "pt": "prancha de surfe",
+     "image": "im96-01"
+    },
+    {
+     "id": "im96-02",
+     "pt": "taco de beisebol",
+     "image": "im96-02"
+    },
+    {
+     "id": "im96-03",
+     "pt": "raquete de tênis",
+     "image": "im96-03"
+    },
+    {
+     "id": "im96-04",
+     "pt": "haltere",
+     "image": "im96-04"
+    },
+    {
+     "id": "im96-05",
+     "pt": "corda de pular",
+     "image": "im96-05"
+    },
+    {
+     "id": "im96-06",
+     "pt": "tapete de ioga",
+     "image": "im96-06"
+    },
+    {
+     "id": "im96-07",
+     "pt": "apito",
+     "image": "im96-07"
+    },
+    {
+     "id": "im96-08",
+     "pt": "remo",
+     "image": "im96-08"
+    },
+    {
+     "id": "im96-09",
+     "pt": "capacete de ciclismo",
+     "image": "im96-09"
+    },
+    {
+     "id": "im96-10",
+     "pt": "bola de golfe",
+     "image": "im96-10"
+    }
+   ]
+  },
+  {
+   "phase": 97,
+   "globalPhase": 497,
+   "chapter": 50,
+   "level": "C1",
+   "theme": "Brinquedos e parquinho",
+   "concepts": [
+    {
+     "id": "im97-01",
+     "pt": "pião",
+     "image": "im97-01"
+    },
+    {
+     "id": "im97-02",
+     "pt": "blocos de montar",
+     "image": "im97-02"
+    },
+    {
+     "id": "im97-03",
+     "pt": "boneca",
+     "image": "im97-03"
+    },
+    {
+     "id": "im97-04",
+     "pt": "carrinho de brinquedo",
+     "image": "im97-04"
+    },
+    {
+     "id": "im97-05",
+     "pt": "bolinha de gude",
+     "image": "im97-05"
+    },
+    {
+     "id": "im97-06",
+     "pt": "cubo mágico",
+     "image": "im97-06"
+    },
+    {
+     "id": "im97-07",
+     "pt": "balanço",
+     "image": "im97-07"
+    },
+    {
+     "id": "im97-08",
+     "pt": "escorregador",
+     "image": "im97-08"
+    },
+    {
+     "id": "im97-09",
+     "pt": "bolhas de sabão",
+     "image": "im97-09"
+    },
+    {
+     "id": "im97-10",
+     "pt": "chocalho",
+     "image": "im97-10"
+    }
+   ]
+  },
+  {
+   "phase": 98,
+   "globalPhase": 498,
+   "chapter": 50,
+   "level": "C1",
+   "theme": "Rua e cidade",
+   "concepts": [
+    {
+     "id": "im98-01",
+     "pt": "hidrante",
+     "image": "im98-01"
+    },
+    {
+     "id": "im98-02",
+     "pt": "poste de luz",
+     "image": "im98-02"
+    },
+    {
+     "id": "im98-03",
+     "pt": "faixa de pedestres",
+     "image": "im98-03"
+    },
+    {
+     "id": "im98-04",
+     "pt": "banco de praça",
+     "image": "im98-04"
+    },
+    {
+     "id": "im98-05",
+     "pt": "bueiro",
+     "image": "im98-05"
+    },
+    {
+     "id": "im98-06",
+     "pt": "cone de trânsito",
+     "image": "im98-06"
+    },
+    {
+     "id": "im98-07",
+     "pt": "cabine telefônica",
+     "image": "im98-07"
+    },
+    {
+     "id": "im98-08",
+     "pt": "parquímetro",
+     "image": "im98-08"
+    },
+    {
+     "id": "im98-09",
+     "pt": "caçamba de lixo",
+     "image": "im98-09"
+    },
+    {
+     "id": "im98-10",
+     "pt": "cerca de madeira",
+     "image": "im98-10"
+    }
+   ]
+  },
+  {
+   "phase": 99,
+   "globalPhase": 499,
+   "chapter": 50,
+   "level": "C1",
+   "theme": "Veículos de trabalho",
+   "concepts": [
+    {
+     "id": "im99-01",
+     "pt": "escavadeira",
+     "image": "im99-01"
+    },
+    {
+     "id": "im99-02",
+     "pt": "betoneira",
+     "image": "im99-02"
+    },
+    {
+     "id": "im99-03",
+     "pt": "empilhadeira",
+     "image": "im99-03"
+    },
+    {
+     "id": "im99-04",
+     "pt": "rolo compressor",
+     "image": "im99-04"
+    },
+    {
+     "id": "im99-05",
+     "pt": "guincho",
+     "image": "im99-05"
+    },
+    {
+     "id": "im99-06",
+     "pt": "caminhão de lixo",
+     "image": "im99-06"
+    },
+    {
+     "id": "im99-07",
+     "pt": "ônibus escolar",
+     "image": "im99-07"
+    },
+    {
+     "id": "im99-08",
+     "pt": "carroça",
+     "image": "im99-08"
+    },
+    {
+     "id": "im99-09",
+     "pt": "jipe",
+     "image": "im99-09"
+    },
+    {
+     "id": "im99-10",
+     "pt": "balão de ar quente",
+     "image": "im99-10"
+    }
+   ]
+  },
+  {
+   "phase": 100,
+   "globalPhase": 500,
+   "chapter": 50,
+   "level": "C1",
+   "theme": "Castelos e aventura",
+   "concepts": [
+    {
+     "id": "im100-01",
+     "pt": "armadura",
+     "image": "im100-01"
+    },
+    {
+     "id": "im100-02",
+     "pt": "catapulta",
+     "image": "im100-02"
+    },
+    {
+     "id": "im100-03",
+     "pt": "tocha",
+     "image": "im100-03"
+    },
+    {
+     "id": "im100-04",
+     "pt": "pirâmide",
+     "image": "im100-04"
+    },
+    {
+     "id": "im100-05",
+     "pt": "trono",
+     "image": "im100-05"
+    },
+    {
+     "id": "im100-06",
+     "pt": "lança",
+     "image": "im100-06"
+    },
+    {
+     "id": "im100-07",
+     "pt": "ponte levadiça",
+     "image": "im100-07"
+    },
+    {
+     "id": "im100-08",
+     "pt": "moinho de vento",
+     "image": "im100-08"
+    },
+    {
+     "id": "im100-09",
+     "pt": "bigorna",
+     "image": "im100-09"
+    },
+    {
+     "id": "im100-10",
+     "pt": "capacete viking",
+     "image": "im100-10"
     }
    ]
   }

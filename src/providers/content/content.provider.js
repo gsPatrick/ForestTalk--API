@@ -60,7 +60,8 @@ function loadLanguage(game, languageCode) {
       theme: p.theme,
       // Fase sem todas as palavras do idioma ainda não foi produzida: não é jogável ("em breve").
       available: p.concepts.every((c) => lang.entries[c.id]),
-      concepts: p.concepts.map((c) => ({ id: c.id, emoji: c.emoji, pt: c.pt, ...lang.entries[c.id] })),
+      // Conceito com ilustração (Imagem 76–100) traz `image` e não traz `emoji`.
+      concepts: p.concepts.map((c) => ({ id: c.id, emoji: c.emoji ?? '', ...(c.image ? { image: c.image } : {}), pt: c.pt, ...lang.entries[c.id] })),
     }));
     return { phases, version: `${curriculum.version}.${lang.version}` };
   });

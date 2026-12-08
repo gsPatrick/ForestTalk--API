@@ -16,7 +16,7 @@ function pickDistractors(others, correct, random) {
   return picked;
 }
 
-/** 10 itens (um por conceito, ordem embaralhada): emoji + 3 opções no idioma estudado. */
+/** 10 itens (um por conceito, ordem embaralhada): emoji (ou `image`, id da ilustração) + 3 opções no idioma estudado. */
 function generateImage({ languageCode, phaseNumber, phase }) {
   const random = createDartRandom(phaseNumber * 15485863 + DART_LANGUAGE_HASH[languageCode]);
   return dartShuffle(phase.concepts, random).map((c, i) => {
@@ -25,7 +25,8 @@ function generateImage({ languageCode, phaseNumber, phase }) {
     const options = dartShuffle([correct, ...pickDistractors(others, correct, random)], random);
     return {
       id: `p${phaseNumber}-${i}-${c.id}`,
-      emoji: c.emoji,
+      emoji: c.emoji ?? '',
+      ...(c.image ? { image: c.image } : {}),
       studyWord: correct,
       translation: c.pt,
       options,

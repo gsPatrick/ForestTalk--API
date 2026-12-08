@@ -18,7 +18,7 @@ function wordsOfPhases(languageCode, phaseNumbers) {
         word: c.word,
         translit: c.translit ?? null,
         pt: c.pt,
-        emoji: c.emoji,
+        emoji: c.emoji || '🖼️', // Imagem 76–100 não tem emoji: ícone genérico na lista de palavras
         theme: content.theme,
         game,
         phase,
