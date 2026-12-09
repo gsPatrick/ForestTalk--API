@@ -1,0 +1,155 @@
+{
+ "id": "pack_your_bag_th",
+ "title": "เก็บ กระเป๋า ไป เที่ยว",
+ "language": "th",
+ "level": "A2",
+ "theme": "Viagem",
+ "icon": "luggage",
+ "colors": [
+  "#11998E",
+  "#38EF7D"
+ ],
+ "style": {
+  "positive": [
+   "sung in Thai",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "upbeat indie folk pop",
+   "acoustic guitar, tambourine and handclaps",
+   "warm female vocal",
+   "lively 105 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "เก็บ กระเป๋า เรา ไป วัน นี้",
+     "pt": "Arrume a mala, vamos hoje",
+     "gap": {
+      "word": "กระเป๋า",
+      "options": [
+       "กระเป๋า",
+       "ปากกา",
+       "รองเท้า"
+      ]
+     }
+    },
+    {
+     "t": "เรา ไป เที่ยว ไกล จาก บ้าน",
+     "pt": "Vamos viajar para longe de casa",
+     "gap": {
+      "word": "ไกล",
+      "options": [
+       "ช้า",
+       "เล็ก",
+       "ไกล"
+      ]
+     }
+    },
+    {
+     "t": "ฉัน ถือ ตั๋ว กับ แผนที่",
+     "pt": "Levo meu bilhete e meu mapa",
+     "gap": {
+      "word": "ตั๋ว",
+      "options": [
+       "ถุงเท้า",
+       "ตั๋ว",
+       "ส้ม"
+      ]
+     }
+    },
+    {
+     "t": "รถไฟ ช้า เรา งีบ กัน",
+     "pt": "O trem é lento, tiramos uma soneca"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "ไป เลย ไป เลย",
+     "pt": "Vamos lá, vamos lá"
+    },
+    {
+     "t": "สถานที่ ใหม่ ที่ ไม่ รู้จัก",
+     "pt": "Para um lugar novo que não conhecemos",
+     "gap": {
+      "word": "สถานที่",
+      "options": [
+       "สถานที่",
+       "อาหาร",
+       "เพลง"
+      ]
+     }
+    },
+    {
+     "t": "เปิด ประตู แล้ว ทักทาย",
+     "pt": "Abra a porta e diga olá",
+     "gap": {
+      "word": "ประตู",
+      "options": [
+       "หนังสือ",
+       "กล่อง",
+       "ประตู"
+      ]
+     }
+    },
+    {
+     "t": "ผจญภัย เรียก เรา ไป",
+     "pt": "A aventura nos chama"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "ฉัน เห็น ภูเขา กับ ทะเลสาบ",
+     "pt": "Vejo montanhas e um lago",
+     "gap": {
+      "word": "ภูเขา",
+      "options": [
+       "ตึก",
+       "ภูเขา",
+       "รถ"
+      ]
+     }
+    },
+    {
+     "t": "ถ่าย รูป ส่ง ให้ เพื่อน",
+     "pt": "Tiro foto para enviar aos amigos"
+    },
+    {
+     "t": "เรา นอน ที่ โรงแรม เล็ก",
+     "pt": "Dormimos em um hotelzinho",
+     "gap": {
+      "word": "โรงแรม",
+      "options": [
+       "โรงแรม",
+       "สนาม",
+       "ตลาด"
+      ]
+     }
+    },
+    {
+     "t": "เดินทาง สนุก จัง เลย",
+     "pt": "Viajar é muito divertido"
+    }
+   ]
+  }
+ ]
+}

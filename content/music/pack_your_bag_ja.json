@@ -1,0 +1,155 @@
+{
+ "id": "pack_your_bag_ja",
+ "title": "かばんを つめて",
+ "language": "ja",
+ "level": "A2",
+ "theme": "Viagem",
+ "icon": "luggage",
+ "colors": [
+  "#11998E",
+  "#38EF7D"
+ ],
+ "style": {
+  "positive": [
+   "sung in Japanese",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "upbeat indie folk pop",
+   "acoustic guitar, tambourine and handclaps",
+   "cheerful female vocal",
+   "lively 105 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "かばんを つめて でかけよう",
+     "pt": "Arrume a mala e vamos sair",
+     "gap": {
+      "word": "かばんを",
+      "options": [
+       "やまを",
+       "つくえを",
+       "かばんを"
+      ]
+     }
+    },
+    {
+     "t": "きょうは とおい まちへ",
+     "pt": "Hoje vamos a uma cidade distante"
+    },
+    {
+     "t": "きっぷと ちずを もつ",
+     "pt": "Levo a passagem e o mapa",
+     "gap": {
+      "word": "きっぷと",
+      "options": [
+       "たまごと",
+       "きっぷと",
+       "いしと"
+      ]
+     }
+    },
+    {
+     "t": "でんしゃで ゆっくり ねむる",
+     "pt": "No trem eu durmo devagar"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "さあ いこう さあ いこう",
+     "pt": "Vamos, vamos"
+    },
+    {
+     "t": "しらない ばしょへ",
+     "pt": "Para um lugar desconhecido"
+    },
+    {
+     "t": "ドアを あけて こんにちは",
+     "pt": "Abra a porta e diga olá",
+     "gap": {
+      "word": "ドアを",
+      "options": [
+       "うたを",
+       "ドアを",
+       "ほしを"
+      ]
+     }
+    },
+    {
+     "t": "ぼうけんが よんでる",
+     "pt": "A aventura está chamando"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "やまと みずうみが みえる",
+     "pt": "Vejo montanhas e um lago",
+     "gap": {
+      "word": "やまと",
+      "options": [
+       "ビルと",
+       "くるまと",
+       "やまと"
+      ]
+     }
+    },
+    {
+     "t": "ともだちに しゃしんを おくる",
+     "pt": "Mando uma foto para os amigos",
+     "gap": {
+      "word": "しゃしんを",
+      "options": [
+       "くつを",
+       "しゃしんを",
+       "さかなを"
+      ]
+     }
+    },
+    {
+     "t": "ちいさい ホテルで ねる",
+     "pt": "Dormimos num hotelzinho",
+     "gap": {
+      "word": "ホテルで",
+      "options": [
+       "そらで",
+       "みずで",
+       "ホテルで"
+      ]
+     }
+    },
+    {
+     "t": "たびは たのしい ね",
+     "pt": "Viajar é divertido, viu",
+     "gap": {
+      "word": "たのしい",
+      "options": [
+       "たのしい",
+       "さむい",
+       "いたい"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

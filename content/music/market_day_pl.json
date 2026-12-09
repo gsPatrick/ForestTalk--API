@@ -1,0 +1,163 @@
+{
+  "id": "market_day_pl",
+  "title": "Dzień na targu",
+  "language": "pl",
+  "level": "A2",
+  "theme": "Compras",
+  "icon": "storefront",
+  "colors": [
+    "#F7971E",
+    "#FFD200"
+  ],
+  "style": {
+    "positive": [
+      "sung in Polish",
+      "clear lead vocal",
+      "clear diction",
+      "every word easy to understand",
+      "jazzy swing pop",
+      "upright bass, brushed drums and ukulele",
+      "playful female vocal",
+      "bouncy 108 bpm"
+    ],
+    "negative": [
+      "rap",
+      "heavy distortion",
+      "mumbled vocals",
+      "long instrumental intro",
+      "spoken word"
+    ]
+  },
+  "sections": [
+    {
+      "name": "Verse 1",
+      "duration_ms": 16000,
+      "lines": [
+        {
+          "t": "W sobotę idę na targ",
+          "pt": "No sábado eu vou à feira",
+          "gap": {
+            "word": "sobotę",
+            "options": [
+              "sobotę",
+              "niedzielę",
+              "środę"
+            ]
+          }
+        },
+        {
+          "t": "Z koszykiem i z pieniędzmi",
+          "pt": "Com uma cesta e dinheiro",
+          "gap": {
+            "word": "pieniędzmi",
+            "options": [
+              "pieniędzmi",
+              "kredkami",
+              "książkami"
+            ]
+          }
+        },
+        {
+          "t": "Kupuję pomidory, dwa albo trzy",
+          "pt": "Compro tomates, dois ou três",
+          "gap": {
+            "word": "pomidory",
+            "options": [
+              "pomidory",
+              "chmury",
+              "gwiazdy"
+            ]
+          }
+        },
+        {
+          "t": "Ile to kosztuje, powiedz",
+          "pt": "Quanto custa, me diga"
+        }
+      ]
+    },
+    {
+      "name": "Chorus",
+      "duration_ms": 16000,
+      "lines": [
+        {
+          "t": "Jeden dla mnie, dwa dla ciebie",
+          "pt": "Um para mim, dois para você",
+          "gap": {
+            "word": "dwa",
+            "options": [
+              "dwa",
+              "pięć",
+              "dziesięć"
+            ]
+          }
+        },
+        {
+          "t": "Trzy dla psa i cztery dla kota",
+          "pt": "Três para o cachorro e quatro para o gato"
+        },
+        {
+          "t": "Kupuję i sprzedaję, to dobry dzień",
+          "pt": "Compro e vendo, é um bom dia",
+          "gap": {
+            "word": "sprzedaję",
+            "options": [
+              "sprzedaję",
+              "śpię",
+              "biegnę"
+            ]
+          }
+        },
+        {
+          "t": "Na targu zawsze jest wesoło",
+          "pt": "Na feira é sempre alegre"
+        }
+      ]
+    },
+    {
+      "name": "Verse 2",
+      "duration_ms": 16000,
+      "lines": [
+        {
+          "t": "Rolnik ma wielką żółtą kukurydzę",
+          "pt": "O fazendeiro tem um grande milho amarelo",
+          "gap": {
+            "word": "kukurydzę",
+            "options": [
+              "kukurydzę",
+              "chmurę",
+              "szafę"
+            ]
+          }
+        },
+        {
+          "t": "Piekarz ma ciepły chleb",
+          "pt": "O padeiro tem pão quentinho",
+          "gap": {
+            "word": "ciepły",
+            "options": [
+              "ciepły",
+              "szary",
+              "głośny"
+            ]
+          }
+        },
+        {
+          "t": "Płacę i mówię dziękuję",
+          "pt": "Eu pago e digo obrigado",
+          "gap": {
+            "word": "Płacę",
+            "options": [
+              "Płacę",
+              "Tańczę",
+              "Śpię"
+            ]
+          }
+        },
+        {
+          "t": "I niosę kosz do domu",
+          "pt": "E levo a cesta para casa"
+        }
+      ]
+    }
+  ]
+}

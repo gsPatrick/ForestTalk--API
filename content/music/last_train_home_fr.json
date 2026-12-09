@@ -1,0 +1,163 @@
+{
+ "id": "last_train_home_fr",
+ "title": "Le dernier train",
+ "language": "fr",
+ "level": "B1",
+ "theme": "Viagem e passado",
+ "icon": "train",
+ "colors": [
+  "#355C7D",
+  "#C06C84"
+ ],
+ "style": {
+  "positive": [
+   "sung in French",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "warm indie pop",
+   "acoustic guitar, brushed drums and soft organ",
+   "warm female vocal",
+   "steady 96 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Hier je suis montée dans le train",
+     "pt": "Ontem eu subi no trem",
+     "gap": {
+      "word": "train",
+      "options": [
+       "train",
+       "nuage",
+       "livre"
+      ]
+     }
+    },
+    {
+     "t": "Je regardais les champs passer",
+     "pt": "Eu olhava os campos passarem",
+     "gap": {
+      "word": "champs",
+      "options": [
+       "champs",
+       "tasses",
+       "lampes"
+      ]
+     }
+    },
+    {
+     "t": "Un monsieur me racontait des histoires",
+     "pt": "Um senhor me contava histórias",
+     "gap": {
+      "word": "histoires",
+      "options": [
+       "histoires",
+       "tartes",
+       "pierres"
+      ]
+     }
+    },
+    {
+     "t": "Sur les pays de ses voyages",
+     "pt": "Sobre os países de suas viagens"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Ramène moi à la maison",
+     "pt": "Leve-me para casa",
+     "gap": {
+      "word": "maison",
+      "options": [
+       "maison",
+       "poire",
+       "lune"
+      ]
+     }
+    },
+    {
+     "t": "Dans le dernier train ce soir",
+     "pt": "No último trem desta noite"
+    },
+    {
+     "t": "Mon voyage fut long et beau",
+     "pt": "Minha viagem foi longa e bonita",
+     "gap": {
+      "word": "voyage",
+      "options": [
+       "voyage",
+       "jardin",
+       "repas"
+      ]
+     }
+    },
+    {
+     "t": "Mais mon cœur sait où aller",
+     "pt": "Mas meu coração sabe para onde ir",
+     "gap": {
+      "word": "cœur",
+      "options": [
+       "cœur",
+       "sac",
+       "pied"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Ma valise est restée en gare",
+     "pt": "Minha mala ficou na estação",
+     "gap": {
+      "word": "valise",
+      "options": [
+       "valise",
+       "soupe",
+       "glace"
+      ]
+     }
+    },
+    {
+     "t": "Mais je ne suis pas triste",
+     "pt": "Mas eu não estou triste"
+    },
+    {
+     "t": "Car les lumières de la ville brillaient",
+     "pt": "Pois as luzes da cidade brilhavam",
+     "gap": {
+      "word": "lumières",
+      "options": [
+       "lumières",
+       "tomates",
+       "tortues"
+      ]
+     }
+    },
+    {
+     "t": "Et le meilleur restait à venir",
+     "pt": "E o melhor ainda estava por vir"
+    }
+   ]
+  }
+ ]
+}

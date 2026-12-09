@@ -1,0 +1,163 @@
+{
+ "id": "river_after_rain_th",
+ "title": "แม่น้ำ หลัง ฝน",
+ "language": "th",
+ "level": "B1",
+ "theme": "Natureza",
+ "icon": "water",
+ "colors": [
+  "#2193B0",
+  "#6DD5ED"
+ ],
+ "style": {
+  "positive": [
+   "sung in Thai",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "calm folk pop",
+   "fingerpicked acoustic guitar, cello and soft piano",
+   "warm female vocal",
+   "relaxed 84 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "ฝน ตก มา ตั้งแต่ เช้า",
+     "pt": "Chove desde de manhã",
+     "gap": {
+      "word": "ฝน",
+      "options": [
+       "ฝน",
+       "หิมะ",
+       "ลม"
+      ]
+     }
+    },
+    {
+     "t": "แม่น้ำ สูง ขึ้น กว่า เดิม",
+     "pt": "O rio está mais alto do que antes",
+     "gap": {
+      "word": "สูง",
+      "options": [
+       "ต่ำ",
+       "แห้ง",
+       "สูง"
+      ]
+     }
+    },
+    {
+     "t": "สัตว์ หลบ อยู่ ใต้ ต้นไม้",
+     "pt": "Os animais se escondem debaixo das árvores",
+     "gap": {
+      "word": "ต้นไม้",
+      "options": [
+       "โต๊ะ",
+       "ต้นไม้",
+       "สะพาน"
+      ]
+     }
+    },
+    {
+     "t": "รอ ให้ พายุ ผ่าน ไป",
+     "pt": "Esperando a tempestade passar"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "หลัง ฝน ป่า ร้อง เพลง",
+     "pt": "Depois da chuva a floresta canta",
+     "gap": {
+      "word": "ป่า",
+      "options": [
+       "ป่า",
+       "เมือง",
+       "ห้อง"
+      ]
+     }
+    },
+    {
+     "t": "อากาศ สดชื่น สะอาด",
+     "pt": "O ar é fresco e limpo",
+     "gap": {
+      "word": "สะอาด",
+      "options": [
+       "สกปรก",
+       "มืด",
+       "สะอาด"
+      ]
+     }
+    },
+    {
+     "t": "ใบไม้ ทุก ใบ ส่อง แสง",
+     "pt": "Cada folha brilha",
+     "gap": {
+      "word": "ใบไม้",
+      "options": [
+       "ขนม",
+       "ใบไม้",
+       "ก้อนหิน"
+      ]
+     }
+    },
+    {
+     "t": "สวย ที่สุด ที่ ฉัน เคย เห็น",
+     "pt": "A mais bonita que já vi"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "ดวงอาทิตย์ โผล่ ออก มา แล้ว",
+     "pt": "O sol finalmente saiu",
+     "gap": {
+      "word": "ดวงอาทิตย์",
+      "options": [
+       "ดวงอาทิตย์",
+       "ดวงจันทร์",
+       "ดวงดาว"
+      ]
+     }
+    },
+    {
+     "t": "สายรุ้ง พาด ข้าม เนิน เขา",
+     "pt": "Um arco-íris cruza a colina"
+    },
+    {
+     "t": "นก เริ่ม ร้อง เพลง อีก ครั้ง",
+     "pt": "Os pássaros voltam a cantar",
+     "gap": {
+      "word": "นก",
+      "options": [
+       "ปลา",
+       "กบ",
+       "นก"
+      ]
+     }
+    },
+    {
+     "t": "โลก ทั้ง ใบ สงบ นิ่ง",
+     "pt": "O mundo inteiro está calmo e quieto"
+    }
+   ]
+  }
+ ]
+}

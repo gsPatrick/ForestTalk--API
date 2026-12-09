@@ -1,0 +1,155 @@
+{
+ "id": "my_happy_family_th",
+ "title": "ครอบครัว สุขใจ",
+ "language": "th",
+ "level": "A1",
+ "theme": "Família",
+ "icon": "family_restroom",
+ "colors": [
+  "#F78FB3",
+  "#F8C291"
+ ],
+ "style": {
+  "positive": [
+   "sung in Thai",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "gentle folk pop",
+   "soft acoustic guitar and light piano",
+   "warm female vocal",
+   "slow 80 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "นี่ คือ แม่ ของ ฉัน",
+     "pt": "Esta é minha mãe",
+     "gap": {
+      "word": "แม่",
+      "options": [
+       "แม่",
+       "ลุง",
+       "ครู"
+      ]
+     }
+    },
+    {
+     "t": "นี่ คือ พ่อ ของ ฉัน",
+     "pt": "Este é meu pai"
+    },
+    {
+     "t": "นี่ พี่สาว ใจ ดี",
+     "pt": "Esta é minha irmã gentil",
+     "gap": {
+      "word": "พี่สาว",
+      "options": [
+       "พี่ชาย",
+       "ป้า",
+       "พี่สาว"
+      ]
+     }
+    },
+    {
+     "t": "และ น้องชาย ตัว เล็ก",
+     "pt": "E meu irmãozinho pequeno"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "เรา เป็น ครอบครัว ที่ มี ความสุข",
+     "pt": "Somos uma família feliz",
+     "gap": {
+      "word": "ความสุข",
+      "options": [
+       "ความหิว",
+       "ความสุข",
+       "ความกลัว"
+      ]
+     }
+    },
+    {
+     "t": "เรา หัวเราะ เล่น ทั้ง วัน",
+     "pt": "Rimos e brincamos o dia todo",
+     "gap": {
+      "word": "หัวเราะ",
+      "options": [
+       "หัวเราะ",
+       "ร้องไห้",
+       "หลับ"
+      ]
+     }
+    },
+    {
+     "t": "ฉัน รัก เธอ เธอ รัก ฉัน",
+     "pt": "Eu amo você, você me ama",
+     "gap": {
+      "word": "รัก",
+      "options": [
+       "เกลียด",
+       "ลืม",
+       "รัก"
+      ]
+     }
+    },
+    {
+     "t": "รัก กัน ทุก วัน",
+     "pt": "Nos amamos todos os dias"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "คุณย่า อบ เค้ก ให้ เรา",
+     "pt": "Vovó assa um bolo para nós",
+     "gap": {
+      "word": "เค้ก",
+      "options": [
+       "ตุ๊กตา",
+       "เค้ก",
+       "รถ"
+      ]
+     }
+    },
+    {
+     "t": "กลิ่น หอม หวาน จัง เลย",
+     "pt": "O cheiro é tão doce"
+    },
+    {
+     "t": "เรา นั่ง รอบ โต๊ะ อาหาร",
+     "pt": "Sentamos em volta da mesa de comida",
+     "gap": {
+      "word": "โต๊ะ",
+      "options": [
+       "โต๊ะ",
+       "สระ",
+       "ภูเขา"
+      ]
+     }
+    },
+    {
+     "t": "กิน กัน แล้ว ร้อง ไชโย",
+     "pt": "Comemos e gritamos viva"
+    }
+   ]
+  }
+ ]
+}

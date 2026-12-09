@@ -1,0 +1,163 @@
+{
+ "id": "market_day_ar",
+ "title": "يوم السوق",
+ "language": "ar",
+ "level": "A2",
+ "theme": "Compras",
+ "icon": "storefront",
+ "colors": [
+  "#F7971E",
+  "#FFD200"
+ ],
+ "style": {
+  "positive": [
+   "sung in Modern Standard Arabic",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "jazzy swing pop",
+   "upright bass, brushed drums and ukulele",
+   "playful female vocal",
+   "bouncy 108 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "يوم السبت أذهب إلى السوق",
+     "pt": "No sábado eu vou à feira",
+     "gap": {
+      "word": "السبت",
+      "options": [
+       "السبت",
+       "الأحد",
+       "الاثنين"
+      ]
+     }
+    },
+    {
+     "t": "مع سلة وبعض النقود",
+     "pt": "Com uma cesta e um pouco de dinheiro",
+     "gap": {
+      "word": "النقود",
+      "options": [
+       "النقود",
+       "الغيوم",
+       "الأقلام"
+      ]
+     }
+    },
+    {
+     "t": "أشتري طماطم اثنتين أو ثلاثا",
+     "pt": "Eu compro tomates, dois ou três",
+     "gap": {
+      "word": "طماطم",
+      "options": [
+       "طماطم",
+       "بصلا",
+       "بطاطا"
+      ]
+     }
+    },
+    {
+     "t": "بكم هذه من فضلك",
+     "pt": "Quanto custa, por favor me diga"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "واحد لي ثم اثنان لك",
+     "pt": "Um para mim, dois para você",
+     "gap": {
+      "word": "اثنان",
+      "options": [
+       "عشرة",
+       "خمسة",
+       "اثنان"
+      ]
+     }
+    },
+    {
+     "t": "ثلاثة للكلب وأربعة للقط",
+     "pt": "Três para o cachorro e quatro para o gato"
+    },
+    {
+     "t": "نبيع ونشتري ما أجمله من يوم",
+     "pt": "Comprar e vender, é um bom dia",
+     "gap": {
+      "word": "نبيع",
+      "options": [
+       "نبيع",
+       "نسبح",
+       "نبكي"
+      ]
+     }
+    },
+    {
+     "t": "يوم السوق أجمل الأيام",
+     "pt": "Dia de feira é onde tudo acontece"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "عند المزارع ذرة صفراء كبيرة",
+     "pt": "O fazendeiro tem milho amarelo grande",
+     "gap": {
+      "word": "ذرة",
+      "options": [
+       "ذرة",
+       "سمك",
+       "جبن"
+      ]
+     }
+    },
+    {
+     "t": "عند الخباز خبز دافئ",
+     "pt": "O padeiro tem pão quentinho",
+     "gap": {
+      "word": "دافئ",
+      "options": [
+       "قديم",
+       "دافئ",
+       "بارد"
+      ]
+     }
+    },
+    {
+     "t": "أدفع وأقول شكرا",
+     "pt": "Eu pago e digo obrigado",
+     "gap": {
+      "word": "أدفع",
+      "options": [
+       "أبقى",
+       "ألعب",
+       "أدفع"
+      ]
+     }
+    },
+    {
+     "t": "وأحمل سلتي إلى البيت",
+     "pt": "E levo minha cesta para casa"
+    }
+   ]
+  }
+ ]
+}

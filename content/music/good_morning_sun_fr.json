@@ -1,0 +1,147 @@
+{
+ "id": "good_morning_sun_fr",
+ "title": "Bonjour, soleil",
+ "language": "fr",
+ "level": "A1",
+ "theme": "Rotina",
+ "icon": "wb_sunny",
+ "colors": [
+  "#FFB347",
+  "#FF7E5F"
+ ],
+ "style": {
+  "positive": [
+   "sung in French",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "bright acoustic pop",
+   "ukulele and soft claps",
+   "warm female vocal",
+   "cheerful 95 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Je me réveille le matin",
+     "pt": "Eu acordo de manhã"
+    },
+    {
+     "t": "Je lave mon visage et je souris",
+     "pt": "Eu lavo meu rosto e sorrio",
+     "gap": {
+      "word": "visage",
+      "options": [
+       "visage",
+       "chat",
+       "livre"
+      ]
+     }
+    },
+    {
+     "t": "Je mange du pain et du miel",
+     "pt": "Eu como pão e mel",
+     "gap": {
+      "word": "miel",
+      "options": [
+       "miel",
+       "sable",
+       "verre"
+      ]
+     }
+    },
+    {
+     "t": "Puis je marche un petit peu",
+     "pt": "Depois eu caminho um pouquinho"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Bonjour, bonjour, joli soleil",
+     "pt": "Bom dia, bom dia, lindo sol",
+     "gap": {
+      "word": "soleil",
+      "options": [
+       "soleil",
+       "table",
+       "chien"
+      ]
+     }
+    },
+    {
+     "t": "Bonjour, bonjour, mes amis",
+     "pt": "Bom dia, bom dia, meus amigos"
+    },
+    {
+     "t": "Ce jour sera très amusant",
+     "pt": "Este dia vai ser muito divertido",
+     "gap": {
+      "word": "amusant",
+      "options": [
+       "amusant",
+       "noir",
+       "sale"
+      ]
+     }
+    },
+    {
+     "t": "Viens chanter et jouer",
+     "pt": "Venha cantar e brincar"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Je vais en classe à huit heures",
+     "pt": "Eu vou para a aula às oito",
+     "gap": {
+      "word": "classe",
+      "options": [
+       "classe",
+       "plage",
+       "gare"
+      ]
+     }
+    },
+    {
+     "t": "Je vois mes amis à la porte",
+     "pt": "Eu vejo meus amigos no portão"
+    },
+    {
+     "t": "Je rentre chez moi le soir",
+     "pt": "Eu volto para casa à noite"
+    },
+    {
+     "t": "Et je coupe enfin la lumière",
+     "pt": "E eu apago enfim a luz",
+     "gap": {
+      "word": "lumière",
+      "options": [
+       "lumière",
+       "porte",
+       "fenêtre"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

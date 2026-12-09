@@ -1,0 +1,155 @@
+{
+ "id": "river_after_rain_ko",
+ "title": "비 온 뒤의 강",
+ "language": "ko",
+ "level": "B1",
+ "theme": "Natureza",
+ "icon": "water",
+ "colors": [
+  "#2193B0",
+  "#6DD5ED"
+ ],
+ "style": {
+  "positive": [
+   "sung in Korean",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "calm folk pop",
+   "fingerpicked acoustic guitar, cello and soft piano",
+   "gentle female vocal",
+   "relaxed 84 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "아침부터 비가 내렸어요",
+     "pt": "Está chovendo desde de manhã",
+     "gap": {
+      "word": "아침부터",
+      "options": [
+       "저녁부터",
+       "아침부터",
+       "밤부터"
+      ]
+     }
+    },
+    {
+     "t": "강물이 전보다 높아졌어요",
+     "pt": "O rio está mais alto do que antes",
+     "gap": {
+      "word": "높아졌어요",
+      "options": [
+       "낮아졌어요",
+       "따뜻해졌어요",
+       "높아졌어요"
+      ]
+     }
+    },
+    {
+     "t": "동물들은 나무 아래에서",
+     "pt": "Os animais, debaixo das árvores"
+    },
+    {
+     "t": "폭풍이 지나가길 기다려요",
+     "pt": "Esperam a tempestade passar"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "비 온 뒤 숲이 노래해요",
+     "pt": "Depois da chuva a floresta canta"
+    },
+    {
+     "t": "공기가 맑고 깨끗해요",
+     "pt": "O ar está fresco e limpo",
+     "gap": {
+      "word": "깨끗해요",
+      "options": [
+       "깨끗해요",
+       "뜨거워요",
+       "더러워요"
+      ]
+     }
+    },
+    {
+     "t": "나뭇잎마다 반짝여요",
+     "pt": "Cada folha está brilhando",
+     "gap": {
+      "word": "나뭇잎마다",
+      "options": [
+       "돌멩이마다",
+       "나뭇잎마다",
+       "구름마다"
+      ]
+     }
+    },
+    {
+     "t": "내가 본 가장 예쁜 모습",
+     "pt": "A visão mais bonita que já vi"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "해가 드디어 나왔어요",
+     "pt": "O sol finalmente apareceu",
+     "gap": {
+      "word": "드디어",
+      "options": [
+       "절대",
+       "아직",
+       "드디어"
+      ]
+     }
+    },
+    {
+     "t": "무지개가 언덕에 걸렸어요",
+     "pt": "Um arco-íris se estende pelo morro"
+    },
+    {
+     "t": "새들이 다시 노래해요",
+     "pt": "Os pássaros voltaram a cantar",
+     "gap": {
+      "word": "새들이",
+      "options": [
+       "새들이",
+       "돌들이",
+       "책들이"
+      ]
+     }
+    },
+    {
+     "t": "온 세상이 고요해요",
+     "pt": "O mundo inteiro está calmo e quieto",
+     "gap": {
+      "word": "고요해요",
+      "options": [
+       "시끄러워요",
+       "고요해요",
+       "무서워요"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

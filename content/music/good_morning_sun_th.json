@@ -1,0 +1,155 @@
+{
+ "id": "good_morning_sun_th",
+ "title": "สวัสดี ดวงอาทิตย์",
+ "language": "th",
+ "level": "A1",
+ "theme": "Rotina",
+ "icon": "wb_sunny",
+ "colors": [
+  "#FFB347",
+  "#FF7E5F"
+ ],
+ "style": {
+  "positive": [
+   "sung in Thai",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "bright acoustic pop",
+   "ukulele and soft claps",
+   "warm female vocal",
+   "cheerful 95 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "ตอน เช้า ฉัน ตื่น นอน",
+     "pt": "De manhã eu acordo",
+     "gap": {
+      "word": "เช้า",
+      "options": [
+       "เช้า",
+       "เย็น",
+       "ดึก"
+      ]
+     }
+    },
+    {
+     "t": "ล้าง หน้า แล้ว ยิ้ม กว้าง",
+     "pt": "Lavo o rosto e sorrio largo",
+     "gap": {
+      "word": "หน้า",
+      "options": [
+       "ถนน",
+       "เมฆ",
+       "หน้า"
+      ]
+     }
+    },
+    {
+     "t": "กิน ขนมปัง กับ แอปเปิล",
+     "pt": "Como pão e maçã"
+    },
+    {
+     "t": "เดิน เล่น นิด หน่อย",
+     "pt": "Vou passear um pouquinho"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "สวัสดี ตอน เช้า ดวงอาทิตย์",
+     "pt": "Bom dia, sol",
+     "gap": {
+      "word": "ดวงอาทิตย์",
+      "options": [
+       "ดวงดาว",
+       "ดวงอาทิตย์",
+       "ดวงจันทร์"
+      ]
+     }
+    },
+    {
+     "t": "สวัสดี ทุก คน เลย",
+     "pt": "Olá a todos"
+    },
+    {
+     "t": "วัน นี้ เป็น วัน สนุก",
+     "pt": "Hoje é um dia divertido",
+     "gap": {
+      "word": "สนุก",
+      "options": [
+       "สนุก",
+       "เศร้า",
+       "หนาว"
+      ]
+     }
+    },
+    {
+     "t": "มา ร้อง เพลง เล่น กัน",
+     "pt": "Vamos cantar e brincar",
+     "gap": {
+      "word": "เพลง",
+      "options": [
+       "น้ำ",
+       "ข้าว",
+       "เพลง"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "แปด โมง ฉัน ไป โรงเรียน",
+     "pt": "Às oito vou à escola",
+     "gap": {
+      "word": "โรงเรียน",
+      "options": [
+       "สวน",
+       "โรงเรียน",
+       "ตลาด"
+      ]
+     }
+    },
+    {
+     "t": "เจอ เพื่อน ที่ รัก",
+     "pt": "Encontro meus queridos amigos"
+    },
+    {
+     "t": "ตอน เย็น ฉัน กลับ บ้าน",
+     "pt": "À tarde volto para casa"
+    },
+    {
+     "t": "ปิด ไฟ แล้ว ฝัน ดี",
+     "pt": "Apago a luz e tenho bons sonhos",
+     "gap": {
+      "word": "ไฟ",
+      "options": [
+       "ไฟ",
+       "ประตู",
+       "ทีวี"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

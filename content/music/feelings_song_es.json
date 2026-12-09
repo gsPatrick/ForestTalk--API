@@ -1,0 +1,163 @@
+{
+ "id": "feelings_song_es",
+ "title": "Las emociones van y vienen",
+ "language": "es",
+ "level": "A2",
+ "theme": "Emoções",
+ "icon": "mood",
+ "colors": [
+  "#A18CD1",
+  "#FBC2EB"
+ ],
+ "style": {
+  "positive": [
+   "sung in Spanish",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "soft piano pop ballad",
+   "piano, light strings and gentle drums",
+   "warm female vocal",
+   "slow 76 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "A veces me siento tan feliz",
+     "pt": "Às vezes me sinto tão feliz"
+    },
+    {
+     "t": "Quiero bailar y cantar",
+     "pt": "Quero dançar e cantar",
+     "gap": {
+      "word": "bailar",
+      "options": [
+       "bailar",
+       "dormir",
+       "llorar"
+      ]
+     }
+    },
+    {
+     "t": "A veces tengo mucho sueño",
+     "pt": "Às vezes tenho muito sono",
+     "gap": {
+      "word": "sueño",
+      "options": [
+       "calor",
+       "sueño",
+       "hambre"
+      ]
+     }
+    },
+    {
+     "t": "Quiero quedarme en mi cama",
+     "pt": "Quero ficar na minha cama",
+     "gap": {
+      "word": "cama",
+      "options": [
+       "calle",
+       "playa",
+       "cama"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Las emociones vienen y van",
+     "pt": "As emoções vêm e vão",
+     "gap": {
+      "word": "vienen",
+      "options": [
+       "vienen",
+       "comen",
+       "saltan"
+      ]
+     }
+    },
+    {
+     "t": "Como nubes en el cielo",
+     "pt": "Como nuvens no céu",
+     "gap": {
+      "word": "nubes",
+      "options": [
+       "perros",
+       "nubes",
+       "mesas"
+      ]
+     }
+    },
+    {
+     "t": "Está bien tener miedo",
+     "pt": "Tudo bem sentir medo"
+    },
+    {
+     "t": "Está bien llorar",
+     "pt": "Tudo bem chorar"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Si estoy triste, abrazo a mi amigo",
+     "pt": "Se estou triste, abraço meu amigo",
+     "gap": {
+      "word": "abrazo",
+      "options": [
+       "pateo",
+       "rompo",
+       "abrazo"
+      ]
+     }
+    },
+    {
+     "t": "Si estoy enojada, respiro lento",
+     "pt": "Se estou brava, respiro devagar"
+    },
+    {
+     "t": "Si estoy orgullosa, sonrío mucho",
+     "pt": "Se estou orgulhosa, sorrio muito",
+     "gap": {
+      "word": "orgullosa",
+      "options": [
+       "orgullosa",
+       "dormida",
+       "mojada"
+      ]
+     }
+    },
+    {
+     "t": "Y el sol vuelve a salir",
+     "pt": "E o sol volta a aparecer",
+     "gap": {
+      "word": "sol",
+      "options": [
+       "tren",
+       "sol",
+       "pan"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

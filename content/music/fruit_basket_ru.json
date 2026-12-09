@@ -1,0 +1,163 @@
+{
+ "id": "fruit_basket_ru",
+ "title": "Корзинка с фруктами",
+ "language": "ru",
+ "level": "A1",
+ "theme": "Comida",
+ "icon": "apple",
+ "colors": [
+  "#FF6B6B",
+  "#FFD93D"
+ ],
+ "style": {
+  "positive": [
+   "sung in Russian",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "playful pop",
+   "light percussion and ukulele",
+   "warm female vocal",
+   "bouncy 100 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "У меня есть красное яблоко",
+     "pt": "Eu tenho uma maçã vermelha",
+     "gap": {
+      "word": "яблоко",
+      "options": [
+       "яблоко",
+       "облако",
+       "озеро"
+      ]
+     }
+    },
+    {
+     "t": "И желтый банан для тебя",
+     "pt": "E uma banana amarela para você",
+     "gap": {
+      "word": "банан",
+      "options": [
+       "банан",
+       "диван",
+       "стакан"
+      ]
+     }
+    },
+    {
+     "t": "Сладкая груша и слива",
+     "pt": "Pera doce e ameixa"
+    },
+    {
+     "t": "Попробуй, это вкусно",
+     "pt": "Experimente, é gostoso"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Фрукты, фрукты, как я их люблю",
+     "pt": "Frutas, frutas, como eu gosto delas",
+     "gap": {
+      "word": "люблю",
+      "options": [
+       "люблю",
+       "боюсь",
+       "теряю"
+      ]
+     }
+    },
+    {
+     "t": "Они сладкие и вкусные",
+     "pt": "Elas são doces e gostosas",
+     "gap": {
+      "word": "сладкие",
+      "options": [
+       "сладкие",
+       "тихие",
+       "злые"
+      ]
+     }
+    },
+    {
+     "t": "Фрукты, фрукты, я ем фрукты каждый день",
+     "pt": "Frutas, frutas, eu como frutas todo dia",
+     "gap": {
+      "word": "ем",
+      "options": [
+       "ем",
+       "пою",
+       "рисую"
+      ]
+     }
+    },
+    {
+     "t": "Это очень полезно для всех",
+     "pt": "Isso faz muito bem a todos"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Хочешь воды или молока",
+     "pt": "Você quer água ou leite",
+     "gap": {
+      "word": "молока",
+      "options": [
+       "молока",
+       "камня",
+       "снега"
+      ]
+     }
+    },
+    {
+     "t": "Есть и хлеб, и сыр на столе",
+     "pt": "Tem pão e queijo na mesa",
+     "gap": {
+      "word": "сыр",
+      "options": [
+       "сыр",
+       "мел",
+       "снег"
+      ]
+     }
+    },
+    {
+     "t": "Садись скорее за стол со мной",
+     "pt": "Sente logo à mesa comigo",
+     "gap": {
+      "word": "стол",
+      "options": [
+       "стол",
+       "лес",
+       "мост"
+      ]
+     }
+    },
+    {
+     "t": "Мы вместе поедим и споем",
+     "pt": "Vamos comer e cantar juntos"
+    }
+   ]
+  }
+ ]
+}

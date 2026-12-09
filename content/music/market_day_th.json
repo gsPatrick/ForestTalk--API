@@ -1,0 +1,163 @@
+{
+ "id": "market_day_th",
+ "title": "วัน ตลาด นัด",
+ "language": "th",
+ "level": "A2",
+ "theme": "Compras",
+ "icon": "storefront",
+ "colors": [
+  "#F7971E",
+  "#FFD200"
+ ],
+ "style": {
+  "positive": [
+   "sung in Thai",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "jazzy swing pop",
+   "upright bass, brushed drums and ukulele",
+   "warm female vocal",
+   "bouncy 108 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "วัน เสาร์ ฉัน ไป ตลาด",
+     "pt": "No sábado eu vou à feira",
+     "gap": {
+      "word": "เสาร์",
+      "options": [
+       "เสาร์",
+       "จันทร์",
+       "ศุกร์"
+      ]
+     }
+    },
+    {
+     "t": "ถือ ตะกร้า กับ เงิน",
+     "pt": "Com uma cesta e dinheiro",
+     "gap": {
+      "word": "เงิน",
+      "options": [
+       "หมอน",
+       "ร่ม",
+       "เงิน"
+      ]
+     }
+    },
+    {
+     "t": "ซื้อ มะเขือเทศ สอง สาม ลูก",
+     "pt": "Compro dois ou três tomates",
+     "gap": {
+      "word": "มะเขือเทศ",
+      "options": [
+       "หนังสือ",
+       "มะเขือเทศ",
+       "รองเท้า"
+      ]
+     }
+    },
+    {
+     "t": "ราคา เท่าไร บอก ที",
+     "pt": "Quanto custa, me diga"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "หนึ่ง ให้ ฉัน สอง ให้ เธอ",
+     "pt": "Um para mim, dois para você",
+     "gap": {
+      "word": "สอง",
+      "options": [
+       "สอง",
+       "ห้า",
+       "เก้า"
+      ]
+     }
+    },
+    {
+     "t": "สาม ให้ หมา สี่ ให้ แมว",
+     "pt": "Três para o cachorro, quatro para o gato"
+    },
+    {
+     "t": "ซื้อ ขาย สนุก จัง เลย",
+     "pt": "Comprar e vender é muito divertido",
+     "gap": {
+      "word": "ขาย",
+      "options": [
+       "นอน",
+       "วิ่ง",
+       "ขาย"
+      ]
+     }
+    },
+    {
+     "t": "วัน ตลาด ดี ที่สุด",
+     "pt": "Dia de feira é o melhor"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "ชาว นา มี ข้าวโพด ใหญ่",
+     "pt": "O fazendeiro tem milho grande",
+     "gap": {
+      "word": "ข้าวโพด",
+      "options": [
+       "ไข่",
+       "ข้าวโพด",
+       "ปลา"
+      ]
+     }
+    },
+    {
+     "t": "ขนมปัง ของ ลุง อุ่น หอม",
+     "pt": "O pão do tio é quentinho e cheiroso",
+     "gap": {
+      "word": "อุ่น",
+      "options": [
+       "อุ่น",
+       "เย็น",
+       "แข็ง"
+      ]
+     }
+    },
+    {
+     "t": "ฉัน จ่าย เงิน พูด ขอบคุณ",
+     "pt": "Pago e digo obrigado",
+     "gap": {
+      "word": "จ่าย",
+      "options": [
+       "ปลูก",
+       "เผา",
+       "จ่าย"
+      ]
+     }
+    },
+    {
+     "t": "ถือ ตะกร้า กลับ บ้าน",
+     "pt": "Levo a cesta para casa"
+    }
+   ]
+  }
+ ]
+}

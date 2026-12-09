@@ -1,0 +1,163 @@
+{
+ "id": "last_train_home_es",
+ "title": "El último tren a casa",
+ "language": "es",
+ "level": "B1",
+ "theme": "Viagem e passado",
+ "icon": "train",
+ "colors": [
+  "#355C7D",
+  "#C06C84"
+ ],
+ "style": {
+  "positive": [
+   "sung in Spanish",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "warm indie pop",
+   "acoustic guitar, brushed drums and soft organ",
+   "warm female vocal",
+   "steady 96 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Ayer tomé el tren muy temprano",
+     "pt": "Ontem peguei o trem bem cedo",
+     "gap": {
+      "word": "tren",
+      "options": [
+       "tren",
+       "árbol",
+       "plato"
+      ]
+     }
+    },
+    {
+     "t": "Miré pasar los campos",
+     "pt": "Vi os campos passando",
+     "gap": {
+      "word": "campos",
+      "options": [
+       "sillas",
+       "campos",
+       "tazas"
+      ]
+     }
+    },
+    {
+     "t": "Conocí a un señor que contaba cuentos",
+     "pt": "Conheci um senhor que contava histórias",
+     "gap": {
+      "word": "cuentos",
+      "options": [
+       "mapas",
+       "panes",
+       "cuentos"
+      ]
+     }
+    },
+    {
+     "t": "Sobre lugares que él había visto",
+     "pt": "Sobre lugares que ele tinha visto"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Llévame a casa, tren de la noche",
+     "pt": "Leve-me para casa, trem da noite",
+     "gap": {
+      "word": "casa",
+      "options": [
+       "casa",
+       "nube",
+       "mesa"
+      ]
+     }
+    },
+    {
+     "t": "En el último tren de esta noche",
+     "pt": "No último trem desta noite"
+    },
+    {
+     "t": "Viajé muy lejos, por todo el mundo",
+     "pt": "Viajei muito longe, pelo mundo todo",
+     "gap": {
+      "word": "mundo",
+      "options": [
+       "techo",
+       "mundo",
+       "plato"
+      ]
+     }
+    },
+    {
+     "t": "Pero mi corazón sabe adónde ir",
+     "pt": "Mas meu coração sabe para onde ir",
+     "gap": {
+      "word": "corazón",
+      "options": [
+       "perro",
+       "zapato",
+       "corazón"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Ayer olvidé mi maleta en la estación",
+     "pt": "Ontem esqueci minha mala na estação",
+     "gap": {
+      "word": "olvidé",
+      "options": [
+       "olvidé",
+       "comí",
+       "canté"
+      ]
+     }
+    },
+    {
+     "t": "Pero no me sentí molesta",
+     "pt": "Mas não fiquei chateada"
+    },
+    {
+     "t": "Porque las luces brillaban",
+     "pt": "Porque as luzes brilhavam",
+     "gap": {
+      "word": "luces",
+      "options": [
+       "flores",
+       "luces",
+       "tazas"
+      ]
+     }
+    },
+    {
+     "t": "Y lo mejor estaba por venir",
+     "pt": "E o melhor ainda estava por vir"
+    }
+   ]
+  }
+ ]
+}

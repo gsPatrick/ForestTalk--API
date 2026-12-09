@@ -1,0 +1,163 @@
+{
+ "id": "river_after_rain_es",
+ "title": "El río después de la lluvia",
+ "language": "es",
+ "level": "B1",
+ "theme": "Natureza",
+ "icon": "water",
+ "colors": [
+  "#2193B0",
+  "#6DD5ED"
+ ],
+ "style": {
+  "positive": [
+   "sung in Spanish",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "calm folk pop",
+   "fingerpicked acoustic guitar, cello and soft piano",
+   "warm female vocal",
+   "relaxed 84 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Ha estado lloviendo desde la mañana",
+     "pt": "Está chovendo desde de manhã",
+     "gap": {
+      "word": "lloviendo",
+      "options": [
+       "lloviendo",
+       "cantando",
+       "bailando"
+      ]
+     }
+    },
+    {
+     "t": "El río está más alto que antes",
+     "pt": "O rio está mais alto do que antes",
+     "gap": {
+      "word": "alto",
+      "options": [
+       "seco",
+       "alto",
+       "vacío"
+      ]
+     }
+    },
+    {
+     "t": "Los animales se esconden bajo un árbol",
+     "pt": "Os animais se escondem debaixo de uma árvore"
+    },
+    {
+     "t": "Esperan que pase la tormenta",
+     "pt": "Esperam a tempestade passar",
+     "gap": {
+      "word": "tormenta",
+      "options": [
+       "sopa",
+       "silla",
+       "tormenta"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Tras la lluvia canta el bosque",
+     "pt": "Depois da chuva a floresta canta",
+     "gap": {
+      "word": "bosque",
+      "options": [
+       "bosque",
+       "banco",
+       "techo"
+      ]
+     }
+    },
+    {
+     "t": "El aire es fresco y limpio",
+     "pt": "O ar é fresco e limpo",
+     "gap": {
+      "word": "fresco",
+      "options": [
+       "salado",
+       "fresco",
+       "roto"
+      ]
+     }
+    },
+    {
+     "t": "Cada hoja brilla con la luz",
+     "pt": "Cada folha brilha com a luz",
+     "gap": {
+      "word": "hoja",
+      "options": [
+       "mesa",
+       "casa",
+       "hoja"
+      ]
+     }
+    },
+    {
+     "t": "La más bonita que he visto",
+     "pt": "A mais bonita que já vi"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Por fin salió el sol",
+     "pt": "Finalmente o sol saiu"
+    },
+    {
+     "t": "Un arcoíris cruza la colina",
+     "pt": "Um arco-íris cruza a colina",
+     "gap": {
+      "word": "arcoíris",
+      "options": [
+       "arcoíris",
+       "piedra",
+       "mesa"
+      ]
+     }
+    },
+    {
+     "t": "Los pájaros cantan otra vez",
+     "pt": "Os pássaros cantam outra vez",
+     "gap": {
+      "word": "pájaros",
+      "options": [
+       "peces",
+       "pájaros",
+       "mesas"
+      ]
+     }
+    },
+    {
+     "t": "Y el mundo entero está en calma",
+     "pt": "E o mundo inteiro está em calma"
+    }
+   ]
+  }
+ ]
+}

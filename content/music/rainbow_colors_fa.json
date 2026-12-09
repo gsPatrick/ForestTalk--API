@@ -1,0 +1,155 @@
+{
+ "id": "rainbow_colors_fa",
+ "title": "رنگین کمان در جنگل",
+ "language": "fa",
+ "level": "A1",
+ "theme": "Cores",
+ "icon": "palette",
+ "colors": [
+  "#6C5CE7",
+  "#74B9FF"
+ ],
+ "style": {
+  "positive": [
+   "sung in Persian Farsi",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "dreamy children pop",
+   "glockenspiel and soft guitar",
+   "sweet female vocal",
+   "gentle 90 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "آسمان بالای سر آبی است",
+     "pt": "O céu lá em cima é azul",
+     "gap": {
+      "word": "آبی",
+      "options": [
+       "آبی",
+       "قرمز",
+       "صورتی"
+      ]
+     }
+    },
+    {
+     "t": "چمن زیر پای ما سبز است",
+     "pt": "A grama embaixo é verde",
+     "gap": {
+      "word": "سبز",
+      "options": [
+       "سیاه",
+       "سفید",
+       "سبز"
+      ]
+     }
+    },
+    {
+     "t": "خورشید زرد و درخشان است",
+     "pt": "O sol é amarelo e brilhante",
+     "gap": {
+      "word": "زرد",
+      "options": [
+       "خاکستری",
+       "زرد",
+       "بنفش"
+      ]
+     }
+    },
+    {
+     "t": "رنگین کمان می درخشد",
+     "pt": "O arco-íris começa a brilhar"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "قرمز نارنجی زرد و سبز",
+     "pt": "Vermelho, laranja, amarelo, verde"
+    },
+    {
+     "t": "آبی و بنفش بیا ببین",
+     "pt": "Azul e roxo, venha ver"
+    },
+    {
+     "t": "رنگ ها در جنگل",
+     "pt": "Cores na floresta",
+     "gap": {
+      "word": "جنگل",
+      "options": [
+       "جنگل",
+       "باغ",
+       "رود"
+      ]
+     }
+    },
+    {
+     "t": "همه رنگ ها برای من",
+     "pt": "Cores todas para mim"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "روباه نارنجی و سفید است",
+     "pt": "A raposa é laranja e branca",
+     "gap": {
+      "word": "روباه",
+      "options": [
+       "روباه",
+       "پنگوئن",
+       "فیل"
+      ]
+     }
+    },
+    {
+     "t": "جغد در شب خاکستری است",
+     "pt": "A coruja à noite é cinza",
+     "gap": {
+      "word": "جغد",
+      "options": [
+       "جغد",
+       "ماهی",
+       "گاو"
+      ]
+     }
+    },
+    {
+     "t": "گل کوچک صورتی است",
+     "pt": "A flor é rosa e pequena",
+     "gap": {
+      "word": "گل",
+      "options": [
+       "گل",
+       "درخت",
+       "برگ"
+      ]
+     }
+    },
+    {
+     "t": "همه را دوست دارم یکی یکی",
+     "pt": "Eu amo todos, um por um"
+    }
+   ]
+  }
+ ]
+}

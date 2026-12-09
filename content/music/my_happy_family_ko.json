@@ -1,0 +1,155 @@
+{
+ "id": "my_happy_family_ko",
+ "title": "우리 행복한 가족",
+ "language": "ko",
+ "level": "A1",
+ "theme": "Família",
+ "icon": "family_restroom",
+ "colors": [
+  "#F78FB3",
+  "#F8C291"
+ ],
+ "style": {
+  "positive": [
+   "sung in Korean",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "gentle folk pop",
+   "soft acoustic guitar and light piano",
+   "warm female vocal",
+   "slow 80 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "이분은 우리 엄마예요",
+     "pt": "Esta é minha mãe",
+     "gap": {
+      "word": "엄마예요",
+      "options": [
+       "아빠예요",
+       "엄마예요",
+       "이모예요"
+      ]
+     }
+    },
+    {
+     "t": "저분은 우리 아빠예요",
+     "pt": "Aquele é meu pai"
+    },
+    {
+     "t": "이 사람은 내 언니예요",
+     "pt": "Esta é minha irmã",
+     "gap": {
+      "word": "언니예요",
+      "options": [
+       "오빠예요",
+       "할머니예요",
+       "언니예요"
+      ]
+     }
+    },
+    {
+     "t": "그리고 귀여운 내 동생",
+     "pt": "E o meu irmãozinho fofo"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "우리는 행복한 가족이에요",
+     "pt": "Nós somos uma família feliz",
+     "gap": {
+      "word": "행복한",
+      "options": [
+       "행복한",
+       "슬픈",
+       "무서운"
+      ]
+     }
+    },
+    {
+     "t": "하루 종일 웃고 놀아요",
+     "pt": "Nós rimos e brincamos o dia todo",
+     "gap": {
+      "word": "웃고",
+      "options": [
+       "울고",
+       "웃고",
+       "자고"
+      ]
+     }
+    },
+    {
+     "t": "나는 너를 사랑해요",
+     "pt": "Eu amo você",
+     "gap": {
+      "word": "사랑해요",
+      "options": [
+       "미워해요",
+       "싫어해요",
+       "사랑해요"
+      ]
+     }
+    },
+    {
+     "t": "너도 나를 사랑해요",
+     "pt": "Você também me ama"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "할머니가 케이크를 구워요",
+     "pt": "Minha vovó assa um bolo",
+     "gap": {
+      "word": "케이크를",
+      "options": [
+       "케이크를",
+       "연필을",
+       "모자를"
+      ]
+     }
+    },
+    {
+     "t": "냄새가 정말 달콤해요",
+     "pt": "Cheira tão doce"
+    },
+    {
+     "t": "우리는 식탁에 앉아서",
+     "pt": "Nós sentamos à mesa",
+     "gap": {
+      "word": "식탁에",
+      "options": [
+       "침대에",
+       "식탁에",
+       "지붕에"
+      ]
+     }
+    },
+    {
+     "t": "맛있게 먹고 만세 불러요",
+     "pt": "Comemos gostoso e gritamos viva"
+    }
+   ]
+  }
+ ]
+}

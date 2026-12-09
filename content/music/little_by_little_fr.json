@@ -1,0 +1,163 @@
+{
+ "id": "little_by_little_fr",
+ "title": "Peu à peu",
+ "language": "fr",
+ "level": "B1",
+ "theme": "Hábitos e aprendizado",
+ "icon": "school",
+ "colors": [
+  "#0BA360",
+  "#3CBA92"
+ ],
+ "style": {
+  "positive": [
+   "sung in French",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "modern acoustic pop",
+   "bright acoustic guitar, light bass and claps",
+   "warm female vocal",
+   "upbeat 100 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Chaque matin je pratique une heure",
+     "pt": "Toda manhã eu pratico por uma hora",
+     "gap": {
+      "word": "heure",
+      "options": [
+       "heure",
+       "pomme",
+       "mur"
+      ]
+     }
+    },
+    {
+     "t": "Je lis une page et note une ligne",
+     "pt": "Eu leio uma página e anoto uma linha",
+     "gap": {
+      "word": "page",
+      "options": [
+       "page",
+       "tarte",
+       "route"
+      ]
+     }
+    },
+    {
+     "t": "Parfois je perds un mot",
+     "pt": "Às vezes eu perco uma palavra",
+     "gap": {
+      "word": "perds",
+      "options": [
+       "perds",
+       "mange",
+       "peins"
+      ]
+     }
+    },
+    {
+     "t": "Mais pas de souci, je recommence",
+     "pt": "Mas sem problema, eu recomeço"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Peu à peu, pas à pas",
+     "pt": "Pouco a pouco, passo a passo"
+    },
+    {
+     "t": "Je deviens meilleure chaque jour",
+     "pt": "Eu fico melhor a cada dia",
+     "gap": {
+      "word": "meilleure",
+      "options": [
+       "meilleure",
+       "pire",
+       "absente"
+      ]
+     }
+    },
+    {
+     "t": "Peu à peu, mot après mot",
+     "pt": "Pouco a pouco, palavra após palavra",
+     "gap": {
+      "word": "mot",
+      "options": [
+       "mot",
+       "chat",
+       "lit"
+      ]
+     }
+    },
+    {
+     "t": "Je trouve mon propre chemin",
+     "pt": "Eu encontro meu próprio caminho",
+     "gap": {
+      "word": "chemin",
+      "options": [
+       "chemin",
+       "bonbon",
+       "mur"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "La semaine passée je ne comprenais rien",
+     "pt": "Semana passada eu não entendia nada",
+     "gap": {
+      "word": "semaine",
+      "options": [
+       "semaine",
+       "valise",
+       "tortue"
+      ]
+     }
+    },
+    {
+     "t": "Maintenant je parle avec un sourire",
+     "pt": "Agora eu falo com um sorriso",
+     "gap": {
+      "word": "sourire",
+      "options": [
+       "sourire",
+       "balai",
+       "chien"
+      ]
+     }
+    },
+    {
+     "t": "Si tu continues, tu verras",
+     "pt": "Se você continuar, você vai ver"
+    },
+    {
+     "t": "Que cela en valait la peine",
+     "pt": "Que valeu a pena"
+    }
+   ]
+  }
+ ]
+}

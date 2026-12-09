@@ -1,0 +1,155 @@
+{
+ "id": "good_morning_sun_ko",
+ "title": "좋은 아침 해님",
+ "language": "ko",
+ "level": "A1",
+ "theme": "Rotina",
+ "icon": "wb_sunny",
+ "colors": [
+  "#FFB347",
+  "#FF7E5F"
+ ],
+ "style": {
+  "positive": [
+   "sung in Korean",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "bright acoustic pop",
+   "ukulele and soft claps",
+   "warm female vocal",
+   "cheerful 95 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "아침에 일어나서",
+     "pt": "De manhã eu acordo",
+     "gap": {
+      "word": "아침에",
+      "options": [
+       "낮에",
+       "아침에",
+       "밤에"
+      ]
+     }
+    },
+    {
+     "t": "세수하고 웃어요",
+     "pt": "Lavo o rosto e sorrio",
+     "gap": {
+      "word": "세수하고",
+      "options": [
+       "운동하고",
+       "요리하고",
+       "세수하고"
+      ]
+     }
+    },
+    {
+     "t": "빵과 사과를 먹어요",
+     "pt": "Como pão e maçã",
+     "gap": {
+      "word": "빵과",
+      "options": [
+       "빵과",
+       "우유와",
+       "달걀과"
+      ]
+     }
+    },
+    {
+     "t": "조금 걸어 봐요",
+     "pt": "Vou caminhar um pouco"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "좋은 아침 좋은 아침 해님",
+     "pt": "Bom dia, bom dia, sol",
+     "gap": {
+      "word": "해님",
+      "options": [
+       "달님",
+       "해님",
+       "별님"
+      ]
+     }
+    },
+    {
+     "t": "모두 안녕하세요",
+     "pt": "Olá a todos"
+    },
+    {
+     "t": "오늘은 즐거운 하루",
+     "pt": "Hoje é um dia divertido",
+     "gap": {
+      "word": "즐거운",
+      "options": [
+       "슬픈",
+       "추운",
+       "즐거운"
+      ]
+     }
+    },
+    {
+     "t": "노래하며 놀아요",
+     "pt": "Vamos cantar e brincar"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "여덟 시에 학교에 가요",
+     "pt": "Às oito vou à escola",
+     "gap": {
+      "word": "학교에",
+      "options": [
+       "학교에",
+       "시장에",
+       "공원에"
+      ]
+     }
+    },
+    {
+     "t": "친구들을 만나요",
+     "pt": "Encontro meus amigos"
+    },
+    {
+     "t": "저녁엔 집에 돌아와요",
+     "pt": "À noite volto para casa"
+    },
+    {
+     "t": "불을 끄고 잘 자요",
+     "pt": "Apago a luz e vou dormir",
+     "gap": {
+      "word": "불을",
+      "options": [
+       "책을",
+       "불을",
+       "문을"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

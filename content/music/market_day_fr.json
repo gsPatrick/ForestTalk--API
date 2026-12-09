@@ -1,0 +1,163 @@
+{
+ "id": "market_day_fr",
+ "title": "Jour de marché",
+ "language": "fr",
+ "level": "A2",
+ "theme": "Compras",
+ "icon": "storefront",
+ "colors": [
+  "#F7971E",
+  "#FFD200"
+ ],
+ "style": {
+  "positive": [
+   "sung in French",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "jazzy swing pop",
+   "upright bass, brushed drums and ukulele",
+   "warm female vocal",
+   "bouncy 108 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Le samedi je vais au marché",
+     "pt": "No sábado eu vou à feira"
+    },
+    {
+     "t": "Avec mon panier et mes euros",
+     "pt": "Com minha cesta e meus euros",
+     "gap": {
+      "word": "euros",
+      "options": [
+       "euros",
+       "nuages",
+       "trains"
+      ]
+     }
+    },
+    {
+     "t": "Je prends des tomates, deux ou trois",
+     "pt": "Eu pego tomates, duas ou três",
+     "gap": {
+      "word": "tomates",
+      "options": [
+       "tomates",
+       "bottes",
+       "nuages"
+      ]
+     }
+    },
+    {
+     "t": "Combien ça coûte, dites moi",
+     "pt": "Quanto custa, me digam",
+     "gap": {
+      "word": "coûte",
+      "options": [
+       "coûte",
+       "dort",
+       "vole"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Une pour moi, deux pour toi",
+     "pt": "Uma para mim, duas para você"
+    },
+    {
+     "t": "Trois pour le chien, quatre pour le chat",
+     "pt": "Três para o cachorro, quatro para o gato",
+     "gap": {
+      "word": "chat",
+      "options": [
+       "chat",
+       "mur",
+       "lac"
+      ]
+     }
+    },
+    {
+     "t": "Acheter, vendre, quelle belle journée",
+     "pt": "Comprar, vender, que dia lindo",
+     "gap": {
+      "word": "vendre",
+      "options": [
+       "vendre",
+       "dormir",
+       "tomber"
+      ]
+     }
+    },
+    {
+     "t": "Le marché est un vrai plaisir",
+     "pt": "A feira é um verdadeiro prazer"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Le fermier a du maïs jaune",
+     "pt": "O fazendeiro tem milho amarelo",
+     "gap": {
+      "word": "maïs",
+      "options": [
+       "maïs",
+       "sable",
+       "linge"
+      ]
+     }
+    },
+    {
+     "t": "Le boulanger a du pain chaud",
+     "pt": "O padeiro tem pão quente",
+     "gap": {
+      "word": "boulanger",
+      "options": [
+       "boulanger",
+       "pilote",
+       "dentiste"
+      ]
+     }
+    },
+    {
+     "t": "Je paie et je dis merci",
+     "pt": "Eu pago e digo obrigada",
+     "gap": {
+      "word": "paie",
+      "options": [
+       "paie",
+       "saute",
+       "dors"
+      ]
+     }
+    },
+    {
+     "t": "Puis je rentre avec mon panier",
+     "pt": "Depois volto para casa com minha cesta"
+    }
+   ]
+  }
+ ]
+}

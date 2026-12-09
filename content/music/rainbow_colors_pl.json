@@ -1,0 +1,155 @@
+{
+  "id": "rainbow_colors_pl",
+  "title": "Tęcza w lesie",
+  "language": "pl",
+  "level": "A1",
+  "theme": "Cores",
+  "icon": "palette",
+  "colors": [
+    "#6C5CE7",
+    "#74B9FF"
+  ],
+  "style": {
+    "positive": [
+      "sung in Polish",
+      "clear lead vocal",
+      "clear diction",
+      "every word easy to understand",
+      "dreamy children pop",
+      "glockenspiel and soft guitar",
+      "sweet female vocal",
+      "gentle 90 bpm"
+    ],
+    "negative": [
+      "rap",
+      "heavy distortion",
+      "mumbled vocals",
+      "long instrumental intro",
+      "spoken word"
+    ]
+  },
+  "sections": [
+    {
+      "name": "Verse 1",
+      "duration_ms": 16000,
+      "lines": [
+        {
+          "t": "Niebo wysoko jest niebieskie",
+          "pt": "O céu lá no alto é azul",
+          "gap": {
+            "word": "niebieskie",
+            "options": [
+              "niebieskie",
+              "zielone",
+              "żółte"
+            ]
+          }
+        },
+        {
+          "t": "Trawa na dole zielona",
+          "pt": "A grama lá embaixo é verde",
+          "gap": {
+            "word": "zielona",
+            "options": [
+              "zielona",
+              "niebieska",
+              "fioletowa"
+            ]
+          }
+        },
+        {
+          "t": "Słońce jest żółte i jasne",
+          "pt": "O sol é amarelo e brilhante",
+          "gap": {
+            "word": "żółte",
+            "options": [
+              "żółte",
+              "zielone",
+              "fioletowe"
+            ]
+          }
+        },
+        {
+          "t": "Tęcza zaczyna już świecić",
+          "pt": "O arco-íris já começa a brilhar"
+        }
+      ]
+    },
+    {
+      "name": "Chorus",
+      "duration_ms": 16000,
+      "lines": [
+        {
+          "t": "Czerwony, żółty i zielony",
+          "pt": "Vermelho, amarelo e verde"
+        },
+        {
+          "t": "Niebieski, fioletowy, chodź i zobacz",
+          "pt": "Azul e roxo, venha ver"
+        },
+        {
+          "t": "Kolory w naszym lesie",
+          "pt": "Cores na nossa floresta",
+          "gap": {
+            "word": "lesie",
+            "options": [
+              "lesie",
+              "domu",
+              "morzu"
+            ]
+          }
+        },
+        {
+          "t": "Kolory dla mnie, dla mnie",
+          "pt": "Cores para mim, para mim"
+        }
+      ]
+    },
+    {
+      "name": "Verse 2",
+      "duration_ms": 16000,
+      "lines": [
+        {
+          "t": "Lis jest rudy i biały",
+          "pt": "A raposa é laranja e branca",
+          "gap": {
+            "word": "Lis",
+            "options": [
+              "Lis",
+              "Słoń",
+              "Kruk"
+            ]
+          }
+        },
+        {
+          "t": "Sowa nocą jest brązowa",
+          "pt": "A coruja é marrom à noite",
+          "gap": {
+            "word": "brązowa",
+            "options": [
+              "brązowa",
+              "różowa",
+              "zielona"
+            ]
+          }
+        },
+        {
+          "t": "Kwiat jest różowy i mały",
+          "pt": "A flor é rosa e pequena",
+          "gap": {
+            "word": "Kwiat",
+            "options": [
+              "Kwiat",
+              "Kamień",
+              "Stół"
+            ]
+          }
+        },
+        {
+          "t": "Kocham je wszystkie po kolei",
+          "pt": "Eu amo todos eles, um por um"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "feelings_song_fr",
+ "title": "Les émotions passent",
+ "language": "fr",
+ "level": "A2",
+ "theme": "Emoções",
+ "icon": "mood",
+ "colors": [
+  "#A18CD1",
+  "#FBC2EB"
+ ],
+ "style": {
+  "positive": [
+   "sung in French",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "soft piano pop ballad",
+   "piano, light strings and gentle drums",
+   "warm female vocal",
+   "slow 76 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Parfois je me sens si heureuse",
+     "pt": "Às vezes eu me sinto tão feliz"
+    },
+    {
+     "t": "Je veux danser et chanter",
+     "pt": "Eu quero dançar e cantar",
+     "gap": {
+      "word": "danser",
+      "options": [
+       "danser",
+       "voler",
+       "dormir"
+      ]
+     }
+    },
+    {
+     "t": "Parfois je suis fatiguée",
+     "pt": "Às vezes eu estou cansada"
+    },
+    {
+     "t": "Je veux rester dans mon lit",
+     "pt": "Eu quero ficar na minha cama",
+     "gap": {
+      "word": "lit",
+      "options": [
+       "lit",
+       "sac",
+       "four"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Les émotions vont et viennent",
+     "pt": "As emoções vão e vêm",
+     "gap": {
+      "word": "viennent",
+      "options": [
+       "viennent",
+       "chantent",
+       "tombent"
+      ]
+     }
+    },
+    {
+     "t": "Comme les nuages dans le ciel",
+     "pt": "Como as nuvens no céu",
+     "gap": {
+      "word": "nuages",
+      "options": [
+       "nuages",
+       "tortues",
+       "poissons"
+      ]
+     }
+    },
+    {
+     "t": "Tu peux avoir peur parfois",
+     "pt": "Você pode ter medo às vezes"
+    },
+    {
+     "t": "Tu peux pleurer aussi",
+     "pt": "Você pode chorar também"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Triste, je prends mon ami dans mes bras",
+     "pt": "Triste, eu abraço meu amigo",
+     "gap": {
+      "word": "bras",
+      "options": [
+       "bras",
+       "poches",
+       "jambes"
+      ]
+     }
+    },
+    {
+     "t": "Fâchée, je respire doucement",
+     "pt": "Brava, eu respiro devagar",
+     "gap": {
+      "word": "respire",
+      "options": [
+       "respire",
+       "saute",
+       "crie"
+      ]
+     }
+    },
+    {
+     "t": "Fière, je souris très grand",
+     "pt": "Orgulhosa, eu sorrio bem grande",
+     "gap": {
+      "word": "souris",
+      "options": [
+       "souris",
+       "bois",
+       "cours"
+      ]
+     }
+    },
+    {
+     "t": "Et le soleil revient encore",
+     "pt": "E o sol volta de novo"
+    }
+   ]
+  }
+ ]
+}

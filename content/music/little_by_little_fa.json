@@ -1,0 +1,155 @@
+{
+ "id": "little_by_little_fa",
+ "title": "کم کم",
+ "language": "fa",
+ "level": "B1",
+ "theme": "Hábitos e aprendizado",
+ "icon": "school",
+ "colors": [
+  "#0BA360",
+  "#3CBA92"
+ ],
+ "style": {
+  "positive": [
+   "sung in Persian Farsi",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "modern acoustic pop",
+   "bright acoustic guitar, light bass and claps",
+   "encouraging female vocal",
+   "upbeat 100 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "هر صبح یک ساعت تمرین دارم",
+     "pt": "Toda manhã eu tenho uma hora de prática",
+     "gap": {
+      "word": "تمرین",
+      "options": [
+       "تمرین",
+       "مهمان",
+       "تب"
+      ]
+     }
+    },
+    {
+     "t": "یک صفحه می خوانم و یک خط می نویسم",
+     "pt": "Eu leio uma página e escrevo uma linha",
+     "gap": {
+      "word": "صفحه",
+      "options": [
+       "صفحه",
+       "باران",
+       "کوه"
+      ]
+     }
+    },
+    {
+     "t": "گاهی یک کلمه را فراموش می کنم",
+     "pt": "Às vezes eu esqueço uma palavra",
+     "gap": {
+      "word": "فراموش",
+      "options": [
+       "فراموش",
+       "پرواز",
+       "ورزش"
+      ]
+     }
+    },
+    {
+     "t": "اشکالی ندارد دوباره امتحان می کنم",
+     "pt": "Tudo bem, eu tento de novo"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "کم کم قدم به قدم",
+     "pt": "Pouco a pouco, passo a passo",
+     "gap": {
+      "word": "قدم",
+      "options": [
+       "قدم",
+       "قلم",
+       "قصه"
+      ]
+     }
+    },
+    {
+     "t": "هر روز بهتر می شوم",
+     "pt": "Eu fico melhor a cada dia",
+     "gap": {
+      "word": "بهتر",
+      "options": [
+       "بهتر",
+       "بدتر",
+       "بیشتر"
+      ]
+     }
+    },
+    {
+     "t": "کم کم کلمه به کلمه",
+     "pt": "Pouco a pouco, palavra por palavra",
+     "gap": {
+      "word": "کلمه",
+      "options": [
+       "کلمه",
+       "کلاه",
+       "کتاب"
+      ]
+     }
+    },
+    {
+     "t": "راه خودم را پیدا می کنم",
+     "pt": "Eu encontro meu caminho"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "هفته پیش چیزی نمی فهمیدم",
+     "pt": "Semana passada eu não entendia nada"
+    },
+    {
+     "t": "حالا با لبخند حرف می زنم",
+     "pt": "Agora eu falo com um sorriso",
+     "gap": {
+      "word": "حرف",
+      "options": [
+       "حرف",
+       "خواب",
+       "گام"
+      ]
+     }
+    },
+    {
+     "t": "اگر ادامه بدهی خودت می بینی",
+     "pt": "Se você continuar, você vai ver"
+    },
+    {
+     "t": "که ارزشش را داشت",
+     "pt": "Que valeu a pena"
+    }
+   ]
+  }
+ ]
+}

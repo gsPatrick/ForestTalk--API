@@ -1,0 +1,163 @@
+{
+ "id": "pack_your_bag_es",
+ "title": "Prepara tu maleta",
+ "language": "es",
+ "level": "A2",
+ "theme": "Viagem",
+ "icon": "luggage",
+ "colors": [
+  "#11998E",
+  "#38EF7D"
+ ],
+ "style": {
+  "positive": [
+   "sung in Spanish",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "upbeat indie folk pop",
+   "acoustic guitar, tambourine and handclaps",
+   "warm female vocal",
+   "lively 105 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Prepara tu maleta, hoy nos vamos",
+     "pt": "Arrume a mala, hoje nós vamos",
+     "gap": {
+      "word": "maleta",
+      "options": [
+       "maleta",
+       "sopa",
+       "nube"
+      ]
+     }
+    },
+    {
+     "t": "Nos vamos muy lejos de aquí",
+     "pt": "Vamos para muito longe daqui",
+     "gap": {
+      "word": "lejos",
+      "options": [
+       "tarde",
+       "lejos",
+       "rápido"
+      ]
+     }
+    },
+    {
+     "t": "Llevo mi boleto y mi mapa",
+     "pt": "Levo minha passagem e meu mapa",
+     "gap": {
+      "word": "mapa",
+      "options": [
+       "nube",
+       "sopa",
+       "mapa"
+      ]
+     }
+    },
+    {
+     "t": "El tren va lento, dormimos un rato",
+     "pt": "O trem vai devagar, dormimos um pouco"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Vamos, vamos, a viajar",
+     "pt": "Vamos, vamos, viajar"
+    },
+    {
+     "t": "A un lugar que no conocemos",
+     "pt": "Para um lugar que não conhecemos",
+     "gap": {
+      "word": "lugar",
+      "options": [
+       "lugar",
+       "plato",
+       "libro"
+      ]
+     }
+    },
+    {
+     "t": "Abre la puerta y di hola",
+     "pt": "Abra a porta e diga olá",
+     "gap": {
+      "word": "puerta",
+      "options": [
+       "taza",
+       "puerta",
+       "nube"
+      ]
+     }
+    },
+    {
+     "t": "La aventura nos llama ya",
+     "pt": "A aventura já está nos chamando"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Veo montañas y un lago",
+     "pt": "Vejo montanhas e um lago",
+     "gap": {
+      "word": "montañas",
+      "options": [
+       "sillas",
+       "tazas",
+       "montañas"
+      ]
+     }
+    },
+    {
+     "t": "Saco una foto para mis amigos",
+     "pt": "Tiro uma foto para meus amigos",
+     "gap": {
+      "word": "foto",
+      "options": [
+       "foto",
+       "sopa",
+       "tarea"
+      ]
+     }
+    },
+    {
+     "t": "Dormimos en un hotel pequeño",
+     "pt": "Dormimos em um hotelzinho",
+     "gap": {
+      "word": "hotel",
+      "options": [
+       "plato",
+       "hotel",
+       "libro"
+      ]
+     }
+    },
+    {
+     "t": "Viajar es muy divertido",
+     "pt": "Viajar é muito divertido"
+    }
+   ]
+  }
+ ]
+}

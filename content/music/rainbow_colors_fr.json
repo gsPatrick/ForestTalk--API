@@ -1,0 +1,155 @@
+{
+ "id": "rainbow_colors_fr",
+ "title": "Les couleurs de la forêt",
+ "language": "fr",
+ "level": "A1",
+ "theme": "Cores",
+ "icon": "palette",
+ "colors": [
+  "#6C5CE7",
+  "#74B9FF"
+ ],
+ "style": {
+  "positive": [
+   "sung in French",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "dreamy children pop",
+   "glockenspiel and soft guitar",
+   "warm female vocal",
+   "gentle 90 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Le ciel est bleu là haut",
+     "pt": "O céu é azul lá em cima",
+     "gap": {
+      "word": "bleu",
+      "options": [
+       "bleu",
+       "rouge",
+       "brun"
+      ]
+     }
+    },
+    {
+     "t": "Le gazon est vert en bas",
+     "pt": "A grama é verde lá embaixo",
+     "gap": {
+      "word": "vert",
+      "options": [
+       "vert",
+       "gris",
+       "rose"
+      ]
+     }
+    },
+    {
+     "t": "Le soleil est jaune et doux",
+     "pt": "O sol é amarelo e suave",
+     "gap": {
+      "word": "jaune",
+      "options": [
+       "jaune",
+       "noir",
+       "brun"
+      ]
+     }
+    },
+    {
+     "t": "Un arc en ciel va briller",
+     "pt": "Um arco-íris vai brilhar"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Rouge, orange, jaune, vert",
+     "pt": "Vermelho, laranja, amarelo, verde"
+    },
+    {
+     "t": "Bleu et violet, venez voir",
+     "pt": "Azul e roxo, venham ver"
+    },
+    {
+     "t": "Des couleurs dans la forêt",
+     "pt": "Cores na floresta",
+     "gap": {
+      "word": "forêt",
+      "options": [
+       "forêt",
+       "maison",
+       "mer"
+      ]
+     }
+    },
+    {
+     "t": "Des couleurs pour moi",
+     "pt": "Cores para mim"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Le renard est roux et blanc",
+     "pt": "A raposa é ruiva e branca",
+     "gap": {
+      "word": "renard",
+      "options": [
+       "renard",
+       "poisson",
+       "cheval"
+      ]
+     }
+    },
+    {
+     "t": "Le hibou est brun la nuit",
+     "pt": "A coruja é marrom à noite",
+     "gap": {
+      "word": "brun",
+      "options": [
+       "brun",
+       "bleu",
+       "rose"
+      ]
+     }
+    },
+    {
+     "t": "La fleur est rose et petite",
+     "pt": "A flor é rosa e pequena",
+     "gap": {
+      "word": "fleur",
+      "options": [
+       "fleur",
+       "route",
+       "chaise"
+      ]
+     }
+    },
+    {
+     "t": "Je les aime, chaque couleur",
+     "pt": "Eu amo todas, cada cor"
+    }
+   ]
+  }
+ ]
+}

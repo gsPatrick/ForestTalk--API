@@ -1,0 +1,155 @@
+{
+ "id": "market_day_ko",
+ "title": "장 보는 날",
+ "language": "ko",
+ "level": "A2",
+ "theme": "Compras",
+ "icon": "storefront",
+ "colors": [
+  "#F7971E",
+  "#FFD200"
+ ],
+ "style": {
+  "positive": [
+   "sung in Korean",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "jazzy swing pop",
+   "upright bass, brushed drums and ukulele",
+   "playful female vocal",
+   "bouncy 108 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "토요일에 시장에 가요",
+     "pt": "No sábado eu vou à feira",
+     "gap": {
+      "word": "토요일에",
+      "options": [
+       "월요일에",
+       "토요일에",
+       "금요일에"
+      ]
+     }
+    },
+    {
+     "t": "바구니와 돈을 들고",
+     "pt": "Com uma cesta e dinheiro na mão",
+     "gap": {
+      "word": "돈을",
+      "options": [
+       "신발을",
+       "꽃을",
+       "돈을"
+      ]
+     }
+    },
+    {
+     "t": "토마토를 두세 개 사요",
+     "pt": "Compro dois ou três tomates",
+     "gap": {
+      "word": "토마토를",
+      "options": [
+       "토마토를",
+       "양말을",
+       "장난감을"
+      ]
+     }
+    },
+    {
+     "t": "얼마예요 말해 주세요",
+     "pt": "Quanto custa, por favor me diga"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "하나는 나 둘은 너",
+     "pt": "Um para mim, dois para você",
+     "gap": {
+      "word": "둘은",
+      "options": [
+       "셋은",
+       "둘은",
+       "넷은"
+      ]
+     }
+    },
+    {
+     "t": "셋은 강아지 넷은 고양이",
+     "pt": "Três para o cachorro e quatro para o gato"
+    },
+    {
+     "t": "사고 팔고 좋은 날이에요",
+     "pt": "Comprar e vender, é um bom dia",
+     "gap": {
+      "word": "팔고",
+      "options": [
+       "자고",
+       "울고",
+       "팔고"
+      ]
+     }
+    },
+    {
+     "t": "장 보는 날이 최고예요",
+     "pt": "Dia de feira é o melhor"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "농부에게 옥수수가 있어요",
+     "pt": "O fazendeiro tem milho",
+     "gap": {
+      "word": "옥수수가",
+      "options": [
+       "옥수수가",
+       "의자가",
+       "모자가"
+      ]
+     }
+    },
+    {
+     "t": "빵집엔 따뜻한 빵이 있어요",
+     "pt": "A padaria tem pão quentinho",
+     "gap": {
+      "word": "따뜻한",
+      "options": [
+       "무서운",
+       "따뜻한",
+       "시끄러운"
+      ]
+     }
+    },
+    {
+     "t": "돈을 내고 고맙습니다",
+     "pt": "Pago e digo obrigado"
+    },
+    {
+     "t": "바구니 들고 집에 가요",
+     "pt": "Levo minha cesta para casa"
+    }
+   ]
+  }
+ ]
+}

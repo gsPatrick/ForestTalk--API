@@ -1,0 +1,147 @@
+{
+ "id": "fruit_basket_fa",
+ "title": "آواز سبد میوه",
+ "language": "fa",
+ "level": "A1",
+ "theme": "Comida",
+ "icon": "apple",
+ "colors": [
+  "#FF6B6B",
+  "#FFD93D"
+ ],
+ "style": {
+  "positive": [
+   "sung in Persian Farsi",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "playful pop",
+   "light percussion and ukulele",
+   "bright female vocal",
+   "bouncy 100 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "من یک سیب سرخ و بزرگ دارم",
+     "pt": "Eu tenho uma maçã vermelha grande",
+     "gap": {
+      "word": "سیب",
+      "options": [
+       "سیب",
+       "گلابی",
+       "هلو"
+      ]
+     }
+    },
+    {
+     "t": "یک موز زرد و خوشمزه دارم",
+     "pt": "Eu tenho uma banana amarela e gostosa",
+     "gap": {
+      "word": "زرد",
+      "options": [
+       "سبز",
+       "زرد",
+       "آبی"
+      ]
+     }
+    },
+    {
+     "t": "یک پرتقال هم دارم",
+     "pt": "Eu também tenho uma laranja"
+    },
+    {
+     "t": "و یک انگور برای تو",
+     "pt": "E uma uva para você"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "میوه میوه من میوه دوست دارم",
+     "pt": "Fruta, fruta, eu gosto de fruta"
+    },
+    {
+     "t": "طعمش شیرین و خوب است",
+     "pt": "O gosto é doce e bom",
+     "gap": {
+      "word": "شیرین",
+      "options": [
+       "شور",
+       "تلخ",
+       "شیرین"
+      ]
+     }
+    },
+    {
+     "t": "میوه میوه من میوه می خورم",
+     "pt": "Fruta, fruta, eu como fruta",
+     "gap": {
+      "word": "خورم",
+      "options": [
+       "خورم",
+       "نوشم",
+       "پزم"
+      ]
+     }
+    },
+    {
+     "t": "هر روز هم باید بخورم",
+     "pt": "Todo dia eu devo comer"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "کمی آب می خواهی",
+     "pt": "Você quer um pouco de água"
+    },
+    {
+     "t": "یا با من شیر می نوشی",
+     "pt": "Ou bebe leite comigo",
+     "gap": {
+      "word": "شیر",
+      "options": [
+       "شیر",
+       "آبمیوه",
+       "چای"
+      ]
+     }
+    },
+    {
+     "t": "نان و پنیر هم دارم",
+     "pt": "Eu tenho pão e queijo",
+     "gap": {
+      "word": "پنیر",
+      "options": [
+       "برنج",
+       "ماهی",
+       "پنیر"
+      ]
+     }
+    },
+    {
+     "t": "بیا و کنار من بنشین",
+     "pt": "Venha sentar comigo"
+    }
+   ]
+  }
+ ]
+}

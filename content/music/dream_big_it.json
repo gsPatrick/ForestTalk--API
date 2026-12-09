@@ -1,0 +1,163 @@
+{
+ "id": "dream_big_it",
+ "title": "Sogna in grande",
+ "language": "it",
+ "level": "B1",
+ "theme": "Sonhos e futuro",
+ "icon": "rocket_launch",
+ "colors": [
+  "#4776E6",
+  "#8E54E9"
+ ],
+ "style": {
+  "positive": [
+   "sung in Italian",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "uplifting pop anthem",
+   "acoustic guitar, warm synth pads and steady drums",
+   "warm female vocal",
+   "mid tempo 104 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Quando ero piccola sognavo",
+     "pt": "Quando eu era pequena, sonhava",
+     "gap": {
+      "word": "sognavo",
+      "options": [
+       "sognavo",
+       "mangiavo",
+       "camminavo"
+      ]
+     }
+    },
+    {
+     "t": "Di tanti posti da vedere",
+     "pt": "Com muitos lugares para ver",
+     "gap": {
+      "word": "posti",
+      "options": [
+       "posti",
+       "piatti",
+       "denti"
+      ]
+     }
+    },
+    {
+     "t": "Ora sono grande, ho un piano",
+     "pt": "Agora sou grande, tenho um plano",
+     "gap": {
+      "word": "piano",
+      "options": [
+       "piano",
+       "panino",
+       "pinguino"
+      ]
+     }
+    },
+    {
+     "t": "Ci vuole tempo per crescere",
+     "pt": "Leva tempo para crescer"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Lavorerò sodo ogni giorno",
+     "pt": "Vou trabalhar duro todo dia",
+     "gap": {
+      "word": "Lavorerò",
+      "options": [
+       "Lavorerò",
+       "Dormirò",
+       "Mangerò"
+      ]
+     }
+    },
+    {
+     "t": "Imparerò da ogni errore",
+     "pt": "Vou aprender com cada erro",
+     "gap": {
+      "word": "Imparerò",
+      "options": [
+       "Imparerò",
+       "Cadrò",
+       "Griderò"
+      ]
+     }
+    },
+    {
+     "t": "Sogna in grande, non fermarti",
+     "pt": "Sonhe grande, não pare",
+     "gap": {
+      "word": "fermarti",
+      "options": [
+       "fermarti",
+       "lavarti",
+       "pettinarti"
+      ]
+     }
+    },
+    {
+     "t": "Costi quel che costi, ce la farò",
+     "pt": "Custe o que custar, eu vou conseguir"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Forse sarò un pilota",
+     "pt": "Talvez eu seja piloto",
+     "gap": {
+      "word": "pilota",
+      "options": [
+       "pilota",
+       "pilone",
+       "pigiama"
+      ]
+     }
+    },
+    {
+     "t": "Forse attraverserò il mare",
+     "pt": "Talvez eu atravesse o mar"
+    },
+    {
+     "t": "Se credo in me stessa",
+     "pt": "Se eu acreditar em mim mesma",
+     "gap": {
+      "word": "credo",
+      "options": [
+       "credo",
+       "dormo",
+       "rido"
+      ]
+     }
+    },
+    {
+     "t": "Tutto è possibile per me",
+     "pt": "Tudo é possível para mim"
+    }
+   ]
+  }
+ ]
+}

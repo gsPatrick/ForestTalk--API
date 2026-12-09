@@ -19,6 +19,11 @@ function validate(song) {
   const gaps = lines.filter((l) => l.gap).length;
   if (gaps < 6 || gaps > 8) console.warn(`Aviso: ${gaps} lacunas (recomendado 6 a 8)`);
   if (lines.some((l) => !l.pt)) throw new Error('Toda linha precisa de tradução "pt"');
+  lib.checkGaps(song);
+  // Música de terceiros (com artista) só gera com licença comprovada: titular + documento. Sem isso, recusa.
+  if (song.artist && !(song.license && song.license.holder && song.license.proof)) {
+    throw new Error(`"${song.id}" tem artista: exige license {holder, proof} (letra e áudio licenciados). Veja MUSICA_MODO.md`);
+  }
 }
 
 async function callApi(song) {
@@ -41,8 +46,8 @@ async function callApi(song) {
 }
 
 function compress(src, dest) {
-  // MP3 mono 80 kbps: bom para voz e leve para o app.
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', src, '-ac', '1', '-b:a', '80k', dest]);
+  // MP3 mono (80 kbps por padrão; MUSIC_KBPS reduz o peso do app): bom para voz.
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', src, '-ac', '1', '-b:a', `${process.env.MUSIC_KBPS || 80}k`, dest]);
 }
 
 function probeDuration(file) {
@@ -51,9 +56,24 @@ function probeDuration(file) {
 }
 
 function upsert(entry) {
-  const list = fs.existsSync(CATALOG) ? JSON.parse(fs.readFileSync(CATALOG, 'utf8')) : { version: 1, songs: [] };
-  list.songs = list.songs.filter((s) => s.id !== entry.id).concat(entry);
-  fs.writeFileSync(CATALOG, JSON.stringify(list, null, 1) + '\n');
+  // Trava por diretório: vários geradores em paralelo (lote) não pisam no mesmo catálogo.
+  const lock = `${CATALOG}.lock`;
+  for (let i = 0; ; i++) {
+    try {
+      fs.mkdirSync(lock);
+      break;
+    } catch (e) {
+      if (e.code !== 'EEXIST' || i > 600) throw e;
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 50);
+    }
+  }
+  try {
+    const list = fs.existsSync(CATALOG) ? JSON.parse(fs.readFileSync(CATALOG, 'utf8')) : { version: 1, songs: [] };
+    list.songs = list.songs.filter((s) => s.id !== entry.id).concat(entry);
+    fs.writeFileSync(CATALOG, JSON.stringify(list, null, 1) + '\n');
+  } finally {
+    fs.rmdirSync(lock);
+  }
 }
 
 async function main() {

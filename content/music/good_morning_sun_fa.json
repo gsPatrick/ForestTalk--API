@@ -1,0 +1,155 @@
+{
+ "id": "good_morning_sun_fa",
+ "title": "صبح بخیر خورشید",
+ "language": "fa",
+ "level": "A1",
+ "theme": "Rotina",
+ "icon": "wb_sunny",
+ "colors": [
+  "#FFB347",
+  "#FF7E5F"
+ ],
+ "style": {
+  "positive": [
+   "sung in Persian Farsi",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "bright acoustic pop",
+   "ukulele and soft claps",
+   "warm female vocal",
+   "cheerful 95 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "صبح از خواب بیدار می شوم",
+     "pt": "Eu acordo de manhã",
+     "gap": {
+      "word": "صبح",
+      "options": [
+       "صبح",
+       "ظهر",
+       "شب"
+      ]
+     }
+    },
+    {
+     "t": "صورتم را می شویم و لبخند می زنم",
+     "pt": "Eu lavo o rosto e sorrio",
+     "gap": {
+      "word": "صورتم",
+      "options": [
+       "دستم",
+       "صورتم",
+       "پایم"
+      ]
+     }
+    },
+    {
+     "t": "نان و سیب می خورم",
+     "pt": "Eu como pão e maçã",
+     "gap": {
+      "word": "نان",
+      "options": [
+       "نان",
+       "سنگ",
+       "کفش"
+      ]
+     }
+    },
+    {
+     "t": "بعد کمی قدم می زنم",
+     "pt": "Depois caminho um pouquinho"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "صبح بخیر صبح بخیر خورشید",
+     "pt": "Bom dia, bom dia, sol",
+     "gap": {
+      "word": "خورشید",
+      "options": [
+       "خورشید",
+       "ماه",
+       "ستاره"
+      ]
+     }
+    },
+    {
+     "t": "سلام سلام به همه",
+     "pt": "Olá, olá, a todos"
+    },
+    {
+     "t": "امروز روز شادی می شود",
+     "pt": "Hoje vai ser um dia feliz",
+     "gap": {
+      "word": "شادی",
+      "options": [
+       "غمگینی",
+       "شادی",
+       "سردی"
+      ]
+     }
+    },
+    {
+     "t": "بیا با من بخوان و بازی کن",
+     "pt": "Venha cantar e brincar comigo"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "ساعت هشت به مدرسه می روم",
+     "pt": "Vou à escola às oito",
+     "gap": {
+      "word": "مدرسه",
+      "options": [
+       "مغازه",
+       "مدرسه",
+       "پارک"
+      ]
+     }
+    },
+    {
+     "t": "دوستانم را دم در می بینم",
+     "pt": "Vejo meus amigos no portão"
+    },
+    {
+     "t": "شب به خانه می آیم",
+     "pt": "Volto para casa à noite"
+    },
+    {
+     "t": "و چراغ را خاموش می کنم",
+     "pt": "E apago a luz",
+     "gap": {
+      "word": "چراغ",
+      "options": [
+       "چراغ",
+       "در",
+       "پنجره"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

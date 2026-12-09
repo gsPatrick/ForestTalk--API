@@ -1,0 +1,155 @@
+{
+ "id": "good_morning_sun_ja",
+ "title": "おはよう おひさま",
+ "language": "ja",
+ "level": "A1",
+ "theme": "Rotina",
+ "icon": "wb_sunny",
+ "colors": [
+  "#FFB347",
+  "#FF7E5F"
+ ],
+ "style": {
+  "positive": [
+   "sung in Japanese",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "bright acoustic pop",
+   "ukulele and soft claps",
+   "warm female vocal",
+   "cheerful 95 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "あさ おきて",
+     "pt": "De manhã eu acordo",
+     "gap": {
+      "word": "あさ",
+      "options": [
+       "あさ",
+       "ひる",
+       "よる"
+      ]
+     }
+    },
+    {
+     "t": "かおを あらって わらう",
+     "pt": "Lavo o rosto e sorrio",
+     "gap": {
+      "word": "かおを",
+      "options": [
+       "かおを",
+       "てを",
+       "あしを"
+      ]
+     }
+    },
+    {
+     "t": "パンと りんごを たべる",
+     "pt": "Como pão e maçã",
+     "gap": {
+      "word": "パンと",
+      "options": [
+       "たまごと",
+       "パンと",
+       "ミルクと"
+      ]
+     }
+    },
+    {
+     "t": "すこし あるこう",
+     "pt": "Vou caminhar um pouco"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "おはよう おはよう おひさま",
+     "pt": "Bom dia, bom dia, sol",
+     "gap": {
+      "word": "おひさま",
+      "options": [
+       "おひさま",
+       "おつきさま",
+       "ほし"
+      ]
+     }
+    },
+    {
+     "t": "みんな こんにちは",
+     "pt": "Olá a todos"
+    },
+    {
+     "t": "きょうは たのしい いちにち",
+     "pt": "Hoje é um dia divertido",
+     "gap": {
+      "word": "たのしい",
+      "options": [
+       "かなしい",
+       "さむい",
+       "たのしい"
+      ]
+     }
+    },
+    {
+     "t": "うたって あそぼう",
+     "pt": "Vamos cantar e brincar"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "はちじに がっこうへ いく",
+     "pt": "Às oito vou à escola",
+     "gap": {
+      "word": "がっこうへ",
+      "options": [
+       "みせへ",
+       "がっこうへ",
+       "こうえんへ"
+      ]
+     }
+    },
+    {
+     "t": "ともだちに あう",
+     "pt": "Encontro meus amigos"
+    },
+    {
+     "t": "よるに うちへ かえる",
+     "pt": "À noite volto para casa"
+    },
+    {
+     "t": "でんきを けして おやすみ",
+     "pt": "Apago a luz e vou dormir",
+     "gap": {
+      "word": "でんきを",
+      "options": [
+       "でんきを",
+       "ドアを",
+       "ランプを"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

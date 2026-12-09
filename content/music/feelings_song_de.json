@@ -1,0 +1,147 @@
+{
+ "id": "feelings_song_de",
+ "title": "Gefühle kommen und gehen",
+ "language": "de",
+ "level": "A2",
+ "theme": "Emoções",
+ "icon": "mood",
+ "colors": [
+  "#A18CD1",
+  "#FBC2EB"
+ ],
+ "style": {
+  "positive": [
+   "sung in German",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "soft piano pop ballad",
+   "piano, light strings and gentle drums",
+   "warm female vocal",
+   "slow 76 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Manchmal bin ich so glücklich",
+     "pt": "Às vezes eu me sinto tão feliz"
+    },
+    {
+     "t": "Ich will tanzen und singen",
+     "pt": "Eu quero dançar e cantar",
+     "gap": {
+      "word": "tanzen",
+      "options": [
+       "tanzen",
+       "malen",
+       "schlafen"
+      ]
+     }
+    },
+    {
+     "t": "Manchmal bin ich ganz schön müde",
+     "pt": "Às vezes eu fico bem cansada"
+    },
+    {
+     "t": "Ich will ganz lange im Bett bleiben",
+     "pt": "Eu quero ficar bastante tempo na cama"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Gefühle kommen und Gefühle gehen",
+     "pt": "Os sentimentos vêm e vão",
+     "gap": {
+      "word": "gehen",
+      "options": [
+       "essen",
+       "laufen",
+       "gehen"
+      ]
+     }
+    },
+    {
+     "t": "Wie die Wolken hoch am Himmel",
+     "pt": "Como as nuvens lá no alto do céu",
+     "gap": {
+      "word": "Wolken",
+      "options": [
+       "Tische",
+       "Wolken",
+       "Hunde"
+      ]
+     }
+    },
+    {
+     "t": "Es ist okay, Angst zu haben",
+     "pt": "Tudo bem sentir medo"
+    },
+    {
+     "t": "Es ist okay, auch mal zu weinen",
+     "pt": "Tudo bem chorar de vez em quando"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Wenn ich traurig bin, umarme ich meinen Freund",
+     "pt": "Quando estou triste, eu abraço meu amigo",
+     "gap": {
+      "word": "umarme",
+      "options": [
+       "fahre",
+       "umarme",
+       "wasche"
+      ]
+     }
+    },
+    {
+     "t": "Wenn ich wütend bin, atme ich langsam",
+     "pt": "Quando estou bravo, eu respiro devagar"
+    },
+    {
+     "t": "Wenn ich stolz bin, lächle ich breit",
+     "pt": "Quando estou orgulhoso, eu sorrio de orelha a orelha",
+     "gap": {
+      "word": "lächle",
+      "options": [
+       "schlafe",
+       "wasche",
+       "lächle"
+      ]
+     }
+    },
+    {
+     "t": "Und die Sonne kommt wieder heraus",
+     "pt": "E o sol volta a aparecer",
+     "gap": {
+      "word": "Sonne",
+      "options": [
+       "Stunde",
+       "Sonne",
+       "Suppe"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

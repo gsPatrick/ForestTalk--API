@@ -1,0 +1,155 @@
+{
+ "id": "dream_big_fa",
+ "title": "بزرگ رویا ببین",
+ "language": "fa",
+ "level": "B1",
+ "theme": "Sonhos e futuro",
+ "icon": "rocket_launch",
+ "colors": [
+  "#4776E6",
+  "#8E54E9"
+ ],
+ "style": {
+  "positive": [
+   "sung in Persian Farsi",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "uplifting pop anthem",
+   "acoustic guitar, warm synth pads and steady drums",
+   "confident female vocal",
+   "mid tempo 104 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "وقتی کوچک بودم همیشه رویا می دیدم",
+     "pt": "Quando eu era pequena, eu sempre sonhava",
+     "gap": {
+      "word": "رویا",
+      "options": [
+       "رویا",
+       "نقاشی",
+       "رانندگی"
+      ]
+     }
+    },
+    {
+     "t": "از جاهایی که می خواستم بروم",
+     "pt": "Com os lugares aonde eu queria ir"
+    },
+    {
+     "t": "حالا بزرگ تر شده ام و نقشه دارم",
+     "pt": "Agora que estou mais velha, eu tenho um plano",
+     "gap": {
+      "word": "نقشه",
+      "options": [
+       "قانون",
+       "نقشه",
+       "بازی"
+      ]
+     }
+    },
+    {
+     "t": "رشد کردن کمی زمان می خواهد",
+     "pt": "Crescer leva algum tempo"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "هر روز سخت تلاش می کنم",
+     "pt": "Eu vou me esforçar muito todo dia",
+     "gap": {
+      "word": "تلاش",
+      "options": [
+       "تلاش",
+       "قدم",
+       "استراحت"
+      ]
+     }
+    },
+    {
+     "t": "از هر اشتباه چیزی یاد می گیرم",
+     "pt": "Eu vou aprender algo com cada erro",
+     "gap": {
+      "word": "اشتباه",
+      "options": [
+       "اشتباه",
+       "لبخند",
+       "مسابقه"
+      ]
+     }
+    },
+    {
+     "t": "بزرگ رویا ببین هرگز نایست",
+     "pt": "Sonhe grande, nunca pare",
+     "gap": {
+      "word": "هرگز",
+      "options": [
+       "هرگز",
+       "همیشه",
+       "گاهی"
+      ]
+     }
+    },
+    {
+     "t": "هر چه لازم باشد به آن می رسم",
+     "pt": "Custe o que custar, eu vou conseguir"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "شاید خلبان شوم و پرواز کنم",
+     "pt": "Talvez eu seja piloto e voe",
+     "gap": {
+      "word": "خلبان",
+      "options": [
+       "خلبان",
+       "آشپز",
+       "نقاش"
+      ]
+     }
+    },
+    {
+     "t": "شاید از دریا ها عبور کنم",
+     "pt": "Talvez eu atravesse o mar"
+    },
+    {
+     "t": "اگر به خودم باور داشته باشم",
+     "pt": "Se eu acreditar em mim mesma",
+     "gap": {
+      "word": "باور",
+      "options": [
+       "باور",
+       "ترس",
+       "شک"
+      ]
+     }
+    },
+    {
+     "t": "همه چیز برایم ممکن است",
+     "pt": "Tudo é possível para mim"
+    }
+   ]
+  }
+ ]
+}

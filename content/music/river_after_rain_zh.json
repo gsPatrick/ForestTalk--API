@@ -1,0 +1,155 @@
+{
+ "id": "river_after_rain_zh",
+ "title": "雨 后 的 河",
+ "language": "zh",
+ "level": "B1",
+ "theme": "Natureza",
+ "icon": "water",
+ "colors": [
+  "#2193B0",
+  "#6DD5ED"
+ ],
+ "style": {
+  "positive": [
+   "sung in Mandarin Chinese",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "calm folk pop",
+   "fingerpicked acoustic guitar, cello and soft piano",
+   "gentle female vocal",
+   "relaxed 84 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "从 早上 一直 下雨",
+     "pt": "Está chovendo desde a manhã",
+     "gap": {
+      "word": "下雨",
+      "options": [
+       "下雪",
+       "下雨",
+       "刮风"
+      ]
+     }
+    },
+    {
+     "t": "河水 比 以前 更 高",
+     "pt": "O rio está mais alto que antes",
+     "gap": {
+      "word": "高",
+      "options": [
+       "低",
+       "小",
+       "高"
+      ]
+     }
+    },
+    {
+     "t": "动物们 躲 在 树 下",
+     "pt": "Os animais se escondem debaixo das árvores"
+    },
+    {
+     "t": "等 着 暴风雨 过去",
+     "pt": "Esperando a tempestade passar"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "雨 后 的 森林 在 唱歌",
+     "pt": "Depois da chuva a floresta canta",
+     "gap": {
+      "word": "森林",
+      "options": [
+       "河流",
+       "城市",
+       "森林"
+      ]
+     }
+    },
+    {
+     "t": "空气 清新 又 干净",
+     "pt": "O ar está fresco e limpo",
+     "gap": {
+      "word": "清新",
+      "options": [
+       "温暖",
+       "清新",
+       "沉重"
+      ]
+     }
+    },
+    {
+     "t": "每 片 叶子 都 发亮",
+     "pt": "Cada folha brilha",
+     "gap": {
+      "word": "叶子",
+      "options": [
+       "石头",
+       "叶子",
+       "浪花"
+      ]
+     }
+    },
+    {
+     "t": "我 见过 最 美 的 景色",
+     "pt": "A paisagem mais bonita que já vi"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "太阳 终于 出来 了",
+     "pt": "O sol finalmente apareceu",
+     "gap": {
+      "word": "终于",
+      "options": [
+       "从不",
+       "差点",
+       "终于"
+      ]
+     }
+    },
+    {
+     "t": "彩虹 挂 在 山坡 上",
+     "pt": "Um arco-íris pendura-se na colina"
+    },
+    {
+     "t": "小鸟 又 开始 唱歌",
+     "pt": "Os passarinhos voltam a cantar",
+     "gap": {
+      "word": "小鸟",
+      "options": [
+       "孩子",
+       "小鸟",
+       "青蛙"
+      ]
+     }
+    },
+    {
+     "t": "整个 世界 安静 又 温柔",
+     "pt": "O mundo inteiro está calmo e suave"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "id": "last_train_home_zh",
+ "title": "末班 火车 回家",
+ "language": "zh",
+ "level": "B1",
+ "theme": "Viagem e passado",
+ "icon": "train",
+ "colors": [
+  "#355C7D",
+  "#C06C84"
+ ],
+ "style": {
+  "positive": [
+   "sung in Mandarin Chinese",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "warm indie pop",
+   "acoustic guitar, brushed drums and soft organ",
+   "warm female vocal",
+   "steady 96 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "昨天 我 坐 了 早班 火车",
+     "pt": "Ontem eu peguei o trem da manhã",
+     "gap": {
+      "word": "火车",
+      "options": [
+       "飞机",
+       "火车",
+       "小船"
+      ]
+     }
+    },
+    {
+     "t": "我 看着 田野 往 后 退",
+     "pt": "Vi os campos passando para trás",
+     "gap": {
+      "word": "田野",
+      "options": [
+       "河流",
+       "城市",
+       "田野"
+      ]
+     }
+    },
+    {
+     "t": "有 位 老人 给 我 讲 故事",
+     "pt": "Um senhor me contou histórias",
+     "gap": {
+      "word": "故事",
+      "options": [
+       "歌曲",
+       "故事",
+       "笑话"
+      ]
+     }
+    },
+    {
+     "t": "说 起 他 去 过 的 地方",
+     "pt": "Sobre os lugares onde ele esteve"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "带 我 回家 带 我 回去",
+     "pt": "Leve-me para casa, leve-me de volta",
+     "gap": {
+      "word": "回家",
+      "options": [
+       "出国",
+       "回家",
+       "上学"
+      ]
+     }
+    },
+    {
+     "t": "今晚 的 最后 一 班 车",
+     "pt": "No último trem desta noite",
+     "gap": {
+      "word": "最后",
+      "options": [
+       "第一",
+       "下一",
+       "最后"
+      ]
+     }
+    },
+    {
+     "t": "我 走过 很 多 地方",
+     "pt": "Eu percorri muitos lugares",
+     "gap": {
+      "word": "走过",
+      "options": [
+       "吃过",
+       "走过",
+       "买过"
+      ]
+     }
+    },
+    {
+     "t": "但 我 的 心 知道 路",
+     "pt": "Mas meu coração sabe o caminho"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "我 把 背包 忘 在 车站",
+     "pt": "Esqueci minha mochila na estação",
+     "gap": {
+      "word": "忘",
+      "options": [
+       "忘",
+       "洗",
+       "吃"
+      ]
+     }
+    },
+    {
+     "t": "可是 我 一点 都 不 难过",
+     "pt": "Mas não fiquei nem um pouco triste"
+    },
+    {
+     "t": "因为 城市 的 灯 在 闪亮",
+     "pt": "Porque as luzes da cidade brilhavam",
+     "gap": {
+      "word": "城市",
+      "options": [
+       "沙漠",
+       "森林",
+       "城市"
+      ]
+     }
+    },
+    {
+     "t": "最好 的 还 在 后面",
+     "pt": "O melhor ainda estava por vir"
+    }
+   ]
+  }
+ ]
+}

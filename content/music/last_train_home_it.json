@@ -1,0 +1,155 @@
+{
+ "id": "last_train_home_it",
+ "title": "Ultimo treno per casa",
+ "language": "it",
+ "level": "B1",
+ "theme": "Viagem e passado",
+ "icon": "train",
+ "colors": [
+  "#355C7D",
+  "#C06C84"
+ ],
+ "style": {
+  "positive": [
+   "sung in Italian",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "warm indie pop",
+   "acoustic guitar, brushed drums and soft organ",
+   "warm female vocal",
+   "steady 96 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Ieri ho preso il treno presto",
+     "pt": "Ontem peguei o trem cedo",
+     "gap": {
+      "word": "treno",
+      "options": [
+       "treno",
+       "libro",
+       "gatto"
+      ]
+     }
+    },
+    {
+     "t": "Ho guardato i campi passare",
+     "pt": "Olhei os campos passando",
+     "gap": {
+      "word": "campi",
+      "options": [
+       "campi",
+       "cani",
+       "tetti"
+      ]
+     }
+    },
+    {
+     "t": "Ho incontrato un uomo, mi ha raccontato",
+     "pt": "Encontrei um homem, ele me contou"
+    },
+    {
+     "t": "Storie dei posti che aveva visto",
+     "pt": "Histórias dos lugares que tinha visto",
+     "gap": {
+      "word": "Storie",
+      "options": [
+       "Storie",
+       "Scarpe",
+       "Pietre"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Portami a casa, portami a casa",
+     "pt": "Leve-me para casa, leve-me para casa"
+    },
+    {
+     "t": "Con il treno della sera",
+     "pt": "Com o trem da noite",
+     "gap": {
+      "word": "sera",
+      "options": [
+       "sera",
+       "scuola",
+       "pizza"
+      ]
+     }
+    },
+    {
+     "t": "Ho viaggiato in lungo e in largo",
+     "pt": "Viajei de ponta a ponta",
+     "gap": {
+      "word": "viaggiato",
+      "options": [
+       "viaggiato",
+       "dormito",
+       "mangiato"
+      ]
+     }
+    },
+    {
+     "t": "Ma il cuore sa dove andare",
+     "pt": "Mas o coração sabe aonde ir"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Ho dimenticato la valigia in stazione",
+     "pt": "Esqueci a mala na estação",
+     "gap": {
+      "word": "dimenticato",
+      "options": [
+       "dimenticato",
+       "lavato",
+       "cantato"
+      ]
+     }
+    },
+    {
+     "t": "Ma non mi sono arrabbiata",
+     "pt": "Mas não fiquei brava"
+    },
+    {
+     "t": "Perché le luci della città brillavano",
+     "pt": "Porque as luzes da cidade brilhavam",
+     "gap": {
+      "word": "città",
+      "options": [
+       "città",
+       "cucina",
+       "tazza"
+      ]
+     }
+    },
+    {
+     "t": "E il meglio doveva ancora arrivare",
+     "pt": "E o melhor ainda estava por vir"
+    }
+   ]
+  }
+ ]
+}

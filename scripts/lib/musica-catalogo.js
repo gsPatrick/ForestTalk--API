@@ -1,7 +1,8 @@
 // Funções puras do gerador de músicas: monta o plano da ElevenLabs, lê a resposta multipart
 // e alinha os timestamps de palavras às linhas da letra (sem rede, testável).
 
-const norm = (w) => w.toLowerCase().replace(/[^\p{L}\p{N}']/gu, '');
+// \p{M}: marcas combinantes (vogais tailandesas, harakat, hangul decomposto) fazem parte da palavra.
+const norm = (w) => w.toLowerCase().replace(/[^\p{L}\p{M}\p{N}']/gu, '');
 
 function buildPlan(song) {
   const s = song.style || {};
@@ -53,7 +54,10 @@ function alignLines(song, stamps) {
         if (k >= stamps.length || norm(stamps[k].word) !== target) {
           throw new Error(`Timestamp não casa: "${raw}" na linha "${line.t}" (visto "${stamps[cursor]?.word}")`);
         }
-        words.push({ w: raw, start: stamps[k].start_ms / 1000, end: stamps[k].end_ms / 1000 });
+        const start = stamps[k].start_ms / 1000;
+        // palavras-função curtas às vezes vêm com duração 0: garante um mínimo para o destaque.
+        const end = Math.max(stamps[k].end_ms / 1000, start + 0.04);
+        words.push({ w: raw, start, end });
         cursor = k + 1;
       }
       lines.push({ words, pt: line.pt, gap: buildGap(line, words) });
@@ -67,7 +71,8 @@ function checkQuality(lines, durationSec) {
   const ws = lines.flatMap((l) => l.words);
   ws.forEach((w, i) => {
     const next = ws[i + 1];
-    if (w.end - w.start < 0.03 || w.end - w.start > 3) throw new Error(`Qualidade: palavra "${w.w}" com duração ${(w.end - w.start).toFixed(2)}s`);
+    const minDur = norm(w.w).length <= 3 ? 0.015 : 0.03; // palavras-função curtas (a, y, de, の) são rápidas
+    if (w.end - w.start < minDur || w.end - w.start > 3) throw new Error(`Qualidade: palavra "${w.w}" com duração ${(w.end - w.start).toFixed(2)}s`);
     if (next && next.start < w.start) throw new Error(`Qualidade: ordem invertida em "${w.w}"`);
   });
   lines.forEach((l) => {
@@ -81,8 +86,8 @@ function buildGap(line, words) {
   if (!line.gap) return null;
   const index = words.findIndex((w) => norm(w.w) === norm(line.gap.word));
   if (index < 0) throw new Error(`Lacuna "${line.gap.word}" não está em "${line.t}"`);
-  const opts = line.gap.options.map((o) => o.toLowerCase());
-  if (opts.length !== 3 || !opts.includes(norm(line.gap.word))) throw new Error(`Opções inválidas em "${line.t}"`);
+  const opts = line.gap.options.map(norm);
+  if (opts.length !== 3 || new Set(opts).size !== 3 || !opts.includes(norm(line.gap.word))) throw new Error(`Opções inválidas em "${line.t}"`);
   return { index, answer: norm(line.gap.word), options: opts };
 }
 
@@ -96,9 +101,23 @@ function buildEntry(song, lines, durationSec) {
     icon: song.icon,
     colors: song.colors,
     durationSec: Math.round(durationSec * 10) / 10,
+    ...(song.artist ? { artist: song.artist } : {}),
     audio: `music/${song.id}.mp3`,
     lines,
   };
 }
 
-module.exports = { buildPlan, parseMultipart, alignLines, buildEntry, checkQuality, norm };
+/** Valida as lacunas ANTES de chamar a API (não gasta crédito com letra inválida). */
+function checkGaps(song) {
+  for (const sec of song.sections) {
+    for (const l of sec.lines) {
+      if (!l.gap) continue;
+      const tokens = l.t.split(/\s+/).map(norm);
+      const opts = l.gap.options.map(norm);
+      if (!tokens.includes(norm(l.gap.word))) throw new Error(`Lacuna "${l.gap.word}" não é um token de "${l.t}"`);
+      if (opts.length !== 3 || new Set(opts).size !== 3 || !opts.includes(norm(l.gap.word))) throw new Error(`Opções inválidas em "${l.t}"`);
+    }
+  }
+}
+
+module.exports = { checkGaps, buildPlan, parseMultipart, alignLines, buildEntry, checkQuality, norm };

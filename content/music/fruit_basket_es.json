@@ -1,0 +1,155 @@
+{
+ "id": "fruit_basket_es",
+ "title": "La canción de las frutas",
+ "language": "es",
+ "level": "A1",
+ "theme": "Comida",
+ "icon": "apple",
+ "colors": [
+  "#FF6B6B",
+  "#FFD93D"
+ ],
+ "style": {
+  "positive": [
+   "sung in Spanish",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "playful pop",
+   "light percussion and ukulele",
+   "warm female vocal",
+   "bouncy 100 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Tengo una manzana roja",
+     "pt": "Tenho uma maçã vermelha",
+     "gap": {
+      "word": "roja",
+      "options": [
+       "roja",
+       "azul",
+       "gris"
+      ]
+     }
+    },
+    {
+     "t": "Una banana amarilla",
+     "pt": "Uma banana amarela",
+     "gap": {
+      "word": "amarilla",
+      "options": [
+       "morada",
+       "amarilla",
+       "blanca"
+      ]
+     }
+    },
+    {
+     "t": "También una naranja",
+     "pt": "Também uma laranja"
+    },
+    {
+     "t": "Y una uva para ti",
+     "pt": "E uma uva para você"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Fruta, fruta, me gusta mucho",
+     "pt": "Fruta, fruta, eu gosto muito"
+    },
+    {
+     "t": "Es dulce y es muy rica",
+     "pt": "É doce e é muito gostosa",
+     "gap": {
+      "word": "dulce",
+      "options": [
+       "salada",
+       "amarga",
+       "dulce"
+      ]
+     }
+    },
+    {
+     "t": "Fruta, fruta, la voy a comer",
+     "pt": "Fruta, fruta, eu vou comer",
+     "gap": {
+      "word": "comer",
+      "options": [
+       "comer",
+       "cantar",
+       "dormir"
+      ]
+     }
+    },
+    {
+     "t": "Todos los días, por favor",
+     "pt": "Todo dia, por favor"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Tengo agua en mi vaso",
+     "pt": "Tenho água no meu copo",
+     "gap": {
+      "word": "vaso",
+      "options": [
+       "pie",
+       "vaso",
+       "ojo"
+      ]
+     }
+    },
+    {
+     "t": "Bebo leche con mi pan",
+     "pt": "Eu bebo leite com meu pão",
+     "gap": {
+      "word": "leche",
+      "options": [
+       "queso",
+       "sopa",
+       "leche"
+      ]
+     }
+    },
+    {
+     "t": "Como pan con queso",
+     "pt": "Eu como pão com queijo",
+     "gap": {
+      "word": "queso",
+      "options": [
+       "queso",
+       "lápiz",
+       "zapato"
+      ]
+     }
+    },
+    {
+     "t": "Ven y siéntate conmigo",
+     "pt": "Venha sentar comigo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "id": "market_day_zh",
+ "title": "赶集 日",
+ "language": "zh",
+ "level": "A2",
+ "theme": "Compras",
+ "icon": "storefront",
+ "colors": [
+  "#F7971E",
+  "#FFD200"
+ ],
+ "style": {
+  "positive": [
+   "sung in Mandarin Chinese",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "jazzy swing pop",
+   "upright bass, brushed drums and ukulele",
+   "playful female vocal",
+   "bouncy 108 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "星期六 我 去 市场",
+     "pt": "No sábado eu vou à feira",
+     "gap": {
+      "word": "星期六",
+      "options": [
+       "星期天",
+       "星期一",
+       "星期六"
+      ]
+     }
+    },
+    {
+     "t": "带 着 篮子 和 零钱",
+     "pt": "Levo uma cesta e trocados",
+     "gap": {
+      "word": "零钱",
+      "options": [
+       "书",
+       "零钱",
+       "鞋"
+      ]
+     }
+    },
+    {
+     "t": "我 买 三 个 西红柿",
+     "pt": "Eu compro três tomates",
+     "gap": {
+      "word": "西红柿",
+      "options": [
+       "西红柿",
+       "土豆",
+       "洋葱"
+      ]
+     }
+    },
+    {
+     "t": "请 问 一 斤 多少 钱",
+     "pt": "Quanto custa meio quilo, por favor"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "我 要 一 个 你 要 两 个",
+     "pt": "Um para mim, dois para você",
+     "gap": {
+      "word": "两",
+      "options": [
+       "十",
+       "五",
+       "两"
+      ]
+     }
+    },
+    {
+     "t": "三 给 小狗 四 给 小猫",
+     "pt": "Três para o cachorro e quatro para o gato"
+    },
+    {
+     "t": "买 和 卖 好 开心",
+     "pt": "Comprar e vender, que alegria",
+     "gap": {
+      "word": "卖",
+      "options": [
+       "卖",
+       "做",
+       "洗"
+      ]
+     }
+    },
+    {
+     "t": "市场 的 日子 最 热闹",
+     "pt": "Dia de feira é o mais animado"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "农夫 有 大 玉米",
+     "pt": "O fazendeiro tem milho grande",
+     "gap": {
+      "word": "玉米",
+      "options": [
+       "玉米",
+       "鱼",
+       "牛奶"
+      ]
+     }
+    },
+    {
+     "t": "面包 师傅 有 热 面包",
+     "pt": "O padeiro tem pão quentinho",
+     "gap": {
+      "word": "热",
+      "options": [
+       "冷",
+       "旧",
+       "热"
+      ]
+     }
+    },
+    {
+     "t": "我 付 钱 说 谢谢",
+     "pt": "Eu pago e digo obrigado",
+     "gap": {
+      "word": "付",
+      "options": [
+       "付",
+       "洗",
+       "飞"
+      ]
+     }
+    },
+    {
+     "t": "提 着 篮子 回家",
+     "pt": "Levo minha cesta para casa"
+    }
+   ]
+  }
+ ]
+}

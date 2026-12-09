@@ -1,0 +1,155 @@
+{
+ "id": "my_happy_family_zh",
+ "title": "我 快乐 的 家",
+ "language": "zh",
+ "level": "A1",
+ "theme": "Família",
+ "icon": "family_restroom",
+ "colors": [
+  "#F78FB3",
+  "#F8C291"
+ ],
+ "style": {
+  "positive": [
+   "sung in Mandarin Chinese",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "gentle folk pop",
+   "soft acoustic guitar and light piano",
+   "warm female vocal",
+   "slow 80 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "这 是 我 妈妈",
+     "pt": "Esta é minha mãe",
+     "gap": {
+      "word": "妈妈",
+      "options": [
+       "哥哥",
+       "妈妈",
+       "爸爸"
+      ]
+     }
+    },
+    {
+     "t": "这 是 我 爸爸",
+     "pt": "Este é meu pai"
+    },
+    {
+     "t": "这 是 我 姐姐",
+     "pt": "Esta é minha irmã",
+     "gap": {
+      "word": "姐姐",
+      "options": [
+       "姐姐",
+       "叔叔",
+       "阿姨"
+      ]
+     }
+    },
+    {
+     "t": "还有 我 的 小 弟弟",
+     "pt": "E meu irmãozinho"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "我们 是 快乐 的 一家人",
+     "pt": "Nós somos uma família feliz",
+     "gap": {
+      "word": "快乐",
+      "options": [
+       "难过",
+       "生气",
+       "快乐"
+      ]
+     }
+    },
+    {
+     "t": "我们 每天 笑 和 玩",
+     "pt": "Nós rimos e brincamos todo dia",
+     "gap": {
+      "word": "笑",
+      "options": [
+       "睡",
+       "笑",
+       "哭"
+      ]
+     }
+    },
+    {
+     "t": "我 爱 你 你 爱 我",
+     "pt": "Eu amo você, você me ama",
+     "gap": {
+      "word": "爱",
+      "options": [
+       "爱",
+       "恨",
+       "看"
+      ]
+     }
+    },
+    {
+     "t": "永远 在 一起",
+     "pt": "Sempre juntos"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "奶奶 烤 蛋糕",
+     "pt": "Minha vovó assa um bolo",
+     "gap": {
+      "word": "蛋糕",
+      "options": [
+       "汤",
+       "粥",
+       "蛋糕"
+      ]
+     }
+    },
+    {
+     "t": "今天 闻 起来 真 香",
+     "pt": "Hoje o cheiro está tão bom"
+    },
+    {
+     "t": "我们 围 着 桌子 坐",
+     "pt": "Nós sentamos em volta da mesa",
+     "gap": {
+      "word": "桌子",
+      "options": [
+       "地板",
+       "桌子",
+       "床"
+      ]
+     }
+    },
+    {
+     "t": "一起 吃 一起 欢呼",
+     "pt": "Comemos juntos e comemoramos juntos"
+    }
+   ]
+  }
+ ]
+}

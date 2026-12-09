@@ -1,0 +1,147 @@
+{
+ "id": "my_happy_family_ja",
+ "title": "わたしの かぞく",
+ "language": "ja",
+ "level": "A1",
+ "theme": "Família",
+ "icon": "family_restroom",
+ "colors": [
+  "#F78FB3",
+  "#F8C291"
+ ],
+ "style": {
+  "positive": [
+   "sung in Japanese",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "gentle folk pop",
+   "soft acoustic guitar and light piano",
+   "warm female vocal",
+   "slow 80 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "これは わたしの おかあさん",
+     "pt": "Esta é a minha mãe"
+    },
+    {
+     "t": "これは わたしの おとうさん",
+     "pt": "Este é o meu pai"
+    },
+    {
+     "t": "これは わたしの おねえさん",
+     "pt": "Esta é a minha irmã"
+    },
+    {
+     "t": "ちいさい おとうとも いる",
+     "pt": "E tem o meu irmãozinho"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "みんなで たのしい かぞく",
+     "pt": "Somos uma família feliz",
+     "gap": {
+      "word": "たのしい",
+      "options": [
+       "かなしい",
+       "たのしい",
+       "さむい"
+      ]
+     }
+    },
+    {
+     "t": "まいにち わらって あそぶ",
+     "pt": "Rimos e brincamos todo dia",
+     "gap": {
+      "word": "わらって",
+      "options": [
+       "ねて",
+       "わらって",
+       "ないて"
+      ]
+     }
+    },
+    {
+     "t": "わたしは あなたが だいすき",
+     "pt": "Eu gosto muito de você",
+     "gap": {
+      "word": "だいすき",
+      "options": [
+       "だいすき",
+       "だいじょうぶ",
+       "だいきらい"
+      ]
+     }
+    },
+    {
+     "t": "いつも いっしょに いる",
+     "pt": "Estamos sempre juntos"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "おばあちゃんが ケーキを やく",
+     "pt": "A vovó assa um bolo",
+     "gap": {
+      "word": "ケーキを",
+      "options": [
+       "ほんを",
+       "くるまを",
+       "ケーキを"
+      ]
+     }
+    },
+    {
+     "t": "あまい においが いっぱい",
+     "pt": "Um cheirinho doce por toda parte",
+     "gap": {
+      "word": "においが",
+      "options": [
+       "おとが",
+       "いろが",
+       "においが"
+      ]
+     }
+    },
+    {
+     "t": "みんなで テーブルに すわる",
+     "pt": "Sentamos todos à mesa"
+    },
+    {
+     "t": "ごはんを たべて ばんざい",
+     "pt": "Comemos e gritamos viva",
+     "gap": {
+      "word": "ごはんを",
+      "options": [
+       "くつを",
+       "ごはんを",
+       "ほんを"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

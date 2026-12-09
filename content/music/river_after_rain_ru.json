@@ -1,0 +1,155 @@
+{
+ "id": "river_after_rain_ru",
+ "title": "Река после дождя",
+ "language": "ru",
+ "level": "B1",
+ "theme": "Natureza",
+ "icon": "water",
+ "colors": [
+  "#2193B0",
+  "#6DD5ED"
+ ],
+ "style": {
+  "positive": [
+   "sung in Russian",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "calm folk pop",
+   "fingerpicked acoustic guitar, cello and soft piano",
+   "warm female vocal",
+   "relaxed 84 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "С самого утра идет дождь",
+     "pt": "Desde a manhã está chovendo",
+     "gap": {
+      "word": "дождь",
+      "options": [
+       "дождь",
+       "суп",
+       "лед"
+      ]
+     }
+    },
+    {
+     "t": "Река стала выше, чем вчера",
+     "pt": "O rio ficou mais alto que ontem",
+     "gap": {
+      "word": "выше",
+      "options": [
+       "выше",
+       "ниже",
+       "мельче"
+      ]
+     }
+    },
+    {
+     "t": "Звери прячутся под деревьями",
+     "pt": "Os animais se escondem debaixo das árvores"
+    },
+    {
+     "t": "Ждут, пока закончится гроза",
+     "pt": "Esperam a tempestade acabar"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "После дождя наш лес поет",
+     "pt": "Depois da chuva nossa floresta canta",
+     "gap": {
+      "word": "лес",
+      "options": [
+       "лес",
+       "суп",
+       "пол"
+      ]
+     }
+    },
+    {
+     "t": "Воздух стал свежим и чистым",
+     "pt": "O ar ficou fresco e limpo",
+     "gap": {
+      "word": "свежим",
+      "options": [
+       "свежим",
+       "душным",
+       "тесным"
+      ]
+     }
+    },
+    {
+     "t": "Каждый листок блестит ярко",
+     "pt": "Cada folha brilha forte",
+     "gap": {
+      "word": "листок",
+      "options": [
+       "листок",
+       "мешок",
+       "носок"
+      ]
+     }
+    },
+    {
+     "t": "Прекраснее я не видела",
+     "pt": "Mais bonito eu nunca vi"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Наконец вышло яркое солнце",
+     "pt": "Finalmente saiu o sol brilhante",
+     "gap": {
+      "word": "Наконец",
+      "options": [
+       "Наконец",
+       "Никогда",
+       "Нигде"
+      ]
+     }
+    },
+    {
+     "t": "Радуга встала над холмом",
+     "pt": "O arco-íris surgiu sobre o morro"
+    },
+    {
+     "t": "Птицы снова запели песню",
+     "pt": "Os pássaros voltaram a cantar",
+     "gap": {
+      "word": "Птицы",
+      "options": [
+       "Птицы",
+       "Лисы",
+       "Рыбы"
+      ]
+     }
+    },
+    {
+     "t": "И мир вокруг спокоен и тих",
+     "pt": "E o mundo ao redor está calmo e quieto"
+    }
+   ]
+  }
+ ]
+}

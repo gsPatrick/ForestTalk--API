@@ -1,0 +1,155 @@
+{
+ "id": "feelings_song_ko",
+ "title": "마음은 오고 가요",
+ "language": "ko",
+ "level": "A2",
+ "theme": "Emoções",
+ "icon": "mood",
+ "colors": [
+  "#A18CD1",
+  "#FBC2EB"
+ ],
+ "style": {
+  "positive": [
+   "sung in Korean",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "soft piano pop ballad",
+   "piano, light strings and gentle drums",
+   "warm tender female vocal",
+   "slow 76 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "가끔은 너무 행복해서",
+     "pt": "Às vezes estou tão feliz",
+     "gap": {
+      "word": "행복해서",
+      "options": [
+       "졸려서",
+       "행복해서",
+       "배고파서"
+      ]
+     }
+    },
+    {
+     "t": "춤추고 노래하고 싶어요",
+     "pt": "Que quero dançar e cantar",
+     "gap": {
+      "word": "춤추고",
+      "options": [
+       "숨고",
+       "자고",
+       "춤추고"
+      ]
+     }
+    },
+    {
+     "t": "가끔은 너무 졸려서",
+     "pt": "Às vezes estou com tanto sono"
+    },
+    {
+     "t": "침대에 있고 싶어요",
+     "pt": "Que quero ficar na minha cama"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "마음은 오고 또 가요",
+     "pt": "Os sentimentos vêm e vão"
+    },
+    {
+     "t": "하늘의 구름처럼",
+     "pt": "Como as nuvens no céu",
+     "gap": {
+      "word": "구름처럼",
+      "options": [
+       "구름처럼",
+       "바위처럼",
+       "돌처럼"
+      ]
+     }
+    },
+    {
+     "t": "무서워도 괜찮아요",
+     "pt": "Tudo bem sentir medo",
+     "gap": {
+      "word": "무서워도",
+      "options": [
+       "배고파도",
+       "무서워도",
+       "졸려도"
+      ]
+     }
+    },
+    {
+     "t": "울어도 괜찮아요",
+     "pt": "Tudo bem chorar"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "슬플 땐 친구를 안아요",
+     "pt": "Quando estou triste, abraço meu amigo",
+     "gap": {
+      "word": "안아요",
+      "options": [
+       "던져요",
+       "먹어요",
+       "안아요"
+      ]
+     }
+    },
+    {
+     "t": "화날 땐 천천히 숨 쉬어요",
+     "pt": "Quando estou brava, respiro devagar",
+     "gap": {
+      "word": "천천히",
+      "options": [
+       "천천히",
+       "빨리",
+       "거칠게"
+      ]
+     }
+    },
+    {
+     "t": "뿌듯할 땐 크게 웃어요",
+     "pt": "Quando estou orgulhosa, sorrio grande",
+     "gap": {
+      "word": "웃어요",
+      "options": [
+       "울어요",
+       "웃어요",
+       "자요"
+      ]
+     }
+    },
+    {
+     "t": "그러면 해가 또 떠요",
+     "pt": "E o sol aparece de novo"
+    }
+   ]
+  }
+ ]
+}

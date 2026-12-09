@@ -1,0 +1,155 @@
+{
+ "id": "fruit_basket_de",
+ "title": "Lied vom Obstkorb",
+ "language": "de",
+ "level": "A1",
+ "theme": "Comida",
+ "icon": "apple",
+ "colors": [
+  "#FF6B6B",
+  "#FFD93D"
+ ],
+ "style": {
+  "positive": [
+   "sung in German",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "playful pop",
+   "light percussion and ukulele",
+   "warm female vocal",
+   "bouncy 100 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Ich esse einen roten Apfel",
+     "pt": "Eu como uma maçã vermelha",
+     "gap": {
+      "word": "Apfel",
+      "options": [
+       "Stuhl",
+       "Apfel",
+       "Schuh"
+      ]
+     }
+    },
+    {
+     "t": "Dazu eine gelbe Banane",
+     "pt": "Junto uma banana amarela",
+     "gap": {
+      "word": "Banane",
+      "options": [
+       "Banane",
+       "Wolke",
+       "Hose"
+      ]
+     }
+    },
+    {
+     "t": "Eine Orange auch für mich",
+     "pt": "Uma laranja também para mim"
+    },
+    {
+     "t": "Und eine süße Traube für dich",
+     "pt": "E uma uva doce para você",
+     "gap": {
+      "word": "Traube",
+      "options": [
+       "Tasche",
+       "Lampe",
+       "Traube"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Obst, Obst, ich mag Obst",
+     "pt": "Fruta, fruta, eu gosto de fruta"
+    },
+    {
+     "t": "Es ist süß und es ist gut",
+     "pt": "É doce e é gostosa",
+     "gap": {
+      "word": "süß",
+      "options": [
+       "süß",
+       "laut",
+       "leer"
+      ]
+     }
+    },
+    {
+     "t": "Obst, Obst, ich esse Obst",
+     "pt": "Fruta, fruta, eu como fruta",
+     "gap": {
+      "word": "esse",
+      "options": [
+       "trinke",
+       "esse",
+       "singe"
+      ]
+     }
+    },
+    {
+     "t": "Jeden Tag, das tut mir gut",
+     "pt": "Todo dia, faz bem para mim"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Willst du Wasser oder Milch",
+     "pt": "Você quer água ou leite",
+     "gap": {
+      "word": "Milch",
+      "options": [
+       "Milch",
+       "Haus",
+       "Bank"
+      ]
+     }
+    },
+    {
+     "t": "Ich habe Brot und Käse",
+     "pt": "Eu tenho pão e queijo",
+     "gap": {
+      "word": "Käse",
+      "options": [
+       "Autos",
+       "Schuhe",
+       "Käse"
+      ]
+     }
+    },
+    {
+     "t": "Komm und setz dich her zu mir",
+     "pt": "Venha e sente aqui comigo"
+    },
+    {
+     "t": "Das Obst schmeckt uns allen",
+     "pt": "A fruta é gostosa para todos nós"
+    }
+   ]
+  }
+ ]
+}

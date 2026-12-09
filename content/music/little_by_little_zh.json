@@ -1,0 +1,155 @@
+{
+ "id": "little_by_little_zh",
+ "title": "一点 一点",
+ "language": "zh",
+ "level": "B1",
+ "theme": "Hábitos e aprendizado",
+ "icon": "school",
+ "colors": [
+  "#0BA360",
+  "#3CBA92"
+ ],
+ "style": {
+  "positive": [
+   "sung in Mandarin Chinese",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "modern acoustic pop",
+   "bright acoustic guitar, light bass and claps",
+   "encouraging female vocal",
+   "upbeat 100 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "每天 早上 我 练习 一 小时",
+     "pt": "Toda manhã eu pratico por uma hora",
+     "gap": {
+      "word": "练习",
+      "options": [
+       "忘记",
+       "旅行",
+       "练习"
+      ]
+     }
+    },
+    {
+     "t": "读 一 页 写 一 行",
+     "pt": "Leio uma página e escrevo uma linha",
+     "gap": {
+      "word": "读",
+      "options": [
+       "吃",
+       "读",
+       "跑"
+      ]
+     }
+    },
+    {
+     "t": "有时 我 忘记 一 个 词",
+     "pt": "Às vezes eu esqueço uma palavra",
+     "gap": {
+      "word": "忘记",
+      "options": [
+       "学会",
+       "忘记",
+       "丢失"
+      ]
+     }
+    },
+    {
+     "t": "没 关系 我 再 试 一 次",
+     "pt": "Tudo bem, eu tento de novo"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "一点 一点 一步 接 一步",
+     "pt": "Pouco a pouco, passo a passo"
+    },
+    {
+     "t": "我 每天 都 在 进步",
+     "pt": "Eu melhoro a cada dia",
+     "gap": {
+      "word": "进步",
+      "options": [
+       "睡觉",
+       "生气",
+       "进步"
+      ]
+     }
+    },
+    {
+     "t": "一点 一点 学 新 字",
+     "pt": "Pouco a pouco, aprendo palavras novas",
+     "gap": {
+      "word": "字",
+      "options": [
+       "字",
+       "鞋",
+       "糖"
+      ]
+     }
+    },
+    {
+     "t": "我 能 找到 自己 的 路",
+     "pt": "Eu consigo encontrar meu caminho"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "上周 我 听 不 懂",
+     "pt": "Semana passada eu não entendia",
+     "gap": {
+      "word": "上周",
+      "options": [
+       "明天",
+       "上周",
+       "下周"
+      ]
+     }
+    },
+    {
+     "t": "现在 我 能 笑 着 说话",
+     "pt": "Agora eu consigo falar sorrindo",
+     "gap": {
+      "word": "说话",
+      "options": [
+       "说话",
+       "睡觉",
+       "跑步"
+      ]
+     }
+    },
+    {
+     "t": "只要 你 坚持 就 会 看到",
+     "pt": "Se você continuar, você vai ver"
+    },
+    {
+     "t": "一切 努力 都 值得",
+     "pt": "Todo esforço vale a pena"
+    }
+   ]
+  }
+ ]
+}

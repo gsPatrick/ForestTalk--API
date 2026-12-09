@@ -1,0 +1,155 @@
+{
+ "id": "dream_big_ko",
+ "title": "꿈을 크게",
+ "language": "ko",
+ "level": "B1",
+ "theme": "Sonhos e futuro",
+ "icon": "rocket_launch",
+ "colors": [
+  "#4776E6",
+  "#8E54E9"
+ ],
+ "style": {
+  "positive": [
+   "sung in Korean",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "uplifting pop anthem",
+   "acoustic guitar, warm synth pads and steady drums",
+   "confident female vocal",
+   "mid tempo 104 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "어릴 때 나는 꿈꿨어요",
+     "pt": "Quando eu era pequena, eu sonhava",
+     "gap": {
+      "word": "꿈꿨어요",
+      "options": [
+       "울었어요",
+       "꿈꿨어요",
+       "먹었어요"
+      ]
+     }
+    },
+    {
+     "t": "내가 갈 곳들을 그렸죠",
+     "pt": "Eu desenhava os lugares aonde iria",
+     "gap": {
+      "word": "곳들을",
+      "options": [
+       "옷들을",
+       "책들을",
+       "곳들을"
+      ]
+     }
+    },
+    {
+     "t": "이제 자라서 계획이 있어요",
+     "pt": "Agora que cresci, eu tenho um plano"
+    },
+    {
+     "t": "크려면 시간이 걸려요",
+     "pt": "Crescer leva algum tempo"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "매일매일 열심히 노력해요",
+     "pt": "Eu me esforço muito todos os dias",
+     "gap": {
+      "word": "노력해요",
+      "options": [
+       "노력해요",
+       "포기해요",
+       "거짓말해요"
+      ]
+     }
+    },
+    {
+     "t": "실수에서도 배울 거예요",
+     "pt": "Vou aprender até com os erros",
+     "gap": {
+      "word": "배울",
+      "options": [
+       "잊을",
+       "배울",
+       "버릴"
+      ]
+     }
+    },
+    {
+     "t": "꿈꿔요 크게 멈추지 마요",
+     "pt": "Sonhe grande, não pare nunca",
+     "gap": {
+      "word": "멈추지",
+      "options": [
+       "놀라지",
+       "자지",
+       "멈추지"
+      ]
+     }
+    },
+    {
+     "t": "무엇이든 해낼 거예요",
+     "pt": "Vou conseguir, custe o que custar"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "어쩌면 조종사가 될래요",
+     "pt": "Talvez eu seja piloto",
+     "gap": {
+      "word": "조종사가",
+      "options": [
+       "조종사가",
+       "의사가",
+       "요리사가"
+      ]
+     }
+    },
+    {
+     "t": "어쩌면 바다를 건널래요",
+     "pt": "Talvez eu atravesse o mar"
+    },
+    {
+     "t": "나를 믿으면",
+     "pt": "Se eu acreditar em mim",
+     "gap": {
+      "word": "믿으면",
+      "options": [
+       "미워하면",
+       "믿으면",
+       "놓치면"
+      ]
+     }
+    },
+    {
+     "t": "뭐든지 가능해요",
+     "pt": "Tudo é possível para mim"
+    }
+   ]
+  }
+ ]
+}

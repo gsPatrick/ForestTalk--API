@@ -1,0 +1,155 @@
+{
+ "id": "rainbow_colors_ar",
+ "title": "قوس قزح في الغابة",
+ "language": "ar",
+ "level": "A1",
+ "theme": "Cores",
+ "icon": "palette",
+ "colors": [
+  "#6C5CE7",
+  "#74B9FF"
+ ],
+ "style": {
+  "positive": [
+   "sung in Modern Standard Arabic",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "dreamy children pop",
+   "glockenspiel and soft guitar",
+   "sweet female vocal",
+   "gentle 90 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "السماء زرقاء فوقي",
+     "pt": "O céu é azul lá em cima",
+     "gap": {
+      "word": "زرقاء",
+      "options": [
+       "حمراء",
+       "زرقاء",
+       "وردية"
+      ]
+     }
+    },
+    {
+     "t": "العشب أخضر تحتي",
+     "pt": "A grama é verde lá embaixo",
+     "gap": {
+      "word": "أخضر",
+      "options": [
+       "أبيض",
+       "أخضر",
+       "أسود"
+      ]
+     }
+    },
+    {
+     "t": "الشمس صفراء ولامعة",
+     "pt": "O sol é amarelo e brilhante",
+     "gap": {
+      "word": "صفراء",
+      "options": [
+       "بنية",
+       "بنفسجية",
+       "صفراء"
+      ]
+     }
+    },
+    {
+     "t": "وقوس قزح يضيء الدنيا",
+     "pt": "Um arco-íris começa a brilhar"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "أحمر برتقالي أصفر أخضر",
+     "pt": "Vermelho, laranja, amarelo, verde"
+    },
+    {
+     "t": "أزرق وبنفسجي تعالوا شاهدوا",
+     "pt": "Azul e roxo, venha ver"
+    },
+    {
+     "t": "ألوان في الغابة",
+     "pt": "Cores na floresta",
+     "gap": {
+      "word": "الغابة",
+      "options": [
+       "الغابة",
+       "الحديقة",
+       "النهر"
+      ]
+     }
+    },
+    {
+     "t": "ألوان كلها لي",
+     "pt": "Cores todas para mim"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "الثعلب برتقالي وأبيض",
+     "pt": "A raposa é laranja e branca",
+     "gap": {
+      "word": "الثعلب",
+      "options": [
+       "الفيل",
+       "الغراب",
+       "الثعلب"
+      ]
+     }
+    },
+    {
+     "t": "البومة بنية في الليل",
+     "pt": "A coruja é marrom à noite",
+     "gap": {
+      "word": "بنية",
+      "options": [
+       "خضراء",
+       "بنية",
+       "وردية"
+      ]
+     }
+    },
+    {
+     "t": "الزهرة وردية وصغيرة",
+     "pt": "A flor é rosa e pequena",
+     "gap": {
+      "word": "الزهرة",
+      "options": [
+       "الزهرة",
+       "الشجرة",
+       "الورقة"
+      ]
+     }
+    },
+    {
+     "t": "أحبها كلها جميعا",
+     "pt": "Eu amo todos eles"
+    }
+   ]
+  }
+ ]
+}

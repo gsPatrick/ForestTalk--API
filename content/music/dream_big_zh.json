@@ -1,0 +1,163 @@
+{
+ "id": "dream_big_zh",
+ "title": "大 梦想",
+ "language": "zh",
+ "level": "B1",
+ "theme": "Sonhos e futuro",
+ "icon": "rocket_launch",
+ "colors": [
+  "#4776E6",
+  "#8E54E9"
+ ],
+ "style": {
+  "positive": [
+   "sung in Mandarin Chinese",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "uplifting pop anthem",
+   "acoustic guitar, warm synth pads and steady drums",
+   "confident female vocal",
+   "mid tempo 104 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "小时候 我 常常 做梦",
+     "pt": "Quando eu era pequena, eu vivia sonhando",
+     "gap": {
+      "word": "做梦",
+      "options": [
+       "做梦",
+       "画画",
+       "开车"
+      ]
+     }
+    },
+    {
+     "t": "想着 我 要 去 的 地方",
+     "pt": "Pensando nos lugares aonde eu iria",
+     "gap": {
+      "word": "地方",
+      "options": [
+       "地方",
+       "节日",
+       "名字"
+      ]
+     }
+    },
+    {
+     "t": "现在 长大 了 我 有 计划",
+     "pt": "Agora que cresci, eu tenho um plano",
+     "gap": {
+      "word": "计划",
+      "options": [
+       "规则",
+       "计划",
+       "地图"
+      ]
+     }
+    },
+    {
+     "t": "长大 要 花 一些 时间",
+     "pt": "Crescer leva algum tempo"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "我 每天 都 很 努力",
+     "pt": "Eu me esforço todos os dias",
+     "gap": {
+      "word": "努力",
+      "options": [
+       "努力",
+       "等待",
+       "休息"
+      ]
+     }
+    },
+    {
+     "t": "我 从 错误 里 学习",
+     "pt": "Eu aprendo com os erros",
+     "gap": {
+      "word": "学习",
+      "options": [
+       "忘记",
+       "放弃",
+       "学习"
+      ]
+     }
+    },
+    {
+     "t": "大 梦想 永远 不 放弃",
+     "pt": "Grande sonho, nunca desistir",
+     "gap": {
+      "word": "放弃",
+      "options": [
+       "吃饭",
+       "放弃",
+       "睡觉"
+      ]
+     }
+    },
+    {
+     "t": "不管 怎样 我 会 成功",
+     "pt": "Custe o que custar, eu vou conseguir"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "也许 我 会 当 飞行员",
+     "pt": "Talvez eu seja piloto",
+     "gap": {
+      "word": "飞行员",
+      "options": [
+       "医生",
+       "飞行员",
+       "歌手"
+      ]
+     }
+    },
+    {
+     "t": "也许 我 会 飞 过 大海",
+     "pt": "Talvez eu atravesse o mar voando"
+    },
+    {
+     "t": "只要 我 相信 自己",
+     "pt": "Se eu acreditar em mim mesma",
+     "gap": {
+      "word": "相信",
+      "options": [
+       "相信",
+       "忘记",
+       "讨厌"
+      ]
+     }
+    },
+    {
+     "t": "一切 都 有 可能",
+     "pt": "Tudo é possível"
+    }
+   ]
+  }
+ ]
+}

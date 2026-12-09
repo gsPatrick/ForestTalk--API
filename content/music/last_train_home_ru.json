@@ -1,0 +1,155 @@
+{
+ "id": "last_train_home_ru",
+ "title": "Последний поезд домой",
+ "language": "ru",
+ "level": "B1",
+ "theme": "Viagem e passado",
+ "icon": "train",
+ "colors": [
+  "#355C7D",
+  "#C06C84"
+ ],
+ "style": {
+  "positive": [
+   "sung in Russian",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "warm indie pop",
+   "acoustic guitar, brushed drums and soft organ",
+   "warm female vocal",
+   "steady 96 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Вчера я села в ранний поезд",
+     "pt": "Ontem eu peguei o trem cedo",
+     "gap": {
+      "word": "поезд",
+      "options": [
+       "поезд",
+       "ужин",
+       "шкаф"
+      ]
+     }
+    },
+    {
+     "t": "За окном бежали поля",
+     "pt": "Pela janela corriam os campos"
+    },
+    {
+     "t": "Старик рассказывал мне истории",
+     "pt": "Um senhor me contava histórias",
+     "gap": {
+      "word": "истории",
+      "options": [
+       "истории",
+       "ботинки",
+       "пироги"
+      ]
+     }
+    },
+    {
+     "t": "О местах, где он бывал",
+     "pt": "Sobre os lugares onde ele esteve"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Домой, домой, отвези меня",
+     "pt": "Para casa, para casa, me leve"
+    },
+    {
+     "t": "Последним поездом сегодня",
+     "pt": "No último trem de hoje"
+    },
+    {
+     "t": "Я объехала весь свет",
+     "pt": "Eu viajei o mundo inteiro",
+     "gap": {
+      "word": "свет",
+      "options": [
+       "свет",
+       "снег",
+       "суп"
+      ]
+     }
+    },
+    {
+     "t": "Сердце знает, куда идти",
+     "pt": "O coração sabe para onde ir",
+     "gap": {
+      "word": "Сердце",
+      "options": [
+       "Сердце",
+       "Блюдце",
+       "Зеркало"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Я забыла сумку на вокзале",
+     "pt": "Esqueci a mala na estação",
+     "gap": {
+      "word": "вокзале",
+      "options": [
+       "вокзале",
+       "облаке",
+       "потолке"
+      ]
+     }
+    },
+    {
+     "t": "Но я совсем не расстроилась",
+     "pt": "Mas não fiquei nada chateada"
+    },
+    {
+     "t": "Ведь огни города сияли",
+     "pt": "Pois as luzes da cidade brilhavam",
+     "gap": {
+      "word": "огни",
+      "options": [
+       "огни",
+       "носки",
+       "ложки"
+      ]
+     }
+    },
+    {
+     "t": "И лучшее было впереди",
+     "pt": "E o melhor ainda estava por vir",
+     "gap": {
+      "word": "впереди",
+      "options": [
+       "впереди",
+       "позади",
+       "внутри"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

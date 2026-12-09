@@ -1,0 +1,163 @@
+{
+  "id": "dream_big_pl",
+  "title": "Marz odważnie",
+  "language": "pl",
+  "level": "B1",
+  "theme": "Sonhos e futuro",
+  "icon": "rocket_launch",
+  "colors": [
+    "#4776E6",
+    "#8E54E9"
+  ],
+  "style": {
+    "positive": [
+      "sung in Polish",
+      "clear lead vocal",
+      "clear diction",
+      "every word easy to understand",
+      "uplifting pop anthem",
+      "acoustic guitar, warm synth pads and steady drums",
+      "confident female vocal",
+      "mid tempo 104 bpm"
+    ],
+    "negative": [
+      "rap",
+      "heavy distortion",
+      "mumbled vocals",
+      "long instrumental intro",
+      "spoken word"
+    ]
+  },
+  "sections": [
+    {
+      "name": "Verse 1",
+      "duration_ms": 16000,
+      "lines": [
+        {
+          "t": "Kiedy byłam mała, marzyłam",
+          "pt": "Quando eu era pequena, eu sonhava",
+          "gap": {
+            "word": "marzyłam",
+            "options": [
+              "marzyłam",
+              "jadłam",
+              "spałam"
+            ]
+          }
+        },
+        {
+          "t": "O miejscach, do których pójdę",
+          "pt": "Com lugares aonde eu iria",
+          "gap": {
+            "word": "miejscach",
+            "options": [
+              "miejscach",
+              "książkach",
+              "kwiatach"
+            ]
+          }
+        },
+        {
+          "t": "Dziś jestem starsza i znam plan",
+          "pt": "Hoje sou mais velha e conheço o plano",
+          "gap": {
+            "word": "plan",
+            "options": [
+              "plan",
+              "śnieg",
+              "stół"
+            ]
+          }
+        },
+        {
+          "t": "Potrzeba czasu, by dorosnąć",
+          "pt": "É preciso tempo para crescer"
+        }
+      ]
+    },
+    {
+      "name": "Chorus",
+      "duration_ms": 16000,
+      "lines": [
+        {
+          "t": "Będę ciężko pracować każdy dzień",
+          "pt": "Vou trabalhar duro todos os dias",
+          "gap": {
+            "word": "pracować",
+            "options": [
+              "pracować",
+              "spać",
+              "jeść"
+            ]
+          }
+        },
+        {
+          "t": "Będę uczyć się na błędach",
+          "pt": "Vou aprender com os erros",
+          "gap": {
+            "word": "uczyć",
+            "options": [
+              "uczyć",
+              "spać",
+              "jeść"
+            ]
+          }
+        },
+        {
+          "t": "Marz odważnie, nigdy nie przestawaj",
+          "pt": "Sonhe grande, nunca pare",
+          "gap": {
+            "word": "przestawaj",
+            "options": [
+              "przestawaj",
+              "skacz",
+              "jedz"
+            ]
+          }
+        },
+        {
+          "t": "Cokolwiek trzeba, dam radę",
+          "pt": "Custe o que custar, eu consigo"
+        }
+      ]
+    },
+    {
+      "name": "Verse 2",
+      "duration_ms": 16000,
+      "lines": [
+        {
+          "t": "Może zostanę pilotką",
+          "pt": "Talvez eu seja piloto",
+          "gap": {
+            "word": "pilotką",
+            "options": [
+              "pilotką",
+              "kucharką",
+              "malarką"
+            ]
+          }
+        },
+        {
+          "t": "Może przelecę nad morzem",
+          "pt": "Talvez eu voe sobre o mar"
+        },
+        {
+          "t": "Jeśli w siebie uwierzę",
+          "pt": "Se eu acreditar em mim",
+          "gap": {
+            "word": "uwierzę",
+            "options": [
+              "uwierzę",
+              "zasnę",
+              "zjem"
+            ]
+          }
+        },
+        {
+          "t": "Wszystko jest dla mnie możliwe",
+          "pt": "Tudo é possível para mim"
+        }
+      ]
+    }
+  ]
+}

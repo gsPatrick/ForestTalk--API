@@ -1,0 +1,155 @@
+{
+ "id": "my_happy_family_it",
+ "title": "La mia famiglia felice",
+ "language": "it",
+ "level": "A1",
+ "theme": "Família",
+ "icon": "family_restroom",
+ "colors": [
+  "#F78FB3",
+  "#F8C291"
+ ],
+ "style": {
+  "positive": [
+   "sung in Italian",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "gentle folk pop",
+   "soft acoustic guitar and light piano",
+   "warm female vocal",
+   "slow 80 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Questa è mia mamma",
+     "pt": "Esta é minha mãe",
+     "gap": {
+      "word": "mamma",
+      "options": [
+       "mamma",
+       "mela",
+       "matita"
+      ]
+     }
+    },
+    {
+     "t": "Questo è mio papà",
+     "pt": "Este é meu pai"
+    },
+    {
+     "t": "Questa è mia sorella",
+     "pt": "Esta é minha irmã",
+     "gap": {
+      "word": "sorella",
+      "options": [
+       "sorella",
+       "stella",
+       "scarpa"
+      ]
+     }
+    },
+    {
+     "t": "E questo è il mio fratellino",
+     "pt": "E este é meu irmãozinho"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Siamo una famiglia felice",
+     "pt": "Somos uma família feliz",
+     "gap": {
+      "word": "felice",
+      "options": [
+       "felice",
+       "rotta",
+       "fredda"
+      ]
+     }
+    },
+    {
+     "t": "Ridiamo e giochiamo tutto il giorno",
+     "pt": "Rimos e brincamos o dia todo",
+     "gap": {
+      "word": "Ridiamo",
+      "options": [
+       "Ridiamo",
+       "Piangiamo",
+       "Litighiamo"
+      ]
+     }
+    },
+    {
+     "t": "Io ti voglio tanto bene",
+     "pt": "Eu gosto muito de você",
+     "gap": {
+      "word": "bene",
+      "options": [
+       "bene",
+       "male",
+       "pane"
+      ]
+     }
+    },
+    {
+     "t": "In tutti i modi del mondo",
+     "pt": "De todas as maneiras do mundo"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "La nonna fa una torta",
+     "pt": "A vovó faz um bolo",
+     "gap": {
+      "word": "torta",
+      "options": [
+       "torta",
+       "sedia",
+       "luna"
+      ]
+     }
+    },
+    {
+     "t": "Che profumo dolce oggi",
+     "pt": "Que cheiro doce hoje"
+    },
+    {
+     "t": "Ci sediamo intorno al tavolo",
+     "pt": "Sentamos em volta da mesa",
+     "gap": {
+      "word": "tavolo",
+      "options": [
+       "tavolo",
+       "tetto",
+       "fiume"
+      ]
+     }
+    },
+    {
+     "t": "Mangiamo e gridiamo evviva",
+     "pt": "Comemos e gritamos viva"
+    }
+   ]
+  }
+ ]
+}

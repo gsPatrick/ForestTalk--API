@@ -1,0 +1,155 @@
+{
+ "id": "day_at_the_beach_ar",
+ "title": "يوم على الشاطئ",
+ "language": "ar",
+ "level": "A2",
+ "theme": "Verão",
+ "icon": "beach_access",
+ "colors": [
+  "#00B4DB",
+  "#0083B0"
+ ],
+ "style": {
+  "positive": [
+   "sung in Modern Standard Arabic",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "sunny tropical pop",
+   "bright acoustic guitar and soft shakers",
+   "relaxed female vocal",
+   "easy 100 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "اليوم مشمس وحار",
+     "pt": "Hoje está quente e ensolarado",
+     "gap": {
+      "word": "مشمس",
+      "options": [
+       "ممطر",
+       "عاصف",
+       "مشمس"
+      ]
+     }
+    },
+    {
+     "t": "ننزل إلى البحر",
+     "pt": "Nós descemos até o mar",
+     "gap": {
+      "word": "البحر",
+      "options": [
+       "البحر",
+       "الجبل",
+       "الغيم"
+      ]
+     }
+    },
+    {
+     "t": "أضع نظارتي الشمسية",
+     "pt": "Eu coloco meus óculos de sol"
+    },
+    {
+     "t": "وكلبي الصغير يركض معي",
+     "pt": "Meu cachorrinho corre comigo"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "الرمل والموج والشمس",
+     "pt": "Sol, areia e ondas do oceano",
+     "gap": {
+      "word": "الرمل",
+      "options": [
+       "الثلج",
+       "الرمل",
+       "الحجر"
+      ]
+     }
+    },
+    {
+     "t": "نسبح ونقفز ونلعب",
+     "pt": "Nós nadamos, pulamos e brincamos",
+     "gap": {
+      "word": "نسبح",
+      "options": [
+       "نغني",
+       "نسبح",
+       "ننام"
+      ]
+     }
+    },
+    {
+     "t": "أيام الصيف حلوة",
+     "pt": "Sol, areia e dias de verão"
+    },
+    {
+     "t": "ليتنا نبقى هنا طويلا",
+     "pt": "Eu queria que a gente pudesse ficar"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "نبني قلعة من الرمل",
+     "pt": "Nós construímos um castelo de areia",
+     "gap": {
+      "word": "قلعة",
+      "options": [
+       "ورقة",
+       "كرة",
+       "قلعة"
+      ]
+     }
+    },
+    {
+     "t": "نأكل المثلجات قرب البحر",
+     "pt": "Nós tomamos sorvete perto do mar",
+     "gap": {
+      "word": "نأكل",
+      "options": [
+       "نقفز",
+       "نرسم",
+       "نأكل"
+      ]
+     }
+    },
+    {
+     "t": "تغيب الشمس عند السادسة",
+     "pt": "O sol se põe às seis"
+    },
+    {
+     "t": "حان وقت العودة إلى البيت",
+     "pt": "É hora de ir para casa",
+     "gap": {
+      "word": "البيت",
+      "options": [
+       "السوق",
+       "البيت",
+       "المدرسة"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

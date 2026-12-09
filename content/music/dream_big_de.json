@@ -1,0 +1,155 @@
+{
+ "id": "dream_big_de",
+ "title": "Träum groß",
+ "language": "de",
+ "level": "B1",
+ "theme": "Sonhos e futuro",
+ "icon": "rocket_launch",
+ "colors": [
+  "#4776E6",
+  "#8E54E9"
+ ],
+ "style": {
+  "positive": [
+   "sung in German",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "uplifting pop anthem",
+   "acoustic guitar, warm synth pads and steady drums",
+   "warm female vocal",
+   "mid tempo 104 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Als ich klein war, hatte ich Träume",
+     "pt": "Quando eu era pequena, eu tinha sonhos"
+    },
+    {
+     "t": "Von fernen Ländern in der Welt",
+     "pt": "Sobre países distantes no mundo"
+    },
+    {
+     "t": "Jetzt bin ich älter und ich habe einen Plan",
+     "pt": "Agora que sou mais velha, eu tenho um plano",
+     "gap": {
+      "word": "Plan",
+      "options": [
+       "Schuh",
+       "Zahn",
+       "Plan"
+      ]
+     }
+    },
+    {
+     "t": "Groß werden braucht ein bisschen Zeit",
+     "pt": "Crescer leva um tempinho"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Ich werde hart arbeiten jeden Tag",
+     "pt": "Eu vou trabalhar duro todos os dias",
+     "gap": {
+      "word": "arbeiten",
+      "options": [
+       "schlafen",
+       "arbeiten",
+       "warten"
+      ]
+     }
+    },
+    {
+     "t": "Ich lerne aus jedem Fehler",
+     "pt": "Eu aprendo com cada erro",
+     "gap": {
+      "word": "Fehler",
+      "options": [
+       "Fenster",
+       "Fehler",
+       "Feuer"
+      ]
+     }
+    },
+    {
+     "t": "Träum groß, träum groß, bleib nicht stehen",
+     "pt": "Sonhe grande, sonhe grande, não pare",
+     "gap": {
+      "word": "stehen",
+      "options": [
+       "stehen",
+       "lesen",
+       "sehen"
+      ]
+     }
+    },
+    {
+     "t": "Was es auch kostet, ich schaffe es",
+     "pt": "Custe o que custar, eu vou conseguir",
+     "gap": {
+      "word": "schaffe",
+      "options": [
+       "verliere",
+       "schaffe",
+       "vergesse"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Vielleicht werde ich einmal Pilot",
+     "pt": "Talvez eu seja piloto um dia",
+     "gap": {
+      "word": "Pilot",
+      "options": [
+       "Pilz",
+       "Pfau",
+       "Pilot"
+      ]
+     }
+    },
+    {
+     "t": "Vielleicht fliege ich über das Meer",
+     "pt": "Talvez eu atravesse o mar voando"
+    },
+    {
+     "t": "Wenn ich ganz fest an mich glaube",
+     "pt": "Se eu acreditar muito em mim mesma",
+     "gap": {
+      "word": "glaube",
+      "options": [
+       "falle",
+       "laufe",
+       "glaube"
+      ]
+     }
+    },
+    {
+     "t": "Dann ist alles möglich für mich",
+     "pt": "Então tudo é possível para mim"
+    }
+   ]
+  }
+ ]
+}

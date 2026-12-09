@@ -1,0 +1,147 @@
+{
+ "id": "pack_your_bag_fa",
+ "title": "چمدان را ببند",
+ "language": "fa",
+ "level": "A2",
+ "theme": "Viagem",
+ "icon": "luggage",
+ "colors": [
+  "#11998E",
+  "#38EF7D"
+ ],
+ "style": {
+  "positive": [
+   "sung in Persian Farsi",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "upbeat indie folk pop",
+   "acoustic guitar, tambourine and handclaps",
+   "cheerful female vocal",
+   "lively 105 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "چمدان را ببند امروز می رویم",
+     "pt": "Arrume a mala, nós vamos hoje",
+     "gap": {
+      "word": "چمدان",
+      "options": [
+       "کلاه",
+       "چمدان",
+       "جعبه"
+      ]
+     }
+    },
+    {
+     "t": "به یک سفر دور می رویم",
+     "pt": "Nós vamos para uma viagem longa",
+     "gap": {
+      "word": "دور",
+      "options": [
+       "دور",
+       "نزدیک",
+       "کوتاه"
+      ]
+     }
+    },
+    {
+     "t": "بلیت و نقشه ام را می برم",
+     "pt": "Eu levo minha passagem e meu mapa",
+     "gap": {
+      "word": "بلیت",
+      "options": [
+       "دوربین",
+       "تلفن",
+       "بلیت"
+      ]
+     }
+    },
+    {
+     "t": "قطار کند است و چرت می زنیم",
+     "pt": "O trem é lento, nós tiramos uma soneca"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "بیا برویم بیا برویم",
+     "pt": "Vamos lá, vamos lá"
+    },
+    {
+     "t": "به جایی که نمی شناسیم",
+     "pt": "Para um lugar que não conhecemos"
+    },
+    {
+     "t": "در را باز کن سلام بگو",
+     "pt": "Abra a porta, diga olá",
+     "gap": {
+      "word": "در",
+      "options": [
+       "در",
+       "کف",
+       "سقف"
+      ]
+     }
+    },
+    {
+     "t": "ماجرا ما را صدا می زند",
+     "pt": "A aventura está nos chamando"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "کوه ها و یک دریاچه می بینم",
+     "pt": "Eu vejo montanhas e um lago",
+     "gap": {
+      "word": "دریاچه",
+      "options": [
+       "دریاچه",
+       "خیابان",
+       "مغازه"
+      ]
+     }
+    },
+    {
+     "t": "برای دوستانم عکس می گیرم",
+     "pt": "Eu tiro foto para meus amigos"
+    },
+    {
+     "t": "در یک هتل کوچک می خوابیم",
+     "pt": "Nós dormimos em um hotelzinho",
+     "gap": {
+      "word": "هتل",
+      "options": [
+       "هتل",
+       "پل",
+       "باغ"
+      ]
+     }
+    },
+    {
+     "t": "سفر کردن شادی است می دانم",
+     "pt": "Viajar é divertido, eu sei"
+    }
+   ]
+  }
+ ]
+}

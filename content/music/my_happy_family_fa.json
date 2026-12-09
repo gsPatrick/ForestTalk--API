@@ -1,0 +1,155 @@
+{
+ "id": "my_happy_family_fa",
+ "title": "خانواده شاد من",
+ "language": "fa",
+ "level": "A1",
+ "theme": "Família",
+ "icon": "family_restroom",
+ "colors": [
+  "#F78FB3",
+  "#F8C291"
+ ],
+ "style": {
+  "positive": [
+   "sung in Persian Farsi",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "gentle folk pop",
+   "soft acoustic guitar and light piano",
+   "warm female vocal",
+   "slow 80 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "این مادر من است",
+     "pt": "Esta é minha mãe",
+     "gap": {
+      "word": "مادر",
+      "options": [
+       "برادر",
+       "مادر",
+       "پدر"
+      ]
+     }
+    },
+    {
+     "t": "این هم پدر من است",
+     "pt": "E este é meu pai"
+    },
+    {
+     "t": "این خواهر مهربان من",
+     "pt": "Esta é minha irmã querida",
+     "gap": {
+      "word": "خواهر",
+      "options": [
+       "خواهر",
+       "عمو",
+       "خاله"
+      ]
+     }
+    },
+    {
+     "t": "و این برادر کوچک من",
+     "pt": "E este é meu irmãozinho"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "ما یک خانواده شاد هستیم",
+     "pt": "Nós somos uma família feliz",
+     "gap": {
+      "word": "شاد",
+      "options": [
+       "غمگین",
+       "عصبانی",
+       "شاد"
+      ]
+     }
+    },
+    {
+     "t": "همه روز می خندیم و بازی می کنیم",
+     "pt": "Nós rimos e brincamos o dia todo",
+     "gap": {
+      "word": "خندیم",
+      "options": [
+       "خندیم",
+       "خوابیم",
+       "ترسیم"
+      ]
+     }
+    },
+    {
+     "t": "من عاشق تو هستم تو عاشق من",
+     "pt": "Eu amo você, você me ama",
+     "gap": {
+      "word": "عاشق",
+      "options": [
+       "عاشق",
+       "متنفر",
+       "ناراحت"
+      ]
+     }
+    },
+    {
+     "t": "به هر شکل و به هر راه",
+     "pt": "De todas as maneiras"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "مادربزرگ کیک شیرین می پزد",
+     "pt": "Minha vovó assa um bolo doce",
+     "gap": {
+      "word": "کیک",
+      "options": [
+       "کیک",
+       "کفش",
+       "مداد"
+      ]
+     }
+    },
+    {
+     "t": "امروز بوی خوشش پیچیده",
+     "pt": "Hoje o cheiro bom se espalha"
+    },
+    {
+     "t": "دور میز می نشینیم",
+     "pt": "Nós sentamos em volta da mesa",
+     "gap": {
+      "word": "میز",
+      "options": [
+       "میز",
+       "زمین",
+       "صندلی"
+      ]
+     }
+    },
+    {
+     "t": "و می خوریم و می گوییم به به",
+     "pt": "E comemos e dizemos viva"
+    }
+   ]
+  }
+ ]
+}

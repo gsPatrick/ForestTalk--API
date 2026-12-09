@@ -1,0 +1,155 @@
+{
+ "id": "day_at_the_beach_zh",
+ "title": "海边 的 一天",
+ "language": "zh",
+ "level": "A2",
+ "theme": "Verão",
+ "icon": "beach_access",
+ "colors": [
+  "#00B4DB",
+  "#0083B0"
+ ],
+ "style": {
+  "positive": [
+   "sung in Mandarin Chinese",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "sunny tropical pop",
+   "bright acoustic guitar and soft shakers",
+   "relaxed female vocal",
+   "easy 100 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "今天 是 热热 的 晴天",
+     "pt": "Hoje é um dia quente e ensolarado",
+     "gap": {
+      "word": "晴天",
+      "options": [
+       "晴天",
+       "雨天",
+       "阴天"
+      ]
+     }
+    },
+    {
+     "t": "我们 去 海边",
+     "pt": "Nós vamos à praia",
+     "gap": {
+      "word": "海边",
+      "options": [
+       "山上",
+       "海边",
+       "学校"
+      ]
+     }
+    },
+    {
+     "t": "我 戴 上 墨镜",
+     "pt": "Eu coloco meus óculos escuros"
+    },
+    {
+     "t": "小狗 跟 我 一起 跑",
+     "pt": "Meu cachorrinho corre comigo"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "阳光 沙滩 和 海浪",
+     "pt": "Sol, areia e ondas",
+     "gap": {
+      "word": "沙滩",
+      "options": [
+       "沙滩",
+       "雪地",
+       "石头"
+      ]
+     }
+    },
+    {
+     "t": "我们 游泳 跳 又 玩",
+     "pt": "Nós nadamos, pulamos e brincamos",
+     "gap": {
+      "word": "游泳",
+      "options": [
+       "唱歌",
+       "睡觉",
+       "游泳"
+      ]
+     }
+    },
+    {
+     "t": "阳光 沙滩 快乐 夏天",
+     "pt": "Sol, areia e verão feliz"
+    },
+    {
+     "t": "真 想 多 玩 一会儿",
+     "pt": "Queria brincar mais um pouco"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "我们 用 沙子 堆 城堡",
+     "pt": "Nós fazemos um castelo de areia",
+     "gap": {
+      "word": "沙子",
+      "options": [
+       "沙子",
+       "雪",
+       "泥"
+      ]
+     }
+    },
+    {
+     "t": "海边 吃 冰淇淋",
+     "pt": "Tomamos sorvete na praia",
+     "gap": {
+      "word": "冰淇淋",
+      "options": [
+       "冰淇淋",
+       "热汤",
+       "米饭"
+      ]
+     }
+    },
+    {
+     "t": "太阳 慢慢 下山",
+     "pt": "O sol vai se pondo devagar"
+    },
+    {
+     "t": "该 回 家 了",
+     "pt": "É hora de ir para casa",
+     "gap": {
+      "word": "家",
+      "options": [
+       "床",
+       "学校",
+       "家"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "my_happy_family_fr",
+ "title": "Ma famille heureuse",
+ "language": "fr",
+ "level": "A1",
+ "theme": "Família",
+ "icon": "family_restroom",
+ "colors": [
+  "#F78FB3",
+  "#F8C291"
+ ],
+ "style": {
+  "positive": [
+   "sung in French",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "gentle folk pop",
+   "soft acoustic guitar and light piano",
+   "warm female vocal",
+   "slow 80 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Voici ma maman si gentille",
+     "pt": "Esta é minha mãe, tão gentil",
+     "gap": {
+      "word": "maman",
+      "options": [
+       "maman",
+       "chaise",
+       "école"
+      ]
+     }
+    },
+    {
+     "t": "Voici mon papa si fort",
+     "pt": "Este é meu pai, tão forte"
+    },
+    {
+     "t": "Voici ma sœur qui chante",
+     "pt": "Esta é minha irmã que canta"
+    },
+    {
+     "t": "Et mon petit frère qui rit",
+     "pt": "E meu irmãozinho que ri",
+     "gap": {
+      "word": "frère",
+      "options": [
+       "frère",
+       "livre",
+       "jardin"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Nous sommes une famille heureuse",
+     "pt": "Nós somos uma família feliz"
+    },
+    {
+     "t": "Nous rions et nous jouons tout le jour",
+     "pt": "Nós rimos e brincamos o dia todo",
+     "gap": {
+      "word": "jouons",
+      "options": [
+       "jouons",
+       "dormons",
+       "pleurons"
+      ]
+     }
+    },
+    {
+     "t": "Je vous donne tout mon amour",
+     "pt": "Eu dou a vocês todo o meu amor",
+     "gap": {
+      "word": "amour",
+      "options": [
+       "amour",
+       "sable",
+       "bruit"
+      ]
+     }
+    },
+    {
+     "t": "Vous me donnez le vôtre aussi",
+     "pt": "Vocês me dão o de vocês também"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Ma mamie fait un gâteau",
+     "pt": "Minha vovó faz um bolo",
+     "gap": {
+      "word": "gâteau",
+      "options": [
+       "gâteau",
+       "orage",
+       "silence"
+      ]
+     }
+    },
+    {
+     "t": "Il sent bon dans la maison",
+     "pt": "Cheira bem na casa"
+    },
+    {
+     "t": "Nous sommes assis à table",
+     "pt": "Nós estamos sentados à mesa",
+     "gap": {
+      "word": "table",
+      "options": [
+       "table",
+       "plage",
+       "forêt"
+      ]
+     }
+    },
+    {
+     "t": "Nous mangeons, nous rions, hourra",
+     "pt": "Nós comemos, rimos, viva"
+    }
+   ]
+  }
+ ]
+}

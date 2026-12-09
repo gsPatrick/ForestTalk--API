@@ -1,0 +1,155 @@
+{
+ "id": "good_morning_sun_de",
+ "title": "Guten Morgen, liebe Sonne",
+ "language": "de",
+ "level": "A1",
+ "theme": "Rotina",
+ "icon": "wb_sunny",
+ "colors": [
+  "#FFB347",
+  "#FF7E5F"
+ ],
+ "style": {
+  "positive": [
+   "sung in German",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "bright acoustic pop",
+   "ukulele and soft claps",
+   "warm female vocal",
+   "cheerful 95 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Am frühen Morgen wache ich auf",
+     "pt": "De manhãzinha eu acordo",
+     "gap": {
+      "word": "Morgen",
+      "options": [
+       "Mittag",
+       "Nacht",
+       "Morgen"
+      ]
+     }
+    },
+    {
+     "t": "Ich wasche mein Gesicht und lächle",
+     "pt": "Eu lavo o rosto e sorrio",
+     "gap": {
+      "word": "Gesicht",
+      "options": [
+       "Gesicht",
+       "Wort",
+       "Lied"
+      ]
+     }
+    },
+    {
+     "t": "Ich esse Brot mit einem Apfel",
+     "pt": "Eu como pão com uma maçã",
+     "gap": {
+      "word": "Brot",
+      "options": [
+       "Schuh",
+       "Brot",
+       "Stein"
+      ]
+     }
+    },
+    {
+     "t": "Dann laufe ich ein kleines Stück",
+     "pt": "Depois caminho um pouquinho"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Guten Morgen, guten Morgen, Sonne",
+     "pt": "Bom dia, bom dia, sol",
+     "gap": {
+      "word": "Sonne",
+      "options": [
+       "Sonne",
+       "Stern",
+       "Mond"
+      ]
+     }
+    },
+    {
+     "t": "Hallo, hallo, hallo ihr alle",
+     "pt": "Olá, olá, olá a todos vocês"
+    },
+    {
+     "t": "Heute wird es richtig lustig",
+     "pt": "Hoje vai ser bem divertido",
+     "gap": {
+      "word": "lustig",
+      "options": [
+       "kalt",
+       "traurig",
+       "lustig"
+      ]
+     }
+    },
+    {
+     "t": "Komm, wir singen, spielen, laufen",
+     "pt": "Venha, vamos cantar, brincar e correr"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Um acht Uhr gehe ich zur Schule",
+     "pt": "Às oito horas eu vou à escola",
+     "gap": {
+      "word": "Schule",
+      "options": [
+       "Schule",
+       "Suppe",
+       "Sonne"
+      ]
+     }
+    },
+    {
+     "t": "Am Tor sehe ich meine Freunde",
+     "pt": "No portão eu vejo meus amigos"
+    },
+    {
+     "t": "Am Abend komme ich nach Hause",
+     "pt": "À noite eu volto para casa"
+    },
+    {
+     "t": "Und dann mache ich das Licht aus",
+     "pt": "E então apago a luz",
+     "gap": {
+      "word": "Licht",
+      "options": [
+       "Buch",
+       "Licht",
+       "Lied"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

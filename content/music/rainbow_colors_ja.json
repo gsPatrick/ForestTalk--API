@@ -1,0 +1,155 @@
+{
+ "id": "rainbow_colors_ja",
+ "title": "もりの にじ",
+ "language": "ja",
+ "level": "A1",
+ "theme": "Cores",
+ "icon": "palette",
+ "colors": [
+  "#6C5CE7",
+  "#74B9FF"
+ ],
+ "style": {
+  "positive": [
+   "sung in Japanese",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "dreamy children pop",
+   "glockenspiel and soft guitar",
+   "sweet female vocal",
+   "gentle 90 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "うえの そらは あおい",
+     "pt": "O céu lá em cima é azul",
+     "gap": {
+      "word": "あおい",
+      "options": [
+       "くろい",
+       "あおい",
+       "ちゃいろい"
+      ]
+     }
+    },
+    {
+     "t": "したの くさは みどり",
+     "pt": "A grama lá embaixo é verde",
+     "gap": {
+      "word": "みどり",
+      "options": [
+       "くろ",
+       "みどり",
+       "あか"
+      ]
+     }
+    },
+    {
+     "t": "おひさまは きいろい",
+     "pt": "O sol é amarelo",
+     "gap": {
+      "word": "きいろい",
+      "options": [
+       "きいろい",
+       "あおい",
+       "くろい"
+      ]
+     }
+    },
+    {
+     "t": "にじが ひかりだす",
+     "pt": "O arco-íris começa a brilhar"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "あか だいだい きいろ みどり",
+     "pt": "Vermelho, laranja, amarelo, verde"
+    },
+    {
+     "t": "あお むらさき きてみて",
+     "pt": "Azul e roxo, venha ver"
+    },
+    {
+     "t": "もりの いろ いろいろ",
+     "pt": "As cores da floresta"
+    },
+    {
+     "t": "ぜんぶ わたしの いろ",
+     "pt": "Todas as cores são minhas"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "もりの きつねは だいだいいろ",
+     "pt": "A raposa da floresta é laranja",
+     "gap": {
+      "word": "きつねは",
+      "options": [
+       "ぞうは",
+       "くじらは",
+       "きつねは"
+      ]
+     }
+    },
+    {
+     "t": "よるの ふくろうは ちゃいろ",
+     "pt": "A coruja da noite é marrom",
+     "gap": {
+      "word": "ちゃいろ",
+      "options": [
+       "ピンク",
+       "みどり",
+       "ちゃいろ"
+      ]
+     }
+    },
+    {
+     "t": "ちいさい はなは ピンク",
+     "pt": "A florzinha é rosa",
+     "gap": {
+      "word": "はなは",
+      "options": [
+       "ゆきは",
+       "いしは",
+       "はなは"
+      ]
+     }
+    },
+    {
+     "t": "みんな みんな だいすき",
+     "pt": "Eu amo todos eles",
+     "gap": {
+      "word": "だいすき",
+      "options": [
+       "だいすき",
+       "だいじ",
+       "だいきらい"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

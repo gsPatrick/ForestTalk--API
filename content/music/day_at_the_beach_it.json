@@ -1,0 +1,155 @@
+{
+ "id": "day_at_the_beach_it",
+ "title": "Una giornata al mare",
+ "language": "it",
+ "level": "A2",
+ "theme": "Verão",
+ "icon": "beach_access",
+ "colors": [
+  "#00B4DB",
+  "#0083B0"
+ ],
+ "style": {
+  "positive": [
+   "sung in Italian",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "sunny tropical pop",
+   "bright acoustic guitar and soft shakers",
+   "warm female vocal",
+   "easy 100 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Oggi è caldo e soleggiato",
+     "pt": "Hoje está quente e ensolarado",
+     "gap": {
+      "word": "soleggiato",
+      "options": [
+       "soleggiato",
+       "nevoso",
+       "ghiacciato"
+      ]
+     }
+    },
+    {
+     "t": "Scendiamo giù verso il mare",
+     "pt": "Descemos até o mar",
+     "gap": {
+      "word": "mare",
+      "options": [
+       "mare",
+       "treno",
+       "tetto"
+      ]
+     }
+    },
+    {
+     "t": "Metto i miei occhiali da sole",
+     "pt": "Eu coloco meus óculos de sol"
+    },
+    {
+     "t": "Il mio cagnolino corre con me",
+     "pt": "Meu cachorrinho corre comigo"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Sole, sabbia e onde del mare",
+     "pt": "Sol, areia e ondas do mar",
+     "gap": {
+      "word": "sabbia",
+      "options": [
+       "sabbia",
+       "neve",
+       "erba"
+      ]
+     }
+    },
+    {
+     "t": "Nuotiamo, saltiamo e giochiamo",
+     "pt": "Nadamos, pulamos e brincamos",
+     "gap": {
+      "word": "Nuotiamo",
+      "options": [
+       "Nuotiamo",
+       "Dormiamo",
+       "Studiamo"
+      ]
+     }
+    },
+    {
+     "t": "Sole, sabbia, giorni di estate",
+     "pt": "Sol, areia, dias de verão"
+    },
+    {
+     "t": "Vorrei che potessimo restare",
+     "pt": "Eu queria que pudéssemos ficar"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Costruiamo un castello di sabbia",
+     "pt": "Construímos um castelo de areia",
+     "gap": {
+      "word": "castello",
+      "options": [
+       "castello",
+       "cappello",
+       "giornale"
+      ]
+     }
+    },
+    {
+     "t": "Mangiamo il gelato vicino al mare",
+     "pt": "Tomamos sorvete perto do mar",
+     "gap": {
+      "word": "Mangiamo",
+      "options": [
+       "Mangiamo",
+       "Beviamo",
+       "Cuciniamo"
+      ]
+     }
+    },
+    {
+     "t": "Il sole tramonta alle sei",
+     "pt": "O sol se põe às seis"
+    },
+    {
+     "t": "È ora di tornare per la merenda",
+     "pt": "É hora de voltar para o lanche",
+     "gap": {
+      "word": "merenda",
+      "options": [
+       "merenda",
+       "finestra",
+       "bicicletta"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

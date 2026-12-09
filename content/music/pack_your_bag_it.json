@@ -1,0 +1,155 @@
+{
+ "id": "pack_your_bag_it",
+ "title": "Fai la valigia",
+ "language": "it",
+ "level": "A2",
+ "theme": "Viagem",
+ "icon": "luggage",
+ "colors": [
+  "#11998E",
+  "#38EF7D"
+ ],
+ "style": {
+  "positive": [
+   "sung in Italian",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "upbeat indie folk pop",
+   "acoustic guitar, tambourine and handclaps",
+   "warm female vocal",
+   "lively 105 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Prepara la valigia, partiamo oggi",
+     "pt": "Arrume a mala, partimos hoje",
+     "gap": {
+      "word": "valigia",
+      "options": [
+       "valigia",
+       "matita",
+       "tazza"
+      ]
+     }
+    },
+    {
+     "t": "Andiamo molto lontano",
+     "pt": "Vamos para muito longe",
+     "gap": {
+      "word": "lontano",
+      "options": [
+       "lontano",
+       "sempre",
+       "ieri"
+      ]
+     }
+    },
+    {
+     "t": "Prendo il biglietto e la mappa",
+     "pt": "Levo a passagem e o mapa",
+     "gap": {
+      "word": "biglietto",
+      "options": [
+       "biglietto",
+       "gelato",
+       "pallone"
+      ]
+     }
+    },
+    {
+     "t": "Il treno è lento, facciamo un pisolino",
+     "pt": "O trem é lento, tiramos uma soneca"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Andiamo, andiamo, andiamo",
+     "pt": "Vamos, vamos, vamos"
+    },
+    {
+     "t": "In un posto che non conosciamo",
+     "pt": "Para um lugar que não conhecemos",
+     "gap": {
+      "word": "posto",
+      "options": [
+       "posto",
+       "pesce",
+       "piede"
+      ]
+     }
+    },
+    {
+     "t": "Apri la porta, dì ciao",
+     "pt": "Abra a porta, diga oi",
+     "gap": {
+      "word": "porta",
+      "options": [
+       "porta",
+       "pizza",
+       "penna"
+      ]
+     }
+    },
+    {
+     "t": "Il viaggio ci chiama, andiamo",
+     "pt": "A viagem nos chama, vamos"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Vedo montagne e un lago",
+     "pt": "Vejo montanhas e um lago",
+     "gap": {
+      "word": "montagne",
+      "options": [
+       "montagne",
+       "balene",
+       "tigri"
+      ]
+     }
+    },
+    {
+     "t": "Faccio una foto per i miei amici",
+     "pt": "Tiro uma foto para meus amigos"
+    },
+    {
+     "t": "Dormiamo in un piccolo hotel",
+     "pt": "Dormimos em um hotelzinho",
+     "gap": {
+      "word": "hotel",
+      "options": [
+       "hotel",
+       "ponte",
+       "forno"
+      ]
+     }
+    },
+    {
+     "t": "Viaggiare è bello, lo so",
+     "pt": "Viajar é legal, eu sei"
+    }
+   ]
+  }
+ ]
+}

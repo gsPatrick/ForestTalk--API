@@ -1,0 +1,163 @@
+{
+ "id": "my_happy_family_es",
+ "title": "Mi familia feliz",
+ "language": "es",
+ "level": "A1",
+ "theme": "Família",
+ "icon": "family_restroom",
+ "colors": [
+  "#F78FB3",
+  "#F8C291"
+ ],
+ "style": {
+  "positive": [
+   "sung in Spanish",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "gentle folk pop",
+   "soft acoustic guitar and light piano",
+   "warm female vocal",
+   "slow 80 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Ella es mi mamá querida",
+     "pt": "Esta é minha mãe querida",
+     "gap": {
+      "word": "mamá",
+      "options": [
+       "mamá",
+       "papá",
+       "hermano"
+      ]
+     }
+    },
+    {
+     "t": "Él es mi papá querido",
+     "pt": "Este é meu pai querido"
+    },
+    {
+     "t": "Ella es mi hermana y amiga",
+     "pt": "Esta é minha irmã e amiga"
+    },
+    {
+     "t": "Y él es mi hermanito pequeño",
+     "pt": "E este é meu irmãozinho pequeno",
+     "gap": {
+      "word": "hermanito",
+      "options": [
+       "juguete",
+       "hermanito",
+       "zapato"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Somos una familia feliz",
+     "pt": "Somos uma família feliz",
+     "gap": {
+      "word": "feliz",
+      "options": [
+       "triste",
+       "enojada",
+       "feliz"
+      ]
+     }
+    },
+    {
+     "t": "Reímos y jugamos juntos",
+     "pt": "Rimos e brincamos juntos",
+     "gap": {
+      "word": "jugamos",
+      "options": [
+       "jugamos",
+       "lloramos",
+       "peleamos"
+      ]
+     }
+    },
+    {
+     "t": "Yo te quiero y tú me quieres",
+     "pt": "Eu te amo e você me ama",
+     "gap": {
+      "word": "quiero",
+      "options": [
+       "odio",
+       "quiero",
+       "temo"
+      ]
+     }
+    },
+    {
+     "t": "Siempre juntos, de corazón",
+     "pt": "Sempre juntos, de coração",
+     "gap": {
+      "word": "corazón",
+      "options": [
+       "mano",
+       "pelo",
+       "corazón"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Mi abuela hornea un pastel",
+     "pt": "Minha vovó assa um bolo",
+     "gap": {
+      "word": "pastel",
+      "options": [
+       "pastel",
+       "libro",
+       "juguete"
+      ]
+     }
+    },
+    {
+     "t": "Huele dulce y sabroso",
+     "pt": "Cheira doce e gostoso"
+    },
+    {
+     "t": "Nos sentamos a la mesa",
+     "pt": "Nós sentamos à mesa",
+     "gap": {
+      "word": "mesa",
+      "options": [
+       "luna",
+       "mesa",
+       "calle"
+      ]
+     }
+    },
+    {
+     "t": "Comemos y gritamos hurra",
+     "pt": "Comemos e gritamos viva"
+    }
+   ]
+  }
+ ]
+}

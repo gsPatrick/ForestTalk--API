@@ -1,0 +1,155 @@
+{
+ "id": "pack_your_bag_de",
+ "title": "Pack den Koffer",
+ "language": "de",
+ "level": "A2",
+ "theme": "Viagem",
+ "icon": "luggage",
+ "colors": [
+  "#11998E",
+  "#38EF7D"
+ ],
+ "style": {
+  "positive": [
+   "sung in German",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "upbeat indie folk pop",
+   "acoustic guitar, tambourine and handclaps",
+   "warm female vocal",
+   "lively 105 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Pack den Koffer heute geht es los",
+     "pt": "Arrume a mala, hoje a gente parte",
+     "gap": {
+      "word": "Koffer",
+      "options": [
+       "Koffer",
+       "Tisch",
+       "Mond"
+      ]
+     }
+    },
+    {
+     "t": "Wir reisen weit, weit weg von hier",
+     "pt": "Nós viajamos para bem longe daqui"
+    },
+    {
+     "t": "Ich nehme Fahrkarte und Landkarte mit",
+     "pt": "Eu levo a passagem e o mapa",
+     "gap": {
+      "word": "Fahrkarte",
+      "options": [
+       "Gabel",
+       "Flasche",
+       "Fahrkarte"
+      ]
+     }
+    },
+    {
+     "t": "Der Zug ist langsam, wir schlafen ein",
+     "pt": "O trem é lento, a gente cochila",
+     "gap": {
+      "word": "Zug",
+      "options": [
+       "Tisch",
+       "Zug",
+       "Hut"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Los, wir gehen, los, wir gehen",
+     "pt": "Vamos lá, vamos lá"
+    },
+    {
+     "t": "An einen Ort den wir nicht kennen",
+     "pt": "A um lugar que não conhecemos",
+     "gap": {
+      "word": "Ort",
+      "options": [
+       "Tisch",
+       "Mund",
+       "Ort"
+      ]
+     }
+    },
+    {
+     "t": "Mach die Tür auf und sag Hallo",
+     "pt": "Abra a porta e diga olá",
+     "gap": {
+      "word": "Tür",
+      "options": [
+       "Woche",
+       "Wolke",
+       "Tür"
+      ]
+     }
+    },
+    {
+     "t": "Das Abenteuer ruft, auf geht es",
+     "pt": "A aventura chama, vamos nessa"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Ich sehe Berge und einen See",
+     "pt": "Eu vejo montanhas e um lago",
+     "gap": {
+      "word": "Berge",
+      "options": [
+       "Socken",
+       "Berge",
+       "Zähne"
+      ]
+     }
+    },
+    {
+     "t": "Ich mache ein Foto für meine Freunde",
+     "pt": "Eu tiro uma foto para meus amigos"
+    },
+    {
+     "t": "Wir schlafen in einem kleinen Hotel",
+     "pt": "Nós dormimos em um hotelzinho",
+     "gap": {
+      "word": "Hotel",
+      "options": [
+       "Hotel",
+       "Fuß",
+       "Mond"
+      ]
+     }
+    },
+    {
+     "t": "Reisen ist toll, das merke ich schon",
+     "pt": "Viajar é demais, já deu para perceber"
+    }
+   ]
+  }
+ ]
+}

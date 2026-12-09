@@ -1,0 +1,155 @@
+{
+ "id": "market_day_es",
+ "title": "Día de mercado",
+ "language": "es",
+ "level": "A2",
+ "theme": "Compras",
+ "icon": "storefront",
+ "colors": [
+  "#F7971E",
+  "#FFD200"
+ ],
+ "style": {
+  "positive": [
+   "sung in Spanish",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "jazzy swing pop",
+   "upright bass, brushed drums and ukulele",
+   "warm female vocal",
+   "bouncy 108 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "El sábado voy al mercado",
+     "pt": "No sábado eu vou à feira",
+     "gap": {
+      "word": "mercado",
+      "options": [
+       "mercado",
+       "techo",
+       "río"
+      ]
+     }
+    },
+    {
+     "t": "Con mi canasta y mi dinero",
+     "pt": "Com minha cesta e meu dinheiro",
+     "gap": {
+      "word": "dinero",
+      "options": [
+       "sueño",
+       "dinero",
+       "miedo"
+      ]
+     }
+    },
+    {
+     "t": "Compro tomates, dos o tres",
+     "pt": "Compro tomates, dois ou três",
+     "gap": {
+      "word": "tomates",
+      "options": [
+       "nubes",
+       "ríos",
+       "tomates"
+      ]
+     }
+    },
+    {
+     "t": "Dígame cuánto cuesta, por favor",
+     "pt": "Me diga quanto custa, por favor"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Uno para mí, otro para ti",
+     "pt": "Um para mim, outro para você"
+    },
+    {
+     "t": "Tres para el perro y cuatro al gato",
+     "pt": "Três para o cachorro e quatro para o gato"
+    },
+    {
+     "t": "Comprar y vender, qué buen día",
+     "pt": "Comprar e vender, que bom dia",
+     "gap": {
+      "word": "vender",
+      "options": [
+       "vender",
+       "dormir",
+       "nadar"
+      ]
+     }
+    },
+    {
+     "t": "Día de mercado, qué alegría",
+     "pt": "Dia de feira, que alegria"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "El granjero tiene maíz amarillo",
+     "pt": "O fazendeiro tem milho amarelo",
+     "gap": {
+      "word": "maíz",
+      "options": [
+       "mesa",
+       "maíz",
+       "silla"
+      ]
+     }
+    },
+    {
+     "t": "El panadero tiene pan caliente",
+     "pt": "O padeiro tem pão quente",
+     "gap": {
+      "word": "caliente",
+      "options": [
+       "azul",
+       "alto",
+       "caliente"
+      ]
+     }
+    },
+    {
+     "t": "Hoy pago y digo muchas gracias",
+     "pt": "Hoje pago e digo muito obrigado",
+     "gap": {
+      "word": "pago",
+      "options": [
+       "pago",
+       "canto",
+       "salto"
+      ]
+     }
+    },
+    {
+     "t": "Y llevo mi canasta a casa",
+     "pt": "E levo minha cesta para casa"
+    }
+   ]
+  }
+ ]
+}

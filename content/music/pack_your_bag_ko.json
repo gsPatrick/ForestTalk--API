@@ -1,0 +1,155 @@
+{
+ "id": "pack_your_bag_ko",
+ "title": "가방을 싸요",
+ "language": "ko",
+ "level": "A2",
+ "theme": "Viagem",
+ "icon": "luggage",
+ "colors": [
+  "#11998E",
+  "#38EF7D"
+ ],
+ "style": {
+  "positive": [
+   "sung in Korean",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "upbeat indie folk pop",
+   "acoustic guitar, tambourine and handclaps",
+   "cheerful female vocal",
+   "lively 105 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "가방을 싸요 오늘 떠나요",
+     "pt": "Arrume a mala, vamos partir hoje",
+     "gap": {
+      "word": "가방을",
+      "options": [
+       "고기를",
+       "가방을",
+       "노래를"
+      ]
+     }
+    },
+    {
+     "t": "우리는 멀리 가요",
+     "pt": "Nós vamos para longe",
+     "gap": {
+      "word": "멀리",
+      "options": [
+       "가까이",
+       "조금",
+       "멀리"
+      ]
+     }
+    },
+    {
+     "t": "표랑 지도를 챙겨요",
+     "pt": "Levo minha passagem e meu mapa",
+     "gap": {
+      "word": "표랑",
+      "options": [
+       "표랑",
+       "공이랑",
+       "빵이랑"
+      ]
+     }
+    },
+    {
+     "t": "기차는 느려서 낮잠 자요",
+     "pt": "O trem é lento, tiramos uma soneca"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "가자 가자 떠나자",
+     "pt": "Vamos lá, vamos lá"
+    },
+    {
+     "t": "모르는 곳으로 가자",
+     "pt": "Para um lugar que não conhecemos"
+    },
+    {
+     "t": "문을 열고 인사해요",
+     "pt": "Abra a porta, diga olá",
+     "gap": {
+      "word": "문을",
+      "options": [
+       "손을",
+       "문을",
+       "달을"
+      ]
+     }
+    },
+    {
+     "t": "모험이 부르니까 가자",
+     "pt": "A aventura está chamando, então vamos"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "산과 호수가 보여요",
+     "pt": "Eu vejo montanhas e um lago",
+     "gap": {
+      "word": "산과",
+      "options": [
+       "소와",
+       "빵과",
+       "산과"
+      ]
+     }
+    },
+    {
+     "t": "친구에게 사진을 보내요",
+     "pt": "Mando uma foto para meus amigos"
+    },
+    {
+     "t": "작은 호텔에서 자요",
+     "pt": "Dormimos em um hotelzinho",
+     "gap": {
+      "word": "호텔에서",
+      "options": [
+       "호텔에서",
+       "학교에서",
+       "시장에서"
+      ]
+     }
+    },
+    {
+     "t": "여행은 정말 즐거워요",
+     "pt": "Viajar é muito divertido",
+     "gap": {
+      "word": "즐거워요",
+      "options": [
+       "슬퍼요",
+       "즐거워요",
+       "무서워요"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

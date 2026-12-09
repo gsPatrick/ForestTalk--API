@@ -1,0 +1,163 @@
+{
+ "id": "day_at_the_beach_ru",
+ "title": "День на пляже",
+ "language": "ru",
+ "level": "A2",
+ "theme": "Verão",
+ "icon": "beach_access",
+ "colors": [
+  "#00B4DB",
+  "#0083B0"
+ ],
+ "style": {
+  "positive": [
+   "sung in Russian",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "sunny tropical pop",
+   "bright acoustic guitar and soft shakers",
+   "warm female vocal",
+   "easy 100 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 15000,
+   "lines": [
+    {
+     "t": "Сегодня жарко и светит солнце",
+     "pt": "Hoje está quente e o sol brilha",
+     "gap": {
+      "word": "жарко",
+      "options": [
+       "жарко",
+       "холодно",
+       "темно"
+      ]
+     }
+    },
+    {
+     "t": "К морю мы идем скорее",
+     "pt": "Vamos depressa até o mar",
+     "gap": {
+      "word": "морю",
+      "options": [
+       "морю",
+       "лесу",
+       "дому"
+      ]
+     }
+    },
+    {
+     "t": "Я надеваю очки от солнца",
+     "pt": "Eu coloco os óculos de sol",
+     "gap": {
+      "word": "очки",
+      "options": [
+       "очки",
+       "шарф",
+       "сапоги"
+      ]
+     }
+    },
+    {
+     "t": "Мой смешной щенок бежит со мной",
+     "pt": "Meu cachorrinho engraçado corre comigo"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Солнце, теплый песок и волны",
+     "pt": "Sol, areia quente e ondas",
+     "gap": {
+      "word": "песок",
+      "options": [
+       "песок",
+       "снег",
+       "лед"
+      ]
+     }
+    },
+    {
+     "t": "Мы плаваем, прыгаем, играем",
+     "pt": "Nós nadamos, pulamos e brincamos",
+     "gap": {
+      "word": "плаваем",
+      "options": [
+       "плаваем",
+       "пишем",
+       "спим"
+      ]
+     }
+    },
+    {
+     "t": "Солнце, песок и летние дни",
+     "pt": "Sol, areia e dias de verão"
+    },
+    {
+     "t": "Так хочется остаться здесь",
+     "pt": "Dá tanta vontade de ficar aqui"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Мы строим замок из песка",
+     "pt": "Construímos um castelo de areia",
+     "gap": {
+      "word": "замок",
+      "options": [
+       "замок",
+       "шкаф",
+       "носок"
+      ]
+     }
+    },
+    {
+     "t": "Едим мороженое у моря",
+     "pt": "Tomamos sorvete perto do mar",
+     "gap": {
+      "word": "Едим",
+      "options": [
+       "Едим",
+       "Моем",
+       "Ловим"
+      ]
+     }
+    },
+    {
+     "t": "В шесть часов солнце садится",
+     "pt": "Às seis horas o sol se põe"
+    },
+    {
+     "t": "Пора идти домой пить чай",
+     "pt": "É hora de ir para casa tomar chá",
+     "gap": {
+      "word": "чай",
+      "options": [
+       "чай",
+       "мел",
+       "песок"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

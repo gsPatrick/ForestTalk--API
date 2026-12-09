@@ -1,0 +1,155 @@
+{
+ "id": "river_after_rain_it",
+ "title": "Il fiume dopo la pioggia",
+ "language": "it",
+ "level": "B1",
+ "theme": "Natureza",
+ "icon": "water",
+ "colors": [
+  "#2193B0",
+  "#6DD5ED"
+ ],
+ "style": {
+  "positive": [
+   "sung in Italian",
+   "clear lead vocal",
+   "clear diction",
+   "every word easy to understand",
+   "calm folk pop",
+   "fingerpicked acoustic guitar, cello and soft piano",
+   "warm female vocal",
+   "relaxed 84 bpm"
+  ],
+  "negative": [
+   "rap",
+   "heavy distortion",
+   "mumbled vocals",
+   "long instrumental intro",
+   "spoken word"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Piove da stamattina presto",
+     "pt": "Chove desde cedo hoje de manhã",
+     "gap": {
+      "word": "Piove",
+      "options": [
+       "Piove",
+       "Nevica",
+       "Canta"
+      ]
+     }
+    },
+    {
+     "t": "Il fiume è più alto di prima",
+     "pt": "O rio está mais alto que antes",
+     "gap": {
+      "word": "alto",
+      "options": [
+       "alto",
+       "giallo",
+       "sordo"
+      ]
+     }
+    },
+    {
+     "t": "Gli animali si nascondono sotto gli alberi",
+     "pt": "Os animais se escondem debaixo das árvores"
+    },
+    {
+     "t": "E aspettano che passi il temporale",
+     "pt": "E esperam a tempestade passar"
+    }
+   ]
+  },
+  {
+   "name": "Chorus",
+   "duration_ms": 16000,
+   "lines": [
+    {
+     "t": "Dopo la pioggia la foresta canta",
+     "pt": "Depois da chuva a floresta canta",
+     "gap": {
+      "word": "foresta",
+      "options": [
+       "foresta",
+       "finestra",
+       "lavagna"
+      ]
+     }
+    },
+    {
+     "t": "Il vento è fresco e pulito",
+     "pt": "O vento está fresco e limpo",
+     "gap": {
+      "word": "fresco",
+      "options": [
+       "fresco",
+       "rotto",
+       "lento"
+      ]
+     }
+    },
+    {
+     "t": "Ogni foglia brilla di luce",
+     "pt": "Cada folha brilha de luz",
+     "gap": {
+      "word": "foglia",
+      "options": [
+       "foglia",
+       "scarpa",
+       "sedia"
+      ]
+     }
+    },
+    {
+     "t": "La cosa più bella che ho visto",
+     "pt": "A coisa mais bonita que já vi"
+    }
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "duration_ms": 17000,
+   "lines": [
+    {
+     "t": "Il sole è uscito, finalmente",
+     "pt": "O sol saiu, finalmente",
+     "gap": {
+      "word": "finalmente",
+      "options": [
+       "finalmente",
+       "lontano",
+       "tristemente"
+      ]
+     }
+    },
+    {
+     "t": "Un arcobaleno attraversa la collina",
+     "pt": "Um arco-íris atravessa a colina"
+    },
+    {
+     "t": "Gli uccelli ricominciano a cantare",
+     "pt": "Os pássaros voltam a cantar",
+     "gap": {
+      "word": "uccelli",
+      "options": [
+       "uccelli",
+       "gatti",
+       "pesci"
+      ]
+     }
+    },
+    {
+     "t": "E il mondo è calmo e sereno",
+     "pt": "E o mundo está calmo e sereno"
+    }
+   ]
+  }
+ ]
+}
