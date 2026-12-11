@@ -1,5 +1,5 @@
 const { Subscription } = require('../../models');
-const { PREMIUM_PLAN_ID, ADS_FREE_PLAN_IDS } = require('./subscription.constants');
+const { PREMIUM_PLAN_IDS, ADS_FREE_PLAN_IDS } = require('./subscription.constants');
 
 /** Assinatura ativa (e não vencida) de um dos planos? Devolve a linha ou null. */
 async function activeSubscription(deviceId, planIds) {
@@ -9,11 +9,11 @@ async function activeSubscription(deviceId, planIds) {
 }
 
 /**
- * Premium ativo (e não vencido)? Só o plano `premium_monthly` conta: libera IA e Simulações (todos têm vidas limitadas).
+ * Premium ativo (e não vencido)? Só os planos Premium contam: libera IA e Simulações (todos têm vidas limitadas).
  * Usado pelo middleware `requirePremium` e pelo progresso.
  */
 async function isPremium(deviceId) {
-  return (await activeSubscription(deviceId, [PREMIUM_PLAN_ID])) !== null;
+  return (await activeSubscription(deviceId, PREMIUM_PLAN_IDS)) !== null;
 }
 
 /** Sem anúncios? Verdadeiro com qualquer um dos dois planos ativos (Premium inclui). */

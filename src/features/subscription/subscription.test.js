@@ -45,8 +45,22 @@ test('planos exigem auth e devolvem Premium e Sem anúncios', async () => {
       highlighted: true,
       note: 'Sem anúncios + Professor de IA + Simulações',
     },
+    { id: 'premium_quarterly', title: 'Premium', price: 'R$ 99,90', period: '/3 meses', highlighted: true, note: 'Equivale a R$ 33,30/mês', months: 3 },
+    { id: 'premium_semiannual', title: 'Premium', price: 'R$ 199,90', period: '/6 meses', highlighted: true, note: 'Equivale a R$ 33,32/mês', months: 6 },
     { id: 'ads_free_monthly', title: 'Sem anúncios', price: 'R$ 9,90', period: '/mês', note: 'Remove os anúncios' },
+    { id: 'ads_free_quarterly', title: 'Sem anúncios', price: 'R$ 26,90', period: '/3 meses', note: 'Equivale a R$ 8,97/mês', months: 3 },
+    { id: 'ads_free_semiannual', title: 'Sem anúncios', price: 'R$ 47,90', period: '/6 meses', note: 'Equivale a R$ 7,98/mês', months: 6 },
   ]);
+});
+
+test('planos de 3 e 6 meses: Premium libera IA; Sem anúncios não', async () => {
+  const c = await newClient();
+  const full = await c.post('/v1/subscription', { planId: 'premium_semiannual' });
+  assert.equal(full.body.data.isPremium, true);
+  assert.equal(await isPremium(c.deviceId), true);
+  const ads = await c.post('/v1/subscription', { planId: 'ads_free_quarterly' });
+  assert.deepEqual([ads.body.data.isPremium, ads.body.data.adsFree], [false, true]);
+  assert.equal(await isPremium(c.deviceId), false);
 });
 
 test('status inicial, assinar em modo de teste e cancelar', async () => {

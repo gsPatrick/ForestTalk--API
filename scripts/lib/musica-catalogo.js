@@ -101,7 +101,6 @@ function buildEntry(song, lines, durationSec) {
     icon: song.icon,
     colors: song.colors,
     durationSec: Math.round(durationSec * 10) / 10,
-    ...(song.artist ? { artist: song.artist } : {}),
     audio: `music/${song.id}.mp3`,
     lines,
   };

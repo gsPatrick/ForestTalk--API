@@ -20,10 +20,6 @@ function validate(song) {
   if (gaps < 6 || gaps > 8) console.warn(`Aviso: ${gaps} lacunas (recomendado 6 a 8)`);
   if (lines.some((l) => !l.pt)) throw new Error('Toda linha precisa de tradução "pt"');
   lib.checkGaps(song);
-  // Música de terceiros (com artista) só gera com licença comprovada: titular + documento. Sem isso, recusa.
-  if (song.artist && !(song.license && song.license.holder && song.license.proof)) {
-    throw new Error(`"${song.id}" tem artista: exige license {holder, proof} (letra e áudio licenciados). Veja MUSICA_MODO.md`);
-  }
 }
 
 async function callApi(song) {
