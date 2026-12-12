@@ -12,4 +12,14 @@ const speakBody = z.object({
     .pipe(z.string().min(1).max(300)),
 });
 
-module.exports = { speakBody };
+/** Palavra/frase de jogo nos idiomas sem voz no Android (qualquer plano, curta, voz padrão). */
+const WORD_LANGUAGES = ['fa', 'ar', 'ko', 'pl'];
+const wordBody = z.object({
+  languageCode: z.enum(WORD_LANGUAGES),
+  text: z
+    .string()
+    .transform((s) => s.replace(/[\u0000-\u001f\u007f]+/g, ' ').replace(/\s+/g, ' ').trim())
+    .pipe(z.string().min(1).max(120)),
+});
+
+module.exports = { speakBody, wordBody, WORD_LANGUAGES };

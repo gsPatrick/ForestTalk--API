@@ -97,3 +97,15 @@ test('os 15 professores do tutor têm voz própria, todas diferentes', async () 
   mockEleven(() => new Response(Buffer.from([1]), { status: 200 }));
   for (const id of ids) assert.equal((await c.post('/v1/speech', { text: 'Hi', languageCode: 'en', characterId: id })).status, 200, id);
 });
+
+test('/speech/word: qualquer plano, só fa/ar/ko/pl, e repete do cache', async () => {
+  const free = await newClient();
+  assert.equal((await request('POST', '/v1/speech/word', { body: { text: 'x', languageCode: 'fa' } })).status, 401);
+  assert.equal((await free.post('/v1/speech/word', { text: 'Hi', languageCode: 'en' })).status, 400);
+  const calls = mockEleven(() => new Response(Buffer.from('mp3'), { status: 200 }));
+  const a = await free.post('/v1/speech/word', { text: 'سلام-cache', languageCode: 'fa' });
+  const b = await free.post('/v1/speech/word', { text: 'سلام-cache', languageCode: 'fa' });
+  assert.equal(a.status, 200);
+  assert.equal(b.status, 200);
+  assert.equal(calls.length, 1);
+});

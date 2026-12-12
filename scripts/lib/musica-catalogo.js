@@ -60,7 +60,7 @@ function alignLines(song, stamps) {
         words.push({ w: raw, start, end });
         cursor = k + 1;
       }
-      lines.push({ words, pt: line.pt, gap: buildGap(line, words) });
+      lines.push({ words, pt: line.pt, gap: buildGap(line, words, song.language) });
     }
   }
   return lines;
@@ -82,13 +82,16 @@ function checkQuality(lines, durationSec) {
   if (ws.at(-1).end > durationSec - 0.2) throw new Error('Qualidade: letra cortada no fim do áudio');
 }
 
-function buildGap(line, words) {
+function buildGap(line, words, language) {
   if (!line.gap) return null;
   const index = words.findIndex((w) => norm(w.w) === norm(line.gap.word));
   if (index < 0) throw new Error(`Lacuna "${line.gap.word}" não está em "${line.t}"`);
   const opts = line.gap.options.map(norm);
   if (opts.length !== 3 || new Set(opts).size !== 3 || !opts.includes(norm(line.gap.word))) throw new Error(`Opções inválidas em "${line.t}"`);
-  return { index, answer: norm(line.gap.word), options: opts };
+  // Alemão: mantém a grafia da letra (substantivo é maiúsculo); nos demais, minúsculas.
+  if (language !== 'de') return { index, answer: norm(line.gap.word), options: opts };
+  const written = line.gap.options.map((o) => o.replace(/[,.!?;:]/g, '').trim());
+  return { index, answer: written[opts.indexOf(norm(line.gap.word))], options: written };
 }
 
 function buildEntry(song, lines, durationSec) {
