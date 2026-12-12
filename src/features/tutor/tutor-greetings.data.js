@@ -45,4 +45,24 @@ module.exports = {
     topic: (t) => `今天我们聊聊"${t}"。`, scenario: (t) => `我们来练习这个场景："${t}"。`,
     free: () => '我们聊聊天吧。', lesson: () => '我们来练习中文吧。',
   },
+  ar: {
+    hi: 'مرحباً', ask: 'كيف حالك اليوم؟',
+    topic: (t) => `اليوم سنتحدث عن "${t}".`, scenario: (t) => `لنتدرّب على هذا الموقف: "${t}".`,
+    free: () => 'لنتحدث قليلاً.', lesson: () => 'لنتدرّب على اللغة العربية.',
+  },
+  ko: {
+    hi: '안녕하세요', ask: '오늘 기분이 어때요?',
+    topic: (t) => `오늘은 "${t}"에 대해 이야기해요.`, scenario: (t) => `이 상황을 연습해 봐요: "${t}"`,
+    free: () => '이야기해 봐요.', lesson: () => '한국어를 연습해 봐요.',
+  },
+  fa: {
+    hi: 'سلام', ask: 'امروز حالت چطور است؟',
+    topic: (t) => `امروز درباره‌ی «${t}» صحبت می‌کنیم.`, scenario: (t) => `بیا این موقعیت را تمرین کنیم: «${t}».`,
+    free: () => 'بیا گپ بزنیم.', lesson: () => 'بیا فارسی تمرین کنیم.',
+  },
+  pl: {
+    hi: 'Cześć', ask: 'Jak się dzisiaj masz?',
+    topic: (t) => `Dziś porozmawiamy o: "${t}".`, scenario: (t) => `Poćwiczmy tę sytuację: "${t}".`,
+    free: () => 'Pogadajmy sobie.', lesson: () => 'Poćwiczmy polski.',
+  },
 };
